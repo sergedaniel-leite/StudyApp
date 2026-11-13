@@ -1995,3 +1995,86 @@ body {
   .mobile-stat-mini strong { display:block; font-family:'Manrope',sans-serif; font-size:20px; line-height:1.1; color:var(--text); }
   .mobile-stat-mini span { display:block; margin-top:5px; color:var(--muted); font-size:10px; line-height:1.2; font-weight:800; }
 }
+
+/* =========================================================
+   V10.15 — Landing mobile plus calme et épurée
+   Le hero desktop reste inchangé. Sur téléphone, on réduit fortement
+   la masse violette, la typographie et le nombre d'éléments visibles.
+   ========================================================= */
+@media (max-width: 760px) {
+  .public-hero.public-hero-compact {
+    margin: 12px 10px 0;
+    padding: 22px 16px 18px;
+    border-radius: 22px;
+    background: linear-gradient(145deg, rgba(255,255,255,.92), rgba(242,239,255,.94));
+    border: 1px solid rgba(101,88,232,.12);
+    box-shadow: 0 12px 30px rgba(61,51,151,.08);
+    color: var(--text);
+  }
+  .public-hero.public-hero-compact:after {
+    width: 150px;
+    height: 150px;
+    right: -72px;
+    top: -72px;
+    border-color: rgba(101,88,232,.08);
+    box-shadow: 0 0 0 32px rgba(101,88,232,.025);
+  }
+  .public-hero-compact .public-kicker {
+    padding: 6px 9px;
+    font-size: 10px;
+    color: var(--purple);
+    background: rgba(101,88,232,.08);
+    border-color: rgba(101,88,232,.10);
+  }
+  .public-hero-compact .public-hero-copy h1 {
+    max-width: 290px;
+    font-size: clamp(28px, 8.2vw, 34px);
+    line-height: 1.08;
+    letter-spacing: -.8px;
+    margin: 13px 0 10px;
+    color: var(--text);
+  }
+  .public-hero-compact .public-hero-copy > p {
+    max-width: 300px;
+    font-size: 13px;
+    line-height: 1.48;
+    color: var(--muted);
+    margin: 0;
+  }
+  .public-hero-compact .public-actions {
+    align-items: center;
+    gap: 14px;
+    margin: 17px 0 0;
+  }
+  .public-hero-compact .public-actions .primary {
+    min-height: 42px;
+    padding: 10px 14px;
+    background: linear-gradient(135deg,#5b50df,#725ee8);
+    color: #fff;
+    box-shadow: none;
+    font-size: 13px;
+  }
+  .public-hero-compact .public-actions .secondary {
+    min-height: auto;
+    padding: 4px 0;
+    border: 0;
+    background: transparent;
+    color: var(--purple);
+    font-size: 12px;
+    box-shadow: none;
+  }
+  .public-hero-compact .public-proof { display: none; }
+
+  /* La section suivante respire davantage et ne donne plus l'impression
+     d'enchaîner deux énormes blocs dès le premier écran. */
+  .public-section { padding-top: 34px; padding-bottom: 34px; }
+  .public-section-head h2 { font-size: 27px; line-height: 1.16; }
+}
+
+:root[data-theme='dark'] .public-hero.public-hero-compact {
+  background: linear-gradient(145deg,rgba(24,32,61,.96),rgba(31,29,73,.96));
+  border-color: rgba(139,130,255,.15);
+  color: var(--text);
+}
+:root[data-theme='dark'] .public-hero-compact .public-hero-copy h1 { color: var(--text); }
+:root[data-theme='dark'] .public-hero-compact .public-hero-copy > p { color: var(--muted); }
