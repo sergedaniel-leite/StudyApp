@@ -1,0 +1,490 @@
+- generic [ref=f66e1]:
+  - generic [ref=f66e5]:
+    - banner:
+      - generic [ref=f66e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f66e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f66e16]:
+        - generic [ref=f66e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f66e20]
+      - navigation "Facebook" [ref=f66e24]:
+        - list [ref=f66e25]:
+          - listitem [ref=f66e26]:
+            - link "Accueil" [ref=f66e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f66e33]:
+            - link "Reels" [ref=f66e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f66e41]:
+            - link "Ami(e)s" [ref=f66e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f66e48]:
+            - link "Marketplace" [ref=f66e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f66e55]:
+            - link "Groupes" [ref=f66e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f66e63]:
+        - button "Menu Facebook" [ref=f66e68] [cursor=pointer]
+        - button "Messenger" [ref=f66e75] [cursor=pointer]
+        - generic [ref=f66e81]:
+          - button "Notifications, 1 non lues" [ref=f66e82] [cursor=pointer]
+          - button [aria-hidden] [ref=f66e85] [cursor=pointer]:
+            - generic [ref=f66e86]:
+              - generic [ref=f66e87]: Nombre de notifications non lues
+              - generic [aria-hidden] [ref=f66e88]: "1"
+        - button "Votre profil" [ref=f66e91] [cursor=pointer]:
+          - img "Votre profil" [ref=f66e93]
+    - main [ref=f66e107]:
+      - generic [ref=f66e108]:
+        - generic [ref=f66e125]:
+          - generic [ref=f66e129]:
+            - generic [ref=f66e131]:
+              - heading [level=1] [ref=f66e133]:
+                - generic [ref=f66e134]: Quimper Bons plans
+              - generic [ref=f66e140]:
+                - generic [ref=f66e141]: Groupe (Public)
+                - generic [ref=f66e147]: ·
+                - link [ref=f66e151] [cursor=pointer]:
+                  - /url: /groups/137122963028759/members/
+                  - text: 4,0 K membres
+            - list [ref=f66e155]:
+              - listitem [ref=f66e156]:
+                - link [ref=f66e160] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100095532362466/
+              - listitem [ref=f66e166]:
+                - link [ref=f66e170] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100095483197755/
+              - listitem [ref=f66e176]:
+                - link [ref=f66e180] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100095356192104/
+              - listitem [ref=f66e186]:
+                - link [ref=f66e190] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100095182795657/
+              - listitem [ref=f66e196]:
+                - link [ref=f66e200] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094945988072/
+              - listitem [ref=f66e206]:
+                - link [ref=f66e210] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094918501803/
+              - listitem [ref=f66e216]:
+                - link [ref=f66e220] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094887136481/
+              - listitem [ref=f66e226]:
+                - link [ref=f66e230] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094781525980/
+              - listitem [ref=f66e236]:
+                - link [ref=f66e240] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094769840563/
+              - listitem [ref=f66e246]:
+                - link [ref=f66e250] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094727535762/
+              - listitem [ref=f66e256]:
+                - link [ref=f66e260] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094569850696/
+              - listitem [ref=f66e266]:
+                - link [ref=f66e270] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094515667911/
+              - listitem [ref=f66e276]:
+                - link [ref=f66e280] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094510599034/
+              - listitem [ref=f66e286]:
+                - link [ref=f66e290] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094466537422/
+              - listitem [ref=f66e296]:
+                - link [ref=f66e300] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094399844017/
+              - listitem [ref=f66e306]:
+                - link [ref=f66e310] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094321954509/
+              - listitem [ref=f66e316]:
+                - link [ref=f66e320] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094318764696/
+              - listitem [ref=f66e326]:
+                - link [ref=f66e330] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094305458756/
+              - listitem [ref=f66e337]:
+                - link [ref=f66e341] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094261475776/
+              - listitem [ref=f66e348]:
+                - link [ref=f66e352] [cursor=pointer]:
+                  - /url: /groups/137122963028759/user/100094260634353/
+              - listitem:
+                - link [ref=f66e358] [cursor=pointer]:
+                  - /url: /groups/lebarock/members/
+          - generic [ref=f66e364]:
+            - button [ref=f66e367] [cursor=pointer]:
+              - generic [ref=f66e368]: Inviter
+            - button [ref=f66e374] [cursor=pointer]:
+              - generic [ref=f66e375]: Partager
+            - button [ref=f66e382] [cursor=pointer]:
+              - generic [ref=f66e383]: Membre
+        - generic [ref=f66e394]:
+          - generic [ref=f66e397]:
+            - heading [level=2] [ref=f66e398]:
+              - generic [ref=f66e399]: Groupes associés
+            - link [ref=f66e400] [cursor=pointer]:
+              - /url: /groups/discover/
+              - generic [ref=f66e401]: Découvrir plus de groupes
+          - generic [ref=f66e403]:
+            - generic [aria-hidden]:
+              - button [disabled]
+            - generic [ref=f66e406]:
+              - generic [ref=f66e413]:
+                - generic [ref=f66e415]:
+                  - link [ref=f66e417] [cursor=pointer]:
+                    - /url: /groups/318568516449028/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e422]:
+                    - link [ref=f66e428] [cursor=pointer]:
+                      - /url: /groups/318568516449028/?action_source=group_mall_recommendation_affordance
+                      - text: "Nice Logement: lieux / chambre / appartement à louer"
+                    - generic [ref=f66e429]: 75 K membres • Plus de 10 publications par jour
+                    - generic [ref=f66e431]: Groupe (Public)
+                  - button [ref=f66e441] [cursor=pointer]:
+                    - generic [ref=f66e442]: Rejoindre le groupe
+                - button [ref=f66e447] [cursor=pointer]
+              - generic [ref=f66e455]:
+                - generic [ref=f66e457]:
+                  - link [ref=f66e459] [cursor=pointer]:
+                    - /url: /groups/427368575511480/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e464]:
+                    - link [ref=f66e470] [cursor=pointer]:
+                      - /url: /groups/427368575511480/?action_source=group_mall_recommendation_affordance
+                      - text: Bayonne et Pays basque
+                    - generic [ref=f66e471]: 22 K membres • Plus de 10 publications par jour
+                    - generic [ref=f66e473]: Groupe (Public)
+                  - button [ref=f66e483] [cursor=pointer]:
+                    - generic [ref=f66e484]: Rejoindre le groupe
+                - button [ref=f66e489] [cursor=pointer]
+              - generic [ref=f66e497]:
+                - generic [ref=f66e499]:
+                  - link [ref=f66e501] [cursor=pointer]:
+                    - /url: /groups/454804588364239/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e506]:
+                    - link [ref=f66e512] [cursor=pointer]:
+                      - /url: /groups/454804588364239/?action_source=group_mall_recommendation_affordance
+                      - text: Entraide Grand Chambéry
+                    - generic [ref=f66e513]: 26 K membres • Plus de 10 publications par jour
+                    - generic [ref=f66e515]: Groupe (Public)
+                  - button [ref=f66e525] [cursor=pointer]:
+                    - generic [ref=f66e526]: Rejoindre le groupe
+                - button [ref=f66e531] [cursor=pointer]
+              - generic [ref=f66e539]:
+                - generic [ref=f66e541]:
+                  - link [ref=f66e543] [cursor=pointer]:
+                    - /url: /groups/1165028303946011/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e548]:
+                    - link [ref=f66e554] [cursor=pointer]:
+                      - /url: /groups/1165028303946011/?action_source=group_mall_recommendation_affordance
+                      - text: Communauté de Chartres
+                    - generic [ref=f66e555]: 11 K membres • Plus de 10 publications par jour
+                    - generic [ref=f66e557]: Groupe (Public)
+                  - button [ref=f66e567] [cursor=pointer]:
+                    - generic [ref=f66e568]: Rejoindre le groupe
+                - button [ref=f66e573] [cursor=pointer]
+              - generic [ref=f66e581]:
+                - generic [ref=f66e583]:
+                  - link [ref=f66e585] [cursor=pointer]:
+                    - /url: /groups/1486148434880841/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e590]:
+                    - link [ref=f66e596] [cursor=pointer]:
+                      - /url: /groups/1486148434880841/?action_source=group_mall_recommendation_affordance
+                      - text: Laval en Mayenne, tu aimes, tu vis ou tu as vécu dans cette belle ville
+                    - generic [ref=f66e597]: 8,3 K membres • 3 publications par jour
+                    - generic [ref=f66e599]: Groupe (Public)
+                  - button [ref=f66e609] [cursor=pointer]:
+                    - generic [ref=f66e610]: Rejoindre le groupe
+                - button [ref=f66e615] [cursor=pointer]
+              - generic [ref=f66e623]:
+                - generic [ref=f66e625]:
+                  - link [ref=f66e627] [cursor=pointer]:
+                    - /url: /groups/163792527431267/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e632]:
+                    - link [ref=f66e638] [cursor=pointer]:
+                      - /url: /groups/163792527431267/?action_source=group_mall_recommendation_affordance
+                      - text: Dons et vente sur Laval 53
+                    - generic [ref=f66e639]: 3,7 K membres • 4 publications par jour
+                    - generic [ref=f66e641]: Groupe (Privé)
+                  - button [ref=f66e652] [cursor=pointer]:
+                    - generic [ref=f66e653]: Rejoindre le groupe
+                - button [ref=f66e658] [cursor=pointer]
+              - generic [ref=f66e666]:
+                - generic [ref=f66e668]:
+                  - link [ref=f66e670] [cursor=pointer]:
+                    - /url: /groups/154859385184787/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e675]:
+                    - link [ref=f66e681] [cursor=pointer]:
+                      - /url: /groups/154859385184787/?action_source=group_mall_recommendation_affordance
+                      - text: CHAMBERY SAVOIE
+                    - generic [ref=f66e682]: 18 K membres • Plus de 10 publications par jour
+                    - generic [ref=f66e684]: Groupe (Public)
+                  - button [ref=f66e694] [cursor=pointer]:
+                    - generic [ref=f66e695]: Rejoindre le groupe
+                - button [ref=f66e700] [cursor=pointer]
+              - generic [ref=f66e708]:
+                - generic [ref=f66e710]:
+                  - link [ref=f66e712] [cursor=pointer]:
+                    - /url: /groups/108155036510342/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e717]:
+                    - link [ref=f66e723] [cursor=pointer]:
+                      - /url: /groups/108155036510342/?action_source=group_mall_recommendation_affordance
+                      - text: Groupe Nanterre
+                    - generic [ref=f66e724]: 41 K membres • Plus de 10 publications par jour
+                    - generic [ref=f66e726]: Groupe (Public)
+                  - button [ref=f66e736] [cursor=pointer]:
+                    - generic [ref=f66e737]: Rejoindre le groupe
+                - button [ref=f66e742] [cursor=pointer]
+              - generic [ref=f66e750]:
+                - generic [ref=f66e752]:
+                  - link [ref=f66e754] [cursor=pointer]:
+                    - /url: /groups/277974609521272/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e759]:
+                    - link [ref=f66e765] [cursor=pointer]:
+                      - /url: /groups/277974609521272/?action_source=group_mall_recommendation_affordance
+                      - text: Vannes et son agglo
+                    - generic [ref=f66e766]: 34 K membres • Plus de 10 publications par jour
+                    - generic [ref=f66e768]: Groupe (Public)
+                  - button [ref=f66e778] [cursor=pointer]:
+                    - generic [ref=f66e779]: Rejoindre le groupe
+                - button [ref=f66e784] [cursor=pointer]
+              - generic [ref=f66e792]:
+                - generic [ref=f66e794]:
+                  - link [ref=f66e796] [cursor=pointer]:
+                    - /url: /groups/586745571440826/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f66e801]:
+                    - link [ref=f66e807] [cursor=pointer]:
+                      - /url: /groups/586745571440826/?action_source=group_mall_recommendation_affordance
+                      - text: Vivre a La Rochelle
+                    - generic [ref=f66e808]: 72 K membres • 10 publications par jour
+                    - generic [ref=f66e810]: Groupe (Public)
+                  - button [ref=f66e820] [cursor=pointer]:
+                    - generic [ref=f66e821]: Rejoindre le groupe
+                - button [ref=f66e826] [cursor=pointer]
+            - button [ref=f66e831] [cursor=pointer]
+      - generic [ref=f66e840]:
+        - generic [ref=f66e846]:
+          - link [ref=f66e849] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/lebarock/
+            - generic [ref=f66e850]: Quimper Bons plans
+          - button [ref=f66e866] [cursor=pointer]:
+            - generic [ref=f66e867]: Inviter
+          - button [ref=f66e873] [cursor=pointer]:
+            - generic [ref=f66e874]: Partager
+          - button [ref=f66e881] [cursor=pointer]:
+            - generic [ref=f66e882]: Membre
+        - generic [ref=f66e890]:
+          - button [ref=f66e892] [cursor=pointer]
+          - button [ref=f66e898] [cursor=pointer]
+      - generic [ref=f66e906]:
+        - generic [ref=f66e907]:
+          - generic [ref=f66e911]:
+            - generic [ref=f66e912]:
+              - button [ref=f66e914] [cursor=pointer]
+              - button [ref=f66e922] [cursor=pointer]:
+                - generic [ref=f66e923]: Exprimez-vous...
+            - generic [ref=f66e926]:
+              - button [ref=f66e927] [cursor=pointer]:
+                - generic [ref=f66e928]: Publication anonyme
+              - button [ref=f66e932] [cursor=pointer]:
+                - generic [ref=f66e933]: Humeur/Activité
+              - button [ref=f66e937] [cursor=pointer]:
+                - generic [ref=f66e938]: Sondage
+          - generic [ref=f66e942]:
+            - generic [ref=f66e948]:
+              - generic [ref=f66e950]:
+                - generic [ref=f66e951]: À la une
+                - generic [ref=f66e955]:
+                  - text: 1 nouveaux
+                  - generic [ref=f66e956]: Badge de contenu à la une
+              - button [ref=f66e959] [cursor=pointer]
+              - button [ref=f66e963] [cursor=pointer]
+            - feed [ref=f66e966]:
+              - article [ref=f66e971]:
+                - generic [ref=f66e979]:
+                  - generic [ref=f66e981]:
+                    - link [aria-hidden] [ref=f66e984] [cursor=pointer]:
+                      - /url: /groups/137122963028759/user/100076982361973/?__cft__[0]=AZghgEvWp-Z5Z6hKEgdCmsGsXhz9ajvgfOkWxUWJB4IYHOLe24OZptH7CPBqNEZgrc-ZJYGjWjxjTvGjcYDRAie2z4KwzixxRRS3-CJbqGDq0C-4nQs2mjsaT_kqo_lSxXajjJvBM8x3bNgPlFAe6MNbCjjqzQWGP43PkFpa8_mkZ2wWT3hhCdcEEl30z5uB0w&__tn__=%3C%2CP-R
+                      - link [ref=f66e989]:
+                        - /url: /groups/137122963028759/user/100076982361973/?__cft__[0]=AZghgEvWp-Z5Z6hKEgdCmsGsXhz9ajvgfOkWxUWJB4IYHOLe24OZptH7CPBqNEZgrc-ZJYGjWjxjTvGjcYDRAie2z4KwzixxRRS3-CJbqGDq0C-4nQs2mjsaT_kqo_lSxXajjJvBM8x3bNgPlFAe6MNbCjjqzQWGP43PkFpa8_mkZ2wWT3hhCdcEEl30z5uB0w&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f66e996]:
+                      - heading [level=2] [ref=f66e1000]:
+                        - link [ref=f66e1007] [cursor=pointer]:
+                          - /url: /groups/137122963028759/user/100076982361973/?__cft__[0]=AZghgEvWp-Z5Z6hKEgdCmsGsXhz9ajvgfOkWxUWJB4IYHOLe24OZptH7CPBqNEZgrc-ZJYGjWjxjTvGjcYDRAie2z4KwzixxRRS3-CJbqGDq0C-4nQs2mjsaT_kqo_lSxXajjJvBM8x3bNgPlFAe6MNbCjjqzQWGP43PkFpa8_mkZ2wWT3hhCdcEEl30z5uB0w&__tn__=-UC%2CP-R
+                          - generic [ref=f66e1008]: Société Baranger
+                      - generic [ref=f66e1011]:
+                        - generic [ref=f66e1014]:
+                          - generic [aria-hidden] [ref=f66e1015]: il y a environ une heure
+                          - link [ref=f66e1016] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/lebarock/posts/39254241494223419/?__cft__[0]=AZghgEvWp-Z5Z6hKEgdCmsGsXhz9ajvgfOkWxUWJB4IYHOLe24OZptH7CPBqNEZgrc-ZJYGjWjxjTvGjcYDRAie2z4KwzixxRRS3-CJbqGDq0C-4nQs2mjsaT_kqo_lSxXajjJvBM8x3bNgPlFAe6MNbCjjqzQWGP43PkFpa8_mkZ2wWT3hhCdcEEl30z5uB0w&__tn__=%2CO%2CP-R
+                            - text: 1 h
+                        - generic [ref=f66e1017]: ·
+                    - button [ref=f66e1031] [cursor=pointer]
+                  - link [ref=f66e1038] [cursor=pointer]:
+                    - /url: https://www.facebook.com/photo/?fbid=1112011084708293&set=gm.39254241494223419&idorvanity=137122963028759&__cft__[0]=AZghgEvWp-Z5Z6hKEgdCmsGsXhz9ajvgfOkWxUWJB4IYHOLe24OZptH7CPBqNEZgrc-ZJYGjWjxjTvGjcYDRAie2z4KwzixxRRS3-CJbqGDq0C-4nQs2mjsaT_kqo_lSxXajjJvBM8x3bNgPlFAe6MNbCjjqzQWGP43PkFpa8_mkZ2wWT3hhCdcEEl30z5uB0w&__tn__=EH-R
+                  - generic [ref=f66e1046]:
+                    - generic [ref=f66e1050]:
+                      - generic [ref=f66e1051]:
+                        - button [ref=f66e1052] [cursor=pointer]:
+                          - generic [ref=f66e1053]: J’aime
+                        - button [ref=f66e1059] [cursor=pointer]
+                      - button [ref=f66e1063] [cursor=pointer]:
+                        - generic [ref=f66e1064]: Commenter
+                      - button [ref=f66e1070] [cursor=pointer]:
+                        - generic [ref=f66e1071]: Partager
+                    - generic [ref=f66e1082]:
+                      - button [ref=f66e1084] [cursor=pointer]
+                      - generic [ref=f66e1094]:
+                        - generic [ref=f66e1098]:
+                          - textbox [ref=f66e1099]:
+                            - paragraph [ref=f66e1100]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f66e1102]:
+                          - listitem [ref=f66e1103]:
+                            - button [ref=f66e1105] [cursor=pointer]
+                          - listitem [ref=f66e1107]:
+                            - button [ref=f66e1109] [cursor=pointer]
+                          - listitem [ref=f66e1113]:
+                            - button [ref=f66e1115] [cursor=pointer]
+                          - listitem [ref=f66e1117]:
+                            - button [ref=f66e1119] [cursor=pointer]
+                          - listitem [ref=f66e1121]:
+                            - button [ref=f66e1123] [cursor=pointer]
+              - generic [ref=f66e1126]:
+                - article [ref=f66e1127]:
+                  - status [ref=f66e1128]
+                - article [ref=f66e1140]:
+                  - status [ref=f66e1141]
+        - generic [ref=f66e1154]:
+          - generic [ref=f66e1160]:
+            - heading [level=2] [ref=f66e1170]:
+              - generic [ref=f66e1171]: À propos
+            - generic [ref=f66e1173]:
+              - generic [ref=f66e1174]: Envoyez tous vos bons plans sur ce groupe, soirées, shopping, jeux...
+              - generic [ref=f66e1195]:
+                - generic [ref=f66e1196]: Public
+                - generic [ref=f66e1199]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f66e1211]:
+                - generic [ref=f66e1212]: Visible
+                - generic [ref=f66e1215]: Tout le monde peut trouver ce groupe.
+          - generic [ref=f66e1221]:
+            - heading [level=2] [ref=f66e1231]:
+              - generic [ref=f66e1232]: Évènements à venir
+            - generic [ref=f66e1234]:
+              - link [ref=f66e1236] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1738139017107479/
+                - generic [ref=f66e1238]:
+                  - link [ref=f66e1241]:
+                    - /url: https://www.facebook.com/events/1738139017107479/?__tn__=%3C
+                  - generic [ref=f66e1248]:
+                    - generic [ref=f66e1249]:
+                      - generic [ref=f66e1250]: Ce samedi à 15:00
+                      - generic [ref=f66e1253]: Atelier Fermenté - Landrévarzec
+                      - generic [ref=f66e1256]: Lieu-dit Kerlestrec, 29510 Landrévarzec, France
+                    - generic [ref=f66e1260]: 1 invité
+                    - generic [ref=f66e1263]:
+                      - button [ref=f66e1265]:
+                        - generic [ref=f66e1266]: Intéressé(e)
+                      - button [ref=f66e1272]
+              - link [ref=f66e1277] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/2122769981996758/
+                - generic [ref=f66e1279]:
+                  - link [ref=f66e1282]:
+                    - /url: https://www.facebook.com/events/2122769981996758/?__tn__=%3C
+                  - generic [ref=f66e1289]:
+                    - generic [ref=f66e1290]:
+                      - generic [ref=f66e1291]: Ce samedi à 20:00
+                      - generic [ref=f66e1294]: 🎷 70’s Soul Tribute en concert au Lounge !
+                      - generic [ref=f66e1297]: 6, rue charlotte guillard, 29000
+                    - generic [ref=f66e1301]: 13 invités
+                    - generic [ref=f66e1304]:
+                      - button [ref=f66e1306]:
+                        - generic [ref=f66e1307]: Intéressé(e)
+                      - button [ref=f66e1313]
+              - link [ref=f66e1318] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1388171153406507/
+                - generic [ref=f66e1320]:
+                  - link [ref=f66e1323]:
+                    - /url: https://www.facebook.com/events/1388171153406507/?__tn__=%3C
+                  - generic [ref=f66e1330]:
+                    - generic [ref=f66e1331]:
+                      - generic [ref=f66e1332]: Sam, 21 nov. à 20:30
+                      - generic [ref=f66e1335]: LE PRÉNOM - Matthieu Delaporte et Alexandre de la Patellière
+                      - generic [ref=f66e1338]: Theatre Max Jacob, Quimper
+                    - generic [ref=f66e1342]:
+                      - text: Comédie
+                      - generic [ref=f66e1343]: ·
+                      - text: 26 invités
+                    - generic [ref=f66e1347]:
+                      - button [ref=f66e1349]:
+                        - generic [ref=f66e1350]: Intéressé(e)
+                      - button [ref=f66e1356]
+              - link [ref=f66e1361] [cursor=pointer]:
+                - /url: /groups/lebarock/events/
+                - generic [ref=f66e1362]: Voir tout
+          - generic [ref=f66e1369]:
+            - heading [level=2] [ref=f66e1379]:
+              - generic [ref=f66e1380]: Contenu multimédia récent
+            - generic [ref=f66e1382]:
+              - generic [ref=f66e1384]:
+                - link [ref=f66e1390] [cursor=pointer]:
+                  - /url: /photo/?fbid=1112011084708293&set=g.137122963028759
+                - link [ref=f66e1397] [cursor=pointer]:
+                  - /url: /photo/?fbid=122180543702672512&set=g.137122963028759
+                - link [ref=f66e1404] [cursor=pointer]:
+                  - /url: /photo/?fbid=1662738712030508&set=g.137122963028759
+                - link [ref=f66e1411] [cursor=pointer]:
+                  - /url: /photo/?fbid=122200613216801410&set=g.137122963028759
+              - link [ref=f66e1414] [cursor=pointer]:
+                - /url: /groups/lebarock/media/
+                - generic [ref=f66e1415]: Voir tout
+    - dialog [ref=f66e1426]:
+      - generic [ref=f66e1434]:
+        - generic [ref=f66e1435]:
+          - dialog "Créer une publication" [ref=f66e1436]:
+            - heading "Créer une publication" [level=2] [ref=f66e1438]
+            - button "Fermer la boîte de dialogue de l’éditeur" [ref=f66e1444] [cursor=pointer]
+          - generic [ref=f66e1454]:
+            - button "Dani Noti" [ref=f66e1456] [cursor=pointer]
+            - generic [ref=f66e1463]:
+              - button "Modifier la confidentialité. Partage avec Groupe public." [disabled] [ref=f66e1467]:
+                - generic [ref=f66e1468]: Groupe public
+              - button "Ajouter des groupes" [ref=f66e1476] [cursor=pointer]
+        - generic [ref=f66e1486]:
+          - generic [ref=f66e1489]:
+            - textbox [active] [ref=f66e1490]:
+              - paragraph [ref=f66e1491]
+            - generic: Créez une publication publique...
+          - button "Emoji" [ref=f66e1498] [cursor=pointer]:
+            - img "Emoji" [ref=f66e1504]
+          - generic [ref=f66e1506]:
+            - group "Contenu multimédia joint" [ref=f66e1507]:
+              - img "exo.JPG" [ref=f66e1511]
+              - button "Modifier le contenu multimédia" [ref=f66e1516] [cursor=pointer]:
+                - generic [ref=f66e1517]: Modifier
+            - button "Supprimer la pièce jointe de la publication" [ref=f66e1523] [cursor=pointer]
+        - generic [ref=f66e1527]:
+          - generic [ref=f66e1528]:
+            - button "Ajouter à votre publication" [ref=f66e1530] [cursor=pointer]
+            - generic [ref=f66e1532]:
+              - button "Photo/Vidéo" [ref=f66e1536] [cursor=pointer]
+              - button "Identifier des personnes" [ref=f66e1546] [cursor=pointer]
+              - button "Je suis là" [ref=f66e1556] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f66e1566] [cursor=pointer]
+              - button "Autres options de publication" [ref=f66e1576] [cursor=pointer]
+          - button "Publier" [ref=f66e1587] [cursor=pointer]
+    - button "Nouveau message" [ref=f66e1593] [cursor=pointer]
+  - button "Choose File" [ref=f66e1597]
+  - generic:
+    - list:
+      - listitem [ref=f66e1598]:
+        - generic [ref=f66e1599]:
+          - alert [ref=f66e1601]:
+            - generic [ref=f66e1602]: Vous avez rejoint Quimper Bons plans.
+          - button "Fermer" [ref=f66e1605] [cursor=pointer]

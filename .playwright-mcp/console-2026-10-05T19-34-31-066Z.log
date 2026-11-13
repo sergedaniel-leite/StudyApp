@@ -1,0 +1,421 @@
+[     231ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[     231ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[     231ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[    2788ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[    2788ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[    2788ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[    2807ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[    4986ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[    4986ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[    4987ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[    4987ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[   37066ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[   37066ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[   37066ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[   37584ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[   37584ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[   37584ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[   37608ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[   39378ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yQ/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb8Rj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1M1jzW5pMQej.js:1143
+[   39378ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yQ/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb8Rj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1M1jzW5pMQej.js:1143
+[   39378ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yQ/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb8Rj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1M1jzW5pMQej.js:1143
+[   39379ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yQ/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb8Rj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1M1jzW5pMQej.js:1143
+[   93526ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[   93526ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[   93526ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[   94186ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[   94186ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[   94186ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[   94227ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[   95441ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4iiVk4/y4/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb8Rj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1M1jzW5pMQejHSBayWh3hFuxrJcFtuAn-s.js:1143
+[   95441ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4iiVk4/y4/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb8Rj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1M1jzW5pMQejHSBayWh3hFuxrJcFtuAn-s.js:1143
+[   95442ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4iiVk4/y4/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb8Rj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1M1jzW5pMQejHSBayWh3hFuxrJcFtuAn-s.js:1143
+[   95442ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4iiVk4/y4/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb8Rj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1M1jzW5pMQejHSBayWh3hFuxrJcFtuAn-s.js:1143
+[  170716ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  170716ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  170716ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  171864ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  171864ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  171864ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  171883ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  173380ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  173380ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  173380ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  173380ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  233645ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  233645ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  233645ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  234511ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  234511ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  234511ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  234543ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  236280ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  236280ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  236280ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  236280ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  237245ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  237245ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  237245ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  237799ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  237800ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  237800ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  237820ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  238995ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  238995ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  238995ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  238995ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  247191ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  247191ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  247191ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  248474ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  248474ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  248474ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  248493ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  249479ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  249479ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  249479ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  249479ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  251347ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://static.xx.fbcdn.net/rsrc.php/v4/yn/r/c_2XihUz_0O.js:13
+[  256928ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  256928ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  256928ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  257841ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  257841ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  257841ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  257855ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  259388ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  259388ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  259388ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  259389ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  267799ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  267800ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  267800ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  268587ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  268587ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  268587ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  268601ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  270362ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  270363ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  270363ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  270363ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  277526ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  277526ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  277526ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  278071ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  278071ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  278071ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  278090ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  279176ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  279176ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  279176ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  279177ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  287410ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  287410ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  287410ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  288336ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  288336ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  288336ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  288348ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  288991ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  288991ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  288991ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  288991ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  289226ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at dr (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:28884)
+    at Cs (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:96777)
+    at $d (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:144350)
+    at Td (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:143477)
+    at Ed (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:142459)
+    at Ld (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:142291)
+    at dd (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:138410)
+    at Jr (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:35943)
+    at jr (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:34177)
+    at Qr (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:34462)
+    at https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:36002
+[  337560ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  337560ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  337560ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  338286ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  338286ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  338286ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  338304ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  339693ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  339693ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  339693ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  339693ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  341041ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  341043ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  341043ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  341594ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  341594ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  341594ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  341614ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  342998ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  342998ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  342999ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  342999ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  350505ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  350505ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  350505ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  351060ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  351060ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  351060ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  351081ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  353007ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  353007ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  353007ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  353007ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  361065ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  361065ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  361065ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  361810ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  361810ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  361810ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  361823ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  362637ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at dr (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:28884)
+    at Cs (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:96777)
+    at $d (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:144350)
+    at Td (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:143477)
+    at Ed (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:142459)
+    at Ld (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:142291)
+    at dd (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:138410)
+    at Jr (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:35943)
+    at jr (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:34177)
+    at Qr (https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:34462)
+    at https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1128:36002
+[  363482ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  363482ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  363482ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  363482ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  369947ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  369947ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  369947ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  370517ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  370517ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  370517ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  370540ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  371863ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  371863ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  371864ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  371864ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  379856ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  379857ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  379857ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  380434ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  380434ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  380434ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  380448ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  382850ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  382850ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  382850ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  382850ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  390587ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  390587ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  390587ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  391237ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  391237ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  391237ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  391253ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  392571ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  392571ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  392571ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  392571ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  512080ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  512080ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  512080ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  513056ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  513056ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  513056ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  513075ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  514732ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  514732ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  514732ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  514732ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  516067ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  516067ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  516067ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  516707ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  516707ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  516707ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  516724ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  518119ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  518120ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  518120ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  518120ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  519829ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://static.xx.fbcdn.net/rsrc.php/v4/yn/r/c_2XihUz_0O.js:13
+[  519926ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  519926ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  519926ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  520588ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  520588ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  520588ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  520606ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  521446ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  521446ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  521446ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  521446ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  523573ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  523573ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  523573ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  524281ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  524281ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  524281ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  524298ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  525163ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  525163ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  525163ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  525164ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  527110ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  527110ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  527110ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  527766ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  527766ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  527766ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  527778ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  528427ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  528427ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  528427ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  528427ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  544451ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  544451ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  544451ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  545179ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  545179ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  545179ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  545193ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  547156ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  547156ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  547156ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  547157ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  572551ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  572552ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  572552ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  573341ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  573341ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  573341ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  573354ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  574915ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  574936ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  574936ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  574936ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  581863ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  581863ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  581863ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  582328ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  582328ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  582328ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  582348ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/PqkdhoK1xJx.js:332
+[  584915ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  584915ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  584915ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  584915ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i6jf4/yy/l/fr_FR-j/vZbtLr3bcLtwfFYA32iNxN0ZESzDnEveH8KYa2R06n8NsvdfATKrxsaiy1L_LP4uQQldGiC_sDLuTVqUUFIB1QDp7BZHsxT0OVqUFZR4GIqEsCELlt0gboGb83vbPPvZaMxxRj9sWNh68OuqxfMd_sMawOJKsyNi0XXxnpyj3nLAd_M_gQtkW82Pgy1.js:1143
+[  585467ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://static.xx.fbcdn.net/rsrc.php/v4/yn/r/c_2XihUz_0O.js:13
+[  590102ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0
+[  590114ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0
+[  590126ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0
+[  590151ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0

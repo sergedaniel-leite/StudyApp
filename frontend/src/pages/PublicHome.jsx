@@ -26,11 +26,11 @@ export default function PublicHome() {
       </header>
 
       <main>
-        <section className="public-hero">
+        <section className="public-hero public-hero-compact">
           <div className="public-hero-copy">
             <span className="public-kicker"><Sparkles size={15} /> Gratuit pendant le lancement</span>
-            <h1>Progresse en maths et en physique-chimie, du collège au brevet.</h1>
-            <p>Des cours clairs, des exercices corrigés et un tableau de bord personnel pour savoir exactement ce que tu maîtrises et ce qu'il faut retravailler.</p>
+            <h1>Révise. Entraîne-toi. Progresse.</h1>
+            <p>Maths et physique-chimie de la 6e à la 3e : cours clairs, exercices corrigés et progression personnalisée.</p>
             <div className="public-actions">
               <Link className="primary public-cta" to="/inscription" onClick={() => trackEvent('cta_click', { cta_name: 'hero_signup', destination: '/inscription' })}>Commencer gratuitement <ArrowRight size={18} /></Link>
               <Link className="secondary public-cta" to="/decouvrir/cours" onClick={() => trackEvent('cta_click', { cta_name: 'hero_courses', destination: '/decouvrir/cours' })}>Voir les cours</Link>

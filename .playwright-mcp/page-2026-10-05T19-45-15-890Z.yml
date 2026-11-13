@@ -1,0 +1,377 @@
+- generic [ref=f195e1]:
+  - generic [ref=f195e5]:
+    - banner:
+      - generic [ref=f195e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f195e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f195e16]:
+        - generic [ref=f195e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f195e20]
+      - navigation "Facebook" [ref=f195e24]:
+        - list [ref=f195e25]:
+          - listitem [ref=f195e26]:
+            - link "Accueil" [ref=f195e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f195e33]:
+            - link "Reels" [ref=f195e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f195e41]:
+            - link "Ami(e)s" [ref=f195e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f195e48]:
+            - link "Marketplace" [ref=f195e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f195e55]:
+            - link "Groupes" [ref=f195e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f195e63]:
+        - button "Menu Facebook" [ref=f195e68] [cursor=pointer]
+        - button "Messenger" [ref=f195e75] [cursor=pointer]
+        - button "Notifications" [ref=f195e82] [cursor=pointer]
+        - button "Votre profil" [ref=f195e87] [cursor=pointer]:
+          - img "Votre profil" [ref=f195e89]
+    - main [ref=f195e103]:
+      - generic [ref=f195e104]:
+        - link [ref=f195e1510] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=830441424658047&set=p.830441424658047
+        - generic [ref=f195e125]:
+          - generic [ref=f195e129]:
+            - generic [ref=f195e131]:
+              - heading [level=1] [ref=f195e1511]:
+                - generic [ref=f195e134]: Groupe d'Ermont
+              - generic [ref=f195e140]:
+                - generic [ref=f195e141]: Groupe (Public)
+                - generic [ref=f195e147]: ·
+                - link [ref=f195e1512] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/members/
+                  - text: 14,0 K membres
+            - list [ref=f195e155]:
+              - listitem [ref=f195e156]:
+                - link [ref=f195e1513] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100000667887178/
+              - listitem [ref=f195e166]:
+                - link [ref=f195e1515] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/61553908073312/
+              - listitem [ref=f195e176]:
+                - link [ref=f195e1517] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/1106937386/
+              - listitem [ref=f195e186]:
+                - link [ref=f195e1519] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/529118611/
+              - listitem [ref=f195e196]:
+                - link [ref=f195e1521] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095819190807/
+              - listitem [ref=f195e206]:
+                - link [ref=f195e1523] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095736123180/
+              - listitem [ref=f195e216]:
+                - link [ref=f195e1525] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095556660701/
+              - listitem [ref=f195e226]:
+                - link [ref=f195e1527] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095507018407/
+              - listitem [ref=f195e236]:
+                - link [ref=f195e1529] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095468470702/
+              - listitem [ref=f195e246]:
+                - link [ref=f195e1531] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095432471941/
+              - listitem [ref=f195e256]:
+                - link [ref=f195e1533] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095427736415/
+              - listitem [ref=f195e266]:
+                - link [ref=f195e1535] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095308531718/
+              - listitem [ref=f195e276]:
+                - link [ref=f195e1537] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095273310283/
+              - listitem [ref=f195e286]:
+                - link [ref=f195e1539] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095230060565/
+              - listitem [ref=f195e296]:
+                - link [ref=f195e1541] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095200483525/
+              - listitem [ref=f195e306]:
+                - link [ref=f195e1543] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095181986576/
+              - listitem [ref=f195e316]:
+                - link [ref=f195e1545] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095149641712/
+              - listitem [ref=f195e326]:
+                - link [ref=f195e1547] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095024992982/
+              - listitem [ref=f195e337]:
+                - link [ref=f195e1549] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100094885508992/
+              - listitem [ref=f195e348]:
+                - link [ref=f195e1551] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100094818533862/
+              - listitem:
+                - link [ref=f195e1553] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/members/
+          - generic [ref=f195e364]:
+            - button [ref=f195e1554] [cursor=pointer]:
+              - generic [ref=f195e368]: Inviter
+            - button [ref=f195e1555] [cursor=pointer]:
+              - generic [ref=f195e375]: Partager
+            - button [ref=f195e1556] [cursor=pointer]:
+              - generic [ref=f195e383]: Membre
+      - generic [ref=f195e396]:
+        - tablist [ref=f195e404]:
+          - generic [ref=f195e406]:
+            - generic [ref=f195e407]: Plus
+            - tab [ref=f195e1557] [cursor=pointer]:
+              - generic [ref=f195e414]: À propos
+            - tab [selected] [ref=f195e1558] [cursor=pointer]:
+              - generic [ref=f195e418]: Discussion
+            - tab [ref=f195e1559] [cursor=pointer]:
+              - generic [ref=f195e422]: À la une
+            - tab [ref=f195e1560] [cursor=pointer]:
+              - generic [ref=f195e426]: Personnes
+            - tab [ref=f195e1561] [cursor=pointer]:
+              - generic [ref=f195e430]: Évènements
+            - tab [ref=f195e1562] [cursor=pointer]:
+              - generic [ref=f195e434]: Contenu multimédia
+            - tab [ref=f195e1563] [cursor=pointer]:
+              - generic [ref=f195e438]: Fichiers
+        - generic [ref=f195e442]:
+          - button [ref=f195e1564] [cursor=pointer]
+          - button [ref=f195e1565] [cursor=pointer]
+      - generic [ref=f195e458]:
+        - generic [ref=f195e459]:
+          - generic [ref=f195e463]:
+            - generic [ref=f195e464]:
+              - button [ref=f195e1566] [cursor=pointer]
+              - button [ref=f195e1567] [cursor=pointer]:
+                - generic [ref=f195e475]: Exprimez-vous...
+            - generic [ref=f195e478]:
+              - button [ref=f195e1568] [cursor=pointer]:
+                - generic [ref=f195e1288]: Publication anonyme
+              - button [ref=f195e1569] [cursor=pointer]:
+                - generic [ref=f195e1293]: Humeur/Activité
+              - button [ref=f195e1570] [cursor=pointer]:
+                - generic [ref=f195e1298]: Sondage
+          - generic [ref=f195e489]:
+            - generic [ref=f195e495]:
+              - generic [ref=f195e496]: À la une
+              - button [ref=f195e1571] [cursor=pointer]
+              - button [ref=f195e1572] [cursor=pointer]
+            - feed [ref=f195e508]:
+              - button [ref=f195e1573] [cursor=pointer]:
+                - generic [ref=f195e512]: trier le fil du groupe par
+                - heading [level=2] [ref=f195e1574]:
+                  - generic [ref=f195e514]: Les plus pertinentes
+              - article [ref=f195e521]:
+                - generic [ref=f195e529]:
+                  - generic [ref=f195e531]:
+                    - link [aria-hidden] [ref=f195e534] [cursor=pointer]:
+                      - /url: /groups/1274631149644955/user/100090929830699/?__cft__[0]=AZjGy-ORBNRCW9ak9WWnWr_QTGVtvp3PxFJuuirDtH4AAcWBNAlEoTFfwnmwTByUEN6iz9xJzOBWuKgwB7gxkPY4Ugcu9bRbVleJpxY1R8fsc6OIvl0HVB1rJpuUkggUpGBB1YuX_w&__tn__=%3C%2CP-R
+                      - link [ref=f195e539]:
+                        - /url: /groups/1274631149644955/user/100090929830699/?__cft__[0]=AZjGy-ORBNRCW9ak9WWnWr_QTGVtvp3PxFJuuirDtH4AAcWBNAlEoTFfwnmwTByUEN6iz9xJzOBWuKgwB7gxkPY4Ugcu9bRbVleJpxY1R8fsc6OIvl0HVB1rJpuUkggUpGBB1YuX_w&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f195e546]:
+                      - heading [level=2] [ref=f195e1575]:
+                        - link [ref=f195e1576] [cursor=pointer]:
+                          - /url: /groups/1274631149644955/user/100090929830699/?__cft__[0]=AZjGy-ORBNRCW9ak9WWnWr_QTGVtvp3PxFJuuirDtH4AAcWBNAlEoTFfwnmwTByUEN6iz9xJzOBWuKgwB7gxkPY4Ugcu9bRbVleJpxY1R8fsc6OIvl0HVB1rJpuUkggUpGBB1YuX_w&__tn__=-UC%2CP-R
+                          - generic [ref=f195e558]: Flavie Tout Court
+                      - generic [ref=f195e561]:
+                        - generic [ref=f195e564]:
+                          - generic [aria-hidden] [ref=f195e565]: il y a 7 heures
+                          - link [ref=f195e1577] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/1274631149644955/posts/2601336273641096/?__cft__[0]=AZjGy-ORBNRCW9ak9WWnWr_QTGVtvp3PxFJuuirDtH4AAcWBNAlEoTFfwnmwTByUEN6iz9xJzOBWuKgwB7gxkPY4Ugcu9bRbVleJpxY1R8fsc6OIvl0HVB1rJpuUkggUpGBB1YuX_w&__tn__=%2CO%2CP-R
+                            - text: 7 h
+                        - generic [ref=f195e567]: ·
+                    - button [ref=f195e1579] [cursor=pointer]
+                  - generic [ref=f195e593]:
+                    - generic [ref=f195e594]: Bonjour je cherche une personne douée en couture pour me coudre des cœur avec des initiales dessus de préférence deux cœur merci d'avance
+                    - generic [ref=f195e595]: (Rémunéré)
+                  - generic [ref=f195e1302]:
+                    - generic [ref=f195e1304]:
+                      - generic [ref=f195e1306]:
+                        - generic [ref=f195e1307]:
+                          - toolbar [ref=f195e1580]:
+                            - button [ref=f195e1581] [cursor=pointer]
+                          - button [ref=f195e1582] [cursor=pointer]:
+                            - generic [ref=f195e1317]: "Toutes les réactions :"
+                            - generic [ref=f195e1319]: "2"
+                            - generic [ref=f195e1320]: "2"
+                        - button [ref=f195e1583] [cursor=pointer]:
+                          - generic [ref=f195e1327]: "7"
+                      - generic [ref=f195e1333]:
+                        - generic [ref=f195e1334]:
+                          - button [ref=f195e1584] [cursor=pointer]:
+                            - generic [ref=f195e1336]: J’aime
+                          - button [ref=f195e1585] [cursor=pointer]
+                        - button [ref=f195e1586] [cursor=pointer]:
+                          - generic [ref=f195e1347]: Commenter
+                        - button [ref=f195e1587] [cursor=pointer]:
+                          - generic [ref=f195e1354]: Partager
+                    - generic [ref=f195e1359]:
+                      - button [ref=f195e1588] [cursor=pointer]:
+                        - generic [ref=f195e1364]: Voir plus de réponses
+                      - generic [ref=f195e1367]:
+                        - article [ref=f195e1589]:
+                          - link [aria-hidden] [ref=f195e1374] [cursor=pointer]:
+                            - /url: /groups/1274631149644955/user/100003478588858/?__cft__[0]=AZjGy-ORBNRCW9ak9WWnWr_QTGVtvp3PxFJuuirDtH4AAcWBNAlEoTFfwnmwTByUEN6iz9xJzOBWuKgwB7gxkPY4Ugcu9bRbVleJpxY1R8fsc6OIvl0HVB1rJpuUkggUpGBB1YuX_w&__tn__=R-R
+                          - generic [ref=f195e1380]:
+                            - generic [ref=f195e1381]:
+                              - generic [ref=f195e1384]:
+                                - generic [ref=f195e1385]:
+                                  - link [ref=f195e1590] [cursor=pointer]:
+                                    - /url: /groups/1274631149644955/user/100003478588858/?__cft__[0]=AZjGy-ORBNRCW9ak9WWnWr_QTGVtvp3PxFJuuirDtH4AAcWBNAlEoTFfwnmwTByUEN6iz9xJzOBWuKgwB7gxkPY4Ugcu9bRbVleJpxY1R8fsc6OIvl0HVB1rJpuUkggUpGBB1YuX_w&__tn__=R-R
+                                    - generic [ref=f195e1391]: Léa Heurckmans
+                                  - generic [ref=f195e1394]:
+                                    - generic [ref=f195e1395]: ·
+                                    - link [ref=f195e1591] [cursor=pointer]:
+                                      - /url: https://www.facebook.com/groups/1274631149644955/posts/2601336273641096/?comment_id=2601350830306307&__cft__[0]=AZjGy-ORBNRCW9ak9WWnWr_QTGVtvp3PxFJuuirDtH4AAcWBNAlEoTFfwnmwTByUEN6iz9xJzOBWuKgwB7gxkPY4Ugcu9bRbVleJpxY1R8fsc6OIvl0HVB1rJpuUkggUpGBB1YuX_w&__tn__=R-R
+                                      - generic [ref=f195e1402]: 6 h
+                                - generic [ref=f195e1403]: Bonjour, je peux peut-être vous aider, vous avez plus de détails ?
+                              - button [ref=f195e1592] [cursor=pointer]
+                            - generic [ref=f195e1415]:
+                              - generic [ref=f195e1419]:
+                                - button [ref=f195e1593] [cursor=pointer]
+                                - button [ref=f195e1595] [cursor=pointer]
+                              - listitem [ref=f195e1428]:
+                                - button [ref=f195e1596] [cursor=pointer]: Répondre
+                              - listitem [ref=f195e1432]:
+                                - button [ref=f195e1597] [cursor=pointer]: Partager
+                        - button [ref=f195e1598] [cursor=pointer]:
+                          - generic [ref=f195e1443]: Voir 2 réponses
+                      - generic [ref=f195e1450]:
+                        - button [ref=f195e1599] [cursor=pointer]
+                        - generic [ref=f195e1462]:
+                          - generic [ref=f195e1466]:
+                            - textbox [ref=f195e1600]:
+                              - paragraph [ref=f195e1468]
+                            - generic: Commenter en tant que Dani Noti
+                          - list [ref=f195e1470]:
+                            - listitem [ref=f195e1471]:
+                              - button [ref=f195e1601] [cursor=pointer]
+                            - listitem [ref=f195e1475]:
+                              - button [ref=f195e1602] [cursor=pointer]
+                            - listitem [ref=f195e1481]:
+                              - button [ref=f195e1603] [cursor=pointer]
+                            - listitem [ref=f195e1485]:
+                              - button [ref=f195e1604] [cursor=pointer]
+                            - listitem [ref=f195e1489]:
+                              - button [ref=f195e1605] [cursor=pointer]
+              - generic [ref=f195e604]:
+                - article [ref=f195e605]:
+                  - status [ref=f195e1606]
+                - article [ref=f195e618]:
+                  - status [ref=f195e1607]
+        - generic [ref=f195e632]:
+          - generic [ref=f195e638]:
+            - heading [level=2] [ref=f195e1608]:
+              - generic [ref=f195e649]: À propos
+            - generic [ref=f195e651]:
+              - generic [ref=f195e661]:
+                - generic [ref=f195e662]: Bienvenue sur le groupe de discussion d' Ermont
+                - generic [ref=f195e665]:
+                  - text: Vous pouvez y déposer vos publications dans le respect de tous. …
+                  - button [ref=f195e1609] [cursor=pointer]: En voir plus
+              - generic [ref=f195e676]:
+                - generic [ref=f195e677]: Public
+                - generic [ref=f195e680]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f195e692]:
+                - generic [ref=f195e693]: Visible
+                - generic [ref=f195e696]: Tout le monde peut trouver ce groupe.
+              - generic [ref=f195e698]: Ermont
+          - generic [ref=f195e714]:
+            - heading [level=2] [ref=f195e1610]:
+              - generic [ref=f195e725]: Évènements à venir
+            - generic [ref=f195e727]:
+              - link [ref=f195e1611] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/2559369387808272/
+                - generic [ref=f195e731]:
+                  - link [ref=f195e1612]:
+                    - /url: https://www.facebook.com/events/2559369387808272/?__tn__=%3C
+                  - generic [ref=f195e741]:
+                    - generic [ref=f195e742]:
+                      - generic [ref=f195e743]: Ce samedi à 20:30
+                      - generic [ref=f195e746]: COFFEE BREAK - CONCERT
+                      - generic [ref=f195e749]: Maison pour Tous, 64 rue du Château, 95320 Saint-Leu-la-Forêt, France
+                    - generic [ref=f195e753]: Partagé avec Groupe d'Ermont
+                    - generic [ref=f195e756]:
+                      - button [ref=f195e1613]:
+                        - generic [ref=f195e759]: Intéressé(e)
+                      - button [ref=f195e1614]
+              - link [ref=f195e1615] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1517382880196811/
+                - generic [ref=f195e772]:
+                  - link [ref=f195e1616]:
+                    - /url: https://www.facebook.com/events/1517382880196811/?__tn__=%3C
+                  - generic [ref=f195e782]:
+                    - generic [ref=f195e783]:
+                      - generic [ref=f195e784]: Jeu, 22 oct. à 14:30
+                      - generic [ref=f195e787]: ATELIER D'ART FLUIDE HALLOWEEN
+                      - generic [ref=f195e790]: Méry-sur-Oise
+                    - generic [ref=f195e794]: Partagé avec Groupe d'Ermont
+                    - generic [ref=f195e797]:
+                      - button [ref=f195e1617]:
+                        - generic [ref=f195e800]: Intéressé(e)
+                      - button [ref=f195e1618]
+              - link [ref=f195e1619] [cursor=pointer]:
+                - /url: /groups/1274631149644955/events/
+                - generic [ref=f195e812]: Voir tout
+          - generic [ref=f195e819]:
+            - heading [level=2] [ref=f195e1620]:
+              - generic [ref=f195e830]: Contenu multimédia récent
+            - generic [ref=f195e832]:
+              - generic [ref=f195e834]:
+                - link [ref=f195e1621] [cursor=pointer]:
+                  - /url: /photo/?fbid=122261105684344111&set=g.1274631149644955
+                - link [ref=f195e1623] [cursor=pointer]:
+                  - /url: /photo/?fbid=29799779546277439&set=g.1274631149644955
+                - link [ref=f195e1625] [cursor=pointer]:
+                  - /url: /photo/?fbid=10235265271116516&set=g.1274631149644955
+                - link [ref=f195e1627] [cursor=pointer]:
+                  - /url: /photo/?fbid=10244489064950109&set=g.1274631149644955
+              - link [ref=f195e1629] [cursor=pointer]:
+                - /url: /groups/1274631149644955/media/
+                - generic [ref=f195e865]: Voir tout
+    - dialog [ref=f195e1638]:
+      - generic [ref=f195e1646]:
+        - generic [ref=f195e1647]:
+          - dialog "Créer une publication" [ref=f195e1648]:
+            - heading "Créer une publication" [level=2] [ref=f195e1650]
+            - button "Fermer la boîte de dialogue de l’éditeur" [ref=f195e1656] [cursor=pointer]
+          - generic [ref=f195e1666]:
+            - button "Dani Noti" [ref=f195e1668] [cursor=pointer]
+            - generic [ref=f195e1675]:
+              - button "Modifier la confidentialité. Partage avec Groupe public." [disabled] [ref=f195e1679]:
+                - generic [ref=f195e1680]: Groupe public
+              - button "Ajouter des groupes" [ref=f195e1688] [cursor=pointer]
+        - generic [ref=f195e1698]:
+          - generic [ref=f195e1701]:
+            - textbox [active] [ref=f195e1702]:
+              - paragraph [ref=f195e1703]
+            - generic: Créez une publication publique...
+          - button "Emoji" [ref=f195e1710] [cursor=pointer]:
+            - img "Emoji" [ref=f195e1716]
+          - generic [ref=f195e1718]:
+            - group "Contenu multimédia joint" [ref=f195e1719]:
+              - img "exo.JPG" [ref=f195e1723]
+              - button "Modifier le contenu multimédia" [ref=f195e1728] [cursor=pointer]:
+                - generic [ref=f195e1729]: Modifier
+            - button "Supprimer la pièce jointe de la publication" [ref=f195e1735] [cursor=pointer]
+        - generic [ref=f195e1739]:
+          - generic [ref=f195e1740]:
+            - button "Ajouter à votre publication" [ref=f195e1742] [cursor=pointer]
+            - generic [ref=f195e1744]:
+              - button "Photo/Vidéo" [ref=f195e1748] [cursor=pointer]
+              - button "Identifier des personnes" [ref=f195e1758] [cursor=pointer]
+              - button "Je suis là" [ref=f195e1768] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f195e1778] [cursor=pointer]
+              - button "Autres options de publication" [ref=f195e1788] [cursor=pointer]
+          - button "Publier" [ref=f195e1799] [cursor=pointer]
+    - button "Nouveau message" [ref=f195e1102] [cursor=pointer]
+  - button "Choose File" [ref=f195e868]
+  - generic:
+    - list

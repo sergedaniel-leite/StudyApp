@@ -1,0 +1,495 @@
+- generic [ref=f192e1]:
+  - generic [ref=f192e5]:
+    - banner:
+      - generic [ref=f192e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f192e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f192e16]:
+        - generic [ref=f192e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f192e20]
+      - navigation "Facebook" [ref=f192e24]:
+        - list [ref=f192e25]:
+          - listitem [ref=f192e26]:
+            - link "Accueil" [ref=f192e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f192e33]:
+            - link "Reels" [ref=f192e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f192e41]:
+            - link "Ami(e)s" [ref=f192e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f192e48]:
+            - link "Marketplace" [ref=f192e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f192e55]:
+            - link "Groupes" [ref=f192e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f192e63]:
+        - button "Menu Facebook" [ref=f192e68] [cursor=pointer]
+        - button "Messenger" [ref=f192e75] [cursor=pointer]
+        - button "Notifications" [ref=f192e82] [cursor=pointer]
+        - button "Votre profil" [ref=f192e87] [cursor=pointer]:
+          - img "Votre profil" [ref=f192e89]
+    - main [ref=f192e103]:
+      - generic [ref=f192e104]:
+        - generic [ref=f192e115]:
+          - link "Photo de couverture" [ref=f192e116] [cursor=pointer]:
+            - /url: https://www.facebook.com/photo/?fbid=2342174639368675&set=p.2342174639368675
+          - generic [ref=f192e126]:
+            - text: Groupe géré par
+            - link "Epinay sur-Seine 93800" [ref=f192e129] [cursor=pointer]:
+              - /url: https://www.facebook.com/epinaysurseine93800PPL
+        - generic [ref=f192e134]:
+          - generic [ref=f192e138]:
+            - generic [ref=f192e140]:
+              - heading "Tu Sais Que Tu Viens D'Épinay, le 93 C' Nous !" [level=1] [ref=f192e142]
+              - generic [ref=f192e149]:
+                - generic [ref=f192e150]: Groupe (Privé)
+                - generic [ref=f192e156]: ·
+                - link "1,8 K membres" [ref=f192e160] [cursor=pointer]:
+                  - /url: /groups/744948595533308/members/
+            - list [ref=f192e164]:
+              - listitem [ref=f192e165]:
+                - link [ref=f192e169] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/1543492019/
+                  - img "Lilou Kaïs" [ref=f192e171]
+              - listitem [ref=f192e175]:
+                - link [ref=f192e179] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100004351629990/
+                  - img "Khadija Sethaoui" [ref=f192e181]
+              - listitem [ref=f192e185]:
+                - link [ref=f192e189] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/1106937386/
+                  - img "Ziyed Boukadida" [ref=f192e191]
+              - listitem [ref=f192e195]:
+                - link [ref=f192e199] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100093702889588/
+                  - img "Vaness Vaness" [ref=f192e201]
+              - listitem [ref=f192e205]:
+                - link [ref=f192e209] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100090782813928/
+                  - img "Josip Tokic" [ref=f192e211]
+              - listitem [ref=f192e215]:
+                - link [ref=f192e219] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100090241565288/
+                  - img "Lilou Kais" [ref=f192e221]
+              - listitem [ref=f192e225]:
+                - link [ref=f192e229] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100089337257724/
+                  - img "Lam Vtc M'Alain" [ref=f192e231]
+              - listitem [ref=f192e235]:
+                - link [ref=f192e239] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100089220872290/
+                  - img "Yekini Atanda" [ref=f192e241]
+              - listitem [ref=f192e245]:
+                - link [ref=f192e249] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100088952298880/
+                  - img "Stryke Stéphane" [ref=f192e251]
+              - listitem [ref=f192e255]:
+                - link [ref=f192e259] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100088131923014/
+                  - img "Mamadou Camara" [ref=f192e261]
+              - listitem [ref=f192e265]:
+                - link [ref=f192e269] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100087647019680/
+                  - img "L'Éclair" [ref=f192e271]
+              - listitem [ref=f192e275]:
+                - link [ref=f192e279] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100087197862640/
+                  - img "Didou Didou" [ref=f192e281]
+              - listitem [ref=f192e285]:
+                - link [ref=f192e289] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100086961523778/
+                  - img "LK Bosso" [ref=f192e291]
+              - listitem [ref=f192e295]:
+                - link [ref=f192e299] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100086654935811/
+                  - img "Wassa Dansira Traoré" [ref=f192e301]
+              - listitem [ref=f192e305]:
+                - link [ref=f192e309] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100086605800812/
+                  - img "Jean François Cousin" [ref=f192e311]
+              - listitem [ref=f192e315]:
+                - link [ref=f192e319] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100085214734519/
+                  - img "Pascale Rouger" [ref=f192e321]
+              - listitem [ref=f192e325]:
+                - link [ref=f192e329] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100084275113376/
+                  - img "Moha Ritchie" [ref=f192e331]
+              - listitem [ref=f192e335]:
+                - link [ref=f192e339] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100080786558426/
+                  - img "Elle Sãmirã" [ref=f192e341]
+              - listitem [ref=f192e346]:
+                - link [ref=f192e350] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100079869142030/
+                  - img "Fabe Fabe" [ref=f192e352]
+              - listitem [ref=f192e357]:
+                - link [ref=f192e361] [cursor=pointer]:
+                  - /url: /groups/744948595533308/user/100079709893360/
+                  - img "Alexis Pierre" [ref=f192e363]
+              - listitem:
+                - link "Voir tout le monde" [ref=f192e367] [cursor=pointer]:
+                  - /url: /groups/744948595533308/members/
+          - generic [ref=f192e373]:
+            - button "Inviter" [ref=f192e378] [cursor=pointer]
+            - button "Partager le groupe" [ref=f192e386] [cursor=pointer]:
+              - generic [ref=f192e387]: Partager
+            - button "Membre" [ref=f192e395] [cursor=pointer]
+      - generic [ref=f192e406]:
+        - tablist [ref=f192e415]:
+          - generic [ref=f192e417]:
+            - generic [ref=f192e418]: Plus
+            - tab "À propos" [ref=f192e424] [cursor=pointer]
+            - tab "Discussion" [selected] [ref=f192e428] [cursor=pointer]
+            - tab "À la une" [ref=f192e432] [cursor=pointer]
+            - tab "Membres" [ref=f192e436] [cursor=pointer]
+            - tab "Évènements" [ref=f192e440] [cursor=pointer]
+            - tab "Contenu multimédia" [ref=f192e444] [cursor=pointer]
+            - tab "Fichiers" [ref=f192e448] [cursor=pointer]
+        - generic [ref=f192e454]:
+          - button "Rechercher dans ce groupe" [ref=f192e456] [cursor=pointer]
+          - button "Plus" [ref=f192e462] [cursor=pointer]
+      - generic [ref=f192e471]:
+        - generic [ref=f192e472]:
+          - generic [ref=f192e476]:
+            - generic [ref=f192e477]:
+              - link "Profil de Dani Noti" [ref=f192e481] [cursor=pointer]:
+                - /url: /groups/744948595533308/user/100003699299074/
+              - button "Exprimez-vous..." [active] [ref=f192e488] [cursor=pointer]
+            - generic [ref=f192e492]:
+              - button "Humeur/Activité" [ref=f192e493] [cursor=pointer]
+              - button "Je suis là" [ref=f192e498] [cursor=pointer]
+              - button "Sondage" [ref=f192e503] [cursor=pointer]
+          - article [ref=f192e512]:
+            - generic [ref=f192e520]:
+              - generic [ref=f192e521]:
+                - generic [ref=f192e523]:
+                  - link [aria-hidden] [ref=f192e526] [cursor=pointer]:
+                    - /url: /groups/744948595533308/user/100003699299074/?__cft__[0]=AZjPKZVnvnRgAm899XJvcBYFR11514X4UBXzSvnr6rSWpAC8UAQQ7Ho5BOhLgeapcLcikOWMdk-8xb1KZzFSFC2Tk3HqZrxLfdcaHboWqKqJl7eJG7VuwVlYYMPubjS4QsfIXmNP_A3xF2ug&__tn__=%3C%2CP-R
+                    - link [ref=f192e531]:
+                      - /url: /groups/744948595533308/user/100003699299074/?__cft__[0]=AZjPKZVnvnRgAm899XJvcBYFR11514X4UBXzSvnr6rSWpAC8UAQQ7Ho5BOhLgeapcLcikOWMdk-8xb1KZzFSFC2Tk3HqZrxLfdcaHboWqKqJl7eJG7VuwVlYYMPubjS4QsfIXmNP_A3xF2ug&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f192e538]:
+                    - heading [level=2] [ref=f192e542]:
+                      - link "Dani Noti" [ref=f192e549] [cursor=pointer]:
+                        - /url: /groups/744948595533308/user/100003699299074/?__cft__[0]=AZjPKZVnvnRgAm899XJvcBYFR11514X4UBXzSvnr6rSWpAC8UAQQ7Ho5BOhLgeapcLcikOWMdk-8xb1KZzFSFC2Tk3HqZrxLfdcaHboWqKqJl7eJG7VuwVlYYMPubjS4QsfIXmNP_A3xF2ug&__tn__=-UC%2CP-R
+                    - generic [ref=f192e553]:
+                      - link "À l’instant" [ref=f192e557] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/744948595533308/pending_posts/29397188289882623/?__cft__[0]=AZjPKZVnvnRgAm899XJvcBYFR11514X4UBXzSvnr6rSWpAC8UAQQ7Ho5BOhLgeapcLcikOWMdk-8xb1KZzFSFC2Tk3HqZrxLfdcaHboWqKqJl7eJG7VuwVlYYMPubjS4QsfIXmNP_A3xF2ug&__tn__=%2CO%2CP-R
+                      - generic [ref=f192e558]: ·
+                      - 'img "Partagé avec : Groupe privé" [ref=f192e564]'
+                  - button "Actions pour cette publication de Dani Noti" [ref=f192e569] [cursor=pointer]
+                - generic [ref=f192e573]:
+                  - generic [ref=f192e580]:
+                    - generic [ref=f192e582]:
+                      - img "📚" [ref=f192e584]
+                      - text: Votre enfant bloque sur ses exercices de maths ?
+                    - generic [ref=f192e585]: J’ai créé ExoDéclic, un site gratuit pour progresser en maths et physique-chimie, de la 6e à la 3e.
+                    - generic [ref=f192e588]:
+                      - img "✅" [ref=f192e590]
+                      - text: Cours clairs…
+                      - button "En voir plus" [ref=f192e591] [cursor=pointer]
+                  - link [ref=f192e594] [cursor=pointer]:
+                    - /url: https://www.facebook.com/photo/?fbid=4115620835237852&set=gm.29397188289882623&idorvanity=744948595533308&__cft__[0]=AZjPKZVnvnRgAm899XJvcBYFR11514X4UBXzSvnr6rSWpAC8UAQQ7Ho5BOhLgeapcLcikOWMdk-8xb1KZzFSFC2Tk3HqZrxLfdcaHboWqKqJl7eJG7VuwVlYYMPubjS4QsfIXmNP_A3xF2ug&__tn__=EH-R
+                    - img "Aucune description de photo disponible." [ref=f192e599]
+              - generic [ref=f192e601]:
+                - generic [ref=f192e602]:
+                  - generic [ref=f192e603]: Votre publication est en attente
+                  - generic [ref=f192e604]: Votre publication est en attente d’approbation par un admin. Si l’équipe d’admins l’approuve, elle sera visible dans le groupe.
+                - button "En savoir plus sur l’approbation admin en attente" [ref=f192e607] [cursor=pointer]:
+                  - generic [ref=f192e608]: En savoir plus
+          - generic [ref=f192e611]:
+            - generic [ref=f192e617]:
+              - generic [ref=f192e619]:
+                - generic [ref=f192e620]: À la une
+                - generic [ref=f192e624]:
+                  - text: 1 nouveaux
+                  - generic [ref=f192e625]: Badge de contenu à la une
+              - button "À propos de la section À la une" [ref=f192e628] [cursor=pointer]
+              - button "Augmenter/réduire la section À la une" [ref=f192e632] [cursor=pointer]
+            - feed [ref=f192e635]:
+              - button "trier le fil du groupe par Les plus pertinentes" [ref=f192e639] [cursor=pointer]:
+                - generic [ref=f192e640]: trier le fil du groupe par
+                - heading "Les plus pertinentes" [level=2] [ref=f192e641]
+              - article [ref=f192e649]:
+                - generic [ref=f192e657]:
+                  - generic [ref=f192e659]:
+                    - link [aria-hidden] [ref=f192e662] [cursor=pointer]:
+                      - /url: /groups/744948595533308/user/752882621/?__cft__[0]=AZj2t9c5--TxYtJ0E5FTAV609yf8Lsh5m8gvC9B3Tycei61gbzTkb943bzEnGwBFqog_rLQq63c4vRF7hFbNR7CCK34DHUbU_B1m_VQCJJT1SNMkIbU8M2tiRvuppvhrZVZ2DXalIKdg0etki-o5s1_QERx6vSA2nEjDvIBCShYLEg-AClWIEqPMYSBpWN8&__tn__=%3C%2CP-R
+                      - link [ref=f192e667]:
+                        - /url: /groups/744948595533308/user/752882621/?__cft__[0]=AZj2t9c5--TxYtJ0E5FTAV609yf8Lsh5m8gvC9B3Tycei61gbzTkb943bzEnGwBFqog_rLQq63c4vRF7hFbNR7CCK34DHUbU_B1m_VQCJJT1SNMkIbU8M2tiRvuppvhrZVZ2DXalIKdg0etki-o5s1_QERx6vSA2nEjDvIBCShYLEg-AClWIEqPMYSBpWN8&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f192e674]:
+                      - heading [level=2] [ref=f192e678]:
+                        - link "Tassadit Hamadi" [ref=f192e685] [cursor=pointer]:
+                          - /url: /groups/744948595533308/user/752882621/?__cft__[0]=AZj2t9c5--TxYtJ0E5FTAV609yf8Lsh5m8gvC9B3Tycei61gbzTkb943bzEnGwBFqog_rLQq63c4vRF7hFbNR7CCK34DHUbU_B1m_VQCJJT1SNMkIbU8M2tiRvuppvhrZVZ2DXalIKdg0etki-o5s1_QERx6vSA2nEjDvIBCShYLEg-AClWIEqPMYSBpWN8&__tn__=-UC%2CP-R
+                      - generic [ref=f192e689]:
+                        - generic [ref=f192e692]:
+                          - generic [aria-hidden] [ref=f192e693]: il y a 4 heures
+                          - link "il y a 4 heures" [ref=f192e694] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/744948595533308/posts/29392612723673513/?__cft__[0]=AZj2t9c5--TxYtJ0E5FTAV609yf8Lsh5m8gvC9B3Tycei61gbzTkb943bzEnGwBFqog_rLQq63c4vRF7hFbNR7CCK34DHUbU_B1m_VQCJJT1SNMkIbU8M2tiRvuppvhrZVZ2DXalIKdg0etki-o5s1_QERx6vSA2nEjDvIBCShYLEg-AClWIEqPMYSBpWN8&__tn__=%2CO%2CP-R
+                            - text: 4 h
+                        - generic [ref=f192e695]: ·
+                        - 'img "Partagé avec : Groupe privé" [ref=f192e701]'
+                    - button "Actions pour cette publication de Tassadit Hamadi" [ref=f192e706] [cursor=pointer]
+                  - link [ref=f192e713] [cursor=pointer]:
+                    - /url: https://www.facebook.com/photo/?fbid=10164979493852622&set=gm.29392612723673513&idorvanity=744948595533308&__cft__[0]=AZj2t9c5--TxYtJ0E5FTAV609yf8Lsh5m8gvC9B3Tycei61gbzTkb943bzEnGwBFqog_rLQq63c4vRF7hFbNR7CCK34DHUbU_B1m_VQCJJT1SNMkIbU8M2tiRvuppvhrZVZ2DXalIKdg0etki-o5s1_QERx6vSA2nEjDvIBCShYLEg-AClWIEqPMYSBpWN8&__tn__=EH-R
+                    - img "Peut être une image de étudier et texte" [ref=f192e718]
+                  - generic [ref=f192e721]:
+                    - generic [ref=f192e725]:
+                      - generic [ref=f192e726]:
+                        - button "Réagir avec J’aime à la publication de Tassadit Hamadi" [ref=f192e727] [cursor=pointer]:
+                          - generic [ref=f192e728]: J’aime
+                        - button "Réagir à la publication de Tassadit Hamadi" [ref=f192e734] [cursor=pointer]
+                      - button "Commenter la publication de Tassadit Hamadi" [ref=f192e738] [cursor=pointer]:
+                        - generic [ref=f192e739]: Commenter
+                      - button "Envoyer" [ref=f192e745] [cursor=pointer]
+                    - generic [ref=f192e757]:
+                      - button [aria-hidden] [ref=f192e759] [cursor=pointer]
+                      - generic [ref=f192e767]:
+                        - generic [ref=f192e771]:
+                          - textbox "Écrivez un commentaire…" [ref=f192e772]:
+                            - paragraph [ref=f192e773]
+                          - generic: Écrivez un commentaire…
+                        - list [ref=f192e775]:
+                          - listitem [ref=f192e776]:
+                            - button "Commentez avec un sticker avatar" [ref=f192e778] [cursor=pointer]
+                          - listitem [ref=f192e780]:
+                            - button "Insérez un emoji" [ref=f192e782] [cursor=pointer]
+                          - listitem [ref=f192e786]:
+                            - button "Joignez une photo ou une vidéo" [ref=f192e788] [cursor=pointer]
+                          - listitem [ref=f192e790]:
+                            - button "Commentez avec un GIF" [ref=f192e792] [cursor=pointer]
+                          - listitem [ref=f192e794]:
+                            - button "Commentez avec un sticker" [ref=f192e796] [cursor=pointer]
+              - article [ref=f192e802]
+              - article [ref=f192e808]
+              - article [ref=f192e814]:
+                - generic [ref=f192e822]:
+                  - generic [ref=f192e824]:
+                    - link [aria-hidden] [ref=f192e827] [cursor=pointer]:
+                      - /url: /groups/744948595533308/user/1543492019/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=%3C%2CP-R
+                      - link [ref=f192e832]:
+                        - /url: /stories/2044957935531809/UzpfSVNDOjE3OTQwNjA0Mjg0NTYwNzQ=/?view_single=false&__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f192e840]:
+                      - heading "Lilou Kaïs Suivre" [level=2] [ref=f192e844]:
+                        - generic [ref=f192e845]:
+                          - link "Lilou Kaïs" [ref=f192e851] [cursor=pointer]:
+                            - /url: /groups/744948595533308/user/1543492019/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=-UC%2CP-R
+                          - generic [ref=f192e853]:
+                            - generic [ref=f192e854]: ·
+                            - button "Suivre" [ref=f192e857] [cursor=pointer]
+                      - generic [ref=f192e860]:
+                        - generic [ref=f192e862]:
+                          - link "Modérateur, voir les détails du badge" [ref=f192e869]:
+                            - generic [ref=f192e870]: Modérateur
+                          - link "Contributeur(ice) star, voir les détails du badge" [ref=f192e879]:
+                            - generic [ref=f192e880]: Contributeur(ice) star
+                        - generic [ref=f192e885]: ·
+                        - link "17 septembre à 17:53" [ref=f192e891] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/744948595533308/posts/29159167130351408/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=%2CO%2CP-R
+                        - generic [ref=f192e892]: ·
+                        - 'img "Partagé avec : Groupe privé" [ref=f192e898]'
+                    - button "Actions pour cette publication de Lilou Kaïs" [ref=f192e903] [cursor=pointer]
+                  - generic [ref=f192e910]:
+                    - group "Video player" [ref=f192e933]:
+                      - button "Lire la vidéo" [ref=f192e938] [cursor=pointer]
+                      - generic [ref=f192e940]:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - button "Lire"
+                          - generic: 0:00 / 3:15
+                        - generic:
+                          - generic:
+                            - slider "Change Position"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - button "Paramètres"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - link "Agrandir":
+                                  - /url: https://www.facebook.com/nadia.boujima/videos/1417494583815031/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=%2B%3FFH-y-R
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - button "Continuer à regarder tout en parcourant Facebook"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - slider "Changement du volume"
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - button "Réactiver"
+                    - generic [ref=f192e942]:
+                      - link "Farida Chiali" [ref=f192e946] [cursor=pointer]:
+                        - /url: /groups/744948595533308/user/100039560393441/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=%3C%3C%2CP-y-R
+                        - img "Farida Chiali" [ref=f192e948]
+                      - generic [ref=f192e952]:
+                        - heading [level=3] [ref=f192e956]:
+                          - generic [ref=f192e959]:
+                            - link "Farida Chiali" [ref=f192e965] [cursor=pointer]:
+                              - /url: /groups/744948595533308/user/100039560393441/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=-]C%2CP-y-R
+                            - text: était en direct.
+                        - generic [ref=f192e968]:
+                          - link "17 septembre à 17:18" [ref=f192e972] [cursor=pointer]:
+                            - /url: https://www.facebook.com/nadia.boujima/videos/1417494583815031/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=%2CO%2CP-y-R
+                          - generic [ref=f192e973]: ·
+                          - 'img "Partagé avec : Public" [ref=f192e979]'
+                  - generic [ref=f192e987]:
+                    - generic [ref=f192e989]:
+                      - generic [ref=f192e991]:
+                        - generic [ref=f192e992]:
+                          - toolbar "Voir qui a réagi" [ref=f192e993]:
+                            - generic [ref=f192e994]:
+                              - 'button "Triste : 12 personnes" [ref=f192e998] [cursor=pointer]'
+                              - 'button "J’aime : 8 personnes" [ref=f192e1002] [cursor=pointer]'
+                              - 'button "Wouah : 3 personnes" [ref=f192e1006] [cursor=pointer]'
+                          - 'button "Toutes les réactions : 24" [ref=f192e1009] [cursor=pointer]':
+                            - generic [ref=f192e1010]: "Toutes les réactions :"
+                            - generic [ref=f192e1012]: "24"
+                            - generic [ref=f192e1013]: "24"
+                        - button "8" [ref=f192e1019] [cursor=pointer]
+                      - generic [ref=f192e1026]:
+                        - generic [ref=f192e1027]:
+                          - button "Réagir avec J’aime à la publication de Lilou Kaïs" [ref=f192e1028] [cursor=pointer]:
+                            - generic [ref=f192e1029]: J’aime
+                          - button "Réagir à la publication de Lilou Kaïs" [ref=f192e1035] [cursor=pointer]
+                        - button "Commenter la publication de Lilou Kaïs" [ref=f192e1039] [cursor=pointer]:
+                          - generic [ref=f192e1040]: Commenter
+                        - button "Envoyer" [ref=f192e1046] [cursor=pointer]
+                    - generic [ref=f192e1052]:
+                      - button "Voir plus de commentaires" [ref=f192e1056] [cursor=pointer]
+                      - generic [ref=f192e1059]:
+                        - generic [ref=f192e1060]:
+                          - article "Commentaire de David Goncalves il y a 2 semaines" [ref=f192e1062]:
+                            - link [aria-hidden] [ref=f192e1067] [cursor=pointer]:
+                              - /url: /groups/744948595533308/user/100021542324445/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=R-R
+                            - generic [ref=f192e1073]:
+                              - generic [ref=f192e1074]:
+                                - generic [ref=f192e1077]:
+                                  - generic [ref=f192e1078]:
+                                    - link "David Goncalves" [ref=f192e1083] [cursor=pointer]:
+                                      - /url: /groups/744948595533308/user/100021542324445/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=R-R
+                                    - generic [ref=f192e1087]:
+                                      - generic [ref=f192e1088]: ·
+                                      - link "Jeudi 17 septembre 2026 à 17:59" [ref=f192e1094] [cursor=pointer]:
+                                        - /url: https://www.facebook.com/groups/744948595533308/posts/29159167130351408/?comment_id=29159235480344573&__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=R-R
+                                        - generic [ref=f192e1095]: 2 sem.
+                                  - generic [ref=f192e1096]: C est ou à epinay
+                                - button "Masquer ou signaler un abus cela" [ref=f192e1104] [cursor=pointer]
+                              - generic [ref=f192e1108]:
+                                - generic [ref=f192e1112]:
+                                  - button "J’aime" [ref=f192e1114] [cursor=pointer]:
+                                    - img "J’aime" [ref=f192e1116]
+                                  - button "Réagir" [ref=f192e1118] [cursor=pointer]
+                                - listitem [ref=f192e1121]:
+                                  - button "Répondre" [ref=f192e1123] [cursor=pointer]
+                          - button "Voir 2 réponses" [ref=f192e1127] [cursor=pointer]
+                        - article "Commentaire de Lilou Kaïs il y a 2 semaines" [ref=f192e1135]:
+                          - link [aria-hidden] [ref=f192e1140] [cursor=pointer]:
+                            - /url: /groups/744948595533308/user/1543492019/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=R-R
+                          - generic [ref=f192e1146]:
+                            - generic [ref=f192e1147]:
+                              - generic [ref=f192e1150]:
+                                - generic [ref=f192e1151]:
+                                  - link "Lilou Kaïs" [ref=f192e1156] [cursor=pointer]:
+                                    - /url: /groups/744948595533308/user/1543492019/?__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=R-R
+                                  - generic [ref=f192e1160]:
+                                    - generic [ref=f192e1161]: ·
+                                    - link "Jeudi 17 septembre 2026 à 18:01" [ref=f192e1167] [cursor=pointer]:
+                                      - /url: https://www.facebook.com/groups/744948595533308/posts/29159167130351408/?comment_id=29159264377008350&__cft__[0]=AZivuAH484bmUxvZHE3cKYOa40fRVrvlivNKz557R-u-wtH1G4uzU23v92Gh6LDCmjB-1L3NCU0zHZKWUokVQbOxwFJS9_Ce6gV3oNSZL0tlE-um_FxkT-OE5fHTjCFYT2GCj6X2RM8IgqJ3aski7cdWwhDi56oyYL5zrO3qmM4i3OHD2BWSiZ72OHI2IolVdbrg2pRp2H5FYUzF53qFIjQ&__tn__=R-R
+                                      - generic [ref=f192e1168]: 2 sem.
+                                  - generic [ref=f192e1170]:
+                                    - generic [ref=f192e1171]: ·
+                                    - generic [ref=f192e1176]:
+                                      - link "Auteur, voir les détails du badge" [ref=f192e1183]:
+                                        - generic [ref=f192e1184]: Auteur
+                                      - link "Modérateur, voir les détails du badge" [ref=f192e1193]:
+                                        - generic [ref=f192e1194]: Modérateur
+                                      - link "Contributeur(ice) star, voir les détails du badge" [ref=f192e1203]:
+                                        - generic [ref=f192e1204]: Contributeur(ice) star
+                                - generic [ref=f192e1209]: Le marché de Julio
+                              - button "Masquer ou signaler un abus cela" [ref=f192e1217] [cursor=pointer]
+                            - generic [ref=f192e1221]:
+                              - generic [ref=f192e1225]:
+                                - button "J’aime" [ref=f192e1227] [cursor=pointer]:
+                                  - img "J’aime" [ref=f192e1229]
+                                - button "Réagir" [ref=f192e1231] [cursor=pointer]
+                              - listitem [ref=f192e1234]:
+                                - button "Répondre" [ref=f192e1236] [cursor=pointer]
+                              - 'button "1 réaction : voir qui a réagi" [ref=f192e1241] [cursor=pointer]'
+                      - generic [ref=f192e1250]:
+                        - button [aria-hidden] [ref=f192e1252] [cursor=pointer]
+                        - generic [ref=f192e1260]:
+                          - generic [ref=f192e1264]:
+                            - textbox "Écrivez un commentaire…" [ref=f192e1265]:
+                              - paragraph [ref=f192e1266]
+                            - generic: Écrivez un commentaire…
+                          - list [ref=f192e1268]:
+                            - listitem [ref=f192e1269]:
+                              - button "Commentez avec un sticker avatar" [ref=f192e1271] [cursor=pointer]
+                            - listitem [ref=f192e1273]:
+                              - button "Insérez un emoji" [ref=f192e1275] [cursor=pointer]
+                            - listitem [ref=f192e1279]:
+                              - button "Joignez une photo ou une vidéo" [ref=f192e1281] [cursor=pointer]
+                            - listitem [ref=f192e1283]:
+                              - button "Commentez avec un GIF" [ref=f192e1285] [cursor=pointer]
+                            - listitem [ref=f192e1287]:
+                              - button "Commentez avec un sticker" [ref=f192e1289] [cursor=pointer]
+              - generic [ref=f192e1292]:
+                - article [ref=f192e1293]:
+                  - status "Chargement…" [ref=f192e1294]
+                - article [ref=f192e1306]:
+                  - status "Chargement…" [ref=f192e1307]
+        - generic [ref=f192e1321]:
+          - generic [ref=f192e1327]:
+            - heading "À propos" [level=2] [ref=f192e1337]
+            - generic [ref=f192e1340]:
+              - generic [ref=f192e1350]:
+                - generic [ref=f192e1351]: Privé
+                - generic [ref=f192e1354]: Seuls les membres peuvent voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f192e1366]:
+                - generic [ref=f192e1367]: Visible
+                - generic [ref=f192e1370]: Tout le monde peut trouver ce groupe.
+              - generic [ref=f192e1372]: Épinay-sur-Seine
+          - generic [ref=f192e1388]:
+            - heading "Contenu multimédia récent" [level=2] [ref=f192e1398]
+            - generic [ref=f192e1401]:
+              - generic [ref=f192e1403]:
+                - link [ref=f192e1409] [cursor=pointer]:
+                  - /url: /photo/?fbid=10164979493852622&set=g.744948595533308
+                  - img "Peut être une image de étudier et texte" [ref=f192e1410]
+                - link [ref=f192e1416] [cursor=pointer]:
+                  - /url: /photo/?fbid=28144565181864886&set=g.744948595533308
+                  - img "Peut être une image de une personne ou plus et affiche" [ref=f192e1417]
+                - link [ref=f192e1423] [cursor=pointer]:
+                  - /url: /photo/?fbid=10244772129348427&set=g.744948595533308
+                  - img "Peut être une image de tramway et texte" [ref=f192e1424]
+                - link [ref=f192e1430] [cursor=pointer]:
+                  - /url: /photo/?fbid=10233312879194445&set=g.744948595533308
+                  - img "Peut être une image de cœur" [ref=f192e1431]
+              - link "Voir tous les contenus multimédias récents" [ref=f192e1433] [cursor=pointer]:
+                - /url: /groups/744948595533308/media/
+                - generic [ref=f192e1434]: Voir tout
+    - button "Nouveau message" [ref=f192e1439] [cursor=pointer]
+  - button "Choose File" [ref=f192e1443]
+  - generic:
+    - list

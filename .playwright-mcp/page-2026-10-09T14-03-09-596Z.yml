@@ -1,0 +1,724 @@
+- generic [ref=f81e1]:
+  - generic [ref=f81e5]:
+    - banner:
+      - generic [ref=f81e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f81e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f81e16]:
+        - generic [ref=f81e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f81e20]
+      - navigation "Facebook" [ref=f81e24]:
+        - list [ref=f81e25]:
+          - listitem [ref=f81e26]:
+            - link "Accueil" [ref=f81e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f81e33]:
+            - link "Reels" [ref=f81e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f81e41]:
+            - link "Ami(e)s" [ref=f81e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f81e48]:
+            - link "Marketplace" [ref=f81e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f81e55]:
+            - link "Groupes" [ref=f81e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f81e63]:
+        - button "Menu Facebook" [ref=f81e68] [cursor=pointer]
+        - generic [ref=f81e74]:
+          - button "Messenger, 1 non lus" [ref=f81e75] [cursor=pointer]
+          - button [aria-hidden] [ref=f81e78] [cursor=pointer]:
+            - generic [ref=f81e81]:
+              - generic [ref=f81e82]: 1 discussions non lues
+              - generic [aria-hidden] [ref=f81e83]: "1"
+        - generic [ref=f81e87]:
+          - button "Notifications, 1 non lues" [ref=f81e88] [cursor=pointer]
+          - button [aria-hidden] [ref=f81e91] [cursor=pointer]:
+            - generic [ref=f81e92]:
+              - generic [ref=f81e93]: Nombre de notifications non lues
+              - generic [aria-hidden] [ref=f81e94]: "1"
+        - button "Votre profil" [ref=f81e97] [cursor=pointer]:
+          - img "Votre profil" [ref=f81e99]
+    - main [ref=f81e113]:
+      - generic [ref=f81e114]:
+        - generic [ref=f81e131]:
+          - generic [ref=f81e135]:
+            - generic [ref=f81e137]:
+              - heading [level=1] [ref=f81e139]:
+                - generic [ref=f81e140]: bon plan Romans-sur-Isère et Valence
+              - generic [ref=f81e146]:
+                - generic [ref=f81e147]: Groupe (Public)
+                - generic [ref=f81e153]: ·
+                - link [ref=f81e157] [cursor=pointer]:
+                  - /url: /groups/758177865890586/members/
+                  - text: 4,8 K membres
+            - list [ref=f81e161]:
+              - listitem [ref=f81e162]:
+                - link [ref=f81e166] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095704113726/
+              - listitem [ref=f81e172]:
+                - link [ref=f81e176] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095598244675/
+              - listitem [ref=f81e182]:
+                - link [ref=f81e186] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095554682616/
+              - listitem [ref=f81e192]:
+                - link [ref=f81e196] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095552705686/
+              - listitem [ref=f81e202]:
+                - link [ref=f81e206] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095460367011/
+              - listitem [ref=f81e212]:
+                - link [ref=f81e216] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095332478797/
+              - listitem [ref=f81e222]:
+                - link [ref=f81e226] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095328278996/
+              - listitem [ref=f81e232]:
+                - link [ref=f81e236] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095250979558/
+              - listitem [ref=f81e242]:
+                - link [ref=f81e246] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095104755290/
+              - listitem [ref=f81e252]:
+                - link [ref=f81e256] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095070282948/
+              - listitem [ref=f81e262]:
+                - link [ref=f81e266] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095063630686/
+              - listitem [ref=f81e272]:
+                - link [ref=f81e276] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100095028466385/
+              - listitem [ref=f81e282]:
+                - link [ref=f81e286] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100094924722018/
+              - listitem [ref=f81e292]:
+                - link [ref=f81e296] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100094769882629/
+              - listitem [ref=f81e302]:
+                - link [ref=f81e306] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100094768256827/
+              - listitem [ref=f81e312]:
+                - link [ref=f81e316] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100094740182100/
+              - listitem [ref=f81e322]:
+                - link [ref=f81e326] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100094588537259/
+              - listitem [ref=f81e332]:
+                - link [ref=f81e336] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100094574384238/
+              - listitem [ref=f81e343]:
+                - link [ref=f81e347] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100094551520508/
+              - listitem [ref=f81e354]:
+                - link [ref=f81e358] [cursor=pointer]:
+                  - /url: /groups/758177865890586/user/100094497425883/
+              - listitem:
+                - link [ref=f81e364] [cursor=pointer]:
+                  - /url: /groups/758177865890586/members/
+          - generic [ref=f81e370]:
+            - button [ref=f81e373] [cursor=pointer]:
+              - generic [ref=f81e374]: Inviter
+            - button [ref=f81e380] [cursor=pointer]:
+              - generic [ref=f81e381]: Partager
+            - button [ref=f81e388] [cursor=pointer]:
+              - generic [ref=f81e389]: Membre
+        - generic [ref=f81e400]:
+          - generic [ref=f81e403]:
+            - heading [level=2] [ref=f81e404]:
+              - generic [ref=f81e405]: Groupes associés
+            - link [ref=f81e406] [cursor=pointer]:
+              - /url: /groups/discover/
+              - generic [ref=f81e407]: Découvrir plus de groupes
+          - generic [ref=f81e409]:
+            - generic [aria-hidden]:
+              - button [disabled]
+            - generic [ref=f81e412]:
+              - generic [ref=f81e419]:
+                - generic [ref=f81e421]:
+                  - link [ref=f81e423] [cursor=pointer]:
+                    - /url: /groups/2667342710210931/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e428]:
+                    - link [ref=f81e434] [cursor=pointer]:
+                      - /url: /groups/2667342710210931/?action_source=group_mall_recommendation_affordance
+                      - text: Groupe de Tu sais que tu vis à Saint-Brieuc Agglomération
+                    - generic [ref=f81e435]: 5,5 K membres • Plus de 10 publications par jour
+                    - generic [ref=f81e437]: Groupe (Public)
+                  - button [ref=f81e447] [cursor=pointer]:
+                    - generic [ref=f81e448]: Rejoindre le groupe
+                - button [ref=f81e453] [cursor=pointer]
+              - generic [ref=f81e461]:
+                - generic [ref=f81e463]:
+                  - link [ref=f81e465] [cursor=pointer]:
+                    - /url: /groups/229232647281700/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e470]:
+                    - link [ref=f81e476] [cursor=pointer]:
+                      - /url: /groups/229232647281700/?action_source=group_mall_recommendation_affordance
+                      - text: MELUN ma ville ( l’original )
+                    - generic [ref=f81e477]: 29 K membres • Plus de 10 publications par jour
+                    - generic [ref=f81e479]: Groupe (Privé)
+                  - button [ref=f81e490] [cursor=pointer]:
+                    - generic [ref=f81e491]: Rejoindre le groupe
+                - button [ref=f81e496] [cursor=pointer]
+              - generic [ref=f81e504]:
+                - generic [ref=f81e506]:
+                  - link [ref=f81e508] [cursor=pointer]:
+                    - /url: /groups/772971736516531/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e513]:
+                    - link [ref=f81e519] [cursor=pointer]:
+                      - /url: /groups/772971736516531/?action_source=group_mall_recommendation_affordance
+                      - text: melun capitale de la solidarité
+                    - generic [ref=f81e520]: 20 K membres • 4 publications par jour
+                    - generic [ref=f81e522]: Groupe (Public)
+                  - button [ref=f81e532] [cursor=pointer]:
+                    - generic [ref=f81e533]: Rejoindre le groupe
+                - button [ref=f81e538] [cursor=pointer]
+              - generic [ref=f81e546]:
+                - generic [ref=f81e548]:
+                  - link [ref=f81e550] [cursor=pointer]:
+                    - /url: /groups/225710859819830/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e555]:
+                    - link [ref=f81e561] [cursor=pointer]:
+                      - /url: /groups/225710859819830/?action_source=group_mall_recommendation_affordance
+                      - text: Melun , Dammarie les lys, offres de travail , a temps partiel .
+                    - generic [ref=f81e562]: 8,5 K membres • Plus de 10 publications par jour
+                    - generic [ref=f81e564]: Groupe (Public)
+                  - button [ref=f81e574] [cursor=pointer]:
+                    - generic [ref=f81e575]: Rejoindre le groupe
+                - button [ref=f81e580] [cursor=pointer]
+              - generic [ref=f81e588]:
+                - generic [ref=f81e590]:
+                  - link [ref=f81e592] [cursor=pointer]:
+                    - /url: /groups/583453256085804/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e597]:
+                    - link [ref=f81e603] [cursor=pointer]:
+                      - /url: /groups/583453256085804/?action_source=group_mall_recommendation_affordance
+                      - text: Groupe de Deuil-la-Barre
+                    - generic [ref=f81e604]: 8,5 K membres • Plus de 10 publications par jour
+                    - generic [ref=f81e606]: Groupe (Public)
+                  - button [ref=f81e616] [cursor=pointer]:
+                    - generic [ref=f81e617]: Rejoindre le groupe
+                - button [ref=f81e622] [cursor=pointer]
+              - generic [ref=f81e630]:
+                - generic [ref=f81e632]:
+                  - link [ref=f81e634] [cursor=pointer]:
+                    - /url: /groups/1045077085514285/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e639]:
+                    - link [ref=f81e645] [cursor=pointer]:
+                      - /url: /groups/1045077085514285/?action_source=group_mall_recommendation_affordance
+                      - text: MELUN J'aime Ma Ville
+                    - generic [ref=f81e646]: 10 K membres
+                    - generic [ref=f81e648]: Groupe (Privé)
+                  - button [ref=f81e659] [cursor=pointer]:
+                    - generic [ref=f81e660]: Rejoindre le groupe
+                - button [ref=f81e665] [cursor=pointer]
+              - generic [ref=f81e673]:
+                - generic [ref=f81e675]:
+                  - link [ref=f81e677] [cursor=pointer]:
+                    - /url: /groups/1847502971953480/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e682]:
+                    - link [ref=f81e688] [cursor=pointer]:
+                      - /url: /groups/1847502971953480/?action_source=group_mall_recommendation_affordance
+                      - text: Entre Melunais
+                    - generic [ref=f81e689]: 7,8 K membres • 10 publications par jour
+                    - generic [ref=f81e691]: Groupe (Public)
+                  - button [ref=f81e701] [cursor=pointer]:
+                    - generic [ref=f81e702]: Rejoindre le groupe
+                - button [ref=f81e707] [cursor=pointer]
+              - generic [ref=f81e715]:
+                - generic [ref=f81e717]:
+                  - link [ref=f81e719] [cursor=pointer]:
+                    - /url: /groups/1047309493701803/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e724]:
+                    - link [ref=f81e730] [cursor=pointer]:
+                      - /url: /groups/1047309493701803/?action_source=group_mall_recommendation_affordance
+                      - text: Lille bons plans, partagés, entraides, infos...
+                    - generic [ref=f81e731]: 21 K membres • Plus de 10 publications par jour
+                    - generic [ref=f81e733]: Groupe (Public)
+                  - button [ref=f81e743] [cursor=pointer]:
+                    - generic [ref=f81e744]: Rejoindre le groupe
+                - button [ref=f81e749] [cursor=pointer]
+              - generic [ref=f81e757]:
+                - generic [ref=f81e759]:
+                  - link [ref=f81e761] [cursor=pointer]:
+                    - /url: /groups/241864789299372/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e766]:
+                    - link [ref=f81e772] [cursor=pointer]:
+                      - /url: /groups/241864789299372/?action_source=group_mall_recommendation_affordance
+                      - text: Vend melun, le mée sur seine
+                    - generic [ref=f81e773]: 23 K membres • Plus de 10 publications par jour
+                    - generic [ref=f81e775]: Groupe (Public)
+                  - button [ref=f81e785] [cursor=pointer]:
+                    - generic [ref=f81e786]: Rejoindre le groupe
+                - button [ref=f81e791] [cursor=pointer]
+              - generic [ref=f81e799]:
+                - generic [ref=f81e801]:
+                  - link [ref=f81e803] [cursor=pointer]:
+                    - /url: /groups/602917326465680/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f81e808]:
+                    - link [ref=f81e814] [cursor=pointer]:
+                      - /url: /groups/602917326465680/?action_source=group_mall_recommendation_affordance
+                      - text: Si tu viens du Secteur Melun-Sénart... (de Combs à Dammarie)
+                    - generic [ref=f81e815]: 16 K membres • Plus de 10 publications par jour
+                    - generic [ref=f81e817]: Groupe (Public)
+                  - button [ref=f81e827] [cursor=pointer]:
+                    - generic [ref=f81e828]: Rejoindre le groupe
+                - button [ref=f81e833] [cursor=pointer]
+            - button [ref=f81e838] [cursor=pointer]
+      - generic [ref=f81e847]:
+        - tablist [ref=f81e855]:
+          - generic [ref=f81e857]:
+            - generic [ref=f81e858]: Plus
+            - tab [ref=f81e864] [cursor=pointer]:
+              - generic [ref=f81e865]: À propos
+            - tab [selected] [ref=f81e868] [cursor=pointer]:
+              - generic [ref=f81e869]: Discussion
+            - tab [ref=f81e872] [cursor=pointer]:
+              - generic [ref=f81e873]: Personnes
+            - tab [ref=f81e876] [cursor=pointer]:
+              - generic [ref=f81e877]: Évènements
+            - tab [ref=f81e880] [cursor=pointer]:
+              - generic [ref=f81e881]: Contenu multimédia
+            - tab [ref=f81e884] [cursor=pointer]:
+              - generic [ref=f81e885]: Fichiers
+        - generic [ref=f81e889]:
+          - button [ref=f81e891] [cursor=pointer]
+          - button [ref=f81e897] [cursor=pointer]
+      - generic [ref=f81e905]:
+        - generic [ref=f81e906]:
+          - generic [ref=f81e910]:
+            - generic [ref=f81e911]:
+              - button [ref=f81e913] [cursor=pointer]
+              - button [ref=f81e921] [cursor=pointer]:
+                - generic [ref=f81e922]: Exprimez-vous...
+            - generic [ref=f81e925]:
+              - button [ref=f81e926] [cursor=pointer]:
+                - generic [ref=f81e927]: Vidéo en direct
+              - button [ref=f81e931] [cursor=pointer]:
+                - generic [ref=f81e932]: Publication anonyme
+              - button [ref=f81e936] [cursor=pointer]:
+                - generic [ref=f81e937]: Sondage
+          - generic [ref=f81e941]:
+            - generic [ref=f81e947]:
+              - generic [ref=f81e949]:
+                - generic [ref=f81e950]: À la une
+                - generic [ref=f81e954]:
+                  - text: 1 nouveaux
+                  - generic [ref=f81e955]: Badge de contenu à la une
+              - button [ref=f81e958] [cursor=pointer]
+              - button [ref=f81e962] [cursor=pointer]
+            - feed [ref=f81e965]:
+              - article [ref=f81e970]:
+                - generic [ref=f81e978]:
+                  - generic [ref=f81e980]:
+                    - link [aria-hidden] [ref=f81e983] [cursor=pointer]:
+                      - /url: /groups/758177865890586/user/100004306839981/?__cft__[0]=AZgShUcxtdW6hQi3bDkZLtFe5TzTBdVOF9BgHcj4hfUZDmUgR6-mwlq84ZNUbMD8mII2TL2tScShICEjn6gaOcIh2NepYsGQ7JMzgibUU__w8MN2CHZptSIGn6tLuMvCz39J3Q5386cX580ZchjbpTUMieadEr3lXeO0Vd1AJJhqZMhHtvXka2kMWtjvmVJ6_h_z5W2CIjnAMp2rnZ7utK-n8PxzzjfLWzEFBJ9GrrVsLspbHrt6dVW8Yb9r1L637O1UAg&__tn__=%3C%2CP-R
+                      - link [ref=f81e988]:
+                        - /url: /groups/758177865890586/user/100004306839981/?__cft__[0]=AZgShUcxtdW6hQi3bDkZLtFe5TzTBdVOF9BgHcj4hfUZDmUgR6-mwlq84ZNUbMD8mII2TL2tScShICEjn6gaOcIh2NepYsGQ7JMzgibUU__w8MN2CHZptSIGn6tLuMvCz39J3Q5386cX580ZchjbpTUMieadEr3lXeO0Vd1AJJhqZMhHtvXka2kMWtjvmVJ6_h_z5W2CIjnAMp2rnZ7utK-n8PxzzjfLWzEFBJ9GrrVsLspbHrt6dVW8Yb9r1L637O1UAg&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f81e995]:
+                      - heading [level=2] [ref=f81e999]:
+                        - link [ref=f81e1006] [cursor=pointer]:
+                          - /url: /groups/758177865890586/user/100004306839981/?__cft__[0]=AZgShUcxtdW6hQi3bDkZLtFe5TzTBdVOF9BgHcj4hfUZDmUgR6-mwlq84ZNUbMD8mII2TL2tScShICEjn6gaOcIh2NepYsGQ7JMzgibUU__w8MN2CHZptSIGn6tLuMvCz39J3Q5386cX580ZchjbpTUMieadEr3lXeO0Vd1AJJhqZMhHtvXka2kMWtjvmVJ6_h_z5W2CIjnAMp2rnZ7utK-n8PxzzjfLWzEFBJ9GrrVsLspbHrt6dVW8Yb9r1L637O1UAg&__tn__=-UC%2CP-R
+                          - generic [ref=f81e1007]: Malek Lak
+                      - generic [ref=f81e1010]:
+                        - generic [ref=f81e1013]:
+                          - generic [aria-hidden] [ref=f81e1014]: il y a 3 minutes
+                          - link [ref=f81e1015] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/758177865890586/posts/1645427737165590/?__cft__[0]=AZgShUcxtdW6hQi3bDkZLtFe5TzTBdVOF9BgHcj4hfUZDmUgR6-mwlq84ZNUbMD8mII2TL2tScShICEjn6gaOcIh2NepYsGQ7JMzgibUU__w8MN2CHZptSIGn6tLuMvCz39J3Q5386cX580ZchjbpTUMieadEr3lXeO0Vd1AJJhqZMhHtvXka2kMWtjvmVJ6_h_z5W2CIjnAMp2rnZ7utK-n8PxzzjfLWzEFBJ9GrrVsLspbHrt6dVW8Yb9r1L637O1UAg&__tn__=%2CO%2CP-R
+                            - text: 3 min
+                        - generic [ref=f81e1016]: ·
+                    - button [ref=f81e1030] [cursor=pointer]
+                  - generic [ref=f81e1036]:
+                    - generic [ref=f81e1038]:
+                      - link [aria-hidden] [ref=f81e1041] [cursor=pointer]:
+                        - /url: /groups/364121577670337/user/100004306839981/?__cft__[0]=AZgShUcxtdW6hQi3bDkZLtFe5TzTBdVOF9BgHcj4hfUZDmUgR6-mwlq84ZNUbMD8mII2TL2tScShICEjn6gaOcIh2NepYsGQ7JMzgibUU__w8MN2CHZptSIGn6tLuMvCz39J3Q5386cX580ZchjbpTUMieadEr3lXeO0Vd1AJJhqZMhHtvXka2kMWtjvmVJ6_h_z5W2CIjnAMp2rnZ7utK-n8PxzzjfLWzEFBJ9GrrVsLspbHrt6dVW8Yb9r1L637O1UAg&__tn__=%3C%2CP-y-R
+                        - link [ref=f81e1046]:
+                          - /url: /groups/758177865890586/user/100004306839981/?__cft__[0]=AZgShUcxtdW6hQi3bDkZLtFe5TzTBdVOF9BgHcj4hfUZDmUgR6-mwlq84ZNUbMD8mII2TL2tScShICEjn6gaOcIh2NepYsGQ7JMzgibUU__w8MN2CHZptSIGn6tLuMvCz39J3Q5386cX580ZchjbpTUMieadEr3lXeO0Vd1AJJhqZMhHtvXka2kMWtjvmVJ6_h_z5W2CIjnAMp2rnZ7utK-n8PxzzjfLWzEFBJ9GrrVsLspbHrt6dVW8Yb9r1L637O1UAg&__tn__=%3C%3C%2CP-y-R
+                      - generic [ref=f81e1053]:
+                        - heading [level=3] [ref=f81e1056]:
+                          - generic [ref=f81e1058]:
+                            - link [ref=f81e1064] [cursor=pointer]:
+                              - /url: /groups/364121577670337/user/100004306839981/?__cft__[0]=AZgShUcxtdW6hQi3bDkZLtFe5TzTBdVOF9BgHcj4hfUZDmUgR6-mwlq84ZNUbMD8mII2TL2tScShICEjn6gaOcIh2NepYsGQ7JMzgibUU__w8MN2CHZptSIGn6tLuMvCz39J3Q5386cX580ZchjbpTUMieadEr3lXeO0Vd1AJJhqZMhHtvXka2kMWtjvmVJ6_h_z5W2CIjnAMp2rnZ7utK-n8PxzzjfLWzEFBJ9GrrVsLspbHrt6dVW8Yb9r1L637O1UAg&__tn__=-UC%2CP-y-R
+                              - text: Malek Lak
+                            - generic [ref=f81e1068]: a publié sur
+                            - link [ref=f81e1072] [cursor=pointer]:
+                              - /url: https://www.facebook.com/groups/364121577670337/?__cft__[0]=AZgShUcxtdW6hQi3bDkZLtFe5TzTBdVOF9BgHcj4hfUZDmUgR6-mwlq84ZNUbMD8mII2TL2tScShICEjn6gaOcIh2NepYsGQ7JMzgibUU__w8MN2CHZptSIGn6tLuMvCz39J3Q5386cX580ZchjbpTUMieadEr3lXeO0Vd1AJJhqZMhHtvXka2kMWtjvmVJ6_h_z5W2CIjnAMp2rnZ7utK-n8PxzzjfLWzEFBJ9GrrVsLspbHrt6dVW8Yb9r1L637O1UAg&__tn__=-UC%2CP-y-R
+                              - text: Groupe ville de valence
+                        - generic [ref=f81e1075]:
+                          - generic [ref=f81e1078]:
+                            - generic [aria-hidden] [ref=f81e1079]: il y a 52 minutes
+                            - link [ref=f81e1080] [cursor=pointer]:
+                              - /url: https://www.facebook.com/groups/364121577670337/posts/2320674275348381/?__cft__[0]=AZgShUcxtdW6hQi3bDkZLtFe5TzTBdVOF9BgHcj4hfUZDmUgR6-mwlq84ZNUbMD8mII2TL2tScShICEjn6gaOcIh2NepYsGQ7JMzgibUU__w8MN2CHZptSIGn6tLuMvCz39J3Q5386cX580ZchjbpTUMieadEr3lXeO0Vd1AJJhqZMhHtvXka2kMWtjvmVJ6_h_z5W2CIjnAMp2rnZ7utK-n8PxzzjfLWzEFBJ9GrrVsLspbHrt6dVW8Yb9r1L637O1UAg&__tn__=%2CO%2CP-y-R
+                              - text: 52 min
+                          - generic [ref=f81e1081]: ·
+                    - generic [ref=f81e1097]:
+                      - heading [level=3] [ref=f81e1099]:
+                        - strong [ref=f81e1102]: Gâteau pour vos événements
+                      - generic [ref=f81e1103]: Anniversaire
+                      - generic [ref=f81e1105]: Mariage
+                      - generic [ref=f81e1107]: Baptême
+                      - generic [ref=f81e1109]: Fête de naissance
+                    - group [ref=f81e1134] [cursor=pointer]
+                  - generic [ref=f81e1137]:
+                    - generic [ref=f81e1141]:
+                      - generic [ref=f81e1142]:
+                        - button [ref=f81e1143] [cursor=pointer]:
+                          - generic [ref=f81e1144]: J’aime
+                        - button [ref=f81e1150] [cursor=pointer]
+                      - button [ref=f81e1154] [cursor=pointer]:
+                        - generic [ref=f81e1155]: Commenter
+                      - button [ref=f81e1161] [cursor=pointer]:
+                        - generic [ref=f81e1162]: Partager
+                    - generic [ref=f81e1173]:
+                      - button [ref=f81e1175] [cursor=pointer]
+                      - generic [ref=f81e1185]:
+                        - generic [ref=f81e1189]:
+                          - textbox [ref=f81e1190]:
+                            - paragraph [ref=f81e1191]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f81e1193]:
+                          - listitem [ref=f81e1194]:
+                            - button [ref=f81e1196] [cursor=pointer]
+                          - listitem [ref=f81e1198]:
+                            - button [ref=f81e1200] [cursor=pointer]
+                          - listitem [ref=f81e1204]:
+                            - button [ref=f81e1206] [cursor=pointer]
+                          - listitem [ref=f81e1208]:
+                            - button [ref=f81e1210] [cursor=pointer]
+                          - listitem [ref=f81e1212]:
+                            - button [ref=f81e1214] [cursor=pointer]
+              - article [ref=f81e1220]:
+                - generic [ref=f81e1228]:
+                  - generic [ref=f81e1230]:
+                    - link [aria-hidden] [ref=f81e1233] [cursor=pointer]:
+                      - /url: /groups/758177865890586/user/100050345180824/?__cft__[0]=AZhLPN7b6u5DjstmA8jT7iVO3zqoHSEcPPwV5jt6jHqpn3ACyOt7f9Dy2sBy1ibRTv8cgtKBSMl79lCOfYYlm7NZYK0RYpOklZsAvArmJDK1nqmnNR5mzWeHAH8Q8dehWqU9iXMtSEIGG4-xrZ2jkeO-DlxsRUTSsicCepKu3IUS5SQxkVj_nHaEFRcovfOW9ATMuXzl-3f8TwfzsEQ7PNctMEf8zJ4rToKOXulsV8Bul6JqBFcegbl-yTyCOTMwum06&__tn__=%3C%2CP-R
+                      - link [ref=f81e1238]:
+                        - /url: /stories/179485677072937/UzpfSVNDOjI0NDc4ODg5Mzg5NTM3NDk=/?view_single=false&__cft__[0]=AZhLPN7b6u5DjstmA8jT7iVO3zqoHSEcPPwV5jt6jHqpn3ACyOt7f9Dy2sBy1ibRTv8cgtKBSMl79lCOfYYlm7NZYK0RYpOklZsAvArmJDK1nqmnNR5mzWeHAH8Q8dehWqU9iXMtSEIGG4-xrZ2jkeO-DlxsRUTSsicCepKu3IUS5SQxkVj_nHaEFRcovfOW9ATMuXzl-3f8TwfzsEQ7PNctMEf8zJ4rToKOXulsV8Bul6JqBFcegbl-yTyCOTMwum06&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f81e1246]:
+                      - heading [level=2] [ref=f81e1250]:
+                        - link [ref=f81e1257] [cursor=pointer]:
+                          - /url: /groups/758177865890586/user/100050345180824/?__cft__[0]=AZhLPN7b6u5DjstmA8jT7iVO3zqoHSEcPPwV5jt6jHqpn3ACyOt7f9Dy2sBy1ibRTv8cgtKBSMl79lCOfYYlm7NZYK0RYpOklZsAvArmJDK1nqmnNR5mzWeHAH8Q8dehWqU9iXMtSEIGG4-xrZ2jkeO-DlxsRUTSsicCepKu3IUS5SQxkVj_nHaEFRcovfOW9ATMuXzl-3f8TwfzsEQ7PNctMEf8zJ4rToKOXulsV8Bul6JqBFcegbl-yTyCOTMwum06&__tn__=-UC%2CP-R
+                          - generic [ref=f81e1258]: Compagnie ART'is (Drôme)
+                      - generic [ref=f81e1261]:
+                        - generic [ref=f81e1264]:
+                          - generic [aria-hidden] [ref=f81e1265]: il y a environ une heure
+                          - link [ref=f81e1266] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/758177865890586/posts/1645357177172646/?__cft__[0]=AZhLPN7b6u5DjstmA8jT7iVO3zqoHSEcPPwV5jt6jHqpn3ACyOt7f9Dy2sBy1ibRTv8cgtKBSMl79lCOfYYlm7NZYK0RYpOklZsAvArmJDK1nqmnNR5mzWeHAH8Q8dehWqU9iXMtSEIGG4-xrZ2jkeO-DlxsRUTSsicCepKu3IUS5SQxkVj_nHaEFRcovfOW9ATMuXzl-3f8TwfzsEQ7PNctMEf8zJ4rToKOXulsV8Bul6JqBFcegbl-yTyCOTMwum06&__tn__=%2CO%2CP-R
+                            - text: 1 h
+                        - generic [ref=f81e1267]: ·
+                    - button [ref=f81e1281] [cursor=pointer]
+                  - generic [ref=f81e1288]:
+                    - link [ref=f81e1291] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=1755576426130513&set=a.587911926230308&__cft__[0]=AZhLPN7b6u5DjstmA8jT7iVO3zqoHSEcPPwV5jt6jHqpn3ACyOt7f9Dy2sBy1ibRTv8cgtKBSMl79lCOfYYlm7NZYK0RYpOklZsAvArmJDK1nqmnNR5mzWeHAH8Q8dehWqU9iXMtSEIGG4-xrZ2jkeO-DlxsRUTSsicCepKu3IUS5SQxkVj_nHaEFRcovfOW9ATMuXzl-3f8TwfzsEQ7PNctMEf8zJ4rToKOXulsV8Bul6JqBFcegbl-yTyCOTMwum06&__tn__=EH-y-R
+                    - generic [ref=f81e1298]:
+                      - link [ref=f81e1302] [cursor=pointer]:
+                        - /url: /stories/179485677072937/UzpfSVNDOjI0NDc4ODg5Mzg5NTM3NDk=/?view_single=false&__cft__[0]=AZhLPN7b6u5DjstmA8jT7iVO3zqoHSEcPPwV5jt6jHqpn3ACyOt7f9Dy2sBy1ibRTv8cgtKBSMl79lCOfYYlm7NZYK0RYpOklZsAvArmJDK1nqmnNR5mzWeHAH8Q8dehWqU9iXMtSEIGG4-xrZ2jkeO-DlxsRUTSsicCepKu3IUS5SQxkVj_nHaEFRcovfOW9ATMuXzl-3f8TwfzsEQ7PNctMEf8zJ4rToKOXulsV8Bul6JqBFcegbl-yTyCOTMwum06&__tn__=%3C%3C%2CP-y-R
+                      - generic [ref=f81e1309]:
+                        - heading [level=3] [ref=f81e1313]:
+                          - link [ref=f81e1319] [cursor=pointer]:
+                            - /url: https://www.facebook.com/compagnieartis?__cft__[0]=AZhLPN7b6u5DjstmA8jT7iVO3zqoHSEcPPwV5jt6jHqpn3ACyOt7f9Dy2sBy1ibRTv8cgtKBSMl79lCOfYYlm7NZYK0RYpOklZsAvArmJDK1nqmnNR5mzWeHAH8Q8dehWqU9iXMtSEIGG4-xrZ2jkeO-DlxsRUTSsicCepKu3IUS5SQxkVj_nHaEFRcovfOW9ATMuXzl-3f8TwfzsEQ7PNctMEf8zJ4rToKOXulsV8Bul6JqBFcegbl-yTyCOTMwum06&__tn__=-UC%2CP-y-R
+                            - generic [ref=f81e1320]: Compagnie ART'is (Drôme)
+                        - generic [ref=f81e1323]:
+                          - button [ref=f81e1324] [cursor=pointer]: Contenu IA
+                          - generic [ref=f81e1325]: ·
+                          - generic [ref=f81e1330]:
+                            - generic [aria-hidden] [ref=f81e1331]: il y a 4 heures
+                            - link [ref=f81e1332] [cursor=pointer]:
+                              - /url: https://www.facebook.com/compagnieartis/posts/pfbid02wgeyjiftrBZdnHBqNZU4yR2WHtE6teQG5sFNLCiEXBXiasrYNAh64iToQgQLVn5Tl?__cft__[0]=AZhLPN7b6u5DjstmA8jT7iVO3zqoHSEcPPwV5jt6jHqpn3ACyOt7f9Dy2sBy1ibRTv8cgtKBSMl79lCOfYYlm7NZYK0RYpOklZsAvArmJDK1nqmnNR5mzWeHAH8Q8dehWqU9iXMtSEIGG4-xrZ2jkeO-DlxsRUTSsicCepKu3IUS5SQxkVj_nHaEFRcovfOW9ATMuXzl-3f8TwfzsEQ7PNctMEf8zJ4rToKOXulsV8Bul6JqBFcegbl-yTyCOTMwum06&__tn__=%2CO%2CP-y-R
+                              - text: 4 h
+                          - generic [ref=f81e1333]: ·
+                    - generic [ref=f81e1345]: Êtes-vous prêt à vivre une nouvelle aventure avec nous?
+                  - generic [ref=f81e1357]:
+                    - generic [ref=f81e1359]:
+                      - generic [ref=f81e1362]:
+                        - toolbar [ref=f81e1363]:
+                          - button [ref=f81e1368] [cursor=pointer]
+                        - button [ref=f81e1371] [cursor=pointer]:
+                          - generic [ref=f81e1372]: "Toutes les réactions :"
+                          - generic [ref=f81e1374]: "1"
+                          - generic [ref=f81e1375]: "1"
+                      - generic [ref=f81e1380]:
+                        - generic [ref=f81e1381]:
+                          - button [ref=f81e1382] [cursor=pointer]:
+                            - generic [ref=f81e1383]: J’aime
+                          - button [ref=f81e1389] [cursor=pointer]
+                        - button [ref=f81e1393] [cursor=pointer]:
+                          - generic [ref=f81e1394]: Commenter
+                        - button [ref=f81e1400] [cursor=pointer]:
+                          - generic [ref=f81e1401]: Partager
+                    - generic [ref=f81e1412]:
+                      - button [ref=f81e1414] [cursor=pointer]
+                      - generic [ref=f81e1424]:
+                        - generic [ref=f81e1428]:
+                          - textbox [ref=f81e1429]:
+                            - paragraph [ref=f81e1430]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f81e1432]:
+                          - listitem [ref=f81e1433]:
+                            - button [ref=f81e1435] [cursor=pointer]
+                          - listitem [ref=f81e1437]:
+                            - button [ref=f81e1439] [cursor=pointer]
+                          - listitem [ref=f81e1443]:
+                            - button [ref=f81e1445] [cursor=pointer]
+                          - listitem [ref=f81e1447]:
+                            - button [ref=f81e1449] [cursor=pointer]
+                          - listitem [ref=f81e1451]:
+                            - button [ref=f81e1453] [cursor=pointer]
+              - article [ref=f81e1459]:
+                - generic [ref=f81e1467]:
+                  - generic [ref=f81e1469]:
+                    - link [aria-hidden] [ref=f81e1472] [cursor=pointer]:
+                      - /url: /groups/758177865890586/user/61578586649846/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__tn__=%3C%2CP-R
+                      - link [ref=f81e1477]:
+                        - /url: /stories/122099803082952888/UzpfSVNDOjExNTIwOTYxMzA4NDMxNDc=/?view_single=false&__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f81e1485]:
+                      - heading [level=2] [ref=f81e1489]:
+                        - generic [ref=f81e1490]:
+                          - link [ref=f81e1496] [cursor=pointer]:
+                            - /url: /groups/758177865890586/user/61578586649846/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__tn__=-UC%2CP-R
+                            - generic [ref=f81e1497]: Kilian Valletta
+                          - generic [ref=f81e1498]:
+                            - generic [ref=f81e1499]: ·
+                            - button [ref=f81e1502] [cursor=pointer]: Suivre
+                      - generic [ref=f81e1505]:
+                        - generic [ref=f81e1508]:
+                          - generic [aria-hidden] [ref=f81e1509]: il y a environ une heure
+                          - link [ref=f81e1510] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/758177865890586/posts/1645350167173347/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__tn__=%2CO%2CP-R
+                            - text: 1 h
+                        - generic [ref=f81e1511]: ·
+                    - button [ref=f81e1525] [cursor=pointer]
+                  - link [ref=f81e1535] [cursor=pointer]:
+                    - /url: /reel/1510814024188577/?s=single_unit&__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__tn__=H-R
+                    - generic [ref=f81e1536]:
+                      - group [ref=f81e1545]
+                      - generic [ref=f81e1547]:
+                        - generic [ref=f81e1551]:
+                          - link [ref=f81e1554]:
+                            - /url: /watch/hashtag/entretien/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                            - link [ref=f81e1556]:
+                              - /url: /watch/hashtag/entretien/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                              - text: "#Entretien"
+                          - link [ref=f81e1559]:
+                            - /url: /watch/hashtag/pompe%C3%A0chaleur/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                            - link [ref=f81e1561]:
+                              - /url: /watch/hashtag/pompe%C3%A0chaleur/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                              - text: "#PompeÀChaleur"
+                          - link [ref=f81e1564]:
+                            - /url: /watch/hashtag/dr%C3%B4me/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                            - link [ref=f81e1566]:
+                              - /url: /watch/hashtag/dr%C3%B4me/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                              - text: "#Drôme"
+                          - link [ref=f81e1569]:
+                            - /url: /watch/hashtag/drome/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                            - link [ref=f81e1571]:
+                              - /url: /watch/hashtag/drome/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                              - text: "#Drome"
+                          - link [ref=f81e1574]:
+                            - /url: /watch/hashtag/bourgdepeage/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                            - link [ref=f81e1576]:
+                              - /url: /watch/hashtag/bourgdepeage/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                              - text: "#bourgdepeage"
+                          - link [ref=f81e1579]:
+                            - /url: /watch/hashtag/professionnel/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                            - link [ref=f81e1581]:
+                              - /url: /watch/hashtag/professionnel/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                              - text: "#professionnel"
+                          - link [ref=f81e1584]:
+                            - /url: /watch/hashtag/entretienprofessionnel/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                            - link [ref=f81e1586]:
+                              - /url: /watch/hashtag/entretienprofessionnel/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                              - text: "#EntretienProfessionnel"
+                          - link [ref=f81e1589]:
+                            - /url: /watch/hashtag/r%C3%A9novationenergetique/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                            - link [ref=f81e1591]:
+                              - /url: /watch/hashtag/r%C3%A9novationenergetique/?__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=KH-R
+                              - text: "#rénovationenergetique"
+                        - generic [ref=f81e1593]:
+                          - generic [aria-hidden]:
+                            - button [disabled]
+                          - button [ref=f81e1599]:
+                            - generic [ref=f81e1609]:
+                              - generic [ref=f81e1610]: SteoX · Badabàm
+                              - generic [ref=f81e1612]: SteoX · Badabàm
+                              - generic [ref=f81e1614]: SteoX · Badabàm
+                          - generic [aria-hidden]:
+                            - button [disabled]
+                      - generic [ref=f81e1618]:
+                        - generic [ref=f81e1621]:
+                          - link [ref=f81e1624]:
+                            - /url: https://www.facebook.com/profile.php?id=61578586649846&__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=H-R
+                          - generic [ref=f81e1631]:
+                            - generic [ref=f81e1633]:
+                              - heading [level=3] [ref=f81e1634]:
+                                - link [ref=f81e1639]:
+                                  - /url: https://www.facebook.com/profile.php?id=61578586649846&__cft__[0]=AZgQvl-kFcOtNxYgBaaYoFK-tXfp-Dms8JoZpaP51fv33b6hPr7Yi-HzrUVzWaigf1Sg1RSSXHcGhIGgbx1VqwychVC878j27zTtmiN2qxsShSLqOy0C7edekPvNSQey7aYHUbDiK1FBVTIuisrXg3-g3BP7dbD4xhJNw9geH6CcePyMxJFBd0wSutyeS58CdVgjL9VS1Hr53GV0jMtB1vSzDK14l3Nx&__cft__[1]=AZjKWUip4sOoUvRFuPeGsgDveBA1VV9h52bqmDuKBXGLQbW2Xj4NhKs1-tilV2ntYXSAVnU0NsRca_Gwq1T4XuYHI8KqaORc7_LrnNA6_zNV_qwNFH7lLwt-1sRa4o3VOqhKI4xW3m2jPy5our0TRSv1vUiseiSa8nw-IaNOUw0is-mPGuuPAB0xqFYz5icG7AuCYrM&__tn__=-]H-R
+                                  - text: Kilian Valletta
+                              - generic [ref=f81e1642]:
+                                - generic [ref=f81e1643]: ·
+                                - button [ref=f81e1645]: Suivre
+                            - generic [ref=f81e1651]:
+                              - text: 9 oct
+                              - generic [ref=f81e1652]: ·
+                              - button [ref=f81e1658]
+                        - button [ref=f81e1665]
+                  - generic [ref=f81e1671]:
+                    - generic [ref=f81e1675]:
+                      - generic [ref=f81e1676]:
+                        - button [ref=f81e1677] [cursor=pointer]:
+                          - generic [ref=f81e1678]: J’aime
+                        - button [ref=f81e1684] [cursor=pointer]
+                      - button [ref=f81e1688] [cursor=pointer]:
+                        - generic [ref=f81e1689]: Commenter
+                      - button [ref=f81e1695] [cursor=pointer]:
+                        - generic [ref=f81e1696]: Partager
+                    - generic [ref=f81e1707]:
+                      - button [ref=f81e1709] [cursor=pointer]
+                      - generic [ref=f81e1719]:
+                        - generic [ref=f81e1723]:
+                          - textbox [ref=f81e1724]:
+                            - paragraph [ref=f81e1725]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f81e1727]:
+                          - listitem [ref=f81e1728]:
+                            - button [ref=f81e1730] [cursor=pointer]
+                          - listitem [ref=f81e1732]:
+                            - button [ref=f81e1734] [cursor=pointer]
+                          - listitem [ref=f81e1738]:
+                            - button [ref=f81e1740] [cursor=pointer]
+                          - listitem [ref=f81e1742]:
+                            - button [ref=f81e1744] [cursor=pointer]
+                          - listitem [ref=f81e1746]:
+                            - button [ref=f81e1748] [cursor=pointer]
+              - generic [ref=f81e1751]:
+                - article [ref=f81e1752]:
+                  - status [ref=f81e1753]
+                - article [ref=f81e1765]:
+                  - status [ref=f81e1766]
+        - generic [ref=f81e1779]:
+          - generic [ref=f81e1785]:
+            - heading [level=2] [ref=f81e1795]:
+              - generic [ref=f81e1796]: À propos
+            - generic [ref=f81e1798]:
+              - generic [ref=f81e1799]: retrouvez ici tous les bons plans dur Romans-sur-Isère ou Valence
+              - generic [ref=f81e1820]:
+                - generic [ref=f81e1821]: Public
+                - generic [ref=f81e1824]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f81e1836]:
+                - generic [ref=f81e1837]: Visible
+                - generic [ref=f81e1840]: Tout le monde peut trouver ce groupe.
+          - generic [ref=f81e1846]:
+            - heading [level=2] [ref=f81e1856]:
+              - generic [ref=f81e1857]: Évènements à venir
+            - generic [ref=f81e1859]:
+              - link [ref=f81e1861] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1913740080031935/
+                - generic [ref=f81e1863]:
+                  - link [ref=f81e1866]:
+                    - /url: https://www.facebook.com/events/1913740080031935/?__tn__=%3C
+                  - generic [ref=f81e1873]:
+                    - generic [ref=f81e1874]:
+                      - generic [ref=f81e1875]: En cours
+                      - generic [ref=f81e1878]: 🎀 OCTOBRE ROSE – OCTOBRE SOLIDAIRE 🎀
+                      - generic [ref=f81e1881]: 26300 Chatuzange-le-Goubet, France
+                    - generic [ref=f81e1885]: 1 invité
+                    - generic [ref=f81e1888]:
+                      - button [ref=f81e1890]:
+                        - generic [ref=f81e1891]: Intéressé(e)
+                      - button [ref=f81e1897]
+              - link [ref=f81e1902] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1117492661224252/
+                - generic [ref=f81e1904]:
+                  - link [ref=f81e1907]:
+                    - /url: https://www.facebook.com/events/1117492661224252/?__tn__=%3C
+                  - generic [ref=f81e1914]:
+                    - generic [ref=f81e1915]:
+                      - generic [ref=f81e1916]: En cours
+                      - generic [ref=f81e1919]: SOIRÉES le 02 & 09 OCT. SALSA KIZOMBA KONPA SEMBA
+                      - generic [ref=f81e1922]: TripleFive
+                    - generic [ref=f81e1926]: "Partagé avec ROMANS26 : ROMANS SUR ISERE / BOURG DE PEAGE"
+                    - generic [ref=f81e1929]:
+                      - button [ref=f81e1931]:
+                        - generic [ref=f81e1932]: Intéressé(e)
+                      - button [ref=f81e1938]
+              - link [ref=f81e1943] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1243844451271384/
+                - generic [ref=f81e1945]:
+                  - link [ref=f81e1948]:
+                    - /url: https://www.facebook.com/events/1243844451271384/?__tn__=%3C
+                  - generic [ref=f81e1955]:
+                    - generic [ref=f81e1956]:
+                      - generic [ref=f81e1957]: En cours
+                      - generic [ref=f81e1960]: LOCATION PHOTOBOOTH VALENCE pour tous vos événements. Info.0756868584
+                    - generic [ref=f81e1964]: "Partagé avec ROMANS26 : ROMANS SUR ISERE / BOURG DE PEAGE"
+                    - generic [ref=f81e1967]:
+                      - link [ref=f81e1970]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fborneselfievalence.fr%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETA1Y2Q0eXA5Ylh6b0pRVngwc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHj0Dw2MBPy2IfI2LEwVNCIRleHDjet-ajga3OST2qWFTBpnKEHqImeQNGwit_aem_yGi8g4n-LsktPd5uID83-w&h=AUBDtvBmAKPnk769c3YGB4Lbp_aSkL4HoP9o-FDcXr9Uwq1LvcCFyLUeQb7VjcN9MQTDcSpD3S3s1DAyOmHCgg280wgu03RP2MKh9ZRoehpJLxHyCkg1Vrpz5Sg7k1JSe_MzNrzYgR2DZs5XC9SyZQ
+                        - generic [ref=f81e1971]: Rejoindre
+                      - button [ref=f81e1975]
+              - link [ref=f81e1980] [cursor=pointer]:
+                - /url: /groups/758177865890586/events/
+                - generic [ref=f81e1981]: Voir tout
+          - generic [ref=f81e1988]:
+            - heading [level=2] [ref=f81e1998]:
+              - generic [ref=f81e1999]: Contenu multimédia récent
+            - generic [ref=f81e2001]:
+              - generic [ref=f81e2003]:
+                - link [ref=f81e2009] [cursor=pointer]:
+                  - /url: /photo/?fbid=29669174739335837&set=g.758177865890586
+                - link [ref=f81e2016] [cursor=pointer]:
+                  - /url: /photo/?fbid=1773611798105288&set=g.758177865890586
+                - link [ref=f81e2023] [cursor=pointer]:
+                  - /url: /photo/?fbid=122127162255283382&set=g.758177865890586
+                - link [ref=f81e2030] [cursor=pointer]:
+                  - /url: /photo/?fbid=1126322739902144&set=g.758177865890586
+              - link [ref=f81e2033] [cursor=pointer]:
+                - /url: /groups/758177865890586/media/
+                - generic [ref=f81e2034]: Voir tout
+    - dialog [ref=f81e2045]:
+      - generic [ref=f81e2053]:
+        - generic [ref=f81e2054]:
+          - dialog "Créer une publication" [ref=f81e2055]:
+            - heading "Créer une publication" [level=2] [ref=f81e2057]
+            - button "Fermer la boîte de dialogue de l’éditeur" [ref=f81e2063] [cursor=pointer]
+          - generic [ref=f81e2073]:
+            - button "Dani Noti" [ref=f81e2075] [cursor=pointer]
+            - generic [ref=f81e2082]:
+              - button "Modifier la confidentialité. Partage avec Groupe public." [disabled] [ref=f81e2086]:
+                - generic [ref=f81e2087]: Groupe public
+              - button "Ajouter des groupes" [ref=f81e2095] [cursor=pointer]
+        - generic [ref=f81e2105]:
+          - generic [ref=f81e2108]:
+            - textbox "Créez une publication publique..." [active] [ref=f81e2109]:
+              - paragraph [ref=f81e2110]
+            - generic: Créez une publication publique...
+          - button "Emoji" [ref=f81e2117] [cursor=pointer]:
+            - img "Emoji" [ref=f81e2123]
+          - generic [ref=f81e2125]:
+            - group "Contenu multimédia joint" [ref=f81e2126]:
+              - img "exo.JPG" [ref=f81e2130]
+              - button "Modifier le contenu multimédia" [ref=f81e2135] [cursor=pointer]:
+                - generic [ref=f81e2136]: Modifier
+            - button "Supprimer la pièce jointe de la publication" [ref=f81e2142] [cursor=pointer]
+        - generic [ref=f81e2146]:
+          - generic [ref=f81e2147]:
+            - button "Ajouter à votre publication" [ref=f81e2149] [cursor=pointer]
+            - generic [ref=f81e2151]:
+              - button "Photo/Vidéo" [ref=f81e2155] [cursor=pointer]
+              - button "Identifier des personnes" [ref=f81e2165] [cursor=pointer]
+              - button "Je suis là" [ref=f81e2175] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f81e2185] [cursor=pointer]
+              - button "Autres options de publication" [ref=f81e2195] [cursor=pointer]
+          - button "Publier" [ref=f81e2206] [cursor=pointer]
+    - button "Nouveau message" [ref=f81e2212] [cursor=pointer]
+  - button "Choose File" [ref=f81e2216]
+  - generic:
+    - list

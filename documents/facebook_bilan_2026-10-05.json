@@ -1,0 +1,1035 @@
+{
+  "date": "2026-10-05",
+  "complete": true,
+  "account": "Dani Noti",
+  "totalGroups": 130,
+  "message": "📚 Votre enfant bloque sur ses exercices de maths ?\n\nJ’ai créé ExoDéclic, un site gratuit pour progresser en maths et physique-chimie, de la 6e à la 3e.\n\n✅ Cours clairs\n✏️ Exercices corrigés\n💡 Indices et suivi de progression\n\n👉 exodeclic.fr\n\nVos retours sont les bienvenus !",
+  "image": "C:/Users/leite/OneDrive/Bureau/exo.JPG",
+  "counts": {
+    "updated_pending": 13,
+    "skipped_offtopic": 18,
+    "skipped_rules": 73,
+    "skipped_existing_visible": 4,
+    "skipped_removed_previous": 3,
+    "new_published": 2,
+    "skipped_unavailable": 3,
+    "skipped_edit_image_disabled": 1,
+    "new_pending": 11,
+    "skipped_paused": 2
+  },
+  "results": [
+    {
+      "name": "Quand tu vis à Deuil-La Barre...",
+      "url": "https://www.facebook.com/groups/118608822000290/",
+      "status": "updated_pending",
+      "post_id": "2453439841850498",
+      "photo_id": "4115589148574354"
+    },
+    {
+      "name": "Netflix Les meilleurs Séries & Films",
+      "url": "https://www.facebook.com/groups/189553048466763/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Call of duty Warzone France",
+      "url": "https://www.facebook.com/groups/warzonefra/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Sous-location / Location / Colocation Paris",
+      "url": "https://www.facebook.com/groups/1770607903184765/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Greffe de cheveux - Retour d'expérience",
+      "url": "https://www.facebook.com/groups/363677984464908/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Quais Conflans SBK",
+      "url": "https://www.facebook.com/groups/290068428704221/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Warzone / DMZ / BF6 RecrutementFR",
+      "url": "https://www.facebook.com/groups/3211272928905641/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Greffe de cheveux - Témoignages, retours d'expérience, conseils et plus",
+      "url": "https://www.facebook.com/groups/3282518181888885/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Pour Tous Les Portugais De Fafe !!!",
+      "url": "https://www.facebook.com/groups/157041051092143/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Greffe de Cheveux en France ou à l'étranger ?",
+      "url": "https://www.facebook.com/groups/greffedecheveux/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Sommeil : échanges et conseils pour mieux dormir",
+      "url": "https://www.facebook.com/groups/sommeil.echanges.conseils/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Frimake par les Frimakers 🤙🏼",
+      "url": "https://www.facebook.com/groups/513501205917437/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Eczéma, psoriasis, acné, dermite seborrheique, etc... Conseils et produits",
+      "url": "https://www.facebook.com/groups/3450386458413189/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Love Experience���",
+      "url": "https://www.facebook.com/groups/1690602441100139/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "WARZONE FAMILY France",
+      "url": "https://www.facebook.com/groups/730024704525553/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "FM 24 MOBILE",
+      "url": "https://www.facebook.com/groups/714820893986484/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Greffe de cheveux en Turquie Istanbul, HAIR CITY ISTANBUL",
+      "url": "https://www.facebook.com/groups/greffe.de.cheveux.turquie/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Stress et insomnie : solutions aux problèmes de la vie",
+      "url": "https://www.facebook.com/groups/493270915152159/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Betpawa Cameroun ✓✓✓",
+      "url": "https://www.facebook.com/groups/169979094212882/",
+      "status": "skipped_offtopic",
+      "reason": "Groupe spécialisé dans un autre sujet que l’aide scolaire."
+    },
+    {
+      "name": "Sorties trentenaire 95 Enghien-Deuil-Montmagny",
+      "url": "https://www.facebook.com/groups/536248421492834/",
+      "status": "skipped_rules",
+      "reason": "Groupe consacré aux rencontres ou au sport, annonce scolaire hors sujet."
+    },
+    {
+      "name": "sport Montmagny workout",
+      "url": "https://www.facebook.com/groups/369204645340114/",
+      "status": "skipped_rules",
+      "reason": "Groupe consacré aux rencontres ou au sport, annonce scolaire hors sujet."
+    },
+    {
+      "name": "Entre Nantais",
+      "url": "https://www.facebook.com/groups/325902671175590/",
+      "status": "skipped_rules",
+      "reason": "Promotion libre interdite."
+    },
+    {
+      "name": "tu sais que tu viens de Franconville quand ... ;)",
+      "url": "https://www.facebook.com/groups/220812221450361/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Les amis du 5ème (Paris 5ème)",
+      "url": "https://www.facebook.com/groups/834205380721710/",
+      "status": "skipped_rules",
+      "reason": "Publications limitées au 5e arrondissement."
+    },
+    {
+      "name": "Community Argenteuil",
+      "url": "https://www.facebook.com/groups/473962229763799/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Les Super Parents du 16ème",
+      "url": "https://www.facebook.com/groups/826977161111196/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Saint Denis 93200 ma ville !",
+      "url": "https://www.facebook.com/groups/1414561028815434/",
+      "status": "skipped_rules",
+      "reason": "Groupe réservé aux actualités, événements et souvenirs locaux."
+    },
+    {
+      "name": "Les parents de Deuil la Barre",
+      "url": "https://www.facebook.com/groups/lesparentsdedeuillabarre/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "J'habite Deuil la barre",
+      "url": "https://www.facebook.com/groups/1973016586256677/",
+      "status": "skipped_rules",
+      "reason": "Publicité d’entreprise soumise à des informations d’identification non fournies."
+    },
+    {
+      "name": "melun ma ville",
+      "url": "https://www.facebook.com/groups/444463714066211/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Saint Brice Actualités et Entraides",
+      "url": "https://www.facebook.com/groups/1084807444949161/",
+      "status": "skipped_rules",
+      "reason": "Les publicités sont supprimées selon les règles."
+    },
+    {
+      "name": "Tu sais que tu viens de Montmorency quand....",
+      "url": "https://www.facebook.com/groups/Tusaisquetuviensdemontmorency/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Tu Sais Que Tu Viens De Sarcelles Quand :",
+      "url": "https://www.facebook.com/groups/605808232827777/",
+      "status": "skipped_rules",
+      "reason": "Groupe consacré aux anecdotes, annonce scolaire hors sujet."
+    },
+    {
+      "name": "Au cœur de Taverny",
+      "url": "https://www.facebook.com/groups/1457940377774282/",
+      "status": "skipped_rules",
+      "reason": "Annonces commerciales soumises à un Siret, absent du message."
+    },
+    {
+      "name": "La vie à Saint Gratien ....",
+      "url": "https://www.facebook.com/groups/1288433488022148/",
+      "status": "skipped_rules",
+      "reason": "Le groupe se définit comme un partage local, pas un espace publicitaire."
+    },
+    {
+      "name": "Entraide Entre Groslaysiens",
+      "url": "https://www.facebook.com/groups/entraideentregroslaysiens/",
+      "status": "skipped_rules",
+      "reason": "Publicité professionnelle réservée aux entreprises de la CAPV ; siège non vérifié."
+    },
+    {
+      "name": "Clamart Panorama",
+      "url": "https://www.facebook.com/groups/ClamartPanorama.fr/",
+      "status": "skipped_rules",
+      "reason": "Accord préalable des administrateurs requis pour une annonce promotionnelle."
+    },
+    {
+      "name": "Strasbourg",
+      "url": "https://www.facebook.com/groups/1162048728036117/",
+      "status": "skipped_rules",
+      "reason": "Annonce professionnelle soumise à validation et participation payante, non autorisée dans cette tâche."
+    },
+    {
+      "name": "Les habitants du 5e (5ème arrondissement de Paris )",
+      "url": "https://www.facebook.com/groups/1206669846135149/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Sannois ... habitants d'hier, d'aujourd'hui et de demain 😉",
+      "url": "https://www.facebook.com/groups/53759071651/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Les nouveaux parents du 19 ème",
+      "url": "https://www.facebook.com/groups/381325945810721/",
+      "status": "skipped_rules",
+      "reason": "Promotion limitée aux services locaux avec adresse ; annonce nationale en ligne."
+    },
+    {
+      "name": "Wanted Community Paris",
+      "url": "https://www.facebook.com/groups/wantedcommunityparis/",
+      "status": "skipped_rules",
+      "reason": "Publicité et promotion interdites sans partenariat."
+    },
+    {
+      "name": "Les Parents De Paris 18e",
+      "url": "https://www.facebook.com/groups/227340367960078/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Idées de sorties / activités / évènements à Toulouse !",
+      "url": "https://www.facebook.com/groups/582783415197474/",
+      "status": "skipped_rules",
+      "reason": "Groupe réservé aux sorties et événements, annonce hors sujet."
+    },
+    {
+      "name": "Tu sais que tu viens de Taverny (95) quand ...",
+      "url": "https://www.facebook.com/groups/44848929209/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "J'Aime Ermont (officiel ✅)",
+      "url": "https://www.facebook.com/groups/596983980326709/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Mums in Enghien-les-Bains",
+      "url": "https://www.facebook.com/groups/427321988092496/",
+      "status": "skipped_rules",
+      "reason": "Publicité limitée aux entreprises locales ; condition non vérifiée."
+    },
+    {
+      "name": "Nice Cote d'Azur",
+      "url": "https://www.facebook.com/groups/7110174769/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "FACEBOOK MARSEILLE",
+      "url": "https://www.facebook.com/groups/6612799905/",
+      "status": "skipped_rules",
+      "reason": "Groupe dédié aux sorties et au divertissement, annonce hors sujet."
+    },
+    {
+      "name": "Montmorency, Groslay et soisy",
+      "url": "https://www.facebook.com/groups/2489274317997914/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Entraide en Ile-de-France",
+      "url": "https://www.facebook.com/groups/198588274018838/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Paris 15eme",
+      "url": "https://www.facebook.com/groups/661352321429274/",
+      "status": "skipped_rules",
+      "reason": "Promotion professionnelle soumise à accord et contenu limité au 15e."
+    },
+    {
+      "name": "VIVRE A SAINT-GRATIEN",
+      "url": "https://www.facebook.com/groups/590371115194899/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "J'habite Montmagny",
+      "url": "https://www.facebook.com/groups/1726228441003853/",
+      "status": "skipped_rules",
+      "reason": "Publicité d’entreprise soumise à informations d’identification non fournies."
+    },
+    {
+      "name": "✯𝐄𝐱𝐨 𝐌𝐚𝐭𝐡𝐬✯",
+      "url": "https://www.facebook.com/groups/626277334593431/",
+      "status": "skipped_rules",
+      "reason": "Publications purement mathématiques requises ; annonce promotionnelle mixte maths/physique."
+    },
+    {
+      "name": "Tu Sais Que Tu Viens De villiers le bel Quand\"",
+      "url": "https://www.facebook.com/groups/258312477684468/",
+      "status": "skipped_rules",
+      "reason": "Publicité interdite ; groupe de souvenirs."
+    },
+    {
+      "name": "Entraide Sarcelles",
+      "url": "https://www.facebook.com/groups/519274232350576/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite, exception limitée aux entreprises locales."
+    },
+    {
+      "name": "Collectif Paris 9 : Echanges, Partage, Infos, Bons plans, Solidarité",
+      "url": "https://www.facebook.com/groups/638672256970065/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion supprimée."
+    },
+    {
+      "name": "PARIS 17 ème (75017)",
+      "url": "https://www.facebook.com/groups/35273649196/",
+      "status": "skipped_rules",
+      "reason": "Accord préalable et participation à une cagnotte requis pour publicité."
+    },
+    {
+      "name": "Tu Sais Que Tu Viens D Eaubonne QUAND",
+      "url": "https://www.facebook.com/groups/463912553739422/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Collectif Paris 12 - Paris 12e #bonplan #entraide #partage #infolocale",
+      "url": "https://www.facebook.com/groups/collectif12/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Sorties et activités en Île de France - Bouge ta Ville",
+      "url": "https://www.facebook.com/groups/sortirIDF/",
+      "status": "skipped_rules",
+      "reason": "Promotion limitée aux loisirs et événements, annonce scolaire hors sujet."
+    },
+    {
+      "name": "Notre Ville de Deuil la Barre",
+      "url": "https://www.facebook.com/groups/579378758880089/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Tu sais que tu viens de Sannois quand ...",
+      "url": "https://www.facebook.com/groups/517560485021237/",
+      "status": "skipped_rules",
+      "reason": "Publicité limitée à des villes limitrophes ; rattachement non vérifié."
+    },
+    {
+      "name": "Sportifs et Célibataires",
+      "url": "https://www.facebook.com/groups/8741796149233016/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite et annonce hors sujet."
+    },
+    {
+      "name": "Sorties à Marseille (Restaurants, bars, boîtes, musées et concerts)",
+      "url": "https://www.facebook.com/groups/1008402465885021/",
+      "status": "skipped_rules",
+      "reason": "Groupe réservé aux sorties, annonce scolaire hors sujet."
+    },
+    {
+      "name": "Pur info 24",
+      "url": "https://www.facebook.com/groups/1629113980470863/",
+      "status": "skipped_rules",
+      "reason": "Groupe consacré aux actualités mondiales, annonce scolaire hors sujet."
+    },
+    {
+      "name": "On vous aura prévenu ! Evénements culturels dans le Val d'Oise",
+      "url": "https://www.facebook.com/groups/360158867382224/",
+      "status": "skipped_rules",
+      "reason": "Groupe réservé aux événements culturels, services exclus."
+    },
+    {
+      "name": "Bons Plans Paris",
+      "url": "https://www.facebook.com/groups/groupebonsplansparis/",
+      "status": "skipped_rules",
+      "reason": "Publicité et auto-promotion censurées."
+    },
+    {
+      "name": "Sorties Entre Amis",
+      "url": "https://www.facebook.com/groups/913899148702352/",
+      "status": "skipped_rules",
+      "reason": "Groupe consacré aux rencontres et sorties, annonce scolaire hors sujet."
+    },
+    {
+      "name": "WANTED Sortie Paris",
+      "url": "https://www.facebook.com/groups/wanted.bon.plan.paris.idf/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite et annonce hors sujet."
+    },
+    {
+      "name": "Tu sais que tu viens de pierrefitte quand",
+      "url": "https://www.facebook.com/groups/1457958647773651/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "ENTRAIDES MATHÉMATIQUES",
+      "url": "https://www.facebook.com/groups/1239623733083494/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Bac Maroc SM/PC/SVT/EG 2024",
+      "url": "https://www.facebook.com/groups/maths.lagdem/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite et niveau lycée."
+    },
+    {
+      "name": "Le bon coin île de France",
+      "url": "https://www.facebook.com/groups/1855729824703849/",
+      "status": "skipped_rules",
+      "reason": "Groupe de vente/achat/échange d’objets, annonce scolaire hors sujet."
+    },
+    {
+      "name": "Sorties parisiennes",
+      "url": "https://www.facebook.com/groups/sorties.parisiennes/",
+      "status": "skipped_rules",
+      "reason": "Groupe réservé aux événements et rencontres."
+    },
+    {
+      "name": "SECONDE_MATHS",
+      "url": "https://www.facebook.com/groups/515525401925421/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "Infos / Sorties à Paris et Ile de France",
+      "url": "https://www.facebook.com/groups/infos.sorties.iledefrance/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite."
+    },
+    {
+      "name": "J'aime Groslay",
+      "url": "https://www.facebook.com/groups/1572344942996593/",
+      "status": "skipped_rules",
+      "reason": "Publicité seulement le premier du mois pour les activités locales."
+    },
+    {
+      "name": "Groupe de Maths Collège",
+      "url": "https://www.facebook.com/groups/644093913068414/",
+      "status": "skipped_rules",
+      "reason": "Règle explicite : pas de publicités ni de promotions."
+    },
+    {
+      "name": "Des sorties, des amis à Paris - Knockk",
+      "url": "https://www.facebook.com/groups/parisknockk/",
+      "status": "skipped_rules",
+      "reason": "Groupe réservé aux sorties créées dans Knockk."
+    },
+    {
+      "name": "Montmorency Shop",
+      "url": "https://www.facebook.com/groups/315068325995849/",
+      "status": "skipped_rules",
+      "reason": "Publication réservée aux commerçants de Montmorency."
+    },
+    {
+      "name": "Maths Seconde",
+      "url": "https://www.facebook.com/groups/1070037080025308/",
+      "status": "skipped_rules",
+      "reason": "Niveau seconde, plateforme limitée au collège."
+    },
+    {
+      "name": "Wanted Bøn Plan #Soirée&Sortie",
+      "url": "https://www.facebook.com/groups/1673726699517541/",
+      "status": "skipped_rules",
+      "reason": "Groupe événementiel, annonce scolaire hors sujet."
+    },
+    {
+      "name": "Mathematiques [Maths]",
+      "url": "https://www.facebook.com/groups/mathscommunities/",
+      "status": "skipped_rules",
+      "reason": "Publicité interdite sans accord préalable."
+    },
+    {
+      "name": "Wejump Paris - sorties spontanées, rencontres amicales stylées",
+      "url": "https://www.facebook.com/groups/JumpInParis/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion interdite et contenu limité aux rencontres."
+    },
+    {
+      "name": "L'Apéro du Jeudi Paris⭐ Soirée Afterwork Célibataire et Rencontre Amicale",
+      "url": "https://www.facebook.com/groups/aperodujeudiparis/",
+      "status": "skipped_rules",
+      "reason": "Groupe de soirées et rencontres, annonce scolaire hors sujet."
+    },
+    {
+      "name": "Sortir à Sarcelles",
+      "url": "https://www.facebook.com/groups/410049242957428/",
+      "status": "skipped_rules",
+      "reason": "Groupe consacré aux sorties, annonce scolaire hors sujet."
+    },
+    {
+      "name": "Ensemble dans la vallée de Montmorency (95)",
+      "url": "https://www.facebook.com/groups/EnsembledanslaValleedeMonmorency/",
+      "status": "skipped_rules",
+      "reason": "Auto-promotion uniquement le premier jour du mois."
+    },
+    {
+      "name": "Maths Lycée",
+      "url": "https://www.facebook.com/groups/2016318625263077/",
+      "status": "skipped_rules",
+      "reason": "Niveau lycée, plateforme limitée au collège."
+    },
+    {
+      "name": "ENJOY ! Paris - La communauté parisienne qui bouge !",
+      "url": "https://www.facebook.com/groups/enjoyparissortiesamicales/",
+      "status": "skipped_rules",
+      "reason": "Groupe consacré aux sorties et rencontres."
+    },
+    {
+      "name": "Ermont-nous !",
+      "url": "https://www.facebook.com/groups/175601709510618/",
+      "status": "skipped_rules",
+      "reason": "Groupe dédié aux projets du Forum contributif local, rattachement du site non établi."
+    },
+    {
+      "name": "LYON",
+      "url": "https://www.facebook.com/groups/396593937115230/",
+      "status": "skipped_existing_visible",
+      "reason": "Annonce ExoDéclic déjà publiée le 20 septembre ; pas de doublon.",
+      "proof": "https://www.facebook.com/groups/396593937115230/posts/28367971106217471/"
+    },
+    {
+      "name": "Lille (59)",
+      "url": "https://www.facebook.com/groups/lille59/",
+      "status": "updated_pending",
+      "proof": [
+        {
+          "name": "6 j",
+          "url": "https://www.facebook.com/groups/140997965988576/pending_posts/28403911559270505/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Les Papas et Mamans, du 12 eme",
+      "url": "https://www.facebook.com/groups/286041562355456/",
+      "status": "updated_pending",
+      "proof": [
+        {
+          "name": "6 j",
+          "url": "https://www.facebook.com/groups/286041562355456/posts/1938473427112253/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Bienvenue à Deuil-La Barre",
+      "url": "https://www.facebook.com/groups/lesamisdedeuillabarre/",
+      "status": "updated_pending",
+      "proof": [
+        {
+          "name": "4 j",
+          "url": "https://www.facebook.com/groups/1887654424814411/pending_posts/4669035986676227/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Le domontois a la parole",
+      "url": "https://www.facebook.com/groups/238597430652551/",
+      "status": "skipped_existing_visible",
+      "proof": [
+        {
+          "name": "6 j",
+          "url": "https://www.facebook.com/groups/238597430652551/posts/1834250321087246/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        },
+        {
+          "name": "Voir dans le groupe",
+          "url": "https://www.facebook.com/groups/238597430652551/"
+        }
+      ]
+    },
+    {
+      "name": "Coup De Pouce Saint Brice Sous Foret 95",
+      "url": "https://www.facebook.com/groups/471108126586097/",
+      "status": "skipped_existing_visible",
+      "proof": [
+        {
+          "name": "6 j",
+          "url": "https://www.facebook.com/groups/471108126586097/posts/2895012174195668/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        },
+        {
+          "name": "Voir dans le groupe",
+          "url": "https://www.facebook.com/groups/471108126586097/"
+        }
+      ]
+    },
+    {
+      "name": "Les parents du 10e - Paris",
+      "url": "https://www.facebook.com/groups/206391127273421/",
+      "status": "skipped_existing_visible",
+      "proof": [
+        {
+          "name": "24 septembre à 08:39",
+          "url": "https://www.facebook.com/groups/206391127273421/posts/1585431602702693/"
+        },
+        {
+          "name": "Voir dans le groupe",
+          "url": "https://www.facebook.com/groups/206391127273421/"
+        }
+      ]
+    },
+    {
+      "name": "MARSEILLE & RÉGION",
+      "url": "https://www.facebook.com/groups/926540050877272/",
+      "updated": true,
+      "proof": [
+        "https://www.facebook.com/groups/926540050877272/pending_posts/3210010722530182/",
+        "https://www.facebook.com/photo/"
+      ],
+      "status": "updated_pending"
+    },
+    {
+      "name": "Montmagny pour tous",
+      "url": "https://www.facebook.com/groups/269580231086761/",
+      "updated": true,
+      "proof": [
+        "https://www.facebook.com/groups/269580231086761/posts/1880899359954832/",
+        "https://www.facebook.com/photo/"
+      ],
+      "status": "updated_pending"
+    },
+    {
+      "name": "Aidez moi à maîtriser les maths",
+      "url": "https://www.facebook.com/groups/1710280115850721/",
+      "updated": true,
+      "proof": [
+        "https://www.facebook.com/groups/1710280115850721/pending_posts/4558281221050582/",
+        "https://www.facebook.com/photo/"
+      ],
+      "status": "updated_pending"
+    },
+    {
+      "name": "\"T'as compris toi❓\" Groupe d'entraide Maths - Physique Collège - Lycée",
+      "url": "https://www.facebook.com/groups/961860467489655/",
+      "updated": true,
+      "proof": [
+        "https://www.facebook.com/groups/961860467489655/posts/2996175264058155/",
+        "https://www.facebook.com/photo/"
+      ],
+      "status": "updated_pending"
+    },
+    {
+      "name": "Maths pour tous",
+      "url": "https://www.facebook.com/groups/641937213328546/",
+      "updated": true,
+      "proof": [
+        "https://www.facebook.com/groups/641937213328546/pending_posts/2278870742968510/",
+        "https://www.facebook.com/photo/"
+      ],
+      "status": "updated_pending"
+    },
+    {
+      "name": "Tu sais que tu viens de Franconville quand...",
+      "url": "https://www.facebook.com/groups/844579465568455/",
+      "status": "skipped_removed_previous",
+      "reason": "Annonce ExoDéclic précédente supprimée par la modération."
+    },
+    {
+      "name": "Tu Sais Que Tu Viens De Montmagny quand (Val D'oise France)",
+      "url": "https://www.facebook.com/groups/1540537492839213/",
+      "status": "skipped_removed_previous",
+      "reason": "Annonce ExoDéclic précédente supprimée par la modération."
+    },
+    {
+      "name": "Bordeaux & Alentours",
+      "url": "https://www.facebook.com/groups/241643326874572/",
+      "status": "skipped_removed_previous",
+      "reason": "Annonce ExoDéclic précédente supprimée par la modération."
+    },
+    {
+      "name": "Tu sais que tu viens d'Eaubonne quand",
+      "url": "https://www.facebook.com/groups/311824222315697/",
+      "status": "new_published",
+      "post_id": "3624177124413707",
+      "photo_id": "4115614591905143"
+    },
+    {
+      "name": "Vivre à Vannes",
+      "url": "https://www.facebook.com/groups/361694485361326/",
+      "status": "skipped_unavailable",
+      "reason": "Participation soumise à une question personnelle non renseignée."
+    },
+    {
+      "name": "mathématiques pour tous les niveaux",
+      "url": "https://www.facebook.com/groups/2184565925110709/",
+      "status": "skipped_unavailable",
+      "reason": "Groupe en pause."
+    },
+    {
+      "name": "Mathématiques - Questions",
+      "url": "https://www.facebook.com/groups/1386321891507571/",
+      "status": "skipped_unavailable",
+      "reason": "Groupe consacré aux questions et débats mathématiques."
+    },
+    {
+      "name": "Tu sais que tu aimes Argenteuil, Franconville, Bezons, Enghien, Eaubonne...",
+      "url": "https://www.facebook.com/groups/argenteuil.cest.ici/",
+      "status": "skipped_edit_image_disabled",
+      "reason": "Facebook désactive l’ajout de photo sur cette annonce avec aperçu du lien."
+    },
+    {
+      "name": "Aide en Maths",
+      "url": "https://www.facebook.com/groups/453926531378080/",
+      "status": "updated_pending",
+      "proof": [
+        {
+          "name": "22 septembre à 18:15",
+          "url": "https://www.facebook.com/groups/453926531378080/posts/27940961515581211/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Sarcelles",
+      "url": "https://www.facebook.com/groups/316993298438907/",
+      "status": "updated_pending",
+      "proof": [
+        {
+          "name": "25 septembre à 16:06",
+          "url": "https://www.facebook.com/groups/316993298438907/posts/3817337418404460/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Math collège",
+      "url": "https://www.facebook.com/groups/215077033685798/",
+      "status": "updated_pending",
+      "proof": [
+        {
+          "name": "22 septembre à 18:21",
+          "url": "https://www.facebook.com/groups/215077033685798/posts/1600402998486521/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Paris",
+      "url": "https://www.facebook.com/groups/9175941926/",
+      "status": "updated_pending",
+      "proof": [
+        {
+          "name": "22 septembre à 19:04",
+          "url": "https://www.facebook.com/groups/9175941926/posts/10162850061916927/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Entraide/ Dons / Convivialité Soisy Sous Montmorency",
+      "url": "https://www.facebook.com/groups/159646998818795/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "3 min",
+          "url": "https://www.facebook.com/groups/159646998818795/pending_posts/1562175445232603/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Stains@nous",
+      "url": "https://www.facebook.com/groups/972711032780923/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "3 min",
+          "url": "https://www.facebook.com/groups/972711032780923/posts/28934823389476312/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "TU SAIS QUE TU VIENS D'ARGENTEUIL QUAND",
+      "url": "https://www.facebook.com/groups/454875386225348/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "2 min",
+          "url": "https://www.facebook.com/groups/454875386225348/posts/1657106789335529/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Tu Sais Que Tu Viens De Deuil-La Barre Quand...",
+      "url": "https://www.facebook.com/groups/649468821775170/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "2 min",
+          "url": "https://www.facebook.com/groups/649468821775170/posts/28838616969100311/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Collectif Paris 10 - Paris 10e #bonplan #entraide #partage #infolocale",
+      "url": "https://www.facebook.com/groups/paris10/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "2 min",
+          "url": "https://www.facebook.com/groups/paris10/posts/4623635311181176/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Deuil La barre et ses bons plans 🗣👥",
+      "url": "https://www.facebook.com/groups/386542105555947/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "1 min",
+          "url": "https://www.facebook.com/groups/386542105555947/pending_posts/2103070523903088/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Sarcelles Solidarité ❤️",
+      "url": "https://www.facebook.com/groups/2133404943427351/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "1 min",
+          "url": "https://www.facebook.com/groups/2133404943427351/posts/27750601191281041/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "LA MATHÉMATIQUE EN PÉDAGOGIE",
+      "url": "https://www.facebook.com/groups/806696952698609/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "1 min",
+          "url": "https://www.facebook.com/groups/806696952698609/posts/29232840189657572/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Solidarité Coronavirus Enghien les-Bains",
+      "url": "https://www.facebook.com/groups/924644971287314/",
+      "status": "new_published",
+      "proof": [
+        {
+          "name": "1 min",
+          "url": "https://www.facebook.com/groups/924644971287314/posts/2660172917734502/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        },
+        {
+          "name": "Voir dans le groupe",
+          "url": "https://www.facebook.com/groups/924644971287314/"
+        }
+      ]
+    },
+    {
+      "name": "Entraide entre Montmorenceens",
+      "url": "https://www.facebook.com/groups/246465066253363/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "1 min",
+          "url": "https://www.facebook.com/groups/246465066253363/posts/2186538538912663/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Groupe d'Ermont",
+      "url": "https://www.facebook.com/groups/1274631149644955/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "À l’instant",
+          "url": "https://www.facebook.com/groups/1274631149644955/posts/2601678240273566/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Tu Sais Que Tu Viens D'Épinay, le 93 C' Nous !",
+      "url": "https://www.facebook.com/groups/744948595533308/",
+      "status": "new_pending",
+      "proof": [
+        {
+          "name": "1 min",
+          "url": "https://www.facebook.com/groups/744948595533308/posts/29397188289882623/"
+        },
+        {
+          "name": "",
+          "url": "https://www.facebook.com/photo/"
+        }
+      ]
+    },
+    {
+      "name": "Domont et vous",
+      "url": "https://www.facebook.com/groups/2076403892630026/",
+      "status": "skipped_paused",
+      "reason": "Groupe suspendu par un administrateur ; publication indisponible."
+    },
+    {
+      "name": "Eaubonne - Val d'oise",
+      "url": "https://www.facebook.com/groups/393718697351291/",
+      "status": "skipped_paused",
+      "reason": "Groupe suspendu par un administrateur ; publication indisponible."
+    }
+  ]
+}

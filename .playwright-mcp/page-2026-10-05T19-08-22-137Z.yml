@@ -1,0 +1,260 @@
+- generic [ref=f6e5]:
+  - banner:
+    - generic [ref=f6e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f6e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f6e16]:
+      - generic [ref=f6e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Rechercher sur Facebook" [ref=f6e20]
+    - navigation "Facebook" [ref=f6e24]:
+      - list [ref=f6e25]:
+        - listitem [ref=f6e26]:
+          - link "Accueil" [ref=f6e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f6e33]:
+          - link "Reels" [ref=f6e36] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=f6e41]:
+          - link "Ami(e)s" [ref=f6e44] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=f6e48]:
+          - link "Marketplace" [ref=f6e51] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=f6e55]:
+          - link "Groupes" [ref=f6e58] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "Contrôles et paramètres du compte" [ref=f6e63]:
+      - button "Menu Facebook" [ref=f6e68] [cursor=pointer]
+      - button "Messenger" [ref=f6e75] [cursor=pointer]
+      - generic [ref=f6e81]:
+        - button "Notifications, 1 non lues" [ref=f6e82] [cursor=pointer]
+        - button [aria-hidden] [ref=f6e85] [cursor=pointer]:
+          - generic [ref=f6e86]:
+            - generic [ref=f6e87]: Nombre de notifications non lues
+            - generic [aria-hidden] [ref=f6e88]: "1"
+      - button "Votre profil" [ref=f6e91] [cursor=pointer]:
+        - img "Votre profil" [ref=f6e93]
+  - main [ref=f6e107]:
+    - generic [ref=f6e108]:
+      - link "Photo de couverture" [ref=f6e120] [cursor=pointer]:
+        - /url: https://www.facebook.com/photo/?fbid=10225494477128001&set=p.10225494477128001
+      - generic [ref=f6e129]:
+        - generic [ref=f6e133]:
+          - generic [ref=f6e135]:
+            - heading "Quand tu vis à Deuil-La Barre..." [level=1] [ref=f6e137]
+            - generic [ref=f6e144]:
+              - generic [ref=f6e145]: Groupe (Privé)
+              - generic [ref=f6e151]: ·
+              - link "3,4 K membres" [ref=f6e155] [cursor=pointer]:
+                - /url: /groups/118608822000290/members/
+          - list [ref=f6e159]:
+            - listitem [ref=f6e160]:
+              - link [ref=f6e164] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/1191713446/
+                - img "Ana Ferreira" [ref=f6e166]
+            - listitem [ref=f6e170]:
+              - link [ref=f6e174] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/100008629060223/
+                - img "Marie Rodrigues" [ref=f6e176]
+            - listitem [ref=f6e180]:
+              - link [ref=f6e184] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/519512689/
+                - img "Youness Asmide" [ref=f6e186]
+            - listitem [ref=f6e190]:
+              - link [ref=f6e194] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/100014505469020/
+                - img "Melissa Ct" [ref=f6e196]
+            - listitem [ref=f6e200]:
+              - link [ref=f6e204] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/1253902357/
+                - img "Houda Moimoi" [ref=f6e206]
+            - listitem [ref=f6e210]:
+              - link [ref=f6e214] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/558542414/
+                - img "Régis-karim Mounir" [ref=f6e216]
+            - listitem [ref=f6e220]:
+              - link [ref=f6e224] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/100000361567618/
+                - img "Wendy Cotovio" [ref=f6e226]
+            - listitem [ref=f6e230]:
+              - link [ref=f6e234] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/1586603804/
+                - img "Letticia Mpay" [ref=f6e236]
+            - listitem [ref=f6e240]:
+              - link [ref=f6e244] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/1409724967/
+                - img "Amina Benanteur" [ref=f6e246]
+            - listitem [ref=f6e250]:
+              - link [ref=f6e254] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/1215309658/
+                - img "Sandrina FC" [ref=f6e256]
+            - listitem [ref=f6e260]:
+              - link [ref=f6e264] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/1179301530/
+                - img "Suzanne Violette" [ref=f6e266]
+            - listitem [ref=f6e270]:
+              - link [ref=f6e274] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/1106937386/
+                - img "Ziyed Boukadida" [ref=f6e276]
+            - listitem [ref=f6e280]:
+              - link [ref=f6e284] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/1037165264/
+                - img "Sabina Tabacaru" [ref=f6e286]
+            - listitem [ref=f6e290]:
+              - link [ref=f6e294] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/901105073/
+                - img "Flavien Lariviere" [ref=f6e296]
+            - listitem [ref=f6e300]:
+              - link [ref=f6e304] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/766853163/
+                - img "Mickael Amorim" [ref=f6e306]
+            - listitem [ref=f6e310]:
+              - link [ref=f6e314] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/643459317/
+                - img "Gregory Chatellard" [ref=f6e316]
+            - listitem [ref=f6e320]:
+              - link [ref=f6e324] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/615852438/
+                - img "Nerly Pierre Lolange" [ref=f6e326]
+            - listitem [ref=f6e330]:
+              - link [ref=f6e334] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/581693169/
+                - img "Grazzy Est Là" [ref=f6e336]
+            - listitem [ref=f6e341]:
+              - link [ref=f6e345] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/100095298336693/
+                - img "Yann Levasseur" [ref=f6e347]
+            - listitem [ref=f6e352]:
+              - link [ref=f6e356] [cursor=pointer]:
+                - /url: /groups/118608822000290/user/100095277066583/
+                - img "Amélie Scoty" [ref=f6e358]
+            - listitem:
+              - link "Voir tout le monde" [ref=f6e362] [cursor=pointer]:
+                - /url: /groups/118608822000290/members/
+        - generic [ref=f6e368]:
+          - button "Inviter" [ref=f6e371] [cursor=pointer]
+          - button "Partager le groupe" [ref=f6e378] [cursor=pointer]:
+            - generic [ref=f6e379]: Partager
+          - button "Membre" [ref=f6e386] [cursor=pointer]
+      - generic [ref=f6e399]:
+        - generic [ref=f6e401]:
+          - generic [ref=f6e402]: En attente d’approbation de l’admin
+          - generic [ref=f6e404]:
+            - text: 1 publication
+            - button "En savoir plus sur l’approbation admin en attente" [ref=f6e405] [cursor=pointer]: En savoir plus
+        - link "Gérer les publications" [ref=f6e408] [cursor=pointer]:
+          - /url: /groups/118608822000290/my_pending_content/
+    - generic [ref=f6e415]:
+      - tablist [ref=f6e423]:
+        - generic [ref=f6e425]:
+          - generic [ref=f6e426]: Plus
+          - tab "À propos" [selected] [ref=f6e432] [cursor=pointer]
+          - tab "Discussion" [ref=f6e436] [cursor=pointer]
+          - tab "À la une" [ref=f6e440] [cursor=pointer]
+          - tab "Membres" [ref=f6e444] [cursor=pointer]
+          - tab "Évènements" [ref=f6e448] [cursor=pointer]
+          - tab "Contenu multimédia" [ref=f6e452] [cursor=pointer]
+          - tab "Fichiers" [ref=f6e456] [cursor=pointer]
+      - generic [ref=f6e461]:
+        - button "Rechercher dans ce groupe" [ref=f6e463] [cursor=pointer]
+        - button "Plus" [ref=f6e469] [cursor=pointer]
+    - generic [ref=f6e477]:
+      - generic [ref=f6e484]:
+        - heading "À propos de ce groupe" [level=2] [ref=f6e494]
+        - generic [ref=f6e497]:
+          - separator [ref=f6e498]
+          - generic [ref=f6e502]:
+            - generic [ref=f6e503]: Bienvenue aux Deuilloises, Deuillois et Val d'Oisiens qui viennent composer ce groupe.
+            - generic [ref=f6e505]: Celui-ci a pour vocation de partager et d'échanger autour de la vie locale et du bien-vivre ensemble, en publiant des post sur les évènements et loisirs, les bon plans, vos activités et créations personnelles, les services proposés ou besoins, l'entraide, les actions citoyennes et associatives, les infos politiques locales et communales ainsi que la mise en avant de nos petits commerces.
+            - generic [ref=f6e698]: "Par conséquent, afin de consolider notre groupe autour d'un axe solidaire commun, certaines publications mentionnées ci-dessous ne seront pas autorisées :"
+            - generic [ref=f6e700]:
+              - generic [ref=f6e701]: "- Faits divers nationaux"
+              - generic [ref=f6e702]: "- Publicités commerciales faites par les enseignes nationales ou, toutes autres publicités commerciales locales récurrentes (locales 2/mois)"
+              - generic [ref=f6e703]: "- Publications d'humour noir"
+              - generic [ref=f6e704]: "- Publications diffamatoires visant à dénigrer une personne ou un groupe de personnes physique."
+              - generic [ref=f6e705]: "- Toutes publications qui ne s'apparenteraient pas à une publication d'utilité liée aux *recommandations du groupe."
+              - generic [ref=f6e706]: "*(voir plus haut)"
+            - generic [ref=f6e707]:
+              - generic [ref=f6e708]: "Publications Électorales :"
+              - generic [ref=f6e709]: "- Publiées par les candidats eux-mêmes ou par un unique mandataire (nom qui me sera transmis en privé)."
+              - generic [ref=f6e710]: "- Uniquement informatif sur les listes/candidats et leur programme."
+              - generic [ref=f6e711]: "- Uniquement le samedi et dimanche."
+              - generic [ref=f6e712]: "- 2 post par liste par wkd."
+              - generic [ref=f6e713]: Tous les commentaires seront désactivés
+            - generic [ref=f6e714]: Enfin, tous commentaires comportant des propos violents, racistes, homophobes, sexistes ou malveillants seront supprimés et les auteurs pourront être exclus du groupe (à mon appréciation et/ou celles des autres membres selon les propos tenus et la fréquence répétée de l'auteur).
+            - generic [ref=f6e717]:
+              - text: Bons échanges à tous !
+              - button "Voir moins" [ref=f6e718] [cursor=pointer]
+          - list [ref=f6e508]:
+            - listitem [ref=f6e509]:
+              - generic [ref=f6e516]:
+                - generic [ref=f6e517]: Privé
+                - generic [ref=f6e519]: Seuls les membres peuvent voir qui est dans le groupe et ce qui est publié.
+            - listitem [ref=f6e521]:
+              - generic [ref=f6e529]:
+                - generic [ref=f6e530]: Visible
+                - generic [ref=f6e532]: Tout le monde peut trouver ce groupe.
+            - listitem [ref=f6e534]:
+              - generic [ref=f6e541]:
+                - generic [ref=f6e542]: Historique
+                - generic [ref=f6e546]:
+                  - text: Groupe créé le 5 mars 2017. Dernière modification du nom le 2 mai 2021.
+                  - button "Voir plus de l’historique du groupe" [ref=f6e547] [cursor=pointer]: Voir plus
+      - generic [ref=f6e554]:
+        - heading "Membres 3,4 K" [level=2] [ref=f6e564]:
+          - generic [ref=f6e566]:
+            - text: Membres
+            - generic [ref=f6e567]:
+              - generic [ref=f6e568]: ·
+              - text: 3,4 K
+        - generic [ref=f6e570]:
+          - separator [ref=f6e571]
+          - generic [ref=f6e574]:
+            - list [ref=f6e576]:
+              - listitem [ref=f6e577]:
+                - link "Profil" [ref=f6e581] [cursor=pointer]:
+                  - /url: /groups/118608822000290/user/100014505469020/
+                  - img "Melissa Ct" [ref=f6e583]
+              - listitem [ref=f6e587]:
+                - link "Profil" [ref=f6e591] [cursor=pointer]:
+                  - /url: /groups/118608822000290/user/558542414/
+                  - img "Régis-karim Mounir" [ref=f6e593]
+              - listitem [ref=f6e597]:
+                - link "Profil" [ref=f6e601] [cursor=pointer]:
+                  - /url: /groups/118608822000290/user/613198618/
+                  - img "Magalie Chatellard" [ref=f6e603]
+            - generic [ref=f6e607]: Melissa, Régis-karim et Magalie ont rejoint le groupe
+          - generic [ref=f6e614]:
+            - list [ref=f6e616]:
+              - listitem [ref=f6e617]:
+                - link "Profil" [ref=f6e621] [cursor=pointer]:
+                  - /url: /groups/118608822000290/user/1208413125/
+                  - img "Vanessa Challal Pereira" [ref=f6e623]
+            - generic [ref=f6e627]: Vanessa est admin.
+          - link "Voir tout" [ref=f6e633] [cursor=pointer]:
+            - /url: /groups/118608822000290/members/
+      - generic [ref=f6e643]:
+        - heading "Activité" [level=2] [ref=f6e653]
+        - generic [ref=f6e656]:
+          - separator [ref=f6e657]
+          - list [ref=f6e658]:
+            - listitem [ref=f6e659]:
+              - generic [ref=f6e665]:
+                - generic [ref=f6e666]: Aucune publication aujourd’hui
+                - generic [ref=f6e668]: 31 le mois dernier
+            - listitem [ref=f6e670]:
+              - generic [ref=f6e676]:
+                - generic [ref=f6e677]: 3 377 membres au total
+                - generic [ref=f6e679]: Aucun nouveau membre au cours des 7 derniers jours
+            - listitem [ref=f6e681]:
+              - generic [ref=f6e689]:
+                - text: Créé le
+                - generic "il y a 9 ans" [ref=f6e691]
+  - button "Nouveau message" [ref=f6e694] [cursor=pointer]

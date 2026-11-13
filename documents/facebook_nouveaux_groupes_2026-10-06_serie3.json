@@ -1,0 +1,252 @@
+{
+  "date": "2026-10-06",
+  "series": 3,
+  "account": "Dani Noti",
+  "requested_new_groups": 15,
+  "summary": {
+    "submitted": 15,
+    "pending": 15,
+    "published_at_verification": 0,
+    "skipped_after_join": 1
+  },
+  "post_text": "📚 Votre enfant bloque sur ses exercices de maths ?\n\nJ’ai créé ExoDéclic, un site gratuit pour progresser en maths et physique-chimie, de la 6e à la 3e.\n\n✅ Cours clairs\n✏️ Exercices corrigés\n💡 Indices et suivi de progression\n\n👉 exodeclic.fr\n\nVos retours sont les bienvenus !",
+  "image": "C:/Users/leite/OneDrive/Bureau/exo.JPG",
+  "results": [
+    {
+      "name": "Nevers",
+      "url": "https://www.facebook.com/groups/289176648216243/",
+      "members": 7555,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/289176648216243/posts/2645365229264028/"
+    },
+    {
+      "name": "Le coin de MONTAUBAN",
+      "url": "https://www.facebook.com/groups/555464766008552/",
+      "members": 4916,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/555464766008552/posts/1649378383283846/"
+    },
+    {
+      "name": "J'aime ma ville, Épinal",
+      "url": "https://www.facebook.com/groups/1597504237668086/",
+      "members": 8094,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/1597504237668086/posts/2329180574500445/"
+    },
+    {
+      "name": "Tu sais que tu viens de TARBES Quand:...",
+      "url": "https://www.facebook.com/groups/32531106869/",
+      "members": 9649,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/32531106869/posts/10164805525891870/"
+    },
+    {
+      "name": "perigueux et ses annonces",
+      "url": "https://www.facebook.com/groups/1682374791784632/",
+      "members": 8655,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/1682374791784632/posts/29238662975729109/"
+    },
+    {
+      "name": "Perigueux et Ses Bons Plans",
+      "url": "https://www.facebook.com/groups/858764031149449/",
+      "members": 32847,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/858764031149449/posts/3006710093021488/"
+    },
+    {
+      "name": "Bons Plans à Périgueux",
+      "url": "https://www.facebook.com/groups/bonsplans.perigueux/",
+      "members": 6703,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/bonsplans.perigueux/posts/28490375360572202/"
+    },
+    {
+      "name": "Tu sais que tu aimes Belfort, Valdoie, Bavilliers, Offemont quand...",
+      "url": "https://www.facebook.com/groups/belfort.france/",
+      "members": 28798,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/belfort.france/posts/28580803148236868/"
+    },
+    {
+      "name": "Entraide dans le Choletais.",
+      "url": "https://www.facebook.com/groups/386588115677062/",
+      "members": 4384,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/386588115677062/posts/1819655012370358/"
+    },
+    {
+      "name": "Entraide sur Montbéliard, Belfort, Héricourt et alentours",
+      "url": "https://www.facebook.com/groups/638037430628120/",
+      "members": 15894,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/638037430628120/posts/1595414024890451/"
+    },
+    {
+      "name": "Territoire de Belfort 90",
+      "url": "https://www.facebook.com/groups/831311235008273/",
+      "members": 5398,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/831311235008273/posts/1641239194015469/"
+    },
+    {
+      "name": "Communauté Solidaire Territoire de BELFORT",
+      "url": "https://www.facebook.com/groups/844698202778091/",
+      "members": 3572,
+      "status": "ignore",
+      "reason": "Question de participation demandant si l'utilisateur est étudiant ; réponse inconnue, aucune annonce envoyée."
+    },
+    {
+      "name": "Ville de Belfort",
+      "url": "https://www.facebook.com/groups/43814347417/",
+      "members": 5999,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/43814347417/posts/10164946861527418/"
+    },
+    {
+      "name": "Dreux 28100 annonces offres et demandes",
+      "url": "https://www.facebook.com/groups/449468988424884/",
+      "members": 23929,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/449468988424884/posts/28822383034040100/"
+    },
+    {
+      "name": "SOISSONS MA VILLE",
+      "url": "https://www.facebook.com/groups/336574554389962/",
+      "members": 15962,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/336574554389962/posts/1568536547860417/"
+    },
+    {
+      "name": "J'aime le grand Soissons",
+      "url": "https://www.facebook.com/groups/477990449745588/",
+      "members": 13697,
+      "status": "en_attente",
+      "post_url": "https://www.facebook.com/groups/477990449745588/posts/2083826725828611/"
+    }
+  ],
+  "unused_candidate": {
+    "id": "1503338236616313",
+    "url": "https://www.facebook.com/groups/1503338236616313/",
+    "name": "Tu es de Blois si .",
+    "text": " \nNombre de notifications non lues\n15\nGroupe géré par Guillaume Boileau\nTu es de Blois si .\nGroupe (Public)\n \n·\n30,3 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nCe groupe est destiné à toutes et tous. Libre à chacun de publier des photos, des annonces ou faits divers de la vie autour de Blois.\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 13 novembre 2014 Voir plus\nBlois\nMembres \n \n· 30,3 K\nGuillaume est admin. Sandra et Gwenaelle sont modérateurs.\nVoir tout\nActivité\n108 nouvelles publications aujourd’hui\n3 607 le mois dernier\n30 324 membres au total\n+ 42 la semaine dernière\nCréé le\nil y a 11 ans\nRègles de groupe des admins\n1\nSoyez aimable et courtois(e)\nCréer un environnement chaleureux, c’est notre responsabilité à tous. Traitons tout le monde avec respect. Il est normal d’avoir des débats constructifs, mais il est essentiel de rester aimable.\n2\nPas de discours haineux, ni de harcèlement\nFaites en sorte que tout le monde se sente en sécurité. Le harcèlement sous toutes ses formes est interdit et les commentaires dégradants qui portent sur l’origine ethnique, la religion, la culture, l’orientation sexuelle, le genre ou l’identité sexuelle ne sont pas tolérés.\n3\nPas de spam\nOffrez plus que vous ne prenez au sein de ce groupe. Le contenu indésirable et les liens non pertinents ne sont pas autorisés.\n4\nRespecter la confidentialité de tous\nFaire partie de ce groupe implique une confiance mutuelle. Des discussions animées et authentiques font tout l’intérêt des groupes, mais elles peuvent aussi contenir des informations sensibles et personnelles. Ce qui est partagé dans le groupe doit rester dans le groupe.\n5\n- pas de promotions de pseudosciences\ntoutes promotions de contenu non vérifié de santé sont interdites. les promotions d'astrologie ou toute forme de divination sont formellement interdites. toutes dérives sectaires sont interdites\n6\nRevente de billets\nLa revente de billets à titre habituel ou sans l'autorisation de l'organisateur ou du producteur est interdite (article 313-6-2 du Code pénal).",
+    "members": 30324
+  },
+  "audits": [
+    {
+      "id": "tusaisquetuviensdangoulemequand",
+      "url": "https://www.facebook.com/groups/tusaisquetuviensdangoulemequand/",
+      "name": "Angoul’Aime",
+      "text": " \nNombre de notifications non lues\n15\nGroupe géré par Angoul'Aime\nAngoul’Aime\nGroupe (Public)\n \n·\n43,0 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nPersonnes\nÉvènements\nContenu multimédia\nÀ propos de ce groupe\nPartagez vos anecdotes, vos souvenirs, vos meilleurs photos et infos sur la ville d’Angoulême et le GrandAngoulême\nMail: angoulaime.contact@gmail.com\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 10 avril 2014. Dernière modification du nom le 31 mai 2019. Voir plus\nTags\nArchitecture • Arts visuels\nPoitou-Charentes, France\n \n · Aquitaine, France\n \n · Angoulême\nMembres \n \n· 43,0 K\nAngoul'Aime et 3 autres membres sont admins.\nVoir tout\nActivité\n10 nouvelles publications aujourd’hui\n272 le mois dernier\n42 971 membres au total\n+ 17 la semaine dernière\nCréé le\nil y a 12 ans\nRègles de groupe des admins\n1\nSoyez aimable et courtois\nCréer un environnement chaleureux, c’est notre responsabilité à tous. Traitons tout le monde avec respect. Il est normal d’avoir des débats constructifs, mais il est essentiel de rester aimable.\n2\nPas de promotions, ni de contenu indésirable\nOffrez plus que vous ne prenez au sein de ce groupe. L’auto-promotion, le contenu indésirable et les liens non pertinents ne sont pas autorisés.\n3\nPas d’incitation à la haine, ni de harcèlement\nLe harcèlement sous toutes ses formes est interdit et les commentaires dégradants qui portent sur la couleur de peau, la religion, la culture, l’orientation sexuelle, le genre ou l’identité sexuelle ne sont pas tolérés.\n4\nToutes les photos partagées peuvent être utilisées\nLa totalité des images de toutes natures publiées sur le Facebook d'Angoul'Aime peuvent être librement utilisées sur tous supports par l'administration, sans préavis et avec mention de l'auteur.\n5\nPas plus de 4 publications par personne par jour\nSauf exceptions autorisées par les administrateurs, n’hésitez à venir en discuter en privé"
+    },
+    {
+      "id": "403146940121417",
+      "error": "TimeoutError: locator.click: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('En voir plus', { exact: true }).first()\u001b[22m\n\u001b[2m    - locator resolved to <div tabindex=\"0\" role=\"button\" class=\"x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj xzsf02u x1s688f\">En voir plus</div>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is not stable\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n"
+    },
+    {
+      "id": "1499701850327358",
+      "url": "https://www.facebook.com/groups/1499701850327358/",
+      "name": "Les bons plans de Saintes",
+      "text": " \nNombre de notifications non lues\n15\nLes bons plans de Saintes\nGroupe (Public)\n \n·\n41,3 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nAchats et ventes\nPersonnes\nContenu multimédia\nÉvènements\nFichiers\nÀ propos de ce groupe\nce groupe est destiné aux commerçants, aux particuliers qui ont des bons plans à proposer sur Saintes et alentours.\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 22 septembre 2015 Voir plus\nMembres \n \n· 41,3 K\nEric est admin.\nVoir tout\nActivité\n181 nouvelles publications aujourd’hui\n6 752 le mois dernier\n41 319 membres au total\n+ 135 la semaine dernière\nCréé le\nil y a 11 ans\nRègles de groupe de l’admin\n1\nSoyez aimable et courtois\nCréer un environnement chaleureux, c’est notre responsabilité à tous. Traitons tout le monde avec respect. Il est normal d’avoir des débats constructifs, mais il est essentiel de rester aimable.\n2\nPas de promotions, ni de contenu indésirable\nOffrez plus que vous ne prenez au sein de ce groupe. L’auto-promotion, le contenu indésirable et les liens non pertinents ne sont pas autorisés."
+    },
+    {
+      "id": "7546515066",
+      "url": "https://www.facebook.com/groups/7546515066/",
+      "name": "Angouleme",
+      "text": " \nNombre de notifications non lues\n15\nAngouleme\nGroupe (Public)\n \n·\n17,6 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nMerci de promouvoir des activités se situant à Angoulême & agglomération. Tout autre sujet ne sera pas publié.\nFor Angoulême's people\nhttp://www.angouleme.fr\nhttp://www.bdangouleme.com/\nhttp://www.angouleme-tourisme.com/\nhttp://fr.wikipedia.org/wiki/Angoulême\nAttention : Ce groupe n'est pas officiel et ne dépend pas de la mairie d'Angoulême. Il a pour but de promouvoir Angoulême et les activités qui s'y déroulent Voir moins\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 11 septembre 2007 Voir plus\nAngoulême\nMembres \n \n· 17,6 K\nGuillaume et Thomas sont admins.\nVoir tout\nActivité\n11 nouvelles publications aujourd’hui\n201 le mois dernier\n17 635 membres au total\n+ 25 la semaine dernière\nCréé le\nil y a 19 ans"
+    },
+    {
+      "id": "1248627435200880",
+      "url": "https://www.facebook.com/groups/1248627435200880/",
+      "name": "Actualités sur Cholet",
+      "text": " \nNombre de notifications non lues\n15\nActualités sur Cholet\nGroupe (Public)\n \n·\n22,2 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nBonjour et bienvenue,\n📍 Depuis 2016, Actualités sur Cholet est un groupe Facebook de référence dédié au partage d’informations locales sur Cholet et son agglomération 🏙️\nIci, vous pouvez :\n📰 suivre l’actualité locale\n🎉 découvrir et partager des événements\n🤝 échanger entre habitants et acteurs du territoire\n💬 faire vivre une communauté locale dynamique et bienveillante\n✨ Nouveauté importante !\nEn décembre 2025, le groupe a franchi une nouvelle étape avec la création de l’association Actualités sur Cholet (Loi 1901).\nCette association a pour objectif de renforcer encore davantage le lien social, structurer nos actions et organiser des événements locaux (lotos, vide-greniers, animations, et bien plus à venir 🎪).\n👉 Le groupe Facebook reste pleinement actif, avec les mêmes fonctionnalités, le même esprit de partage et toujours autant d’échanges au quotidien 💙\n📩 Une question, une information à partager ou une demande particulière ?\nVous pouvez nous contacter par mail à l’adresse suivante :\n📧 actualites.surcholet49@gmail.com\nMerci à toutes et tous pour votre participation, votre bienveillance et votre fidélité depuis toutes ces années 🙏😊\nEnsemble, continuons à faire vivre Cholet et son agglomération ! Voir moins\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 23 novembre 2016. Dernière modification du nom le 23 novembre 2016. Voir plus\nCholet\nMembres \n \n· 22,2 K\nLyn et 2 autres membres sont administrateurs. Laura Elouan Tobias est modératrice.\nVoir tout\nActivité\n39 nouvelles publications aujourd’hui\n1 011 le mois dernier\n22 185 membres au total\n+ 20 la semaine dernière\nCréé le\nil y a 9 ans\nRègles de groupe des admins\n1\nSoyez aimable et courtois !\nCréer un environnement chaleureux, c’est notre responsabilité à tous. Traitons tout le monde avec respect. Il est normal d’avoir des débats constructifs, mais il est essentiel de rester aimable.\n2\nLes publications !\nToutes les publications doivent être rapport avec la ville et l'agglomération du Choletais. (Demande d'une publication particulière possible, mais attention, cela doit être approuvé et valider par un administrateur ou modérateur)\n3\nLes créations de sondages !\nToutes les demandes de créations de sondages doivent être demandé et valider via l'adresse e-mail du groupe. (actualites.surcholet49@gmail.com)\n4\nLes ventes ou les dons d'animaux !\nToutes les ventes ou les dons d'animaux ne sont pas autorisés sur le groupe.\n5\nLes publications douteuses !\nToutes les publications douteuses sont interdites sur le groupe. Attention ! Si les publications sont publiées plusieurs fois, le membre peut être banni du groupe directement.\n6\nLa publication a déjà été publiée !\nAvant d'envoyer vos publications, vérifiez qu'elle n'apparaît pas déjà aujourd'hui au minimum une fois sur le groupe. Toutes les erreurs sont possibles, si cela est le cas pour vous, merci bien d'informer l'administrateur ou les modérateurs avant de relancer une seconde publication."
+    },
+    {
+      "id": "2630894133893568",
+      "url": "https://www.facebook.com/groups/2630894133893568/",
+      "name": "Le Coin des Choletais : On s'entraide ! Version 2",
+      "text": " \nNombre de notifications non lues\n15\nLe Coin des Choletais : On s'entraide ! Version 2\nGroupe (Public)\n \n·\n11,1 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nQuestions ouvertes\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nPlus\nÀ propos de ce groupe\n​📌 À PROPOS : LE COIN DES CHOLETAIS - ENTRAIDE ET SOLIDARITÉ\n​Ce groupe a pour vocation exclusive de faciliter l'entraide citoyenne, le partage et la solidarité au sein de Cholet et de son agglomération. Cet espace est défini par une stricte neutralité et s'inscrit dans une démarche totalement apolitique.\n​Que vous recherchiez une aide ponctuelle, souhaitiez donner une seconde vie à vos objets ou partager des informations locales pratiques, cet espace est à votre disposition.\n​Afin de garantir des échanges respectueux et constructifs, le fonctionnement du groupe est régi par la charte suivante :\n​✅ PUBLICATIONS AUTORISÉES :\n​L'entraide, les services gratuits et l'assistance entre riverains.\n​Les dons d'objets, le prêt de matériel et l'économie circulaire de proximité.\n​Le partage d'informations locales, événementielles, pratiques ou associatives neutres.\n​❌ PUBLICATIONS STRICTEMENT INTERDITES :\n​Tout prosélytisme politique, militant, syndical, religieux ou idéologique.\n​Les publications à but commercial, lucratif ou publicitaire.\n​Les injures, la diffamation, les attaques personnelles et le cyberharcèlement.\n​Toute forme de discrimination, de racisme ou d'incitation à la haine, répréhensible par le Code pénal.\n​🛡️ MODÉRATION ET CADRE LÉGAL :\nConformément à la Loi pour la Confiance dans l'Économie Numérique (LCEN), ce groupe fonctionne selon un principe de publication libre et de modération a posteriori. Les publications n'étant pas soumises à une validation préalable, la responsabilité éditoriale et légale des propos tenus incombe exclusivement à leurs auteurs.\n​L'équipe d'administration et de modération se réserve le droit de supprimer sans préavis tout contenu contraire à la présente charte dès lors qu'elle en prend connaissance.\nTout manquement grave ou répété aux règles d'ordre public entraînera un bannissement définitif.\n​L'équipe d'administration. Voir moins\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 18 septembre 2020 Voir plus\nTags\nTroc • Bénévolat\nCholet\nMembres \n \n· 11,1 K\nDeleted Account removed 28475 est admin. Ahmêd et 39 autres membres sont modérateurs.\nVoir tout\nActivité\n7 nouvelles publications aujourd’hui\n227 le mois dernier\n11 061 membres au total\n+ 184 la semaine dernière\nCréé le\nil y a 6 ans\nRègles de groupe des admins\n1\nPas de promotions, ni de spam\nOffrez plus que vous ne prenez au sein de ce groupe. L’auto-promotion, le spam et les liens non pertinents ne sont pas autorisés\n2\nLes dons d'animaux sont interdits\naucun don animal n'est toléré sur le groupe"
+    },
+    {
+      "id": "belfort.france",
+      "url": "https://www.facebook.com/groups/belfort.france/",
+      "name": "Tu sais que tu aimes Belfort, Valdoie, Bavilliers, Offemont quand...",
+      "text": " \nNombre de notifications non lues\n15\nGroupe géré par Belfort Association villes et régions de France\nTu sais que tu aimes Belfort, Valdoie, Bavilliers, Offemont quand...\nGroupe (Public)\n \n·\n28,8 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nPersonnes\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nGroupe sur les villes de Belfort, Valdoie, Bavilliers, Offemont...\nTu sais que tu viens de Belfort quand...\nSouhaitons la bienvenue aux nouveaux membres !\nLes publications doivent être approuvées, si votre publication est refusée automatiquement, vous pouvez essayer de la mettre en commentaire dans une des 3 publications hebdomadaires faites pour les cas urgents et l'actualité. Cette publication est postée le lundi, le jeudi et le samedi sur le fil du groupe. Merci Voir moins\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 11 septembre 2017. Dernière modification du nom le 9 février 2018. Voir plus\nBelfort\nMembres \n \n· 28,8 K\nAquitaine Association villes et régions de France et 5 autres membres sont admins.\nVoir tout\nActivité\n10 nouvelles publications aujourd’hui\n330 le mois dernier\n28 798 membres au total\n+ 17 la semaine dernière\nCréé le\nil y a 9 ans"
+    },
+    {
+      "id": "386588115677062",
+      "url": "https://www.facebook.com/groups/386588115677062/",
+      "name": "Entraide dans le Choletais.",
+      "text": " \nNombre de notifications non lues\n15\nEntraide dans le Choletais.\nGroupe (Public)\n \n·\n4,4 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nLe but de cette page est de s'entraider en pouvant poser des questions, des conseils, des Infos, des bons plans... Dans le respect de chacun.\nC'est ça être solidaire... Voir moins\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 20 septembre 2020 Voir plus\nMembres \n \n· 4,4 K\nLydie est admin. Cindy est modératrice.\nVoir tout\nActivité\n10 nouvelles publications aujourd’hui\n468 le mois dernier\n4 384 membres au total\n+ 21 la semaine dernière\nCréé le\nil y a 6 ans"
+    },
+    {
+      "id": "638037430628120",
+      "url": "https://www.facebook.com/groups/638037430628120/",
+      "name": "Entraide sur Montbéliard, Belfort, Héricourt et alentours",
+      "text": " \nNombre de notifications non lues\n15\nEntraide sur Montbéliard, Belfort, Héricourt et alentours\nGroupe (Public)\n \n·\n15,9 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nQuestions ouvertes\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nPlus\nÀ propos de ce groupe\nGroupe pour s’entraider.\nAucunes méchanceté ne sera toléré !\nLes racistes/islamophobes ne sont pas les bienvenus !\nGroupe de partage et d’entraide entres habitants du Pays de Montbéliard et\nalentours demander des conseils, des avis, des lieux ou ce balader, etc… Voir moins\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 31 juillet 2022. Dernière modification du nom le 1 mars 2026. Voir plus\nMontbéliard\nMembres \n \n· 15,9 K\nCeline et 8 autres membres sont admins.\nVoir tout\nActivité\n89 nouvelles publications aujourd’hui\n2 635 le mois dernier\n15 894 membres au total\n+ 214 la semaine dernière\nCréé le\nil y a 4 ans"
+    },
+    {
+      "id": "831311235008273",
+      "url": "https://www.facebook.com/groups/831311235008273/",
+      "name": "Territoire de Belfort 90",
+      "text": " \nNombre de notifications non lues\n15\nTerritoire de Belfort 90\nGroupe (Public)\n \n·\n5,4 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nDépartement 90 🦁\nFranche-Comté\nFrance 🇨🇵 Europe 🇪🇺 Monde 🌍\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 27 juillet 2023 Voir plus\nMembres \n \n· 5,4 K\nActivité\n40 nouvelles publications aujourd’hui\n1 013 le mois dernier\n5 398 membres au total\n+ 89 la semaine dernière\nCréé le\nil y a 3 ans"
+    },
+    {
+      "id": "844698202778091",
+      "url": "https://www.facebook.com/groups/844698202778091/",
+      "name": "Communauté Solidaire Territoire de BELFORT",
+      "text": " \nNombre de notifications non lues\n15\nGroupe géré par Marie Kevin\nCommunauté Solidaire Territoire de BELFORT\nGroupe (Public)\n \n·\n3,6 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nCommunauté Solidaire du Territoire de Belfort\naide au étudiants\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 9 avril 2021 Voir plus\nBelfort\nMembres \n \n· 3,6 K\nMarie est admin.\nVoir tout\nActivité\n4 nouvelles publications aujourd’hui\n113 le mois dernier\n3 572 membres au total\n+ 26 la semaine dernière\nCréé le\nil y a 5 ans"
+    },
+    {
+      "id": "43814347417",
+      "url": "https://www.facebook.com/groups/43814347417/",
+      "name": "Ville de Belfort",
+      "text": " \nNombre de notifications non lues\n15\nVille de Belfort\nGroupe (Public)\n \n·\n6,0 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nVous êtes originaire de Belfort?\nVous vivez à Belfort?\nVous aimez Belfort?\nPartageons des infos, des souvenirs, des contacts. Voir moins\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 5 janvier 2009 Voir plus\nMembres \n \n· 6,0 K\nSandrine est admin.\nVoir tout\nActivité\n5 nouvelles publications aujourd’hui\n194 le mois dernier\n5 999 membres au total\n+ 32 la semaine dernière\nCréé le\nil y a 17 ans"
+    },
+    {
+      "id": "403146940121417",
+      "url": "https://www.facebook.com/groups/403146940121417/",
+      "name": "On s'bouge à Saintes !",
+      "text": " \nNombre de notifications non lues\n15\nOn s'bouge à Saintes !\nGroupe (Public)\n \n·\n70,5 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nGroupe sur les actualités de Saintes.\nLa publicité concernant la ville et les commerçants est la bienvenue.\nCe groupe est libre de pensées et de paroles dans le respect de chacun bien sûr ! Voir moins\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 30 janvier 2018 Voir plus\nSaintes\nMembres \n \n· 70,5 K\nLaëtitia et 2 autres membres sont admins.\nVoir tout\nActivité\n242 nouvelles publications aujourd’hui\n5 786 le mois dernier\n70 549 membres au total\n+ 225 la semaine dernière\nCréé le\nil y a 8 ans\nRègles de groupe des admins\n1\nÊtre aimable et courtois\nCréer un environnement chaleureux, c’est notre responsabilité à tous. Traitons tout le monde avec respect. Il est normal d’avoir des débats constructifs, mais il est essentiel de rester aimable.\n2\nPas de discours haineux, ni de harcèlement\nFaites en sorte que tout le monde se sente en sécurité. Le harcèlement sous toutes ses formes est interdit et les commentaires dégradants qui portent sur l’origine ethnique, la religion, la culture, l’orientation sexuelle, le genre ou l’identité sexuelle ne sont pas tolérés.\n3\nPas d'annonce de vente d'animaux\nAucune annonce relative aux animaux ne sera admise. (hors recherche d'un animal perdu ou animal perdu vu)"
+    },
+    {
+      "id": "449468988424884",
+      "url": "https://www.facebook.com/groups/449468988424884/",
+      "name": "Dreux 28100 annonces offres et demandes",
+      "text": " \nNombre de notifications non lues\n15\nDreux 28100 annonces offres et demandes\nGroupe (Public)\n \n·\n23,9 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nAchats et ventes\nÀ la une\nDemande/offre d’aide\nPersonnes\nContenu multimédia\nÉvènements\nFichiers\nPlus\nÀ propos de ce groupe\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 25 septembre 2012 Voir plus\nDreux\nMembres \n \n· 23,9 K\nTania est admin.\nVoir tout\nActivité\n89 nouvelles publications aujourd’hui\n2 694 le mois dernier\n23 929 membres au total\n+ 98 la semaine dernière\nCréé le\nil y a 14 ans"
+    },
+    {
+      "id": "Dreux8100",
+      "error": "TimeoutError: locator.click: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('En voir plus', { exact: true }).first()\u001b[22m\n\u001b[2m    - locator resolved to <div tabindex=\"0\" role=\"button\" class=\"x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj xzsf02u x1s688f\">En voir plus</div>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n"
+    },
+    {
+      "id": "581623508615563",
+      "error": "TimeoutError: locator.click: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('En voir plus', { exact: true }).first()\u001b[22m\n\u001b[2m    - locator resolved to <div tabindex=\"0\" role=\"button\" class=\"x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj xzsf02u x1s688f\">En voir plus</div>\u001b[22m\n"
+    },
+    {
+      "id": "336574554389962",
+      "url": "https://www.facebook.com/groups/336574554389962/",
+      "name": "SOISSONS MA VILLE",
+      "text": " \nNombre de notifications non lues\n15\nSOISSONS MA VILLE\nGroupe (Public)\n \n·\n16,0 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 27 février 2021 Voir plus\nSoissons\nMembres \n \n· 16,0 K\nSab Rina est admin. Massinissa est modérateur.\nVoir tout\nActivité\n85 nouvelles publications aujourd’hui\n2 285 le mois dernier\n15 962 membres au total\n+ 107 la semaine dernière\nCréé le\nil y a 5 ans\nRègles de groupe des admins\n1\npas de propos racistes ni de dénigrement d'autrui"
+    },
+    {
+      "id": "263161225052792",
+      "url": "https://www.facebook.com/groups/263161225052792/",
+      "name": "SOISSONS ET LES AXONAIS",
+      "text": " \nNombre de notifications non lues\n15\nSOISSONS ET LES AXONAIS\nGroupe (Public)\n \n·\n11,6 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nEchange de photos anciennes ou recentes, retrouver des amis , dialogues, convivialite\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 6 mai 2020 Voir plus\nSoissons\nMembres \n \n· 11,6 K\nYolande est admin. Guylaine et Philippe sont modérateurs.\nVoir tout\nActivité\n12 nouvelles publications aujourd’hui\n363 le mois dernier\n11 603 membres au total\n+ 56 la semaine dernière\nCréé le\nil y a 6 ans\nRègles de groupe des admins\n1\nÊtre aimable et courtoise\nCréer un environnement chaleureux, c’est notre responsabilité à tous. Traitons tout le monde avec respect. Il est normal d’avoir des débats constructifs, mais il est essentiel de rester aimable.\n2\nPas de discours haineux, ni de harcèlement\nFaites en sorte que tout le monde se sente en sécurité. Le harcèlement sous toutes ses formes est interdit ainsi que les commentaires dégradants.\n3\nPublications\nNe pas publier plus de 10 photos par post.\n4\nPas de promotions, ni de spam\nOffrez plus que vous ne prenez au sein de ce groupe. L’auto-promotion, le spam et les liens non pertinents ne sont pas autorisés. Il est interdit également de publier des annonces pour faire connaître d'autres groupes, des liens vers des manifestations gratuites ou payantes n'ayant aucun rapport avec le groupe même si celles-ci ont lieu sur un site historique.Toute publication n'ayant aucun rapport avec le contenu du groupe sera immédiatement supprimée et l'auteur banni du groupe."
+    },
+    {
+      "id": "477990449745588",
+      "url": "https://www.facebook.com/groups/477990449745588/",
+      "name": "J'aime le grand Soissons",
+      "text": " \nNombre de notifications non lues\n15\nJ'aime le grand Soissons\nGroupe (Public)\n \n·\n13,7 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nÀ la une\nQuestions ouvertes\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nPlus\nÀ propos de ce groupe\nGroupe ouvert et libre sur le grand Soissons. Acy, Bagneux, Belleu, Berzy le sec, Billy sur Aisne, Chavigny, Courmelles, Crouy, Cuffies, Cuisy en almont, Juvigny, Leury, Mercin et vaux, Missy aux bois, Noyant et Aconin, Osly Courtil, Pasly, Ploisy, Pommiers, Septmonts, Serches, Sermoise, Soissons, Vauxbuin, Vauxrezis, Venizel, Villeneuve Saint Germain, Vregny. Voir moins\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 1 mars 2020. Dernière modification du nom le 25 juillet 2020. Voir plus\nSoissons\nMembres \n \n· 13,7 K\nCcile et Régis sont admins.\nVoir tout\nActivité\n59 nouvelles publications aujourd’hui\n1 715 le mois dernier\n13 697 membres au total\n+ 48 la semaine dernière\nCréé le\nil y a 6 ans\nRègles de groupe des admins\n1\nIci chacun est libre de s'exprimer!\nQuelque soit votre opinion, elle est la bienvenue si elle est exprimée dans le respect et la courtoisie.\n2\nSoyez aimable et courtois\nCréer un environnement chaleureux, c’est notre responsabilité à tous. Traitons tout le monde avec respect. Il est normal d’avoir des débats constructifs, mais il est essentiel de rester aimable."
+    },
+    {
+      "id": "1503338236616313",
+      "url": "https://www.facebook.com/groups/1503338236616313/",
+      "name": "Tu es de Blois si .",
+      "text": " \nNombre de notifications non lues\n15\nGroupe géré par Guillaume Boileau\nTu es de Blois si .\nGroupe (Public)\n \n·\n30,3 K membres\nRejoindre le groupe\nPartager\nPlus\nÀ propos\nDiscussion\nPersonnes\nÉvènements\nContenu multimédia\nFichiers\nÀ propos de ce groupe\nCe groupe est destiné à toutes et tous. Libre à chacun de publier des photos, des annonces ou faits divers de la vie autour de Blois.\nPublic\nTout le monde peut voir qui est dans le groupe et ce qui est publié.\nVisible\nTout le monde peut trouver ce groupe.\nHistorique\nGroupe créé le 13 novembre 2014 Voir plus\nBlois\nMembres \n \n· 30,3 K\nGuillaume est admin. Sandra et Gwenaelle sont modérateurs.\nVoir tout\nActivité\n108 nouvelles publications aujourd’hui\n3 607 le mois dernier\n30 324 membres au total\n+ 42 la semaine dernière\nCréé le\nil y a 11 ans\nRègles de groupe des admins\n1\nSoyez aimable et courtois(e)\nCréer un environnement chaleureux, c’est notre responsabilité à tous. Traitons tout le monde avec respect. Il est normal d’avoir des débats constructifs, mais il est essentiel de rester aimable.\n2\nPas de discours haineux, ni de harcèlement\nFaites en sorte que tout le monde se sente en sécurité. Le harcèlement sous toutes ses formes est interdit et les commentaires dégradants qui portent sur l’origine ethnique, la religion, la culture, l’orientation sexuelle, le genre ou l’identité sexuelle ne sont pas tolérés.\n3\nPas de spam\nOffrez plus que vous ne prenez au sein de ce groupe. Le contenu indésirable et les liens non pertinents ne sont pas autorisés.\n4\nRespecter la confidentialité de tous\nFaire partie de ce groupe implique une confiance mutuelle. Des discussions animées et authentiques font tout l’intérêt des groupes, mais elles peuvent aussi contenir des informations sensibles et personnelles. Ce qui est partagé dans le groupe doit rester dans le groupe.\n5\n- pas de promotions de pseudosciences\ntoutes promotions de contenu non vérifié de santé sont interdites. les promotions d'astrologie ou toute forme de divination sont formellement interdites. toutes dérives sectaires sont interdites\n6\nRevente de billets\nLa revente de billets à titre habituel ou sans l'autorisation de l'organisateur ou du producteur est interdite (article 313-6-2 du Code pénal)."
+    }
+  ],
+  "review_note": "L'envoi au groupe Entraide dans le Choletais (386588115677062) a initialement été rejeté par le contrôle automatique, qui citait une interdiction de promotions. Nouvelle lecture de la page À propos du groupe : bons plans autorisés, aucune interdiction affichée. L'interdiction figurait dans le groupe distinct Le Coin des Choletais (2630894133893568), exclu. Nouvelle tentative via le même contrôle acceptée."
+}

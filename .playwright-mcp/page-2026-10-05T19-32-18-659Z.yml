@@ -1,0 +1,130 @@
+- generic [ref=f87e5]:
+  - banner:
+    - generic [ref=f87e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f87e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f87e16]:
+      - generic [ref=f87e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Rechercher sur Facebook" [ref=f87e20]
+    - navigation "Facebook" [ref=f87e24]:
+      - list [ref=f87e25]:
+        - listitem [ref=f87e26]:
+          - link "Accueil" [ref=f87e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f87e33]:
+          - link "Reels" [ref=f87e36] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=f87e41]:
+          - link "Ami(e)s" [ref=f87e44] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=f87e48]:
+          - link "Marketplace" [ref=f87e51] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=f87e55]:
+          - link "Groupes" [ref=f87e58] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "Contrôles et paramètres du compte" [ref=f87e63]:
+      - button "Menu Facebook" [ref=f87e68] [cursor=pointer]
+      - button "Messenger" [ref=f87e75] [cursor=pointer]
+      - generic [ref=f87e81]:
+        - button "Notifications, 1 non lues" [ref=f87e82] [cursor=pointer]
+        - button [aria-hidden] [ref=f87e85] [cursor=pointer]:
+          - generic [ref=f87e86]:
+            - generic [ref=f87e87]: Nombre de notifications non lues
+            - generic [aria-hidden] [ref=f87e88]: "1"
+      - button "Votre profil" [ref=f87e91] [cursor=pointer]:
+        - img "Votre profil" [ref=f87e93]
+  - generic [ref=f87e107]:
+    - navigation "Zone où la totalité du contenu que vous avez créé dans le groupe est accessible" [ref=f87e108]:
+      - generic [ref=f87e109]:
+        - generic [ref=f87e113]:
+          - navigation "Fil d’Ariane" [ref=f87e115]:
+            - generic [ref=f87e118]:
+              - link "Aide en Maths" [ref=f87e120] [cursor=pointer]:
+                - /url: /groups/453926531378080/
+              - text: › Votre contenu
+          - generic [ref=f87e121]:
+            - heading "Votre contenu" [level=1] [ref=f87e124]
+            - generic [ref=f87e125]: Gérez et affichez vos publications dans le groupe. Les administrateurs et les modérateurs ont peut-être laissé des commentaires.
+        - generic [ref=f87e129]:
+          - link "En attente Indicateur de nouveau contenu 1 publication" [ref=f87e131] [cursor=pointer]:
+            - /url: /groups/453926531378080/my_pending_content/
+            - generic [ref=f87e139]:
+              - generic [ref=f87e140]: En attente
+              - generic [ref=f87e144]:
+                - generic [ref=f87e145]: Indicateur de nouveau contenu
+                - text: 1 publication
+          - link "Publié Indicateur de nouveau contenu 5 publications" [ref=f87e148] [cursor=pointer]:
+            - /url: /groups/453926531378080/my_posted_content/
+            - generic [ref=f87e156]:
+              - generic [ref=f87e157]: Publié
+              - generic [ref=f87e161]:
+                - generic [ref=f87e162]: Indicateur de nouveau contenu
+                - text: 5 publications
+          - link "Refusé" [ref=f87e165] [cursor=pointer]:
+            - /url: /groups/453926531378080/my_declined_content/
+          - link "Supprimé" [ref=f87e177] [cursor=pointer]:
+            - /url: /groups/453926531378080/my_removed_content/
+    - main "Zone montrant tout votre contenu pour la catégorie sélectionnée" [ref=f87e188]:
+      - main [ref=f87e191]:
+        - generic [ref=f87e194]:
+          - generic [ref=f87e198]:
+            - generic [ref=f87e200]:
+              - text: En attente
+              - generic [ref=f87e201]:
+                - generic [ref=f87e202]: ·
+                - text: "1"
+            - img "Toute publication envoyée au groupe apparaîtra ici jusqu’à son approbation ou son rejet." [ref=f87e206]
+            - combobox "Trier le contenu du groupe en attente" [ref=f87e210] [cursor=pointer]:
+              - generic [ref=f87e211]: Les plus récents d’abord
+          - article [ref=f87e219]:
+            - generic [ref=f87e227]:
+              - generic [ref=f87e229]:
+                - link [aria-hidden] [ref=f87e232] [cursor=pointer]:
+                  - /url: /groups/453926531378080/user/100003699299074/?__cft__[0]=AZhLDhGodT1i-urLMs0YTfoIZl5E7N5o-WwvzHxACZvH5HjdzFG-6L00XvZm_9yXL1UpEd3r4HHmYvovMmTRurBP_F28MGMCt9MAhJeXMy7sXQ3jevws83RuG626F_X2YkDtRcX2QTfmf1kw&__tn__=%3C%2CP-R
+                  - link [ref=f87e237]:
+                    - /url: /groups/453926531378080/user/100003699299074/?__cft__[0]=AZhLDhGodT1i-urLMs0YTfoIZl5E7N5o-WwvzHxACZvH5HjdzFG-6L00XvZm_9yXL1UpEd3r4HHmYvovMmTRurBP_F28MGMCt9MAhJeXMy7sXQ3jevws83RuG626F_X2YkDtRcX2QTfmf1kw&__tn__=%3C%3C%2CP-R
+                - generic [ref=f87e244]:
+                  - heading "Dani Noti a publié sur Aide en Maths" [level=3] [ref=f87e248]:
+                    - generic [ref=f87e250]:
+                      - link "Dani Noti" [ref=f87e256] [cursor=pointer]:
+                        - /url: /groups/453926531378080/user/100003699299074/?__cft__[0]=AZhLDhGodT1i-urLMs0YTfoIZl5E7N5o-WwvzHxACZvH5HjdzFG-6L00XvZm_9yXL1UpEd3r4HHmYvovMmTRurBP_F28MGMCt9MAhJeXMy7sXQ3jevws83RuG626F_X2YkDtRcX2QTfmf1kw&__tn__=-UC%2CP-R
+                      - generic [ref=f87e260]: a publié sur
+                      - link "Aide en Maths" [ref=f87e264] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/453926531378080/?__cft__[0]=AZhLDhGodT1i-urLMs0YTfoIZl5E7N5o-WwvzHxACZvH5HjdzFG-6L00XvZm_9yXL1UpEd3r4HHmYvovMmTRurBP_F28MGMCt9MAhJeXMy7sXQ3jevws83RuG626F_X2YkDtRcX2QTfmf1kw&__tn__=-UC%2CP-R
+                  - generic [ref=f87e267]:
+                    - link "22 septembre à 18:15" [ref=f87e271] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/453926531378080/posts/27940961515581211/?__cft__[0]=AZhLDhGodT1i-urLMs0YTfoIZl5E7N5o-WwvzHxACZvH5HjdzFG-6L00XvZm_9yXL1UpEd3r4HHmYvovMmTRurBP_F28MGMCt9MAhJeXMy7sXQ3jevws83RuG626F_X2YkDtRcX2QTfmf1kw&__tn__=%2CO%2CP-R
+                    - generic [ref=f87e272]: ·
+                    - 'img "Partagé avec : Groupe public" [ref=f87e278]'
+                - button "Actions pour cette publication de Dani Noti" [ref=f87e286] [cursor=pointer]
+              - generic [ref=f87e290]:
+                - generic [ref=f87e298]:
+                  - generic [ref=f87e299]:
+                    - img "📚" [ref=f87e301]
+                    - text: Parents de collégiens, découvrez ExoDéclic !
+                  - generic [ref=f87e302]: Votre enfant est au collège et vous recherchez un moyen simple et efficace de l’aider à progresser en mathématiques et en physique-chimie ?
+                  - generic [ref=f87e303]: J’ai développé ExoDéclic, une plateforme de révision gratuite destinée aux élèves de la 6e à la 3e, accessible sur ordinateur, tablette et téléphone.
+                  - generic [ref=f87e304]: "Au programme :"
+                  - generic [ref=f87e305]:
+                    - img "✅" [ref=f87e307]
+                    - text: Des cours clairs pour comprendre les notions essentielles.…
+                    - button "En voir plus" [ref=f87e308] [cursor=pointer]
+                - generic [ref=f87e310]:
+                  - generic [ref=f87e312]:
+                    - generic [ref=f87e314]:
+                      - generic [ref=f87e315]: exodeclic.fr
+                      - generic [ref=f87e317]: ExoDéclic — Cours et exercices corrigés du collège
+                    - link "exodeclic.fr ExoDéclic — Cours et exercices corrigés du collège" [ref=f87e321] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.exodeclic.fr%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTEAcGRvZgVicmlkETA1Y2Q0eXA5Ylh6b0pRVngwc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHi6oXipsVgKz8ev0nEpz16NJpH8dyRwA1WxZ9MrVczHbmnV2wqK8fnEFZfyu_aem_vsxFWKTwZPG4pcWnH8og7w&h=AUAw2pS4KRNv-XG2Df8klb9Zm5irrH3oVIPyLL94E77YnF-zLkga39Z0tzLwuOjm-vOxicNphegHVp-01D241xcCib7rkE0pF6pBpHOElSJB2dvKg72Cr8V6m5jBYOxrJ7LdDmjBRn-7FohUNTTA&__tn__=H-R&c[0]=AUDv50O3LVJOsEgmoE9HosRRcDTeBdjy30cOA6udyvTCaHbrd9KiC8wheUOYBqi4pBbcopYjz3oxs1UoHgPbSx6WQrEtvw1PaPnFe5DpKmdLZGY7ZGnehjhMVs_xgdzmMDC7b9VSnGU1cATyK4zWjsImZhUxzdNkGrFH494xIoyi3Yw
+                  - button "Plus" [ref=f87e323] [cursor=pointer]
+              - generic [ref=f87e332]:
+                - button "Modifier" [ref=f87e334] [cursor=pointer]
+                - button "Supprimer" [ref=f87e339] [cursor=pointer]

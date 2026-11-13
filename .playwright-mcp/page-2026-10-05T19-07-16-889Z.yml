@@ -1,0 +1,152 @@
+- generic [ref=e5]:
+  - banner:
+    - generic [ref=e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Rechercher sur Facebook" [ref=e20] [cursor=pointer]
+    - navigation "Facebook" [ref=e24]:
+      - list [ref=e25]:
+        - listitem [ref=e26]:
+          - link "Accueil" [ref=e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e33]:
+          - link "Reels" [ref=e36] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=e41]:
+          - link "Ami(e)s" [ref=e44] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=e48]:
+          - link "Marketplace" [ref=e51] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=e55]:
+          - link "Groupes" [ref=e59] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "Contrôles et paramètres du compte" [ref=e64]:
+      - button "Menu Facebook" [ref=e69] [cursor=pointer]
+      - button "Messenger" [ref=e76] [cursor=pointer]
+      - generic [ref=e82]:
+        - button "Notifications, 1 non lues" [ref=e83] [cursor=pointer]
+        - button [aria-hidden] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]:
+            - generic [ref=e88]: Nombre de notifications non lues
+            - generic [aria-hidden] [ref=e89]: "1"
+      - button "Votre profil" [ref=e92] [cursor=pointer]:
+        - img "Votre profil" [ref=e94]
+  - generic [ref=e1462]:
+    - region "Filtres de résultats" [ref=e1463]:
+      - generic [ref=e1464]:
+        - heading "Groupes" [active] [level=1] [ref=e1472]
+        - combobox "Rechercher des groupes" [ref=e1479]: Quand tu vis à Deuil
+        - generic [ref=e1484]:
+          - heading "Filtres" [level=2] [ref=e1498]
+          - list [ref=e1502]:
+            - listitem [ref=e1503]:
+              - link "Tous" [ref=e1505] [cursor=pointer]:
+                - /url: /groups/search/groups_home/?q=Quand%20tu%20vis%20%C3%A0%20Deuil&__rsidv2__=f27e76be-14db-4413-a0f2-9d6589805412&__tsid__=0.48731857429250547&__epa__=SERP_TAB&__eps__=GROUPS_HOME_SERP_ALL_TAB
+            - listitem [ref=e1519]:
+              - link "Groupes" [ref=e1521] [cursor=pointer]:
+                - /url: /groups/search/groups/?q=Quand%20tu%20vis%20%C3%A0%20Deuil&__rsidv2__=f27e76be-14db-4413-a0f2-9d6589805412&__tsid__=0.48731857429250547&__epa__=SERP_TAB&__eps__=GROUPS_HOME_SERP_ALL_TAB
+            - listitem [ref=e1533]:
+              - link "Publications du groupe" [ref=e1535] [cursor=pointer]:
+                - /url: /groups/search/group_posts/?q=Quand%20tu%20vis%20%C3%A0%20Deuil&__rsidv2__=f27e76be-14db-4413-a0f2-9d6589805412&__tsid__=0.48731857429250547&__epa__=SERP_TAB&__eps__=GROUPS_HOME_SERP_ALL_TAB&filters=eyJycF9hdXRob3IiOiJ7XCJuYW1lXCI6XCJteV9ncm91cHNfcG9zdHNcIixcImFyZ3NcIjpcIlwifSJ9
+    - main "Résultats de la recherche" [ref=e1547]:
+      - feed [ref=e1552]:
+        - article [ref=e1558]:
+          - generic [ref=e1562]:
+            - link "Photo de profil de Groupe de Deuil-la-Barre" [ref=e1566] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/583453256085804/?__tn__=%3C
+              - img "Groupe de Deuil-la-Barre" [ref=e1568]
+            - generic [ref=e1572]:
+              - generic [ref=e1573]:
+                - generic [ref=e1575]:
+                  - link [aria-hidden] [ref=e1580] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/583453256085804/
+                    - text: Groupe de Deuil-la-Barre
+                  - generic [ref=e1581]: Public · 8,5 K membres · Plus de 30 publications par jour
+                - generic [ref=e1587]:
+                  - list [ref=e1589]:
+                    - listitem [ref=e1590]:
+                      - img "Patricia Gonzalez" [ref=e1592]
+                    - listitem [ref=e1596]:
+                      - img "David Castro" [ref=e1598]
+                    - listitem [ref=e1602]:
+                      - img "Asma Yousfi Bouallagui" [ref=e1604]
+                  - generic [ref=e1608]: 3 amis en sont membres
+              - button "Rejoindre le groupe Groupe de Deuil-la-Barre" [ref=e1616] [cursor=pointer]:
+                - generic [ref=e1617]: Rejoindre
+        - article [ref=e1625]:
+          - generic [ref=e1629]:
+            - link "Photo de profil de Groupe de Deuil-la Barre & Environs & Actualités & Échanges" [ref=e1633] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/405649745020639/?__tn__=%3C
+              - img "Groupe de Deuil-la Barre & Environs & Actualités & Échanges" [ref=e1635]
+            - generic [ref=e1639]:
+              - generic [ref=e1642]:
+                - link [aria-hidden] [ref=e1647] [cursor=pointer]:
+                  - /url: https://www.facebook.com/groups/405649745020639/
+                  - text: Groupe de Deuil-la Barre & Environs & Actualités & Échanges
+                - generic [ref=e1648]: Public · 996 membres · 8 publications par jour
+              - button "Rejoindre le groupe Groupe de Deuil-la Barre & Environs & Actualités & Échanges" [ref=e1657] [cursor=pointer]:
+                - generic [ref=e1658]: Rejoindre
+        - article [ref=e1666]:
+          - generic [ref=e1670]:
+            - link "Photo de profil de Groupe d'Argenteuil" [ref=e1674] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/197532182474276/?__tn__=%3C
+              - img "Groupe d'Argenteuil" [ref=e1676]
+            - generic [ref=e1680]:
+              - generic [ref=e1681]:
+                - generic [ref=e1683]:
+                  - link [aria-hidden] [ref=e1688] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/197532182474276/
+                    - text: Groupe d'Argenteuil
+                  - generic [ref=e1689]: Public · 37 K membres · Plus de 30 publications par jour
+                - generic [ref=e1695]:
+                  - list [ref=e1697]:
+                    - listitem [ref=e1698]:
+                      - img "Zine Ou" [ref=e1700]
+                  - generic [ref=e1704]: 1 ami(e) en est membre
+              - button "Rejoindre le groupe Groupe d'Argenteuil" [ref=e1712] [cursor=pointer]:
+                - generic [ref=e1713]: Rejoindre
+        - article [ref=e1721]:
+          - generic [ref=e1725]:
+            - link "Photo de profil de Vivre après un Deuil" [ref=e1729] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/365352972913437/?__tn__=%3C
+              - img "Vivre après un Deuil" [ref=e1731]
+            - generic [ref=e1735]:
+              - generic [ref=e1736]:
+                - generic [ref=e1738]:
+                  - link [aria-hidden] [ref=e1743] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/365352972913437/
+                    - text: Vivre après un Deuil
+                  - generic [ref=e1744]: Public · 230 K membres · Plus de 40 publications par jour
+                - generic [ref=e1750]:
+                  - list [ref=e1752]:
+                    - listitem [ref=e1753]:
+                      - img "LàaDy Jay" [ref=e1755]
+                  - generic [ref=e1759]: 1 ami(e) en est membre
+              - button "Rejoindre le groupe Vivre après un Deuil" [ref=e1767] [cursor=pointer]:
+                - generic [ref=e1768]: Rejoindre
+        - article [ref=e1776]:
+          - generic [ref=e1780]:
+            - link "Photo de profil de Tu Sais Que Tu Viens Du Val D Argenteuil Quand....." [ref=e1784] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/293427924152850/?__tn__=%3C
+              - img "Tu Sais Que Tu Viens Du Val D Argenteuil Quand....." [ref=e1786]
+            - generic [ref=e1790]:
+              - generic [ref=e1793]:
+                - link [aria-hidden] [ref=e1798] [cursor=pointer]:
+                  - /url: https://www.facebook.com/groups/293427924152850/
+                  - text: Tu Sais Que Tu Viens Du Val D Argenteuil Quand.....
+                - generic [ref=e1799]: Privé · 2,7 K membres
+              - button "Rejoindre le groupe Tu Sais Que Tu Viens Du Val D Argenteuil Quand....." [ref=e1808] [cursor=pointer]:
+                - generic [ref=e1809]: Rejoindre
+        - article [ref=e1815]:
+          - status "Chargement…" [ref=e1817]
+  - button "Nouveau message" [ref=e1458] [cursor=pointer]

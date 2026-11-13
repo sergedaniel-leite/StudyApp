@@ -1,0 +1,181 @@
+- generic [ref=f33e5]:
+  - banner:
+    - generic [ref=f33e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f33e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f33e16]:
+      - generic [ref=f33e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Rechercher sur Facebook" [ref=f33e20]
+    - navigation "Facebook" [ref=f33e24]:
+      - list [ref=f33e25]:
+        - listitem [ref=f33e26]:
+          - link "Accueil" [ref=f33e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f33e33]:
+          - link "Reels" [ref=f33e36] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=f33e41]:
+          - link "Ami(e)s" [ref=f33e44] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=f33e48]:
+          - link "Marketplace" [ref=f33e51] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=f33e55]:
+          - link "Groupes" [ref=f33e58] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "Contrôles et paramètres du compte" [ref=f33e63]:
+      - button "Menu Facebook" [ref=f33e68] [cursor=pointer]
+      - button "Messenger" [ref=f33e75] [cursor=pointer]
+      - generic [ref=f33e81]:
+        - button "Notifications, 1 non lues" [ref=f33e82] [cursor=pointer]
+        - button [aria-hidden] [ref=f33e85] [cursor=pointer]:
+          - generic [ref=f33e86]:
+            - generic [ref=f33e87]: Nombre de notifications non lues
+            - generic [aria-hidden] [ref=f33e88]: "1"
+      - button "Votre profil" [ref=f33e91] [cursor=pointer]:
+        - img "Votre profil" [ref=f33e93]
+  - generic [ref=f33e107]:
+    - navigation [ref=f33e108]:
+      - generic [ref=f33e109]:
+        - generic [ref=f33e113]:
+          - navigation [ref=f33e115]:
+            - generic [ref=f33e118]:
+              - link [ref=f33e120] [cursor=pointer]:
+                - /url: /groups/lesamisdedeuillabarre/
+                - text: Bienvenue à Deuil-La Barre
+              - text: › Votre contenu
+          - generic [ref=f33e121]:
+            - heading [level=1] [ref=f33e124]: Votre contenu
+            - generic [ref=f33e125]: Gérez et affichez vos publications dans le groupe. Les administrateurs et les modérateurs ont peut-être laissé des commentaires.
+        - generic [ref=f33e129]:
+          - link [ref=f33e131] [cursor=pointer]:
+            - /url: /groups/lesamisdedeuillabarre/my_pending_content/
+            - generic [ref=f33e139]:
+              - generic [ref=f33e140]: En attente
+              - generic [ref=f33e144]:
+                - generic [ref=f33e145]: Indicateur de nouveau contenu
+                - text: 1 publication
+          - link [ref=f33e148] [cursor=pointer]:
+            - /url: /groups/lesamisdedeuillabarre/my_posted_content/
+            - generic [ref=f33e156]:
+              - generic [ref=f33e157]: Publié
+              - generic [ref=f33e161]:
+                - generic [ref=f33e162]: Indicateur de nouveau contenu
+                - text: 17 publications
+          - link [ref=f33e165] [cursor=pointer]:
+            - /url: /groups/lesamisdedeuillabarre/my_declined_content/
+            - generic [ref=f33e166]: Refusé avec avis
+          - link [ref=f33e177] [cursor=pointer]:
+            - /url: /groups/lesamisdedeuillabarre/my_removed_content/
+            - generic [ref=f33e178]: Supprimés avec avis
+    - main [ref=f33e188]:
+      - main [ref=f33e191]:
+        - generic [ref=f33e194]:
+          - generic [ref=f33e198]:
+            - generic [ref=f33e200]:
+              - text: En attente
+              - generic [ref=f33e201]:
+                - generic [ref=f33e202]: ·
+                - text: "1"
+            - combobox [ref=f33e210] [cursor=pointer]:
+              - generic [ref=f33e211]: Les plus récents d’abord
+          - article [ref=f33e219]:
+            - generic [ref=f33e227]:
+              - generic [ref=f33e229]:
+                - link [aria-hidden] [ref=f33e232] [cursor=pointer]:
+                  - /url: /groups/1887654424814411/user/100003699299074/?__cft__[0]=AZiAbo6oHPF7mHXfDIPeYYWtUVDSxvkc179SwMZVP0ReVROKDXi7e-gbddt_G49pimO-_4LVYt0V6-t-Y-o2fNBlmyrpxnfEn_r6U-gcA8Qc2n7dZ-sXvCBmEQQ0UayEiGjh-PdAvBMILeLU&__tn__=%3C%2CP-R
+                  - link [ref=f33e237]:
+                    - /url: /groups/1887654424814411/user/100003699299074/?__cft__[0]=AZiAbo6oHPF7mHXfDIPeYYWtUVDSxvkc179SwMZVP0ReVROKDXi7e-gbddt_G49pimO-_4LVYt0V6-t-Y-o2fNBlmyrpxnfEn_r6U-gcA8Qc2n7dZ-sXvCBmEQQ0UayEiGjh-PdAvBMILeLU&__tn__=%3C%3C%2CP-R
+                - generic [ref=f33e244]:
+                  - heading [level=3] [ref=f33e248]:
+                    - generic [ref=f33e250]:
+                      - link [ref=f33e256] [cursor=pointer]:
+                        - /url: /groups/1887654424814411/user/100003699299074/?__cft__[0]=AZiAbo6oHPF7mHXfDIPeYYWtUVDSxvkc179SwMZVP0ReVROKDXi7e-gbddt_G49pimO-_4LVYt0V6-t-Y-o2fNBlmyrpxnfEn_r6U-gcA8Qc2n7dZ-sXvCBmEQQ0UayEiGjh-PdAvBMILeLU&__tn__=-UC%2CP-R
+                        - text: Dani Noti
+                      - generic [ref=f33e260]: a publié sur
+                      - link [ref=f33e264] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/lesamisdedeuillabarre/?__cft__[0]=AZiAbo6oHPF7mHXfDIPeYYWtUVDSxvkc179SwMZVP0ReVROKDXi7e-gbddt_G49pimO-_4LVYt0V6-t-Y-o2fNBlmyrpxnfEn_r6U-gcA8Qc2n7dZ-sXvCBmEQQ0UayEiGjh-PdAvBMILeLU&__tn__=-UC%2CP-R
+                        - text: Bienvenue à Deuil-La Barre
+                  - generic [ref=f33e267]:
+                    - generic [ref=f33e270]:
+                      - generic [aria-hidden] [ref=f33e271]: il y a 4 jours
+                      - link [ref=f33e272] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/lesamisdedeuillabarre/posts/4669035986676227/?__cft__[0]=AZiAbo6oHPF7mHXfDIPeYYWtUVDSxvkc179SwMZVP0ReVROKDXi7e-gbddt_G49pimO-_4LVYt0V6-t-Y-o2fNBlmyrpxnfEn_r6U-gcA8Qc2n7dZ-sXvCBmEQQ0UayEiGjh-PdAvBMILeLU&__tn__=%2CO%2CP-R
+                        - text: 4 j
+                    - generic [ref=f33e273]: ·
+                - button [ref=f33e284] [cursor=pointer]
+              - generic [ref=f33e288]:
+                - generic [ref=f33e292]:
+                  - strong [ref=f33e299]: Votre enfant est au collège ?
+                  - generic [ref=f33e302]:
+                    - text: J’ai créé
+                    - strong [ref=f33e304]: ExoDéclic
+                    - text: ", un site gratuit pour progresser en"
+                    - strong [ref=f33e306]: maths et physique-chimie
+                    - text: ", de la 6e à la 3e"
+                  - generic [ref=f33e307]: cours, exercices corrigés, indices et suivi de progression.
+                  - button [ref=f33e309] [cursor=pointer]: Voir plus
+                - link [ref=f33e312] [cursor=pointer]:
+                  - /url: https://www.facebook.com/photo/?fbid=4108842372582365&set=gm.4669035986676227&idorvanity=1887654424814411&__cft__[0]=AZiAbo6oHPF7mHXfDIPeYYWtUVDSxvkc179SwMZVP0ReVROKDXi7e-gbddt_G49pimO-_4LVYt0V6-t-Y-o2fNBlmyrpxnfEn_r6U-gcA8Qc2n7dZ-sXvCBmEQQ0UayEiGjh-PdAvBMILeLU&__tn__=EH-R
+              - generic [ref=f33e322]:
+                - button [ref=f33e324] [cursor=pointer]:
+                  - generic [ref=f33e325]: Modifier
+                - button [ref=f33e329] [cursor=pointer]:
+                  - generic [ref=f33e330]: Supprimer
+  - dialog [ref=f33e341]:
+    - generic [ref=f33e344]:
+      - generic [ref=f33e347]:
+        - generic [ref=f33e348]:
+          - dialog "Modifier la publication" [ref=f33e349]:
+            - heading "Modifier la publication" [level=2] [ref=f33e351]
+            - button "Fermer la boîte de dialogue de l’éditeur" [ref=f33e357] [cursor=pointer]
+          - generic [ref=f33e360]:
+            - link "Journal de Dani Noti" [ref=f33e362] [cursor=pointer]:
+              - /url: https://www.facebook.com/dani.noti.5?__tn__=%3C
+            - generic [ref=f33e368]:
+              - generic [ref=f33e369]: Dani Noti
+              - button "Modifier la confidentialité. Partage avec Groupe privé." [disabled] [ref=f33e375]:
+                - generic [ref=f33e376]: Groupe privé
+        - generic [ref=f33e386]:
+          - textbox [ref=f33e390]:
+            - paragraph [ref=f33e391]: 📚 Votre enfant bloque sur ses exercices de maths ?
+            - paragraph [ref=f33e392]
+            - paragraph [ref=f33e393]: J’ai créé ExoDéclic, un site gratuit pour progresser en maths et physique-chimie, de la 6e à la 3e.
+            - paragraph [ref=f33e394]
+            - paragraph [ref=f33e395]: ✅ Cours clairs
+            - paragraph [ref=f33e396]: ✏️ Exercices corrigés
+            - paragraph [ref=f33e397]: 💡 Indices et suivi de progression
+            - paragraph [ref=f33e398]
+            - paragraph [ref=f33e399]: 👉 exodeclic.fr
+            - paragraph [ref=f33e400]
+            - paragraph [ref=f33e401]: Vos retours sont les bienvenus !
+          - button "Emoji" [ref=f33e408] [cursor=pointer]:
+            - img "Emoji" [ref=f33e414]
+          - generic [ref=f33e416]:
+            - group "Contenu multimédia joint" [ref=f33e417]:
+              - img "exo.JPG" [ref=f33e421]
+              - button "Modifier le contenu multimédia" [ref=f33e426] [cursor=pointer]:
+                - generic [ref=f33e427]: Modifier
+            - button "Supprimer la pièce jointe de la publication" [ref=f33e433] [cursor=pointer]
+        - generic [ref=f33e437]:
+          - generic [ref=f33e438]:
+            - button "Ajouter à votre publication" [ref=f33e440] [cursor=pointer]
+            - generic [ref=f33e442]:
+              - button "Photo/Vidéo" [ref=f33e446] [cursor=pointer]
+              - button "Identifier des personnes" [ref=f33e456] [cursor=pointer]
+              - button "Je suis là" [ref=f33e466] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f33e476] [cursor=pointer]
+              - button "Autres options de publication" [ref=f33e486] [cursor=pointer]
+          - button "Enregistrer" [disabled] [active] [ref=f33e495]
+      - generic [ref=f33e499]:
+        - alert [ref=f33e500]: Enregistrement
+        - status "Chargement…" [ref=f33e501]
+        - generic [ref=f33e503]: Enregistrement
+  - button "Nouveau message" [ref=f33e507] [cursor=pointer]

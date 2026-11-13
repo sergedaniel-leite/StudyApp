@@ -1,0 +1,811 @@
+- generic [ref=f27e1]:
+  - generic [ref=f27e5]:
+    - banner:
+      - generic [ref=f27e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f27e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f27e16]:
+        - generic [ref=f27e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f27e20]
+      - navigation "Facebook" [ref=f27e24]:
+        - list [ref=f27e25]:
+          - listitem [ref=f27e26]:
+            - link "Accueil" [ref=f27e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f27e33]:
+            - link "Reels" [ref=f27e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f27e41]:
+            - link "Ami(e)s" [ref=f27e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f27e48]:
+            - link "Marketplace" [ref=f27e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f27e55]:
+            - link "Groupes" [ref=f27e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f27e63]:
+        - button "Menu Facebook" [ref=f27e68] [cursor=pointer]
+        - button "Messenger" [ref=f27e75] [cursor=pointer]
+        - generic [ref=f27e81]:
+          - button "Notifications, 15 non lues" [ref=f27e82] [cursor=pointer]
+          - button [aria-hidden] [ref=f27e85] [cursor=pointer]:
+            - generic [ref=f27e86]:
+              - generic [ref=f27e87]: Nombre de notifications non lues
+              - generic [aria-hidden] [ref=f27e88]: "15"
+        - button "Votre profil" [ref=f27e91] [cursor=pointer]:
+          - img "Votre profil" [ref=f27e93]
+    - main [ref=f27e107]:
+      - generic [ref=f27e108]:
+        - link [ref=f27e120] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=10232836136275744&set=p.10232836136275744
+        - generic [ref=f27e129]:
+          - generic [ref=f27e133]:
+            - generic [ref=f27e135]:
+              - heading [level=1] [ref=f27e137]:
+                - generic [ref=f27e138]: J'aime ma ville, Épinal
+              - generic [ref=f27e144]:
+                - generic [ref=f27e145]: Groupe (Public)
+                - generic [ref=f27e151]: ·
+                - link [ref=f27e155] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/members/
+                  - text: 8,1 K membres
+            - list [ref=f27e159]:
+              - listitem [ref=f27e160]:
+                - link [ref=f27e164] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100079673634542/
+              - listitem [ref=f27e170]:
+                - link [ref=f27e174] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100095589124110/
+              - listitem [ref=f27e180]:
+                - link [ref=f27e184] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100095413934945/
+              - listitem [ref=f27e190]:
+                - link [ref=f27e194] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100095362485755/
+              - listitem [ref=f27e200]:
+                - link [ref=f27e204] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100095143822583/
+              - listitem [ref=f27e210]:
+                - link [ref=f27e214] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100095138185525/
+              - listitem [ref=f27e220]:
+                - link [ref=f27e224] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100095068899159/
+              - listitem [ref=f27e230]:
+                - link [ref=f27e234] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100095052104652/
+              - listitem [ref=f27e240]:
+                - link [ref=f27e244] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100095020993219/
+              - listitem [ref=f27e250]:
+                - link [ref=f27e254] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094971160536/
+              - listitem [ref=f27e260]:
+                - link [ref=f27e264] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094784139130/
+              - listitem [ref=f27e270]:
+                - link [ref=f27e274] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094752886443/
+              - listitem [ref=f27e280]:
+                - link [ref=f27e284] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094675261975/
+              - listitem [ref=f27e290]:
+                - link [ref=f27e294] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094669790636/
+              - listitem [ref=f27e300]:
+                - link [ref=f27e304] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094651847727/
+              - listitem [ref=f27e310]:
+                - link [ref=f27e314] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094606253859/
+              - listitem [ref=f27e320]:
+                - link [ref=f27e324] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094527575902/
+              - listitem [ref=f27e330]:
+                - link [ref=f27e334] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094437275104/
+              - listitem [ref=f27e341]:
+                - link [ref=f27e345] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094417059235/
+              - listitem [ref=f27e352]:
+                - link [ref=f27e356] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/user/100094391715734/
+              - listitem:
+                - link [ref=f27e362] [cursor=pointer]:
+                  - /url: /groups/1597504237668086/members/
+          - generic [ref=f27e368]:
+            - button [ref=f27e371] [cursor=pointer]:
+              - generic [ref=f27e372]: Inviter
+            - button [ref=f27e378] [cursor=pointer]:
+              - generic [ref=f27e379]: Partager
+            - button [ref=f27e386] [cursor=pointer]:
+              - generic [ref=f27e387]: Membre
+        - generic [ref=f27e398]:
+          - generic [ref=f27e401]:
+            - heading [level=2] [ref=f27e402]:
+              - generic [ref=f27e403]: Groupes associés
+            - link [ref=f27e404] [cursor=pointer]:
+              - /url: /groups/discover/
+              - generic [ref=f27e405]: Découvrir plus de groupes
+          - generic [ref=f27e407]:
+            - generic [aria-hidden]:
+              - button [disabled]
+            - generic [ref=f27e410]:
+              - generic [ref=f27e417]:
+                - generic [ref=f27e419]:
+                  - link [ref=f27e421] [cursor=pointer]:
+                    - /url: /groups/138436439550205/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e426]:
+                    - link [ref=f27e432] [cursor=pointer]:
+                      - /url: /groups/138436439550205/?action_source=group_mall_recommendation_affordance
+                      - text: Language Exchange In Taiwan 語言交換在台灣(LEIT)
+                    - generic [ref=f27e433]: 142 K membres • 5 publications par jour
+                    - generic [ref=f27e435]: Groupe (Public)
+                  - button [ref=f27e445] [cursor=pointer]:
+                    - generic [ref=f27e446]: Rejoindre le groupe
+                - button [ref=f27e451] [cursor=pointer]
+              - generic [ref=f27e459]:
+                - generic [ref=f27e461]:
+                  - link [ref=f27e463] [cursor=pointer]:
+                    - /url: /groups/321573953848/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e468]:
+                    - link [ref=f27e474] [cursor=pointer]:
+                      - /url: /groups/321573953848/?action_source=group_mall_recommendation_affordance
+                      - text: SNCF - les usagers de la ligne H (entraide)
+                    - generic [ref=f27e475]: 26 K membres • 3 publications par jour
+                    - generic [ref=f27e477]: Groupe (Public)
+                  - button [ref=f27e487] [cursor=pointer]:
+                    - generic [ref=f27e488]: Rejoindre le groupe
+                - button [ref=f27e493] [cursor=pointer]
+              - generic [ref=f27e501]:
+                - generic [ref=f27e503]:
+                  - link [ref=f27e505] [cursor=pointer]:
+                    - /url: /groups/472456476948665/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e510]:
+                    - link [ref=f27e516] [cursor=pointer]:
+                      - /url: /groups/472456476948665/?action_source=group_mall_recommendation_affordance
+                      - text: Fitmates - randonnées île de France
+                    - generic [ref=f27e517]: 94 K membres • 2 publications par jour
+                    - generic [ref=f27e519]: Groupe (Public)
+                  - button [ref=f27e529] [cursor=pointer]:
+                    - generic [ref=f27e530]: Rejoindre le groupe
+                - button [ref=f27e535] [cursor=pointer]
+              - generic [ref=f27e543]:
+                - generic [ref=f27e545]:
+                  - link [ref=f27e547] [cursor=pointer]:
+                    - /url: /groups/211991288860352/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e552]:
+                    - link [ref=f27e558] [cursor=pointer]:
+                      - /url: /groups/211991288860352/?action_source=group_mall_recommendation_affordance
+                      - text: "FSIT: Foreign Students in Taiwan"
+                    - generic [ref=f27e559]: 18 K membres
+                    - generic [ref=f27e561]: Groupe (Privé)
+                  - button [ref=f27e572] [cursor=pointer]:
+                    - generic [ref=f27e573]: Rejoindre le groupe
+                - button [ref=f27e578] [cursor=pointer]
+              - generic [ref=f27e586]:
+                - generic [ref=f27e588]:
+                  - link [ref=f27e590] [cursor=pointer]:
+                    - /url: /groups/329759343787003/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e595]:
+                    - link [ref=f27e601] [cursor=pointer]:
+                      - /url: /groups/329759343787003/?action_source=group_mall_recommendation_affordance
+                      - text: "Taipei: Buy, Sell, Trade"
+                    - generic [ref=f27e602]: 45 K membres • Plus de 10 publications par jour
+                    - generic [ref=f27e604]: Groupe (Privé)
+                  - button [ref=f27e615] [cursor=pointer]:
+                    - generic [ref=f27e616]: Rejoindre le groupe
+                - button [ref=f27e621] [cursor=pointer]
+              - generic [ref=f27e629]:
+                - generic [ref=f27e631]:
+                  - link [ref=f27e633] [cursor=pointer]:
+                    - /url: /groups/7582330765/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e638]:
+                    - link [ref=f27e644] [cursor=pointer]:
+                      - /url: /groups/7582330765/?action_source=group_mall_recommendation_affordance
+                      - text: Need a Sub Teacher or Want to Sub Teacher in Taiwan?
+                    - generic [ref=f27e645]: 10 K membres
+                    - generic [ref=f27e647]: Groupe (Privé)
+                  - button [ref=f27e658] [cursor=pointer]:
+                    - generic [ref=f27e659]: Rejoindre le groupe
+                - button [ref=f27e664] [cursor=pointer]
+              - generic [ref=f27e672]:
+                - generic [ref=f27e674]:
+                  - link [ref=f27e676] [cursor=pointer]:
+                    - /url: /groups/765905120214590/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e681]:
+                    - link [ref=f27e687] [cursor=pointer]:
+                      - /url: /groups/765905120214590/?action_source=group_mall_recommendation_affordance
+                      - text: La culture générale
+                    - generic [ref=f27e688]: 868 K membres • Plus de 10 publications par jour
+                    - generic [ref=f27e690]: Groupe (Public)
+                  - button [ref=f27e700] [cursor=pointer]:
+                    - generic [ref=f27e701]: Rejoindre le groupe
+                - button [ref=f27e706] [cursor=pointer]
+              - generic [ref=f27e714]:
+                - generic [ref=f27e716]:
+                  - link [ref=f27e718] [cursor=pointer]:
+                    - /url: /groups/269860588041146/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e723]:
+                    - link [ref=f27e729] [cursor=pointer]:
+                      - /url: /groups/269860588041146/?action_source=group_mall_recommendation_affordance
+                      - text: Receitas da Cozinha Tradicional Portuguesa
+                    - generic [ref=f27e730]: 447 K membres • Plus de 10 publications par jour
+                    - generic [ref=f27e732]: Groupe (Public)
+                  - button [ref=f27e742] [cursor=pointer]:
+                    - generic [ref=f27e743]: Rejoindre le groupe
+                - button [ref=f27e748] [cursor=pointer]
+              - generic [ref=f27e756]:
+                - generic [ref=f27e758]:
+                  - link [ref=f27e760] [cursor=pointer]:
+                    - /url: /groups/33169044258/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e765]:
+                    - link [ref=f27e771] [cursor=pointer]:
+                      - /url: /groups/33169044258/?action_source=group_mall_recommendation_affordance
+                      - text: Hsinchu English Teachers
+                    - generic [ref=f27e772]: 7,1 K membres
+                    - generic [ref=f27e774]: Groupe (Privé)
+                  - button [ref=f27e785] [cursor=pointer]:
+                    - generic [ref=f27e786]: Rejoindre le groupe
+                - button [ref=f27e791] [cursor=pointer]
+              - generic [ref=f27e799]:
+                - generic [ref=f27e801]:
+                  - link [ref=f27e803] [cursor=pointer]:
+                    - /url: /groups/273692386142571/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f27e808]:
+                    - link [ref=f27e814] [cursor=pointer]:
+                      - /url: /groups/273692386142571/?action_source=group_mall_recommendation_affordance
+                      - text: Tu Sais Que Tu Viens Du Portugal Quand...
+                    - generic [ref=f27e815]: 33 K membres
+                    - generic [ref=f27e817]: Groupe (Privé)
+                  - button [ref=f27e828] [cursor=pointer]:
+                    - generic [ref=f27e829]: Rejoindre le groupe
+                - button [ref=f27e834] [cursor=pointer]
+            - button [ref=f27e839] [cursor=pointer]
+      - generic [ref=f27e848]:
+        - generic [ref=f27e854]:
+          - link [ref=f27e857] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/1597504237668086/
+            - generic [ref=f27e858]: J'aime ma ville, Épinal
+          - button [ref=f27e874] [cursor=pointer]:
+            - generic [ref=f27e875]: Inviter
+          - button [ref=f27e881] [cursor=pointer]:
+            - generic [ref=f27e882]: Partager
+          - button [ref=f27e889] [cursor=pointer]:
+            - generic [ref=f27e890]: Membre
+        - generic [ref=f27e898]:
+          - button [ref=f27e900] [cursor=pointer]
+          - button [ref=f27e906] [cursor=pointer]
+      - generic [ref=f27e914]:
+        - generic [ref=f27e915]:
+          - generic [ref=f27e919]:
+            - generic [ref=f27e920]:
+              - button [ref=f27e922] [cursor=pointer]
+              - button [ref=f27e930] [cursor=pointer]:
+                - generic [ref=f27e931]: Exprimez-vous...
+            - generic [ref=f27e934]:
+              - button [ref=f27e935] [cursor=pointer]:
+                - generic [ref=f27e936]: Publication anonyme
+              - button [ref=f27e940] [cursor=pointer]:
+                - generic [ref=f27e941]: Humeur/Activité
+              - button [ref=f27e945] [cursor=pointer]:
+                - generic [ref=f27e946]: Sondage
+          - generic [ref=f27e950]:
+            - generic [ref=f27e956]:
+              - generic [ref=f27e958]:
+                - generic [ref=f27e959]: À la une
+                - generic [ref=f27e963]:
+                  - text: 4 nouveaux
+                  - generic [ref=f27e964]: Badge de contenu à la une
+              - button [ref=f27e967] [cursor=pointer]
+              - button [ref=f27e971] [cursor=pointer]
+            - feed [ref=f27e974]:
+              - article [ref=f27e979]:
+                - generic [ref=f27e987]:
+                  - generic [ref=f27e989]:
+                    - link [aria-hidden] [ref=f27e992] [cursor=pointer]:
+                      - /url: /groups/1597504237668086/user/100007451617382/?__cft__[0]=AZhP7Ey3FNxc88SmzLYRHUdqxQ6pSa0bqtkWrpRbrJs7fi_1UELN_xzXAP9ugW9d0LyvWBL0mEsdPEUIQFkLkiZOI5XSkqY1ijg0rmq4aB82MQJyVSe0j3Fjscw-wN0ICbqPxgMqKmyUx26iUGSOisxQla4rqMuFDOB3BVttnzdi1o2zp3hqPj33sbqfWpTc3U0xnoVbgJC6cPmUQSKGalDn5-UhOg&__tn__=%3C%2CP-R
+                      - link [ref=f27e997]:
+                        - /url: /groups/1597504237668086/user/100007451617382/?__cft__[0]=AZhP7Ey3FNxc88SmzLYRHUdqxQ6pSa0bqtkWrpRbrJs7fi_1UELN_xzXAP9ugW9d0LyvWBL0mEsdPEUIQFkLkiZOI5XSkqY1ijg0rmq4aB82MQJyVSe0j3Fjscw-wN0ICbqPxgMqKmyUx26iUGSOisxQla4rqMuFDOB3BVttnzdi1o2zp3hqPj33sbqfWpTc3U0xnoVbgJC6cPmUQSKGalDn5-UhOg&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f27e1004]:
+                      - heading [level=2] [ref=f27e1008]:
+                        - link [ref=f27e1015] [cursor=pointer]:
+                          - /url: /groups/1597504237668086/user/100007451617382/?__cft__[0]=AZhP7Ey3FNxc88SmzLYRHUdqxQ6pSa0bqtkWrpRbrJs7fi_1UELN_xzXAP9ugW9d0LyvWBL0mEsdPEUIQFkLkiZOI5XSkqY1ijg0rmq4aB82MQJyVSe0j3Fjscw-wN0ICbqPxgMqKmyUx26iUGSOisxQla4rqMuFDOB3BVttnzdi1o2zp3hqPj33sbqfWpTc3U0xnoVbgJC6cPmUQSKGalDn5-UhOg&__tn__=-UC%2CP-R
+                          - generic [ref=f27e1016]: Timéo Cléa Delphine Marc
+                      - generic [ref=f27e1019]:
+                        - generic [ref=f27e1022]:
+                          - generic [aria-hidden] [ref=f27e1023]: il y a 35 minutes
+                          - link [ref=f27e1024] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/1597504237668086/posts/2329156851169484/?__cft__[0]=AZhP7Ey3FNxc88SmzLYRHUdqxQ6pSa0bqtkWrpRbrJs7fi_1UELN_xzXAP9ugW9d0LyvWBL0mEsdPEUIQFkLkiZOI5XSkqY1ijg0rmq4aB82MQJyVSe0j3Fjscw-wN0ICbqPxgMqKmyUx26iUGSOisxQla4rqMuFDOB3BVttnzdi1o2zp3hqPj33sbqfWpTc3U0xnoVbgJC6cPmUQSKGalDn5-UhOg&__tn__=%2CO%2CP-R
+                            - text: 35 min
+                        - generic [ref=f27e1025]: ·
+                    - button [ref=f27e1039] [cursor=pointer]
+                  - generic [ref=f27e1046]:
+                    - link [ref=f27e1049] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=122187768056806537&set=a.122107875650806537&__cft__[0]=AZhP7Ey3FNxc88SmzLYRHUdqxQ6pSa0bqtkWrpRbrJs7fi_1UELN_xzXAP9ugW9d0LyvWBL0mEsdPEUIQFkLkiZOI5XSkqY1ijg0rmq4aB82MQJyVSe0j3Fjscw-wN0ICbqPxgMqKmyUx26iUGSOisxQla4rqMuFDOB3BVttnzdi1o2zp3hqPj33sbqfWpTc3U0xnoVbgJC6cPmUQSKGalDn5-UhOg&__tn__=EH-y-R
+                    - generic [ref=f27e1056]:
+                      - link [ref=f27e1060] [cursor=pointer]:
+                        - /url: /groups/1597504237668086/user/61574196131071/?__cft__[0]=AZhP7Ey3FNxc88SmzLYRHUdqxQ6pSa0bqtkWrpRbrJs7fi_1UELN_xzXAP9ugW9d0LyvWBL0mEsdPEUIQFkLkiZOI5XSkqY1ijg0rmq4aB82MQJyVSe0j3Fjscw-wN0ICbqPxgMqKmyUx26iUGSOisxQla4rqMuFDOB3BVttnzdi1o2zp3hqPj33sbqfWpTc3U0xnoVbgJC6cPmUQSKGalDn5-UhOg&__tn__=%3C%3C%2CP-y-R
+                      - generic [ref=f27e1066]:
+                        - heading [level=3] [ref=f27e1070]:
+                          - link [ref=f27e1076] [cursor=pointer]:
+                            - /url: https://www.facebook.com/profile.php?id=61574196131071&__cft__[0]=AZhP7Ey3FNxc88SmzLYRHUdqxQ6pSa0bqtkWrpRbrJs7fi_1UELN_xzXAP9ugW9d0LyvWBL0mEsdPEUIQFkLkiZOI5XSkqY1ijg0rmq4aB82MQJyVSe0j3Fjscw-wN0ICbqPxgMqKmyUx26iUGSOisxQla4rqMuFDOB3BVttnzdi1o2zp3hqPj33sbqfWpTc3U0xnoVbgJC6cPmUQSKGalDn5-UhOg&__tn__=-UC%2CP-y-R
+                            - generic [ref=f27e1077]: Les Amis de Pipelette
+                        - generic [ref=f27e1080]:
+                          - button [ref=f27e1081] [cursor=pointer]: Contenu IA
+                          - generic [ref=f27e1082]: ·
+                          - link [ref=f27e1088] [cursor=pointer]:
+                            - /url: https://www.facebook.com/permalink.php?story_fbid=pfbid02Fz4vNxvMavJ5tkJLyCCWJ18knmqkcWEd76p9yPHedy85UwWgZn42skwfQkAHkyqNl&id=61574196131071&__cft__[0]=AZhP7Ey3FNxc88SmzLYRHUdqxQ6pSa0bqtkWrpRbrJs7fi_1UELN_xzXAP9ugW9d0LyvWBL0mEsdPEUIQFkLkiZOI5XSkqY1ijg0rmq4aB82MQJyVSe0j3Fjscw-wN0ICbqPxgMqKmyUx26iUGSOisxQla4rqMuFDOB3BVttnzdi1o2zp3hqPj33sbqfWpTc3U0xnoVbgJC6cPmUQSKGalDn5-UhOg&__tn__=%2CO%2CP-y-R
+                            - text: 15 septembre à 07:27
+                          - generic [ref=f27e1089]: ·
+                    - generic [ref=f27e1108]:
+                      - generic [ref=f27e1109]: "c'est parti pour notre première aventure de l’année :"
+                      - generic [ref=f27e1116]:
+                        - text: …
+                        - button [ref=f27e1119] [cursor=pointer]: En voir plus
+                  - generic [ref=f27e1122]:
+                    - generic [ref=f27e1126]:
+                      - generic [ref=f27e1127]:
+                        - button [ref=f27e1128] [cursor=pointer]:
+                          - generic [ref=f27e1129]: J’aime
+                        - button [ref=f27e1135] [cursor=pointer]
+                      - button [ref=f27e1139] [cursor=pointer]:
+                        - generic [ref=f27e1140]: Commenter
+                      - button [ref=f27e1146] [cursor=pointer]:
+                        - generic [ref=f27e1147]: Partager
+                    - generic [ref=f27e1158]:
+                      - button [ref=f27e1160] [cursor=pointer]
+                      - generic [ref=f27e1170]:
+                        - generic [ref=f27e1174]:
+                          - textbox [ref=f27e1175]:
+                            - paragraph [ref=f27e1176]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f27e1178]:
+                          - listitem [ref=f27e1179]:
+                            - button [ref=f27e1181] [cursor=pointer]
+                          - listitem [ref=f27e1183]:
+                            - button [ref=f27e1185] [cursor=pointer]
+                          - listitem [ref=f27e1189]:
+                            - button [ref=f27e1191] [cursor=pointer]
+                          - listitem [ref=f27e1193]:
+                            - button [ref=f27e1195] [cursor=pointer]
+                          - listitem [ref=f27e1197]:
+                            - button [ref=f27e1199] [cursor=pointer]
+              - article [ref=f27e1205]:
+                - generic [ref=f27e1213]:
+                  - generic [ref=f27e1215]:
+                    - link [aria-hidden] [ref=f27e1218] [cursor=pointer]:
+                      - /url: /groups/1597504237668086/user/61583469665891/?__cft__[0]=AZhbGLcTlFcYrOhjFq2xoLLOvWQIyEGpI4j_nOrqX1DgRVOjfs3HuvFmArvQpCTPNffZSdp5b9QvNOuuDnC5EGkOqlFhPkinoaOO2lGUef5-cBNp0pByNnmcKPMgPBpvNcyVe9y1ILG6gjwN-Cig_KPnObBls9RhhAd6P0qverYBmfdcPGDF9dxLLQfs2zAy6NoI&__tn__=%3C%2CP-R
+                      - link [ref=f27e1223]:
+                        - /url: /groups/1597504237668086/user/61583469665891/?__cft__[0]=AZhbGLcTlFcYrOhjFq2xoLLOvWQIyEGpI4j_nOrqX1DgRVOjfs3HuvFmArvQpCTPNffZSdp5b9QvNOuuDnC5EGkOqlFhPkinoaOO2lGUef5-cBNp0pByNnmcKPMgPBpvNcyVe9y1ILG6gjwN-Cig_KPnObBls9RhhAd6P0qverYBmfdcPGDF9dxLLQfs2zAy6NoI&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f27e1230]:
+                      - heading [level=2] [ref=f27e1234]:
+                        - link [ref=f27e1241] [cursor=pointer]:
+                          - /url: /groups/1597504237668086/user/61583469665891/?__cft__[0]=AZhbGLcTlFcYrOhjFq2xoLLOvWQIyEGpI4j_nOrqX1DgRVOjfs3HuvFmArvQpCTPNffZSdp5b9QvNOuuDnC5EGkOqlFhPkinoaOO2lGUef5-cBNp0pByNnmcKPMgPBpvNcyVe9y1ILG6gjwN-Cig_KPnObBls9RhhAd6P0qverYBmfdcPGDF9dxLLQfs2zAy6NoI&__tn__=-UC%2CP-R
+                          - generic [ref=f27e1242]: Plume et merveille
+                      - generic [ref=f27e1245]:
+                        - generic [ref=f27e1248]:
+                          - generic [aria-hidden] [ref=f27e1249]: il y a 2 heures
+                          - link [ref=f27e1250] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/1597504237668086/posts/2329079124510590/?__cft__[0]=AZhbGLcTlFcYrOhjFq2xoLLOvWQIyEGpI4j_nOrqX1DgRVOjfs3HuvFmArvQpCTPNffZSdp5b9QvNOuuDnC5EGkOqlFhPkinoaOO2lGUef5-cBNp0pByNnmcKPMgPBpvNcyVe9y1ILG6gjwN-Cig_KPnObBls9RhhAd6P0qverYBmfdcPGDF9dxLLQfs2zAy6NoI&__tn__=%2CO%2CP-R
+                            - text: 2 h
+                        - generic [ref=f27e1251]: ·
+                    - button [ref=f27e1265] [cursor=pointer]
+                  - generic [ref=f27e1271]:
+                    - link [ref=f27e1273] [cursor=pointer]:
+                      - /url: https://www.facebook.com/events/1872301750408093/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D&__cft__[0]=AZhbGLcTlFcYrOhjFq2xoLLOvWQIyEGpI4j_nOrqX1DgRVOjfs3HuvFmArvQpCTPNffZSdp5b9QvNOuuDnC5EGkOqlFhPkinoaOO2lGUef5-cBNp0pByNnmcKPMgPBpvNcyVe9y1ILG6gjwN-Cig_KPnObBls9RhhAd6P0qverYBmfdcPGDF9dxLLQfs2zAy6NoI&__tn__=H-R
+                    - link [ref=f27e1277] [cursor=pointer]:
+                      - /url: https://www.facebook.com/events/1872301750408093/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D&__cft__[0]=AZhbGLcTlFcYrOhjFq2xoLLOvWQIyEGpI4j_nOrqX1DgRVOjfs3HuvFmArvQpCTPNffZSdp5b9QvNOuuDnC5EGkOqlFhPkinoaOO2lGUef5-cBNp0pByNnmcKPMgPBpvNcyVe9y1ILG6gjwN-Cig_KPnObBls9RhhAd6P0qverYBmfdcPGDF9dxLLQfs2zAy6NoI&__tn__=H-R
+                      - generic [ref=f27e1278]:
+                        - generic [ref=f27e1283]:
+                          - generic [ref=f27e1284]: Jeu, 22 oct. - 31 oct.
+                          - generic [ref=f27e1286]: Maquillage Halloween
+                          - generic [ref=f27e1289]: 1 participant
+                        - button [ref=f27e1294]:
+                          - generic [ref=f27e1295]: Intéressé(e)
+                  - generic [ref=f27e1302]:
+                    - generic [ref=f27e1306]:
+                      - generic [ref=f27e1307]:
+                        - button [ref=f27e1308] [cursor=pointer]:
+                          - generic [ref=f27e1309]: J’aime
+                        - button [ref=f27e1315] [cursor=pointer]
+                      - button [ref=f27e1319] [cursor=pointer]:
+                        - generic [ref=f27e1320]: Commenter
+                      - button [ref=f27e1326] [cursor=pointer]:
+                        - generic [ref=f27e1327]: Partager
+                    - generic [ref=f27e1338]:
+                      - button [ref=f27e1340] [cursor=pointer]
+                      - generic [ref=f27e1350]:
+                        - generic [ref=f27e1354]:
+                          - textbox [ref=f27e1355]:
+                            - paragraph [ref=f27e1356]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f27e1358]:
+                          - listitem [ref=f27e1359]:
+                            - button [ref=f27e1361] [cursor=pointer]
+                          - listitem [ref=f27e1363]:
+                            - button [ref=f27e1365] [cursor=pointer]
+                          - listitem [ref=f27e1369]:
+                            - button [ref=f27e1371] [cursor=pointer]
+                          - listitem [ref=f27e1373]:
+                            - button [ref=f27e1375] [cursor=pointer]
+                          - listitem [ref=f27e1377]:
+                            - button [ref=f27e1379] [cursor=pointer]
+              - article [ref=f27e1385]:
+                - generic [ref=f27e1393]:
+                  - generic [ref=f27e1395]:
+                    - link [aria-hidden] [ref=f27e1398] [cursor=pointer]:
+                      - /url: /groups/1597504237668086/user/61580444130637/?__cft__[0]=AZi4Yju1xSHdPQ1oegRY_IPHQsVP3P3GIj3PhwTM3dckJyCWze983XoYt6MnjSz-tAajGTHOl81EQJotLXiAFQbQQD_BMwbsoKMf6jGAQBiwoItFVp_rwWkQ4tZD4dCO4kDmT88Uh17lzueaNNu0GvrSxH9PCZvqnQAmXd_OtVXd2eg3V1VUGn9T0lhrTjYX8LV4YUOAPTk7sXroygsrVb7WbABqrKPC&__tn__=%3C%2CP-R
+                      - link [ref=f27e1403]:
+                        - /url: /stories/122095903677014804/UzpfSVNDOjQwOTkzNTQ3MzM2OTUwNzE=/?view_single=false&__cft__[0]=AZi4Yju1xSHdPQ1oegRY_IPHQsVP3P3GIj3PhwTM3dckJyCWze983XoYt6MnjSz-tAajGTHOl81EQJotLXiAFQbQQD_BMwbsoKMf6jGAQBiwoItFVp_rwWkQ4tZD4dCO4kDmT88Uh17lzueaNNu0GvrSxH9PCZvqnQAmXd_OtVXd2eg3V1VUGn9T0lhrTjYX8LV4YUOAPTk7sXroygsrVb7WbABqrKPC&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f27e1411]:
+                      - heading [level=2] [ref=f27e1415]:
+                        - link [ref=f27e1422] [cursor=pointer]:
+                          - /url: /groups/1597504237668086/user/61580444130637/?__cft__[0]=AZi4Yju1xSHdPQ1oegRY_IPHQsVP3P3GIj3PhwTM3dckJyCWze983XoYt6MnjSz-tAajGTHOl81EQJotLXiAFQbQQD_BMwbsoKMf6jGAQBiwoItFVp_rwWkQ4tZD4dCO4kDmT88Uh17lzueaNNu0GvrSxH9PCZvqnQAmXd_OtVXd2eg3V1VUGn9T0lhrTjYX8LV4YUOAPTk7sXroygsrVb7WbABqrKPC&__tn__=-UC%2CP-R
+                          - generic [ref=f27e1423]: Priscilla Vanlife
+                      - generic [ref=f27e1426]:
+                        - generic [ref=f27e1429]:
+                          - generic [aria-hidden] [ref=f27e1430]: il y a 4 heures
+                          - link [ref=f27e1431] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/1597504237668086/posts/2328994937852342/?__cft__[0]=AZi4Yju1xSHdPQ1oegRY_IPHQsVP3P3GIj3PhwTM3dckJyCWze983XoYt6MnjSz-tAajGTHOl81EQJotLXiAFQbQQD_BMwbsoKMf6jGAQBiwoItFVp_rwWkQ4tZD4dCO4kDmT88Uh17lzueaNNu0GvrSxH9PCZvqnQAmXd_OtVXd2eg3V1VUGn9T0lhrTjYX8LV4YUOAPTk7sXroygsrVb7WbABqrKPC&__tn__=%2CO%2CP-R
+                            - text: 4 h
+                        - generic [ref=f27e1432]: ·
+                    - button [ref=f27e1446] [cursor=pointer]
+                  - link [ref=f27e1456] [cursor=pointer]:
+                    - /url: /reel/1113713557690119/?s=single_unit&__cft__[0]=AZi4Yju1xSHdPQ1oegRY_IPHQsVP3P3GIj3PhwTM3dckJyCWze983XoYt6MnjSz-tAajGTHOl81EQJotLXiAFQbQQD_BMwbsoKMf6jGAQBiwoItFVp_rwWkQ4tZD4dCO4kDmT88Uh17lzueaNNu0GvrSxH9PCZvqnQAmXd_OtVXd2eg3V1VUGn9T0lhrTjYX8LV4YUOAPTk7sXroygsrVb7WbABqrKPC&__tn__=H-R
+                    - generic [ref=f27e1457]:
+                      - group [ref=f27e1466]
+                      - generic [ref=f27e1468]:
+                        - generic [ref=f27e1471]:
+                          - generic [ref=f27e1472]: 🚐 PRÊT À PRENDRE LA ROUTE POUR VOTRE WEEK-END ? 🏕️
+                          - generic [ref=f27e1473]: Notre fourgon 4 personnes est encore disponible !
+                          - generic [ref=f27e1474]:
+                            - text: …
+                            - button [ref=f27e1476]: En voir plus
+                        - generic [ref=f27e1478]:
+                          - generic [aria-hidden]:
+                            - button [disabled]
+                          - button [ref=f27e1484]:
+                            - generic [ref=f27e1494]:
+                              - generic [ref=f27e1495]: Priscilla Vanlife · Audio d’origine
+                              - generic [ref=f27e1497]: Priscilla Vanlife · Audio d’origine
+                              - generic [ref=f27e1499]: Priscilla Vanlife · Audio d’origine
+                          - generic [aria-hidden]:
+                            - button [disabled]
+                      - generic [ref=f27e1503]:
+                        - generic [ref=f27e1506]:
+                          - link [ref=f27e1509]:
+                            - /url: https://www.facebook.com/profile.php?id=61580444130637&__cft__[0]=AZi4Yju1xSHdPQ1oegRY_IPHQsVP3P3GIj3PhwTM3dckJyCWze983XoYt6MnjSz-tAajGTHOl81EQJotLXiAFQbQQD_BMwbsoKMf6jGAQBiwoItFVp_rwWkQ4tZD4dCO4kDmT88Uh17lzueaNNu0GvrSxH9PCZvqnQAmXd_OtVXd2eg3V1VUGn9T0lhrTjYX8LV4YUOAPTk7sXroygsrVb7WbABqrKPC&__cft__[1]=AZhNQNmpB2yTyt-uxlOEnarUG49S4ucZ0WCgWeO9bzH5TCyf4pxBfSxxpmIR_BWeiv7zPltmXf3X06cG8SCgQk2WyFVAq-QfpgJDnYLraxSOQ8qYAouJjVS8c_DwKeJc3C8bYmHzh7bBofblcAjH0YQ4Pcx3CvLxvzHc1jvmr1yw18Igq7uEKyFfIYzzGdenjbWrfNM&__tn__=H-R
+                          - generic [ref=f27e1516]:
+                            - generic [ref=f27e1518]:
+                              - heading [level=3] [ref=f27e1519]:
+                                - link [ref=f27e1524]:
+                                  - /url: https://www.facebook.com/profile.php?id=61580444130637&__cft__[0]=AZi4Yju1xSHdPQ1oegRY_IPHQsVP3P3GIj3PhwTM3dckJyCWze983XoYt6MnjSz-tAajGTHOl81EQJotLXiAFQbQQD_BMwbsoKMf6jGAQBiwoItFVp_rwWkQ4tZD4dCO4kDmT88Uh17lzueaNNu0GvrSxH9PCZvqnQAmXd_OtVXd2eg3V1VUGn9T0lhrTjYX8LV4YUOAPTk7sXroygsrVb7WbABqrKPC&__cft__[1]=AZhNQNmpB2yTyt-uxlOEnarUG49S4ucZ0WCgWeO9bzH5TCyf4pxBfSxxpmIR_BWeiv7zPltmXf3X06cG8SCgQk2WyFVAq-QfpgJDnYLraxSOQ8qYAouJjVS8c_DwKeJc3C8bYmHzh7bBofblcAjH0YQ4Pcx3CvLxvzHc1jvmr1yw18Igq7uEKyFfIYzzGdenjbWrfNM&__tn__=-]H-R
+                                  - text: Priscilla Vanlife
+                              - generic [ref=f27e1527]:
+                                - generic [ref=f27e1528]: ·
+                                - button [ref=f27e1530]: Suivre
+                            - generic [ref=f27e1536]:
+                              - text: 6 oct
+                              - generic [ref=f27e1537]: ·
+                              - button [ref=f27e1543]
+                        - button [ref=f27e1550]
+                  - generic [ref=f27e1556]:
+                    - generic [ref=f27e1560]:
+                      - generic [ref=f27e1561]:
+                        - button [ref=f27e1562] [cursor=pointer]:
+                          - generic [ref=f27e1563]: J’aime
+                        - button [ref=f27e1569] [cursor=pointer]
+                      - button [ref=f27e1573] [cursor=pointer]:
+                        - generic [ref=f27e1574]: Commenter
+                      - button [ref=f27e1580] [cursor=pointer]:
+                        - generic [ref=f27e1581]: Partager
+                    - generic [ref=f27e1592]:
+                      - button [ref=f27e1594] [cursor=pointer]
+                      - generic [ref=f27e1604]:
+                        - generic [ref=f27e1608]:
+                          - textbox [ref=f27e1609]:
+                            - paragraph [ref=f27e1610]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f27e1612]:
+                          - listitem [ref=f27e1613]:
+                            - button [ref=f27e1615] [cursor=pointer]
+                          - listitem [ref=f27e1617]:
+                            - button [ref=f27e1619] [cursor=pointer]
+                          - listitem [ref=f27e1623]:
+                            - button [ref=f27e1625] [cursor=pointer]
+                          - listitem [ref=f27e1627]:
+                            - button [ref=f27e1629] [cursor=pointer]
+                          - listitem [ref=f27e1631]:
+                            - button [ref=f27e1633] [cursor=pointer]
+              - article [ref=f27e1639]:
+                - generic [ref=f27e1647]:
+                  - generic [ref=f27e1649]:
+                    - link [aria-hidden] [ref=f27e1652] [cursor=pointer]:
+                      - /url: /groups/1597504237668086/user/1115631799/?__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=%3C%2CP-R
+                      - link [ref=f27e1657]:
+                        - /url: /stories/1996599450352892/UzpfSVNDOjE4NTY5MTk2MjkwNTUxNDk=/?view_single=false&__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f27e1665]:
+                      - heading [level=2] [ref=f27e1669]:
+                        - link [ref=f27e1676] [cursor=pointer]:
+                          - /url: /groups/1597504237668086/user/1115631799/?__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=-UC%2CP-R
+                          - generic [ref=f27e1677]: Yohann Ringenbach
+                      - generic [ref=f27e1680]:
+                        - generic [ref=f27e1683]:
+                          - generic [aria-hidden] [ref=f27e1684]: il y a 7 heures
+                          - link [ref=f27e1685] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/1597504237668086/posts/2328845424533960/?__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=%2CO%2CP-R
+                            - text: 7 h
+                        - generic [ref=f27e1686]: ·
+                    - button [ref=f27e1700] [cursor=pointer]
+                  - generic [ref=f27e1707]:
+                    - link [ref=f27e1710] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=10234511788152048&set=a.4832659410451&__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=EH-y-R
+                    - generic [ref=f27e1717]:
+                      - link [ref=f27e1721] [cursor=pointer]:
+                        - /url: /stories/1996599450352892/UzpfSVNDOjE4NTY5MTk2MjkwNTUxNDk=/?view_single=false&__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=%3C%3C%2CP-y-R
+                      - generic [ref=f27e1728]:
+                        - heading [level=3] [ref=f27e1732]:
+                          - generic [ref=f27e1735]:
+                            - link [ref=f27e1741] [cursor=pointer]:
+                              - /url: /groups/1597504237668086/user/1115631799/?__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=-]C%2CP-y-R
+                              - text: Yohann Ringenbach
+                            - text: est à
+                            - link [ref=f27e1744] [cursor=pointer]:
+                              - /url: https://www.facebook.com/Epinal-Vosges-88-144380615623616/?__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=kC%2CP-y-R
+                              - generic [ref=f27e1745]: Epinal, Vosges (88)
+                            - text: .
+                        - generic [ref=f27e1749]:
+                          - generic [ref=f27e1752]:
+                            - generic [aria-hidden] [ref=f27e1753]: il y a 7 heures
+                            - link [ref=f27e1754] [cursor=pointer]:
+                              - /url: https://www.facebook.com/yohann.ringenbach/posts/pfbid025ansmRmKGg4zuxFcM67USY1qNGX3dHcd9b4Qsx4VeYrT5ojJ78nT6dTXL4goha7il?__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=%2CO%2CP-y-R
+                              - text: 7 h
+                          - generic [ref=f27e1755]: ·
+                          - link [ref=f27e1758] [cursor=pointer]:
+                            - /url: https://www.facebook.com/pages/%C3%89pinal/107865509236018?__cft__[0]=AZiDamF1_JcLT_agjYgErUTSGEubjG70ecx1uNPtucatJv-7Y3rctQPbc0o5lJ5qieNxES9PkO3ugaYOYyUIjsySrXMieXneewJigIcSJwHyIi8z1B9I35dFBdWMazNODMBpGUz17tJmZRw1mI9W71vhHLi_AuNsiFkblHadN_sj2mrW7CUCfLDZ-6C8XgIN9k7uZe96xpKszBB2ZEQLN5c7SKuaaGa81oSolnEaELCv7KKWICy2xPxvMQ&__tn__=%2CP-y-R
+                            - text: Épinal
+                          - generic [ref=f27e1759]: ·
+                    - generic [ref=f27e1780]:
+                      - text: Votre programme et pas celui de quelqu’un d’autre…Dix jours de motivation, puis plus rien…Ce n’est pas un manque de volonté. C’est un programme qui n’a jamais été…
+                      - button [ref=f27e1785] [cursor=pointer]: En voir plus
+                  - generic [ref=f27e1788]:
+                    - generic [ref=f27e1792]:
+                      - generic [ref=f27e1793]:
+                        - button [ref=f27e1794] [cursor=pointer]:
+                          - generic [ref=f27e1795]: J’aime
+                        - button [ref=f27e1801] [cursor=pointer]
+                      - button [ref=f27e1805] [cursor=pointer]:
+                        - generic [ref=f27e1806]: Commenter
+                      - button [ref=f27e1812] [cursor=pointer]:
+                        - generic [ref=f27e1813]: Partager
+                    - generic [ref=f27e1824]:
+                      - button [ref=f27e1826] [cursor=pointer]
+                      - generic [ref=f27e1836]:
+                        - generic [ref=f27e1840]:
+                          - textbox [ref=f27e1841]:
+                            - paragraph [ref=f27e1842]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f27e1844]:
+                          - listitem [ref=f27e1845]:
+                            - button [ref=f27e1847] [cursor=pointer]
+                          - listitem [ref=f27e1849]:
+                            - button [ref=f27e1851] [cursor=pointer]
+                          - listitem [ref=f27e1855]:
+                            - button [ref=f27e1857] [cursor=pointer]
+                          - listitem [ref=f27e1859]:
+                            - button [ref=f27e1861] [cursor=pointer]
+                          - listitem [ref=f27e1863]:
+                            - button [ref=f27e1865] [cursor=pointer]
+              - article [ref=f27e1871]:
+                - generic [ref=f27e1879]:
+                  - generic [ref=f27e1881]:
+                    - link [aria-hidden] [ref=f27e1884] [cursor=pointer]:
+                      - /url: /groups/1597504237668086/user/61567174880171/?__cft__[0]=AZj_sPN2Fio-RdJkZ7g3-gebboBOLQ787TAdeO-EVGJsRarT0t62-ptQLDR-YQMT5jacx4aSZTUS4D9PUzkzutNRPsC4KJtWMWOMpPC1dQOtrKkGX4VbsBM1uAQYJz_kTIxs-ei_1xo1KbD0Osi_0wOd1B6RldjJTSYz1MX2E7_aMxlGpamyuChxz8wdPtjitDws4kyu7Oz-syVTQKvZuUipm9BOumYB&__tn__=%3C%2CP-R
+                      - link [ref=f27e1889]:
+                        - /url: /stories/122093061218572496/UzpfSVNDOjQ0NDI1NzU5NTkyOTY3NzQ=/?view_single=false&__cft__[0]=AZj_sPN2Fio-RdJkZ7g3-gebboBOLQ787TAdeO-EVGJsRarT0t62-ptQLDR-YQMT5jacx4aSZTUS4D9PUzkzutNRPsC4KJtWMWOMpPC1dQOtrKkGX4VbsBM1uAQYJz_kTIxs-ei_1xo1KbD0Osi_0wOd1B6RldjJTSYz1MX2E7_aMxlGpamyuChxz8wdPtjitDws4kyu7Oz-syVTQKvZuUipm9BOumYB&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f27e1897]:
+                      - heading [level=2] [ref=f27e1901]:
+                        - link [ref=f27e1908] [cursor=pointer]:
+                          - /url: /groups/1597504237668086/user/61567174880171/?__cft__[0]=AZj_sPN2Fio-RdJkZ7g3-gebboBOLQ787TAdeO-EVGJsRarT0t62-ptQLDR-YQMT5jacx4aSZTUS4D9PUzkzutNRPsC4KJtWMWOMpPC1dQOtrKkGX4VbsBM1uAQYJz_kTIxs-ei_1xo1KbD0Osi_0wOd1B6RldjJTSYz1MX2E7_aMxlGpamyuChxz8wdPtjitDws4kyu7Oz-syVTQKvZuUipm9BOumYB&__tn__=-UC%2CP-R
+                          - generic [ref=f27e1909]: Revet Meubles Alexandre Gilbert
+                      - generic [ref=f27e1912]:
+                        - generic [ref=f27e1915]:
+                          - generic [aria-hidden] [ref=f27e1916]: il y a 7 heures
+                          - link [ref=f27e1917] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/1597504237668086/posts/2328835437868292/?__cft__[0]=AZj_sPN2Fio-RdJkZ7g3-gebboBOLQ787TAdeO-EVGJsRarT0t62-ptQLDR-YQMT5jacx4aSZTUS4D9PUzkzutNRPsC4KJtWMWOMpPC1dQOtrKkGX4VbsBM1uAQYJz_kTIxs-ei_1xo1KbD0Osi_0wOd1B6RldjJTSYz1MX2E7_aMxlGpamyuChxz8wdPtjitDws4kyu7Oz-syVTQKvZuUipm9BOumYB&__tn__=%2CO%2CP-R
+                            - text: 7 h
+                        - generic [ref=f27e1918]: ·
+                    - button [ref=f27e1932] [cursor=pointer]
+                  - link [ref=f27e1942] [cursor=pointer]:
+                    - /url: /reel/1078115798451661/?s=single_unit&__cft__[0]=AZj_sPN2Fio-RdJkZ7g3-gebboBOLQ787TAdeO-EVGJsRarT0t62-ptQLDR-YQMT5jacx4aSZTUS4D9PUzkzutNRPsC4KJtWMWOMpPC1dQOtrKkGX4VbsBM1uAQYJz_kTIxs-ei_1xo1KbD0Osi_0wOd1B6RldjJTSYz1MX2E7_aMxlGpamyuChxz8wdPtjitDws4kyu7Oz-syVTQKvZuUipm9BOumYB&__tn__=H-R
+                    - generic [ref=f27e1943]:
+                      - group [ref=f27e1952]
+                      - generic [ref=f27e1958]:
+                        - generic [aria-hidden]:
+                          - button [disabled]
+                        - generic [aria-hidden]:
+                          - button [disabled]
+                      - generic [ref=f27e1968]:
+                        - link [ref=f27e1971]:
+                          - /url: https://www.facebook.com/revetmeubles?__cft__[0]=AZj_sPN2Fio-RdJkZ7g3-gebboBOLQ787TAdeO-EVGJsRarT0t62-ptQLDR-YQMT5jacx4aSZTUS4D9PUzkzutNRPsC4KJtWMWOMpPC1dQOtrKkGX4VbsBM1uAQYJz_kTIxs-ei_1xo1KbD0Osi_0wOd1B6RldjJTSYz1MX2E7_aMxlGpamyuChxz8wdPtjitDws4kyu7Oz-syVTQKvZuUipm9BOumYB&__cft__[1]=AZieQOwPiBXmwL1mpVVdP2R-LEmqlEjI_b0zqV77dki_nhfUW9IuDRpTA8MfLd4TMDqj3gQk9-xzPeCvLWBgnCkTRB4S_u8-X-UyaOA_33KeWECIJaPsQ36kSjedT8pHiQexjWb82pMVTmbdyBdoF8kkjAPEVWBPPAJ4i3fm5tW-aPhyTgmJEWQkmKnMXnGwclOryy8&__tn__=H-R
+                        - generic [ref=f27e1978]:
+                          - generic [ref=f27e1980]:
+                            - heading [level=3] [ref=f27e1981]:
+                              - link [ref=f27e1986]:
+                                - /url: https://www.facebook.com/revetmeubles?__cft__[0]=AZj_sPN2Fio-RdJkZ7g3-gebboBOLQ787TAdeO-EVGJsRarT0t62-ptQLDR-YQMT5jacx4aSZTUS4D9PUzkzutNRPsC4KJtWMWOMpPC1dQOtrKkGX4VbsBM1uAQYJz_kTIxs-ei_1xo1KbD0Osi_0wOd1B6RldjJTSYz1MX2E7_aMxlGpamyuChxz8wdPtjitDws4kyu7Oz-syVTQKvZuUipm9BOumYB&__cft__[1]=AZieQOwPiBXmwL1mpVVdP2R-LEmqlEjI_b0zqV77dki_nhfUW9IuDRpTA8MfLd4TMDqj3gQk9-xzPeCvLWBgnCkTRB4S_u8-X-UyaOA_33KeWECIJaPsQ36kSjedT8pHiQexjWb82pMVTmbdyBdoF8kkjAPEVWBPPAJ4i3fm5tW-aPhyTgmJEWQkmKnMXnGwclOryy8&__tn__=-]H-R
+                                - text: Revet Meubles Alexandre Gilbert
+                            - generic [ref=f27e1989]:
+                              - generic [ref=f27e1990]: ·
+                              - button [ref=f27e1992]: Suivre
+                          - generic [ref=f27e1998]:
+                            - text: 6 oct
+                            - generic [ref=f27e1999]: ·
+                            - button [ref=f27e2005]
+                  - generic [ref=f27e2010]:
+                    - generic [ref=f27e2012]:
+                      - generic [ref=f27e2015]:
+                        - toolbar [ref=f27e2016]:
+                          - button [ref=f27e2021] [cursor=pointer]
+                        - button [ref=f27e2024] [cursor=pointer]:
+                          - generic [ref=f27e2025]: "Toutes les réactions :"
+                          - generic [ref=f27e2027]: "1"
+                          - generic [ref=f27e2028]: "1"
+                      - generic [ref=f27e2033]:
+                        - generic [ref=f27e2034]:
+                          - button [ref=f27e2035] [cursor=pointer]:
+                            - generic [ref=f27e2036]: J’aime
+                          - button [ref=f27e2042] [cursor=pointer]
+                        - button [ref=f27e2046] [cursor=pointer]:
+                          - generic [ref=f27e2047]: Commenter
+                        - button [ref=f27e2053] [cursor=pointer]:
+                          - generic [ref=f27e2054]: Partager
+                    - generic [ref=f27e2065]:
+                      - button [ref=f27e2067] [cursor=pointer]
+                      - generic [ref=f27e2077]:
+                        - generic [ref=f27e2081]:
+                          - textbox [ref=f27e2082]:
+                            - paragraph [ref=f27e2083]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f27e2085]:
+                          - listitem [ref=f27e2086]:
+                            - button [ref=f27e2088] [cursor=pointer]
+                          - listitem [ref=f27e2090]:
+                            - button [ref=f27e2092] [cursor=pointer]
+                          - listitem [ref=f27e2096]:
+                            - button [ref=f27e2098] [cursor=pointer]
+                          - listitem [ref=f27e2100]:
+                            - button [ref=f27e2102] [cursor=pointer]
+                          - listitem [ref=f27e2104]:
+                            - button [ref=f27e2106] [cursor=pointer]
+              - generic [ref=f27e2109]:
+                - article [ref=f27e2110]:
+                  - status [ref=f27e2111]
+                - article [ref=f27e2123]:
+                  - status [ref=f27e2124]
+        - generic [ref=f27e2137]:
+          - generic [ref=f27e2143]:
+            - heading [level=2] [ref=f27e2153]:
+              - generic [ref=f27e2154]: À propos
+            - generic [ref=f27e2156]:
+              - generic [ref=f27e2166]:
+                - generic [ref=f27e2167]: Public
+                - generic [ref=f27e2170]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f27e2182]:
+                - generic [ref=f27e2183]: Visible
+                - generic [ref=f27e2186]: Tout le monde peut trouver ce groupe.
+              - generic [ref=f27e2188]: Épinal
+          - generic [ref=f27e2204]:
+            - heading [level=2] [ref=f27e2214]:
+              - generic [ref=f27e2215]: Évènements à venir
+            - generic [ref=f27e2217]:
+              - link [ref=f27e2219] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/2033718953944149/
+                - generic [ref=f27e2221]:
+                  - link [ref=f27e2224]:
+                    - /url: https://www.facebook.com/events/2033718953944149/?__tn__=%3C
+                  - generic [ref=f27e2231]:
+                    - generic [ref=f27e2232]:
+                      - generic [ref=f27e2233]: Ce samedi à 14:00
+                      - generic [ref=f27e2236]: Stage de Flamenco
+                      - generic [ref=f27e2239]: 30, rue des Soupirs, 88000 Épinal, France
+                    - generic [ref=f27e2243]: 1 invité
+                    - generic [ref=f27e2246]:
+                      - button [ref=f27e2248]:
+                        - generic [ref=f27e2249]: Intéressé(e)
+                      - button [ref=f27e2255]
+              - link [ref=f27e2260] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1872301750408093/
+                - generic [ref=f27e2262]:
+                  - link [ref=f27e2265]:
+                    - /url: https://www.facebook.com/events/1872301750408093/?__tn__=%3C
+                  - generic [ref=f27e2272]:
+                    - generic [ref=f27e2273]:
+                      - generic [ref=f27e2274]: Jeu, 22 oct. - 31 oct.
+                      - generic [ref=f27e2277]: Maquillage Halloween
+                    - generic [ref=f27e2281]: 1 invité
+                    - generic [ref=f27e2284]:
+                      - button [ref=f27e2286]:
+                        - generic [ref=f27e2287]: Intéressé(e)
+                      - button [ref=f27e2293]
+              - link [ref=f27e2298] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1108680161668016/
+                - generic [ref=f27e2300]:
+                  - link [ref=f27e2303]:
+                    - /url: https://www.facebook.com/events/1108680161668016/?__tn__=%3C
+                  - generic [ref=f27e2310]:
+                    - generic [ref=f27e2311]:
+                      - generic [ref=f27e2312]: Sam, 31 oct. à 15:00
+                      - generic [ref=f27e2315]: BALADE CANINE HALLOWEEN - CANIWEEN 2026🎃
+                      - generic [ref=f27e2318]: Lac de Bouzey
+                    - generic [ref=f27e2322]: 20 invités
+                    - generic [ref=f27e2325]:
+                      - button [ref=f27e2327]:
+                        - generic [ref=f27e2328]: Intéressé(e)
+                      - button [ref=f27e2334]
+              - link [ref=f27e2339] [cursor=pointer]:
+                - /url: /groups/1597504237668086/events/
+                - generic [ref=f27e2340]: Voir tout
+          - generic [ref=f27e2347]:
+            - heading [level=2] [ref=f27e2357]:
+              - generic [ref=f27e2358]: Contenu multimédia récent
+            - generic [ref=f27e2360]:
+              - generic [ref=f27e2362]:
+                - link [ref=f27e2368] [cursor=pointer]:
+                  - /url: /photo/?fbid=3055332274858421&set=g.1597504237668086
+                - link [ref=f27e2375] [cursor=pointer]:
+                  - /url: /photo/?fbid=122237325872311630&set=g.1597504237668086
+                - link [ref=f27e2382] [cursor=pointer]:
+                  - /url: /photo/?fbid=1881450929702531&set=g.1597504237668086
+                - link [ref=f27e2389] [cursor=pointer]:
+                  - /url: /photo/?fbid=1881450823035875&set=g.1597504237668086
+              - link [ref=f27e2392] [cursor=pointer]:
+                - /url: /groups/1597504237668086/media/
+                - generic [ref=f27e2393]: Voir tout
+    - dialog [ref=f27e2404]:
+      - generic [ref=f27e2412]:
+        - generic [ref=f27e2413]:
+          - dialog "Créer une publication" [ref=f27e2414]:
+            - heading "Créer une publication" [level=2] [ref=f27e2416]
+            - button "Fermer la boîte de dialogue de l’éditeur" [ref=f27e2422] [cursor=pointer]
+          - generic [ref=f27e2432]:
+            - button "Dani Noti" [ref=f27e2434] [cursor=pointer]
+            - generic [ref=f27e2441]:
+              - button "Modifier la confidentialité. Partage avec Groupe public." [disabled] [ref=f27e2445]:
+                - generic [ref=f27e2446]: Groupe public
+              - button "Ajouter des groupes" [ref=f27e2454] [cursor=pointer]
+        - generic [ref=f27e2464]:
+          - generic [ref=f27e2467]:
+            - textbox [active] [ref=f27e2468]:
+              - paragraph [ref=f27e2469]
+            - generic: Créez une publication publique...
+          - button "Emoji" [ref=f27e2476] [cursor=pointer]:
+            - img "Emoji" [ref=f27e2482]
+          - generic [ref=f27e2484]:
+            - group "Contenu multimédia joint" [ref=f27e2485]:
+              - img "exo.JPG" [ref=f27e2489]
+              - button "Modifier le contenu multimédia" [ref=f27e2494] [cursor=pointer]:
+                - generic [ref=f27e2495]: Modifier
+            - button "Supprimer la pièce jointe de la publication" [ref=f27e2501] [cursor=pointer]
+        - generic [ref=f27e2505]:
+          - generic [ref=f27e2506]:
+            - button "Ajouter à votre publication" [ref=f27e2508] [cursor=pointer]
+            - generic [ref=f27e2510]:
+              - button "Photo/Vidéo" [ref=f27e2514] [cursor=pointer]
+              - button "Identifier des personnes" [ref=f27e2524] [cursor=pointer]
+              - button "Je suis là" [ref=f27e2534] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f27e2544] [cursor=pointer]
+              - button "Autres options de publication" [ref=f27e2554] [cursor=pointer]
+          - button "Publier" [ref=f27e2565] [cursor=pointer]
+    - button "Nouveau message" [ref=f27e2571] [cursor=pointer]
+  - button "Choose File" [ref=f27e2575]
+  - generic:
+    - list

@@ -1,0 +1,173 @@
+- generic [ref=f198e5]:
+  - banner:
+    - generic [ref=f198e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f198e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f198e16]:
+      - generic [ref=f198e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Rechercher sur Facebook" [ref=f198e20] [cursor=pointer]
+    - navigation "Facebook" [ref=f198e24]:
+      - list [ref=f198e25]:
+        - listitem [ref=f198e26]:
+          - link "Accueil" [ref=f198e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f198e33]:
+          - link "Reels" [ref=f198e36] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=f198e41]:
+          - link "Ami(e)s" [ref=f198e44] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=f198e48]:
+          - link "Marketplace" [ref=f198e51] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=f198e55]:
+          - link "Groupes" [ref=f198e59] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "Contrôles et paramètres du compte" [ref=f198e64]:
+      - button "Menu Facebook" [ref=f198e69] [cursor=pointer]
+      - button "Messenger" [ref=f198e76] [cursor=pointer]
+      - generic [ref=f198e82]:
+        - button "Notifications, 1 non lues" [ref=f198e83] [cursor=pointer]
+        - button [aria-hidden] [ref=f198e86] [cursor=pointer]:
+          - generic [ref=f198e87]:
+            - generic [ref=f198e88]: Nombre de notifications non lues
+            - generic [aria-hidden] [ref=f198e89]: "1"
+      - button "Votre profil" [ref=f198e92] [cursor=pointer]:
+        - img "Votre profil" [ref=f198e94]
+  - generic [ref=f198e108]:
+    - region "Filtres de résultats" [ref=f198e109]:
+      - generic [ref=f198e110]:
+        - heading "Groupes" [level=1] [ref=f198e118]
+        - combobox "Rechercher des groupes" [ref=f198e125]: ville France
+        - generic [ref=f198e130]:
+          - heading "Filtres" [level=2] [ref=f198e144]
+          - list [ref=f198e148]:
+            - listitem [ref=f198e149]:
+              - link "Tous" [ref=f198e151] [cursor=pointer]:
+                - /url: /groups/search/groups_home/?q=ville%20France&__rsidv2__=90b13e6d-74a6-4921-82f1-1a01374082b2&__epa__=SERP_TAB&__eps__=GROUPS_HOME_SERP_GROUPS_TAB
+            - listitem [ref=f198e165]:
+              - link "Groupes" [ref=f198e167] [cursor=pointer]:
+                - /url: /groups/search/groups/?q=ville%20France&__rsidv2__=90b13e6d-74a6-4921-82f1-1a01374082b2&__epa__=SERP_TAB&__eps__=GROUPS_HOME_SERP_GROUPS_TAB
+              - list [ref=f198e179]:
+                - listitem [ref=f198e180]:
+                  - combobox "Ville" [ref=f198e187] [cursor=pointer]
+                - listitem [ref=f198e188]:
+                  - generic [ref=f198e189]:
+                    - generic [ref=f198e190]: À proximité
+                    - switch "À proximité" [ref=f198e197] [cursor=pointer]
+                - listitem [ref=f198e198]:
+                  - generic [ref=f198e199]:
+                    - generic [ref=f198e200]: Groupes publics
+                    - switch "Groupes publics" [ref=f198e207] [cursor=pointer]
+                - listitem [ref=f198e208]:
+                  - generic [ref=f198e209]:
+                    - generic [ref=f198e210]: Mes groupes
+                    - switch "Mes groupes" [ref=f198e217] [cursor=pointer]
+            - listitem [ref=f198e218]:
+              - link "Publications du groupe" [ref=f198e220] [cursor=pointer]:
+                - /url: /groups/search/group_posts/?q=ville%20France&__rsidv2__=90b13e6d-74a6-4921-82f1-1a01374082b2&__epa__=SERP_TAB&__eps__=GROUPS_HOME_SERP_GROUPS_TAB&filters=eyJycF9hdXRob3IiOiJ7XCJuYW1lXCI6XCJteV9ncm91cHNfcG9zdHNcIixcImFyZ3NcIjpcIlwifSJ9
+    - main "Résultats de la recherche" [ref=f198e233]:
+      - feed [ref=f198e238]:
+        - article [ref=f198e244]:
+          - generic [ref=f198e248]:
+            - link "Photo de profil de Groupe de Franconville" [ref=f198e252] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/338738394719930/?__tn__=%3C
+              - img "Groupe de Franconville" [ref=f198e254]
+            - generic [ref=f198e258]:
+              - generic [ref=f198e261]:
+                - link [aria-hidden] [ref=f198e266] [cursor=pointer]:
+                  - /url: https://www.facebook.com/groups/338738394719930/
+                  - text: Groupe de Franconville
+                - generic [ref=f198e267]: Public · 32 K membres · Plus de 20 publications par jour
+              - button "Rejoindre le groupe Groupe de Franconville" [ref=f198e276] [cursor=pointer]:
+                - generic [ref=f198e277]: Rejoindre
+        - article [ref=f198e285]:
+          - generic [ref=f198e289]:
+            - link "Photo de profil de FRANCONVILLE" [ref=f198e293] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/95130.franconville/?__tn__=%3C
+              - img "FRANCONVILLE" [ref=f198e295]
+            - generic [ref=f198e299]:
+              - generic [ref=f198e302]:
+                - link [aria-hidden] [ref=f198e307] [cursor=pointer]:
+                  - /url: https://www.facebook.com/groups/95130.franconville/
+                  - text: FRANCONVILLE
+                - generic [ref=f198e308]: Public · 9,4 K membres · Plus de 30 publications par jour
+              - button "Rejoindre le groupe FRANCONVILLE" [ref=f198e317] [cursor=pointer]:
+                - generic [ref=f198e318]: Rejoindre
+        - article [ref=f198e326]:
+          - generic [ref=f198e330]:
+            - link "Photo de profil de Ventes Et Services Sur Franconville Et Villes Alentours" [ref=f198e334] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/461428414224796/?__tn__=%3C
+              - img "Ventes Et Services Sur Franconville Et Villes Alentours" [ref=f198e336]
+            - generic [ref=f198e340]:
+              - generic [ref=f198e343]:
+                - link [aria-hidden] [ref=f198e348] [cursor=pointer]:
+                  - /url: https://www.facebook.com/groups/461428414224796/
+                  - text: Ventes Et Services Sur Franconville Et Villes Alentours
+                - generic [ref=f198e349]: Public · 11 K membres · 30 publications par jour
+              - button "Rejoindre le groupe Ventes Et Services Sur Franconville Et Villes Alentours" [ref=f198e358] [cursor=pointer]:
+                - generic [ref=f198e359]: Rejoindre
+        - article [ref=f198e367]:
+          - generic [ref=f198e371]:
+            - link "Photo de profil de Franconville (ventes, dons, entraide entre voisins)" [ref=f198e375] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/711063899404936/?__tn__=%3C
+              - img "Franconville (ventes, dons, entraide entre voisins)" [ref=f198e377]
+            - generic [ref=f198e381]:
+              - generic [ref=f198e382]:
+                - generic [ref=f198e384]:
+                  - link [aria-hidden] [ref=f198e389] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/711063899404936/
+                    - text: Franconville (ventes, dons, entraide entre voisins)
+                  - generic [ref=f198e390]: Public · 23 K membres · Plus de 90 publications par jour
+                - generic [ref=f198e396]:
+                  - list [ref=f198e398]:
+                    - listitem [ref=f198e399]:
+                      - img "Zine Ou" [ref=f198e401]
+                  - generic [ref=f198e405]: 1 ami(e) en est membre
+              - button "Rejoindre le groupe Franconville (ventes, dons, entraide entre voisins)" [ref=f198e413] [cursor=pointer]:
+                - generic [ref=f198e414]: Rejoindre
+        - article [ref=f198e422]:
+          - generic [ref=f198e426]:
+            - link "Photo de profil de Notre Ville de Groslay" [ref=f198e430] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/822941579603488/?__tn__=%3C
+              - img "Notre Ville de Groslay" [ref=f198e432]
+            - generic [ref=f198e436]:
+              - generic [ref=f198e437]:
+                - generic [ref=f198e439]:
+                  - link [aria-hidden] [ref=f198e444] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/822941579603488/
+                    - text: Notre Ville de Groslay
+                  - generic [ref=f198e445]: Public · 4,5 K membres · 5 publications par jour
+                - generic [ref=f198e451]:
+                  - list [ref=f198e453]:
+                    - listitem [ref=f198e454]:
+                      - img "Azz Mhb" [ref=f198e456]
+                    - listitem [ref=f198e460]:
+                      - img "Asma Yousfi Bouallagui" [ref=f198e462]
+                    - listitem [ref=f198e466]:
+                      - img "Magalie Chatellard" [ref=f198e468]
+                  - generic [ref=f198e472]: 3 amis en sont membres
+              - button "Rejoindre le groupe Notre Ville de Groslay" [ref=f198e480] [cursor=pointer]:
+                - generic [ref=f198e481]: Rejoindre
+        - article [ref=f198e489]:
+          - generic [ref=f198e493]:
+            - link "Photo de profil de J'habite à Franconville 95130" [ref=f198e497] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/jhabiteafranconville95130/?__tn__=%3C
+              - img "J'habite à Franconville 95130" [ref=f198e499]
+            - generic [ref=f198e503]:
+              - generic [ref=f198e506]:
+                - link [aria-hidden] [ref=f198e511] [cursor=pointer]:
+                  - /url: https://www.facebook.com/groups/jhabiteafranconville95130/
+                  - text: J'habite à Franconville 95130
+                - generic [ref=f198e512]: Public · 14 K membres · 8 publications par jour
+              - button "Rejoindre le groupe J'habite à Franconville 95130" [ref=f198e521] [cursor=pointer]:
+                - generic [ref=f198e522]: Rejoindre
+        - article [ref=f198e528]:
+          - status "Chargement…" [ref=f198e530]

@@ -113,16 +113,22 @@ export default function Dashboard() {
       </section>
 
       <section className="dashboard-subject-shortcuts" aria-label="Choisir une matière">
-        <Link className="dashboard-subject-card maths" to="/cours">
+        <Link className="dashboard-subject-card maths" to="/cours#mathematiques">
           <span className="dashboard-subject-symbol">∠</span>
           <strong>Maths</strong>
           <ArrowRight size={21} />
         </Link>
-        <Link className="dashboard-subject-card physics" to="/cours">
+        <Link className="dashboard-subject-card physics" to="/cours#physique-chimie">
           <span className="dashboard-subject-symbol">⚗</span>
           <strong>Physique-Chimie</strong>
           <ArrowRight size={21} />
         </Link>
+      </section>
+
+      <section className="mobile-stats-summary" aria-label="Résumé de ta progression">
+        <div className="mobile-stat-mini"><strong>{data.stats.correct}</strong><span>maîtrisés</span></div>
+        <div className="mobile-stat-mini"><strong>{data.stats.success_rate}%</strong><span>réussite</span></div>
+        <div className="mobile-stat-mini"><strong>{data.stats.streak} j</strong><span>série</span></div>
       </section>
 
       <section className={`dashboard-mission-card mission-${mission.status}`} aria-labelledby="dashboard-mission-title">

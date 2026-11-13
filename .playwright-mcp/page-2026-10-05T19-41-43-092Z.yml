@@ -1,0 +1,420 @@
+- generic [ref=f168e1]:
+  - generic [ref=f168e5]:
+    - banner:
+      - generic [ref=f168e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f168e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f168e16]:
+        - generic [ref=f168e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f168e20]
+      - navigation "Facebook" [ref=f168e24]:
+        - list [ref=f168e25]:
+          - listitem [ref=f168e26]:
+            - link "Accueil" [ref=f168e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f168e33]:
+            - link "Reels" [ref=f168e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f168e41]:
+            - link "Ami(e)s" [ref=f168e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f168e48]:
+            - link "Marketplace" [ref=f168e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f168e55]:
+            - link "Groupes" [ref=f168e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f168e63]:
+        - button "Menu Facebook" [ref=f168e68] [cursor=pointer]
+        - button "Messenger" [ref=f168e75] [cursor=pointer]
+        - button "Notifications" [ref=f168e82] [cursor=pointer]
+        - button "Votre profil" [ref=f168e87] [cursor=pointer]:
+          - img "Votre profil" [ref=f168e89]
+    - main [ref=f168e103]:
+      - generic [ref=f168e104]:
+        - link "Photo de couverture" [ref=f168e116] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=2662364730707224&set=p.2662364730707224
+        - generic [ref=f168e125]:
+          - generic [ref=f168e129]:
+            - generic [ref=f168e131]:
+              - heading "Solidarité Coronavirus Enghien les-Bains" [level=1] [ref=f168e133]
+              - generic [ref=f168e140]:
+                - generic [ref=f168e141]: Groupe (Public)
+                - generic [ref=f168e147]: ·
+                - link "307 membres" [ref=f168e151] [cursor=pointer]:
+                  - /url: /groups/924644971287314/members/
+            - list [ref=f168e155]:
+              - listitem [ref=f168e156]:
+                - link [ref=f168e160] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100095332478797/
+                  - img "Inter Renov Paris" [ref=f168e162]
+              - listitem [ref=f168e166]:
+                - link [ref=f168e170] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100090134731508/
+                  - img "Élégance Durand" [ref=f168e172]
+              - listitem [ref=f168e176]:
+                - link [ref=f168e180] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100089270280490/
+                  - img "Ken IY Ffa" [ref=f168e182]
+              - listitem [ref=f168e186]:
+                - link [ref=f168e190] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100088687612905/
+                  - img "couturiere" [ref=f168e192]
+              - listitem [ref=f168e196]:
+                - link [ref=f168e200] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100087788065008/
+                  - img "Kzba L'atelier" [ref=f168e202]
+              - listitem [ref=f168e206]:
+                - link [ref=f168e210] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100086281339717/
+                  - img "Karina Mala" [ref=f168e212]
+              - listitem [ref=f168e216]:
+                - link [ref=f168e220] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100085128134554/
+                  - img "François Houngan" [ref=f168e222]
+              - listitem [ref=f168e226]:
+                - link [ref=f168e230] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100084477003817/
+                  - img "Mouh De" [ref=f168e232]
+              - listitem [ref=f168e236]:
+                - link [ref=f168e240] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100082139208730/
+                  - img "Arupa Singh" [ref=f168e242]
+              - listitem [ref=f168e246]:
+                - link [ref=f168e250] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100080642432233/
+                  - img "Nicholas Parris" [ref=f168e252]
+              - listitem [ref=f168e256]:
+                - link [ref=f168e260] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100078638153721/
+                  - img "Jean Pierre Jipebe" [ref=f168e262]
+              - listitem [ref=f168e266]:
+                - link [ref=f168e270] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100067772643398/
+                  - img "Solène Spontini" [ref=f168e272]
+              - listitem [ref=f168e276]:
+                - link [ref=f168e280] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100065193172693/
+                  - img "Meryem Meryem" [ref=f168e282]
+              - listitem [ref=f168e286]:
+                - link [ref=f168e290] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100063972222516/
+                  - img "Ouafaa Lmouataz" [ref=f168e292]
+              - listitem [ref=f168e296]:
+                - link [ref=f168e300] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100063695853251/
+                  - img "Les 5 Nobles" [ref=f168e302]
+              - listitem [ref=f168e306]:
+                - link [ref=f168e310] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100063547473915/
+                  - img "Cabinet Résilience Thérapies à Enghien-les-Bains" [ref=f168e312]
+              - listitem [ref=f168e316]:
+                - link [ref=f168e320] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100063475095834/
+                  - img "Centre Culturel François Villon" [ref=f168e322]
+              - listitem [ref=f168e326]:
+                - link [ref=f168e330] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100062338041842/
+                  - img "L'atelier du bon point" [ref=f168e332]
+              - listitem [ref=f168e337]:
+                - link [ref=f168e341] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100061750464832/
+                  - img "Vic AdminOnobio" [ref=f168e343]
+              - listitem [ref=f168e348]:
+                - link [ref=f168e352] [cursor=pointer]:
+                  - /url: /groups/924644971287314/user/100059216385806/
+                  - img "Martine Pradier" [ref=f168e354]
+              - listitem:
+                - link "Voir tout le monde" [ref=f168e358] [cursor=pointer]:
+                  - /url: /groups/924644971287314/members/
+          - generic [ref=f168e364]:
+            - button "Inviter" [ref=f168e367] [cursor=pointer]
+            - button "Partager le groupe" [ref=f168e374] [cursor=pointer]:
+              - generic [ref=f168e375]: Partager
+            - button "Membre" [ref=f168e382] [cursor=pointer]
+      - generic [ref=f168e396]:
+        - tablist [ref=f168e404]:
+          - generic [ref=f168e406]:
+            - generic [ref=f168e407]: Plus
+            - tab "À propos" [ref=f168e413] [cursor=pointer]
+            - tab "Discussion" [selected] [ref=f168e417] [cursor=pointer]
+            - tab "À la une" [ref=f168e421] [cursor=pointer]
+            - tab "Personnes" [ref=f168e425] [cursor=pointer]
+            - tab "Évènements" [ref=f168e429] [cursor=pointer]
+            - tab "Contenu multimédia" [ref=f168e433] [cursor=pointer]
+            - tab "Fichiers" [ref=f168e437] [cursor=pointer]
+        - generic [ref=f168e442]:
+          - button "Rechercher dans ce groupe" [ref=f168e444] [cursor=pointer]
+          - button "Plus" [ref=f168e450] [cursor=pointer]
+      - generic [ref=f168e458]:
+        - generic [ref=f168e459]:
+          - generic [ref=f168e463]:
+            - generic [ref=f168e464]:
+              - button "Choisir l’identité du groupe" [ref=f168e466] [cursor=pointer]
+              - button "Exprimez-vous..." [active] [ref=f168e474] [cursor=pointer]
+            - generic [ref=f168e478]:
+              - button "Publication anonyme" [ref=f168e479] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f168e484] [cursor=pointer]
+              - button "Sondage" [ref=f168e489] [cursor=pointer]
+          - generic [ref=f168e494]:
+            - generic [ref=f168e500]:
+              - generic [ref=f168e502]:
+                - generic [ref=f168e503]: À la une
+                - generic [ref=f168e507]:
+                  - text: 3 nouveaux
+                  - generic [ref=f168e508]: Badge de contenu à la une
+              - button "À propos de la section À la une" [ref=f168e511] [cursor=pointer]
+              - button "Augmenter/réduire la section À la une" [ref=f168e515] [cursor=pointer]
+            - article [ref=f168e522]:
+              - generic [ref=f168e530]:
+                - generic [ref=f168e532]:
+                  - link [aria-hidden] [ref=f168e535] [cursor=pointer]:
+                    - /url: /groups/924644971287314/user/100003699299074/?__cft__[0]=AZjrNvqClU5Nuh8zLoT5IS1ohp9zNuBNGNxsXDSi5BMt_gAWteU-OYOF1gybKj5SvLhG9emiqhgtFUVsCVrM4rSqUuVhQQrGf2PmuEH5kfSxfCVtMIaq3Hd2apz1HlyS5ZeyJeBRBvOslIM-&__tn__=%3C%2CP-R
+                    - link [ref=f168e540]:
+                      - /url: /groups/924644971287314/user/100003699299074/?__cft__[0]=AZjrNvqClU5Nuh8zLoT5IS1ohp9zNuBNGNxsXDSi5BMt_gAWteU-OYOF1gybKj5SvLhG9emiqhgtFUVsCVrM4rSqUuVhQQrGf2PmuEH5kfSxfCVtMIaq3Hd2apz1HlyS5ZeyJeBRBvOslIM-&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f168e547]:
+                    - heading [level=2] [ref=f168e551]:
+                      - link "Dani Noti" [ref=f168e558] [cursor=pointer]:
+                        - /url: /groups/924644971287314/user/100003699299074/?__cft__[0]=AZjrNvqClU5Nuh8zLoT5IS1ohp9zNuBNGNxsXDSi5BMt_gAWteU-OYOF1gybKj5SvLhG9emiqhgtFUVsCVrM4rSqUuVhQQrGf2PmuEH5kfSxfCVtMIaq3Hd2apz1HlyS5ZeyJeBRBvOslIM-&__tn__=-UC%2CP-R
+                    - generic [ref=f168e562]:
+                      - link "À l’instant" [ref=f168e566] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/924644971287314/posts/2660172917734502/?__cft__[0]=AZjrNvqClU5Nuh8zLoT5IS1ohp9zNuBNGNxsXDSi5BMt_gAWteU-OYOF1gybKj5SvLhG9emiqhgtFUVsCVrM4rSqUuVhQQrGf2PmuEH5kfSxfCVtMIaq3Hd2apz1HlyS5ZeyJeBRBvOslIM-&__tn__=%2CO%2CP-R
+                      - generic [ref=f168e567]: ·
+                      - 'img "Partagé avec : Groupe public" [ref=f168e573]'
+                  - button "Actions pour cette publication de Dani Noti" [ref=f168e581] [cursor=pointer]
+                - generic [ref=f168e585]:
+                  - generic [ref=f168e594]:
+                    - img "📚" [ref=f168e596]
+                    - text: Votre enfant bloque sur ses exercices de maths ?…
+                    - button "En voir plus" [ref=f168e597] [cursor=pointer]
+                  - link [ref=f168e600] [cursor=pointer]:
+                    - /url: https://www.facebook.com/photo/?fbid=4115618145238121&set=gm.2660172917734502&idorvanity=924644971287314&__cft__[0]=AZjrNvqClU5Nuh8zLoT5IS1ohp9zNuBNGNxsXDSi5BMt_gAWteU-OYOF1gybKj5SvLhG9emiqhgtFUVsCVrM4rSqUuVhQQrGf2PmuEH5kfSxfCVtMIaq3Hd2apz1HlyS5ZeyJeBRBvOslIM-&__tn__=EH-R
+                    - img "Peut être une image de texte" [ref=f168e605]
+                - generic [ref=f168e608]:
+                  - generic [ref=f168e612]:
+                    - generic [ref=f168e613]:
+                      - button "Réagir avec J’aime à la publication de Dani Noti" [ref=f168e614] [cursor=pointer]:
+                        - generic [ref=f168e615]: J’aime
+                      - button "Réagir à la publication de Dani Noti" [ref=f168e621] [cursor=pointer]
+                    - button "Commenter la publication de Dani Noti" [ref=f168e625] [cursor=pointer]:
+                      - generic [ref=f168e626]: Commenter
+                    - button "Partager la publication de Dani Noti" [ref=f168e632] [cursor=pointer]:
+                      - generic [ref=f168e633]: Partager
+                  - generic [ref=f168e644]:
+                    - button "Commenter en tant que, choisir le profil" [ref=f168e646] [cursor=pointer]
+                    - generic [ref=f168e656]:
+                      - generic [ref=f168e660]:
+                        - textbox "Commenter en tant que Dani Noti" [ref=f168e661]:
+                          - paragraph [ref=f168e662]
+                        - generic: Commenter en tant que Dani Noti
+                      - list [ref=f168e664]:
+                        - listitem [ref=f168e665]:
+                          - button "Commentez avec un sticker avatar" [ref=f168e667] [cursor=pointer]
+                        - listitem [ref=f168e669]:
+                          - button "Insérez un emoji" [ref=f168e671] [cursor=pointer]
+                        - listitem [ref=f168e675]:
+                          - button "Joignez une photo ou une vidéo" [ref=f168e677] [cursor=pointer]
+                        - listitem [ref=f168e679]:
+                          - button "Commentez avec un GIF" [ref=f168e681] [cursor=pointer]
+                        - listitem [ref=f168e683]:
+                          - button "Commentez avec un sticker" [ref=f168e685] [cursor=pointer]
+            - feed [ref=f168e687]:
+              - button "trier le fil du groupe par Les plus pertinentes" [ref=f168e690] [cursor=pointer]:
+                - generic [ref=f168e691]: trier le fil du groupe par
+                - heading "Les plus pertinentes" [level=2] [ref=f168e692]
+              - article [ref=f168e700]:
+                - generic [ref=f168e708]:
+                  - generic [ref=f168e710]:
+                    - link [aria-hidden] [ref=f168e713] [cursor=pointer]:
+                      - /url: /groups/924644971287314/user/100008011689017/?__cft__[0]=AZjxuuI1P41CZf4F6bEdk_cWAv3q7G7Lu1CJ7VZjX287EHTDRbLnMwOF9r0Dg4hWyFXCKBC9nfqIBkiGEU5WZqT63FEYeaHdsN31dOPMiBJKv6PslBFAkScnyKkH5qmjCEpBBRZvzEpeDtcF7MPO34edJR_yph1nDXeK1nIwdfbLcXlIwEisRriMVySSZQcPzW7BySkVycrNNUykcfNvgOjs&__tn__=%3C%2CP-R
+                      - link [ref=f168e718]:
+                        - /url: /groups/924644971287314/user/100008011689017/?__cft__[0]=AZjxuuI1P41CZf4F6bEdk_cWAv3q7G7Lu1CJ7VZjX287EHTDRbLnMwOF9r0Dg4hWyFXCKBC9nfqIBkiGEU5WZqT63FEYeaHdsN31dOPMiBJKv6PslBFAkScnyKkH5qmjCEpBBRZvzEpeDtcF7MPO34edJR_yph1nDXeK1nIwdfbLcXlIwEisRriMVySSZQcPzW7BySkVycrNNUykcfNvgOjs&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f168e725]:
+                      - heading [level=2] [ref=f168e729]:
+                        - link "Cris Tian" [ref=f168e736] [cursor=pointer]:
+                          - /url: /groups/924644971287314/user/100008011689017/?__cft__[0]=AZjxuuI1P41CZf4F6bEdk_cWAv3q7G7Lu1CJ7VZjX287EHTDRbLnMwOF9r0Dg4hWyFXCKBC9nfqIBkiGEU5WZqT63FEYeaHdsN31dOPMiBJKv6PslBFAkScnyKkH5qmjCEpBBRZvzEpeDtcF7MPO34edJR_yph1nDXeK1nIwdfbLcXlIwEisRriMVySSZQcPzW7BySkVycrNNUykcfNvgOjs&__tn__=-UC%2CP-R
+                      - generic [ref=f168e740]:
+                        - link "Admin, voir les détails du badge" [ref=f168e749]:
+                          - generic [ref=f168e750]: Admin
+                        - generic [ref=f168e753]: ·
+                        - generic [ref=f168e758]:
+                          - generic [aria-hidden] [ref=f168e759]: il y a 3 jours
+                          - link "il y a 3 jours" [ref=f168e760] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/924644971287314/posts/2656973768054417/?__cft__[0]=AZjxuuI1P41CZf4F6bEdk_cWAv3q7G7Lu1CJ7VZjX287EHTDRbLnMwOF9r0Dg4hWyFXCKBC9nfqIBkiGEU5WZqT63FEYeaHdsN31dOPMiBJKv6PslBFAkScnyKkH5qmjCEpBBRZvzEpeDtcF7MPO34edJR_yph1nDXeK1nIwdfbLcXlIwEisRriMVySSZQcPzW7BySkVycrNNUykcfNvgOjs&__tn__=%2CO%2CP-R
+                            - text: 3 j
+                        - generic [ref=f168e761]: ·
+                        - 'img "Partagé avec : Groupe public" [ref=f168e767]'
+                    - button "Actions pour cette publication de Cris Tian" [ref=f168e775] [cursor=pointer]
+                  - generic [ref=f168e782]:
+                    - link [ref=f168e785] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=4638584113080511&set=a.2046511282287820&__cft__[0]=AZjxuuI1P41CZf4F6bEdk_cWAv3q7G7Lu1CJ7VZjX287EHTDRbLnMwOF9r0Dg4hWyFXCKBC9nfqIBkiGEU5WZqT63FEYeaHdsN31dOPMiBJKv6PslBFAkScnyKkH5qmjCEpBBRZvzEpeDtcF7MPO34edJR_yph1nDXeK1nIwdfbLcXlIwEisRriMVySSZQcPzW7BySkVycrNNUykcfNvgOjs&__tn__=EH-y-R
+                      - img "Peut être une image de éclairage et la porte de Brandebourg" [ref=f168e790]
+                    - generic [ref=f168e792]:
+                      - link "Philippe Sueur" [ref=f168e796] [cursor=pointer]:
+                        - /url: /groups/924644971287314/user/100007869030033/?__cft__[0]=AZjxuuI1P41CZf4F6bEdk_cWAv3q7G7Lu1CJ7VZjX287EHTDRbLnMwOF9r0Dg4hWyFXCKBC9nfqIBkiGEU5WZqT63FEYeaHdsN31dOPMiBJKv6PslBFAkScnyKkH5qmjCEpBBRZvzEpeDtcF7MPO34edJR_yph1nDXeK1nIwdfbLcXlIwEisRriMVySSZQcPzW7BySkVycrNNUykcfNvgOjs&__tn__=%3C%3C%2CP-y-R
+                        - img "Philippe Sueur" [ref=f168e798]
+                      - generic [ref=f168e802]:
+                        - heading [level=3] [ref=f168e806]:
+                          - link "Philippe Sueur" [ref=f168e812] [cursor=pointer]:
+                            - /url: https://www.facebook.com/philippe.sueur.716?__cft__[0]=AZjxuuI1P41CZf4F6bEdk_cWAv3q7G7Lu1CJ7VZjX287EHTDRbLnMwOF9r0Dg4hWyFXCKBC9nfqIBkiGEU5WZqT63FEYeaHdsN31dOPMiBJKv6PslBFAkScnyKkH5qmjCEpBBRZvzEpeDtcF7MPO34edJR_yph1nDXeK1nIwdfbLcXlIwEisRriMVySSZQcPzW7BySkVycrNNUykcfNvgOjs&__tn__=-UC%2CP-y-R
+                        - generic [ref=f168e816]:
+                          - generic [ref=f168e819]:
+                            - generic [aria-hidden] [ref=f168e820]: il y a 3 jours
+                            - link "il y a 3 jours" [ref=f168e821] [cursor=pointer]:
+                              - /url: https://www.facebook.com/philippe.sueur.716/posts/pfbid02FsQWbNF17hg5DNHGxCMyfJ1zsKtNJTkqnr58JQygjkXhLMjiurQsD6rkVthGWSUwl?__cft__[0]=AZjxuuI1P41CZf4F6bEdk_cWAv3q7G7Lu1CJ7VZjX287EHTDRbLnMwOF9r0Dg4hWyFXCKBC9nfqIBkiGEU5WZqT63FEYeaHdsN31dOPMiBJKv6PslBFAkScnyKkH5qmjCEpBBRZvzEpeDtcF7MPO34edJR_yph1nDXeK1nIwdfbLcXlIwEisRriMVySSZQcPzW7BySkVycrNNUykcfNvgOjs&__tn__=%2CO%2CP-y-R
+                              - text: 3 j
+                          - generic [ref=f168e822]: ·
+                          - 'img "Partagé avec : Public" [ref=f168e828]'
+                    - generic [ref=f168e842]:
+                      - generic [ref=f168e843]:
+                        - text: "[octobre rose]"
+                        - img "🎀" [ref=f168e845]
+                      - generic [ref=f168e846]:
+                        - text: Depuis hier soir, notre Hôtel de Ville et ses jardins s’illuminent en signe de soutien à toutes les femmes touchées par le cancer du sein et à leurs pro…
+                        - button "En voir plus" [ref=f168e847] [cursor=pointer]
+                  - generic [ref=f168e850]:
+                    - generic [ref=f168e852]:
+                      - generic [ref=f168e854]:
+                        - generic [ref=f168e855]:
+                          - toolbar "Voir qui a réagi" [ref=f168e856]:
+                            - 'button "J’aime : 1 personne" [ref=f168e861] [cursor=pointer]'
+                          - 'button "Toutes les réactions : 1" [ref=f168e864] [cursor=pointer]':
+                            - generic [ref=f168e865]: "Toutes les réactions :"
+                            - generic [ref=f168e867]: "1"
+                            - generic [ref=f168e868]: "1"
+                        - button "1" [ref=f168e874] [cursor=pointer]
+                      - generic [ref=f168e881]:
+                        - generic [ref=f168e882]:
+                          - button "Réagir avec J’aime à la publication de Cris Tian" [ref=f168e883] [cursor=pointer]:
+                            - generic [ref=f168e884]: J’aime
+                          - button "Réagir à la publication de Cris Tian" [ref=f168e890] [cursor=pointer]
+                        - button "Commenter la publication de Cris Tian" [ref=f168e894] [cursor=pointer]:
+                          - generic [ref=f168e895]: Commenter
+                        - button "Partager la publication de Cris Tian" [ref=f168e901] [cursor=pointer]:
+                          - generic [ref=f168e902]: Partager
+                    - generic [ref=f168e913]:
+                      - button "Commenter en tant que, choisir le profil" [ref=f168e915] [cursor=pointer]
+                      - generic [ref=f168e925]:
+                        - generic [ref=f168e929]:
+                          - textbox "Commenter en tant que Dani Noti" [ref=f168e930]:
+                            - paragraph [ref=f168e931]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f168e933]:
+                          - listitem [ref=f168e934]:
+                            - button "Commentez avec un sticker avatar" [ref=f168e936] [cursor=pointer]
+                          - listitem [ref=f168e938]:
+                            - button "Insérez un emoji" [ref=f168e940] [cursor=pointer]
+                          - listitem [ref=f168e944]:
+                            - button "Joignez une photo ou une vidéo" [ref=f168e946] [cursor=pointer]
+                          - listitem [ref=f168e948]:
+                            - button "Commentez avec un GIF" [ref=f168e950] [cursor=pointer]
+                          - listitem [ref=f168e952]:
+                            - button "Commentez avec un sticker" [ref=f168e954] [cursor=pointer]
+              - article [ref=f168e960]
+              - article [ref=f168e966]
+              - article [ref=f168e972]:
+                - generic [ref=f168e980]:
+                  - generic [ref=f168e982]:
+                    - link [aria-hidden] [ref=f168e985] [cursor=pointer]:
+                      - /url: /groups/924644971287314/user/100008011689017/?__cft__[0]=AZhNcV2LuD2g4hTuFbjxIBqeU9kRIY-E_KfbTec5W5Mh0ssUdQSASJeKzZqGYeGIMzuzj8l3b98JY9ltR9MdXSX5cJgyu2AozLdlWyAlijBMSFtXKnwxoDmVUDBn86UV0n_ECCEzRWZIinYCPv0LYJIeSij1Kh8-RSlNdCoePzzZ_8w0-itTE-zKVFtCDa9L2CfDVXGJEHClIIdd1MRhFc54&__tn__=%3C%2CP-R
+                      - link [ref=f168e990]:
+                        - /url: /groups/924644971287314/user/100008011689017/?__cft__[0]=AZhNcV2LuD2g4hTuFbjxIBqeU9kRIY-E_KfbTec5W5Mh0ssUdQSASJeKzZqGYeGIMzuzj8l3b98JY9ltR9MdXSX5cJgyu2AozLdlWyAlijBMSFtXKnwxoDmVUDBn86UV0n_ECCEzRWZIinYCPv0LYJIeSij1Kh8-RSlNdCoePzzZ_8w0-itTE-zKVFtCDa9L2CfDVXGJEHClIIdd1MRhFc54&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f168e997]:
+                      - heading [level=2] [ref=f168e1001]:
+                        - link "Cris Tian" [ref=f168e1008] [cursor=pointer]:
+                          - /url: /groups/924644971287314/user/100008011689017/?__cft__[0]=AZhNcV2LuD2g4hTuFbjxIBqeU9kRIY-E_KfbTec5W5Mh0ssUdQSASJeKzZqGYeGIMzuzj8l3b98JY9ltR9MdXSX5cJgyu2AozLdlWyAlijBMSFtXKnwxoDmVUDBn86UV0n_ECCEzRWZIinYCPv0LYJIeSij1Kh8-RSlNdCoePzzZ_8w0-itTE-zKVFtCDa9L2CfDVXGJEHClIIdd1MRhFc54&__tn__=-UC%2CP-R
+                      - generic [ref=f168e1012]:
+                        - link "Admin, voir les détails du badge" [ref=f168e1021]:
+                          - generic [ref=f168e1022]: Admin
+                        - generic [ref=f168e1025]: ·
+                        - link "10 septembre à 23:35" [ref=f168e1031] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/924644971287314/posts/2635810540170740/?__cft__[0]=AZhNcV2LuD2g4hTuFbjxIBqeU9kRIY-E_KfbTec5W5Mh0ssUdQSASJeKzZqGYeGIMzuzj8l3b98JY9ltR9MdXSX5cJgyu2AozLdlWyAlijBMSFtXKnwxoDmVUDBn86UV0n_ECCEzRWZIinYCPv0LYJIeSij1Kh8-RSlNdCoePzzZ_8w0-itTE-zKVFtCDa9L2CfDVXGJEHClIIdd1MRhFc54&__tn__=%2CO%2CP-R
+                        - generic [ref=f168e1032]: ·
+                        - 'img "Partagé avec : Groupe public" [ref=f168e1038]'
+                    - button "Actions pour cette publication de Cris Tian" [ref=f168e1046] [cursor=pointer]
+                  - generic [ref=f168e1053]:
+                    - link [ref=f168e1056] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=4614923802113209&set=a.2046511282287820&__cft__[0]=AZhNcV2LuD2g4hTuFbjxIBqeU9kRIY-E_KfbTec5W5Mh0ssUdQSASJeKzZqGYeGIMzuzj8l3b98JY9ltR9MdXSX5cJgyu2AozLdlWyAlijBMSFtXKnwxoDmVUDBn86UV0n_ECCEzRWZIinYCPv0LYJIeSij1Kh8-RSlNdCoePzzZ_8w0-itTE-zKVFtCDa9L2CfDVXGJEHClIIdd1MRhFc54&__tn__=EH-y-R
+                      - img "Peut être une image de texte" [ref=f168e1061]
+                    - generic [ref=f168e1063]:
+                      - link "Philippe Sueur" [ref=f168e1067] [cursor=pointer]:
+                        - /url: /groups/924644971287314/user/100007869030033/?__cft__[0]=AZhNcV2LuD2g4hTuFbjxIBqeU9kRIY-E_KfbTec5W5Mh0ssUdQSASJeKzZqGYeGIMzuzj8l3b98JY9ltR9MdXSX5cJgyu2AozLdlWyAlijBMSFtXKnwxoDmVUDBn86UV0n_ECCEzRWZIinYCPv0LYJIeSij1Kh8-RSlNdCoePzzZ_8w0-itTE-zKVFtCDa9L2CfDVXGJEHClIIdd1MRhFc54&__tn__=%3C%3C%2CP-y-R
+                        - img "Philippe Sueur" [ref=f168e1069]
+                      - generic [ref=f168e1073]:
+                        - heading [level=3] [ref=f168e1077]:
+                          - link "Philippe Sueur" [ref=f168e1083] [cursor=pointer]:
+                            - /url: https://www.facebook.com/philippe.sueur.716?__cft__[0]=AZhNcV2LuD2g4hTuFbjxIBqeU9kRIY-E_KfbTec5W5Mh0ssUdQSASJeKzZqGYeGIMzuzj8l3b98JY9ltR9MdXSX5cJgyu2AozLdlWyAlijBMSFtXKnwxoDmVUDBn86UV0n_ECCEzRWZIinYCPv0LYJIeSij1Kh8-RSlNdCoePzzZ_8w0-itTE-zKVFtCDa9L2CfDVXGJEHClIIdd1MRhFc54&__tn__=-UC%2CP-y-R
+                        - generic [ref=f168e1087]:
+                          - link "10 septembre à 22:13" [ref=f168e1091] [cursor=pointer]:
+                            - /url: https://www.facebook.com/philippe.sueur.716/posts/pfbid036q62H8rrac6YE4i6xZnhBuxnXSN8SURMjyQJ49SAzwd28MXZ1fJUvXP4t8M3FmxYl?__cft__[0]=AZhNcV2LuD2g4hTuFbjxIBqeU9kRIY-E_KfbTec5W5Mh0ssUdQSASJeKzZqGYeGIMzuzj8l3b98JY9ltR9MdXSX5cJgyu2AozLdlWyAlijBMSFtXKnwxoDmVUDBn86UV0n_ECCEzRWZIinYCPv0LYJIeSij1Kh8-RSlNdCoePzzZ_8w0-itTE-zKVFtCDa9L2CfDVXGJEHClIIdd1MRhFc54&__tn__=%2CO%2CP-y-R
+                          - generic [ref=f168e1092]: ·
+                          - 'img "Partagé avec : Public" [ref=f168e1098]'
+                    - generic [ref=f168e1112]:
+                      - generic [ref=f168e1113]:
+                        - text: "[Roch Hachana]"
+                        - img "🍎" [ref=f168e1115]
+                        - img "🍯" [ref=f168e1117]
+                      - generic [ref=f168e1118]: Je souhaite de très belles fêtes de Roch Hachana à nos amis de la communauté juive.
+                      - generic [ref=f168e1119]:
+                        - text: S…
+                        - button "En voir plus" [ref=f168e1120] [cursor=pointer]
+                  - generic [ref=f168e1123]:
+                    - generic [ref=f168e1125]:
+                      - button "1" [ref=f168e1132] [cursor=pointer]
+                      - generic [ref=f168e1139]:
+                        - generic [ref=f168e1140]:
+                          - button "Réagir avec J’aime à la publication de Cris Tian" [ref=f168e1141] [cursor=pointer]:
+                            - generic [ref=f168e1142]: J’aime
+                          - button "Réagir à la publication de Cris Tian" [ref=f168e1148] [cursor=pointer]
+                        - button "Commenter la publication de Cris Tian" [ref=f168e1152] [cursor=pointer]:
+                          - generic [ref=f168e1153]: Commenter
+                        - button "Partager la publication de Cris Tian" [ref=f168e1159] [cursor=pointer]:
+                          - generic [ref=f168e1160]: Partager
+                    - generic [ref=f168e1171]:
+                      - button "Commenter en tant que, choisir le profil" [ref=f168e1173] [cursor=pointer]
+                      - generic [ref=f168e1183]:
+                        - generic [ref=f168e1187]:
+                          - textbox "Commenter en tant que Dani Noti" [ref=f168e1188]:
+                            - paragraph [ref=f168e1189]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f168e1191]:
+                          - listitem [ref=f168e1192]:
+                            - button "Commentez avec un sticker avatar" [ref=f168e1194] [cursor=pointer]
+                          - listitem [ref=f168e1196]:
+                            - button "Insérez un emoji" [ref=f168e1198] [cursor=pointer]
+                          - listitem [ref=f168e1202]:
+                            - button "Joignez une photo ou une vidéo" [ref=f168e1204] [cursor=pointer]
+                          - listitem [ref=f168e1206]:
+                            - button "Commentez avec un GIF" [ref=f168e1208] [cursor=pointer]
+                          - listitem [ref=f168e1210]:
+                            - button "Commentez avec un sticker" [ref=f168e1212] [cursor=pointer]
+              - generic [ref=f168e1215]:
+                - article [ref=f168e1216]:
+                  - status "Chargement…" [ref=f168e1217]
+                - article [ref=f168e1229]:
+                  - status "Chargement…" [ref=f168e1230]
+        - generic [ref=f168e1249]:
+          - heading "À propos" [level=2] [ref=f168e1259]
+          - generic [ref=f168e1262]:
+            - generic [ref=f168e1272]:
+              - generic [ref=f168e1273]: "#MERCI 💖👌"
+              - generic [ref=f168e1275]: "Nous sommes déjà 🔆2️⃣0️⃣0️⃣🔆 membres sur notre groupe #SolidariteCoronavirusEnghienlesBains 🙌 en deux mois d'existence."
+              - generic [ref=f168e1278]:
+                - text: MER…
+                - button "En voir plus" [ref=f168e1279] [cursor=pointer]
+            - generic [ref=f168e1289]:
+              - generic [ref=f168e1290]: Public
+              - generic [ref=f168e1293]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+            - generic [ref=f168e1305]:
+              - generic [ref=f168e1306]: Visible
+              - generic [ref=f168e1309]: Tout le monde peut trouver ce groupe.
+            - generic [ref=f168e1311]: Enghien-les-Bains
+    - button "Nouveau message" [ref=f168e1325] [cursor=pointer]
+  - button "Choose File" [ref=f168e1329]

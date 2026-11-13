@@ -1,16 +1,25 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowRight, BookOpenText, Layers3 } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { api } from '../api';
 import { getSubjectMeta } from '../subjectMeta';
 import { getChapterIllustration } from '../chapterIllustrations';
 
 export default function Catalog() {
   const [data, setData] = useState(null);
+  const location = useLocation();
 
   useEffect(() => {
     api('/catalog').then(setData);
   }, []);
+
+  useEffect(() => {
+    if (!data || !location.hash) return;
+    const id = decodeURIComponent(location.hash.slice(1));
+    requestAnimationFrame(() => {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }, [data, location.hash]);
 
   if (!data) return <div className="loader-page"><div className="loader" /></div>;
 
@@ -30,7 +39,7 @@ export default function Catalog() {
           const meta = getSubjectMeta(subject.slug);
           const Icon = meta.icon;
           return (
-            <section className="subject-block" key={subject.id}>
+            <section className="subject-block" id={subject.slug} key={subject.id}>
               <div className="subject-title">
                 <div className={`subject-logo ${meta.accent}`}><Icon size={25} /></div>
                 <div>

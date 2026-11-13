@@ -1,0 +1,559 @@
+- generic [ref=f60e1]:
+  - generic [ref=f60e5]:
+    - banner:
+      - generic [ref=f60e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f60e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f60e16]:
+        - generic [ref=f60e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f60e20]
+      - navigation "Facebook" [ref=f60e24]:
+        - list [ref=f60e25]:
+          - listitem [ref=f60e26]:
+            - link "Accueil" [ref=f60e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f60e33]:
+            - link "Reels" [ref=f60e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f60e41]:
+            - link "Ami(e)s" [ref=f60e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f60e48]:
+            - link "Marketplace" [ref=f60e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f60e55]:
+            - link "Groupes" [ref=f60e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f60e63]:
+        - button "Menu Facebook" [ref=f60e68] [cursor=pointer]
+        - generic [ref=f60e74]:
+          - button "Messenger, 1 non lus" [ref=f60e75] [cursor=pointer]
+          - button [aria-hidden] [ref=f60e78] [cursor=pointer]:
+            - generic [ref=f60e81]:
+              - generic [ref=f60e82]: 1 discussions non lues
+              - generic [aria-hidden] [ref=f60e83]: "1"
+        - generic [ref=f60e87]:
+          - button "Notifications, 1 non lues" [ref=f60e88] [cursor=pointer]
+          - button [aria-hidden] [ref=f60e91] [cursor=pointer]:
+            - generic [ref=f60e92]:
+              - generic [ref=f60e93]: Nombre de notifications non lues
+              - generic [aria-hidden] [ref=f60e94]: "1"
+        - button "Votre profil" [ref=f60e97] [cursor=pointer]:
+          - img "Votre profil" [ref=f60e99]
+    - main [ref=f60e113]:
+      - generic [ref=f60e114]:
+        - generic [ref=f60e125]:
+          - link [ref=f60e126] [cursor=pointer]:
+            - /url: https://www.facebook.com/photo/?fbid=324873074773270&set=p.324873074773270
+          - generic [ref=f60e136]:
+            - text: Groupe géré par
+            - link [ref=f60e139] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=100077294059173
+              - text: القرموطي
+        - generic [ref=f60e144]:
+          - generic [ref=f60e148]:
+            - generic [ref=f60e150]:
+              - heading [level=1] [ref=f60e152]:
+                - generic [ref=f60e153]: Groupe ville de valence
+              - generic [ref=f60e159]:
+                - generic [ref=f60e160]: Groupe (Public)
+                - generic [ref=f60e166]: ·
+                - link [ref=f60e170] [cursor=pointer]:
+                  - /url: /groups/364121577670337/members/
+                  - text: 30,5 K membres
+            - list [ref=f60e174]:
+              - listitem [ref=f60e175]:
+                - link [ref=f60e179] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095642706237/
+              - listitem [ref=f60e185]:
+                - link [ref=f60e189] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095588520780/
+              - listitem [ref=f60e195]:
+                - link [ref=f60e199] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095495560037/
+              - listitem [ref=f60e205]:
+                - link [ref=f60e209] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095390179672/
+              - listitem [ref=f60e215]:
+                - link [ref=f60e219] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095355034925/
+              - listitem [ref=f60e225]:
+                - link [ref=f60e229] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095352092222/
+              - listitem [ref=f60e235]:
+                - link [ref=f60e239] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095346433561/
+              - listitem [ref=f60e245]:
+                - link [ref=f60e249] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095344382016/
+              - listitem [ref=f60e255]:
+                - link [ref=f60e259] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095261977575/
+              - listitem [ref=f60e265]:
+                - link [ref=f60e269] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095237654089/
+              - listitem [ref=f60e275]:
+                - link [ref=f60e279] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095200703450/
+              - listitem [ref=f60e285]:
+                - link [ref=f60e289] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095145434942/
+              - listitem [ref=f60e295]:
+                - link [ref=f60e299] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100095054868535/
+              - listitem [ref=f60e305]:
+                - link [ref=f60e309] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100094929001898/
+              - listitem [ref=f60e315]:
+                - link [ref=f60e319] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100094924722018/
+              - listitem [ref=f60e325]:
+                - link [ref=f60e329] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100094779411601/
+              - listitem [ref=f60e335]:
+                - link [ref=f60e339] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100094676217648/
+              - listitem [ref=f60e345]:
+                - link [ref=f60e349] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100094671259020/
+              - listitem [ref=f60e356]:
+                - link [ref=f60e360] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100094669622750/
+              - listitem [ref=f60e367]:
+                - link [ref=f60e371] [cursor=pointer]:
+                  - /url: /groups/364121577670337/user/100094578674016/
+              - listitem:
+                - link [ref=f60e377] [cursor=pointer]:
+                  - /url: /groups/364121577670337/members/
+          - generic [ref=f60e383]:
+            - button [ref=f60e388] [cursor=pointer]:
+              - generic [ref=f60e389]: Inviter
+            - button [ref=f60e396] [cursor=pointer]:
+              - generic [ref=f60e397]: Partager
+            - button [ref=f60e405] [cursor=pointer]:
+              - generic [ref=f60e406]: Membre
+        - generic [ref=f60e418]:
+          - generic [ref=f60e421]:
+            - heading [level=2] [ref=f60e422]:
+              - generic [ref=f60e423]: Groupes associés
+            - link [ref=f60e424] [cursor=pointer]:
+              - /url: /groups/discover/
+              - generic [ref=f60e425]: Découvrir plus de groupes
+          - generic [ref=f60e427]:
+            - generic [aria-hidden]:
+              - button [disabled]
+            - generic [ref=f60e430]:
+              - generic [ref=f60e437]:
+                - generic [ref=f60e439]:
+                  - link [ref=f60e441] [cursor=pointer]:
+                    - /url: /groups/1423378134350863/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e446]:
+                    - link [ref=f60e452] [cursor=pointer]:
+                      - /url: /groups/1423378134350863/?action_source=group_mall_recommendation_affordance
+                      - text: Ici on prie
+                    - generic [ref=f60e453]: 464 membres
+                    - generic [ref=f60e455]: Groupe (Privé)
+                  - button [ref=f60e466] [cursor=pointer]:
+                    - generic [ref=f60e467]: Rejoindre le groupe
+                - button [ref=f60e472] [cursor=pointer]
+              - generic [ref=f60e480]:
+                - generic [ref=f60e482]:
+                  - link [ref=f60e484] [cursor=pointer]:
+                    - /url: /groups/1141753439681245/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e489]:
+                    - link [ref=f60e495] [cursor=pointer]:
+                      - /url: /groups/1141753439681245/?action_source=group_mall_recommendation_affordance
+                      - text: L'info de Deuil la Barre
+                    - generic [ref=f60e496]: 1,7 K membres • 8 publications par mois
+                    - generic [ref=f60e498]: Groupe (Public)
+                  - button [ref=f60e508] [cursor=pointer]:
+                    - generic [ref=f60e509]: Rejoindre le groupe
+                - button [ref=f60e514] [cursor=pointer]
+              - generic [ref=f60e522]:
+                - generic [ref=f60e524]:
+                  - link [ref=f60e526] [cursor=pointer]:
+                    - /url: /groups/692365614929000/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e531]:
+                    - link [ref=f60e537] [cursor=pointer]:
+                      - /url: /groups/692365614929000/?action_source=group_mall_recommendation_affordance
+                      - text: Trocs et Échange 95 (pas de vente)
+                    - generic [ref=f60e538]: 11 K membres • 4 publications par jour
+                    - generic [ref=f60e540]: Groupe (Public)
+                  - button [ref=f60e550] [cursor=pointer]:
+                    - generic [ref=f60e551]: Rejoindre le groupe
+                - button [ref=f60e556] [cursor=pointer]
+              - generic [ref=f60e564]:
+                - generic [ref=f60e566]:
+                  - link [ref=f60e568] [cursor=pointer]:
+                    - /url: /groups/760334090796365/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e573]:
+                    - link [ref=f60e579] [cursor=pointer]:
+                      - /url: /groups/760334090796365/?action_source=group_mall_recommendation_affordance
+                      - text: Ventes à Taverny 95 et aux alentours
+                    - generic [ref=f60e580]: 4,3 K membres • 9 publications par jour
+                    - generic [ref=f60e582]: Groupe (Privé)
+                  - button [ref=f60e593] [cursor=pointer]:
+                    - generic [ref=f60e594]: Rejoindre le groupe
+                - button [ref=f60e599] [cursor=pointer]
+              - generic [ref=f60e607]:
+                - generic [ref=f60e609]:
+                  - link [ref=f60e611] [cursor=pointer]:
+                    - /url: /groups/1090773468337110/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e616]:
+                    - link [ref=f60e622] [cursor=pointer]:
+                      - /url: /groups/1090773468337110/?action_source=group_mall_recommendation_affordance
+                      - text: Groupe de Saint-Prix
+                    - generic [ref=f60e623]: 6,9 K membres • Plus de 10 publications par jour
+                    - generic [ref=f60e625]: Groupe (Public)
+                  - button [ref=f60e635] [cursor=pointer]:
+                    - generic [ref=f60e636]: Rejoindre le groupe
+                - button [ref=f60e641] [cursor=pointer]
+              - generic [ref=f60e649]:
+                - generic [ref=f60e651]:
+                  - link [ref=f60e653] [cursor=pointer]:
+                    - /url: /groups/1304377386619361/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e658]:
+                    - link [ref=f60e664] [cursor=pointer]:
+                      - /url: /groups/1304377386619361/?action_source=group_mall_recommendation_affordance
+                      - text: Auteuil, mon village
+                    - generic [ref=f60e665]: 2,8 K membres • 4 publications par jour
+                    - generic [ref=f60e667]: Groupe (Privé)
+                  - button [ref=f60e678] [cursor=pointer]:
+                    - generic [ref=f60e679]: Rejoindre le groupe
+                - button [ref=f60e684] [cursor=pointer]
+              - generic [ref=f60e692]:
+                - generic [ref=f60e694]:
+                  - link [ref=f60e696] [cursor=pointer]:
+                    - /url: /groups/844775252301930/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e701]:
+                    - link [ref=f60e707] [cursor=pointer]:
+                      - /url: /groups/844775252301930/?action_source=group_mall_recommendation_affordance
+                      - text: La p'tite brocante du 16
+                    - generic [ref=f60e708]: 3,6 K membres • 6 publications par jour
+                    - generic [ref=f60e710]: Groupe (Privé)
+                  - button [ref=f60e721] [cursor=pointer]:
+                    - generic [ref=f60e722]: Rejoindre le groupe
+                - button [ref=f60e727] [cursor=pointer]
+              - generic [ref=f60e735]:
+                - generic [ref=f60e737]:
+                  - link [ref=f60e739] [cursor=pointer]:
+                    - /url: /groups/583453256085804/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e744]:
+                    - link [ref=f60e750] [cursor=pointer]:
+                      - /url: /groups/583453256085804/?action_source=group_mall_recommendation_affordance
+                      - text: Groupe de Deuil-la-Barre
+                    - generic [ref=f60e751]: 8,5 K membres • Plus de 10 publications par jour
+                    - generic [ref=f60e753]: Groupe (Public)
+                  - button [ref=f60e763] [cursor=pointer]:
+                    - generic [ref=f60e764]: Rejoindre le groupe
+                - button [ref=f60e769] [cursor=pointer]
+              - generic [ref=f60e777]:
+                - generic [ref=f60e779]:
+                  - link [ref=f60e781] [cursor=pointer]:
+                    - /url: /groups/498314541404653/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e786]:
+                    - link [ref=f60e792] [cursor=pointer]:
+                      - /url: /groups/498314541404653/?action_source=group_mall_recommendation_affordance
+                      - text: troc,vente et don bessancourt et villes alentours
+                    - generic [ref=f60e793]: 2,1 K membres • 6 publications par jour
+                    - generic [ref=f60e795]: Groupe (Privé)
+                  - button [ref=f60e806] [cursor=pointer]:
+                    - generic [ref=f60e807]: Rejoindre le groupe
+                - button [ref=f60e812] [cursor=pointer]
+              - generic [ref=f60e820]:
+                - generic [ref=f60e822]:
+                  - link [ref=f60e824] [cursor=pointer]:
+                    - /url: /groups/994929290657692/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f60e829]:
+                    - link [ref=f60e835] [cursor=pointer]:
+                      - /url: /groups/994929290657692/?action_source=group_mall_recommendation_affordance
+                      - text: MUSULMANE DU NORD
+                    - generic [ref=f60e836]: 8,8 K membres • 2 publications par jour
+                    - generic [ref=f60e838]: Groupe (Privé)
+                  - button [ref=f60e849] [cursor=pointer]:
+                    - generic [ref=f60e850]: Rejoindre le groupe
+                - button [ref=f60e855] [cursor=pointer]
+            - button [ref=f60e860] [cursor=pointer]
+      - generic [ref=f60e870]:
+        - generic [ref=f60e876]:
+          - link [ref=f60e879] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/364121577670337/
+            - generic [ref=f60e880]: Groupe ville de valence
+          - button [ref=f60e898] [cursor=pointer]:
+            - generic [ref=f60e899]: Inviter
+          - button [ref=f60e906] [cursor=pointer]:
+            - generic [ref=f60e907]: Partager
+          - button [ref=f60e915] [cursor=pointer]:
+            - generic [ref=f60e916]: Membre
+        - generic [ref=f60e925]:
+          - button [ref=f60e927] [cursor=pointer]
+          - button [ref=f60e933] [cursor=pointer]
+      - generic [ref=f60e942]:
+        - generic [ref=f60e943]:
+          - generic [ref=f60e947]:
+            - generic [ref=f60e948]:
+              - button [ref=f60e950] [cursor=pointer]
+              - button [ref=f60e958] [cursor=pointer]:
+                - generic [ref=f60e959]: Exprimez-vous...
+            - generic [ref=f60e962]:
+              - button [ref=f60e963] [cursor=pointer]:
+                - generic [ref=f60e964]: Publication anonyme
+              - button [ref=f60e968] [cursor=pointer]:
+                - generic [ref=f60e969]: Humeur/Activité
+              - button [ref=f60e973] [cursor=pointer]:
+                - generic [ref=f60e974]: Sondage
+          - feed [ref=f60e979]:
+            - article [ref=f60e984]:
+              - generic [ref=f60e992]:
+                - generic [ref=f60e994]:
+                  - link [aria-hidden] [ref=f60e997] [cursor=pointer]:
+                    - /url: /groups/364121577670337/user/932541642982968/?__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=%3C%2CP-R
+                  - generic [ref=f60e1007]:
+                    - heading [level=2] [ref=f60e1011]:
+                      - link [ref=f60e1018] [cursor=pointer]:
+                        - /url: /groups/364121577670337/user/932541642982968/?__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=-UC%2CP-R
+                        - text: EngagingPeapod9657
+                    - generic [ref=f60e1021]:
+                      - generic [ref=f60e1024]:
+                        - generic [aria-hidden] [ref=f60e1025]: il y a environ une heure
+                        - link [ref=f60e1026] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/364121577670337/posts/2320661955349613/?__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=%2CO%2CP-R
+                          - text: 1 h
+                      - generic [ref=f60e1027]: ·
+                  - button [ref=f60e1041] [cursor=pointer]
+                - generic [ref=f60e1052]:
+                  - generic [ref=f60e1053]: Bonjour à tous, je recherche quelqu’un de sérieux et expérimenté pour nettoyer un appartement très sale, type Diogène, situé à Valence.
+                  - generic [ref=f60e1055]: Merci de me contacter en privé si vous êtes disponible. Bonne journée à tous !
+                - generic [ref=f60e1059]:
+                  - generic [ref=f60e1061]:
+                    - generic [ref=f60e1063]:
+                      - generic [ref=f60e1064]:
+                        - toolbar [ref=f60e1065]:
+                          - button [ref=f60e1070] [cursor=pointer]
+                        - button [ref=f60e1073] [cursor=pointer]:
+                          - generic [ref=f60e1074]: "Toutes les réactions :"
+                          - generic [ref=f60e1076]: "1"
+                          - generic [ref=f60e1077]: "1"
+                      - button [ref=f60e1083] [cursor=pointer]:
+                        - generic [ref=f60e1084]: "8"
+                    - generic [ref=f60e1090]:
+                      - generic [ref=f60e1091]:
+                        - button [ref=f60e1092] [cursor=pointer]:
+                          - generic [ref=f60e1093]: J’aime
+                        - button [ref=f60e1099] [cursor=pointer]
+                      - button [ref=f60e1103] [cursor=pointer]:
+                        - generic [ref=f60e1104]: Commenter
+                      - button [ref=f60e1110] [cursor=pointer]:
+                        - generic [ref=f60e1111]: Partager
+                  - generic [ref=f60e1116]:
+                    - button [ref=f60e1120] [cursor=pointer]:
+                      - generic [ref=f60e1121]: Voir plus de réponses
+                    - generic [ref=f60e1123]:
+                      - article [ref=f60e1126]:
+                        - link [aria-hidden] [ref=f60e1131] [cursor=pointer]:
+                          - /url: /groups/364121577670337/user/1634454278300631/?__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=R-R
+                          - button [ref=f60e1132]:
+                            - link [ref=f60e1134]:
+                              - /url: /groups/364121577670337/user/1634454278300631/?__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=%3CR-R
+                        - generic [ref=f60e1140]:
+                          - generic [ref=f60e1141]:
+                            - generic [ref=f60e1144]:
+                              - generic [ref=f60e1145]:
+                                - link [ref=f60e1150] [cursor=pointer]:
+                                  - /url: /groups/364121577670337/user/1634454278300631/?__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=R-R
+                                  - generic [ref=f60e1151]: LavenderSunflower8022
+                                - generic [ref=f60e1154]:
+                                  - generic [ref=f60e1155]: ·
+                                  - link [ref=f60e1161] [cursor=pointer]:
+                                    - /url: https://www.facebook.com/groups/364121577670337/posts/2320661955349613/?comment_id=2320667165349092&__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=R-R
+                                    - generic [ref=f60e1162]: 59 min
+                              - generic [ref=f60e1163]: Bonjour, on ne peut pas vous contacter en privé. Vous êtes en anonyme.
+                            - button [ref=f60e1171] [cursor=pointer]
+                          - generic [ref=f60e1175]:
+                            - generic [ref=f60e1179]:
+                              - button [ref=f60e1181] [cursor=pointer]
+                              - button [ref=f60e1185] [cursor=pointer]
+                            - listitem [ref=f60e1188]:
+                              - button [ref=f60e1190] [cursor=pointer]: Répondre
+                            - listitem [ref=f60e1192]:
+                              - button [ref=f60e1194] [cursor=pointer]: Partager
+                      - generic [ref=f60e1195]:
+                        - article [ref=f60e1197]:
+                          - link [aria-hidden] [ref=f60e1202] [cursor=pointer]:
+                            - /url: /groups/364121577670337/user/100057580759149/?__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=R-R
+                          - generic [ref=f60e1208]:
+                            - generic [ref=f60e1209]:
+                              - generic [ref=f60e1212]:
+                                - generic [ref=f60e1213]:
+                                  - link [ref=f60e1218] [cursor=pointer]:
+                                    - /url: /groups/364121577670337/user/100057580759149/?__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=R-R
+                                    - generic [ref=f60e1219]: Tchyko De Mexico
+                                  - generic [ref=f60e1222]:
+                                    - generic [ref=f60e1223]: ·
+                                    - link [ref=f60e1229] [cursor=pointer]:
+                                      - /url: https://www.facebook.com/groups/364121577670337/posts/2320661955349613/?comment_id=2320671455348663&__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=R-R
+                                      - generic [ref=f60e1230]: 53 min
+                                - generic [ref=f60e1234]:
+                                  - link [ref=f60e1235] [cursor=pointer]:
+                                    - /url: /groups/364121577670337/user/100026343163127/?__cft__[0]=AZhLGW6uMecujeaA-XegeqCUNIdHSHHuWRc4L72y4YQaPg90i3fYYcuWmTWv7RLWYOtel-sWk4OSPOMrHxhKfpeGz1qurpTc0D7z8LDeTli1Dgoz0bNYozlmG1jr8CrmURFyQ_3Kw2lWnA7t3E91xR40atLRcg7KxMcO43UKn8ksgPe43qP-eauhaUMhoGcDoOLiByWY3FHtNbXBYrh0&__tn__=R-R
+                                    - generic [ref=f60e1236]: Angelina Gaune
+                                  - text: montre à krys
+                              - button [ref=f60e1242] [cursor=pointer]
+                            - generic [ref=f60e1246]:
+                              - generic [ref=f60e1250]:
+                                - button [ref=f60e1252] [cursor=pointer]
+                                - button [ref=f60e1256] [cursor=pointer]
+                              - listitem [ref=f60e1259]:
+                                - button [ref=f60e1261] [cursor=pointer]: Répondre
+                              - listitem [ref=f60e1263]:
+                                - button [ref=f60e1265] [cursor=pointer]: Partager
+                        - button [ref=f60e1270] [cursor=pointer]:
+                          - generic [ref=f60e1274]: Voir 1 réponse
+                    - generic [ref=f60e1281]:
+                      - button [ref=f60e1283] [cursor=pointer]
+                      - generic [ref=f60e1293]:
+                        - generic [ref=f60e1297]:
+                          - textbox [ref=f60e1298]:
+                            - paragraph [ref=f60e1299]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f60e1301]:
+                          - listitem [ref=f60e1302]:
+                            - button [ref=f60e1304] [cursor=pointer]
+                          - listitem [ref=f60e1306]:
+                            - button [ref=f60e1308] [cursor=pointer]
+                          - listitem [ref=f60e1312]:
+                            - button [ref=f60e1314] [cursor=pointer]
+                          - listitem [ref=f60e1316]:
+                            - button [ref=f60e1318] [cursor=pointer]
+                          - listitem [ref=f60e1320]:
+                            - button [ref=f60e1322] [cursor=pointer]
+            - generic [ref=f60e1325]:
+              - article [ref=f60e1326]:
+                - status [ref=f60e1327]
+              - article [ref=f60e1339]:
+                - status [ref=f60e1340]
+        - generic [ref=f60e1354]:
+          - generic [ref=f60e1360]:
+            - heading [level=2] [ref=f60e1370]:
+              - generic [ref=f60e1371]: À propos
+            - generic [ref=f60e1373]:
+              - generic [ref=f60e1383]:
+                - generic [ref=f60e1384]: Public
+                - generic [ref=f60e1387]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f60e1399]:
+                - generic [ref=f60e1400]: Visible
+                - generic [ref=f60e1403]: Tout le monde peut trouver ce groupe.
+              - generic [ref=f60e1405]: Valence, Rhone-Alpes, France
+          - generic [ref=f60e1421]:
+            - heading [level=2] [ref=f60e1431]:
+              - generic [ref=f60e1432]: Évènements à venir
+            - generic [ref=f60e1434]:
+              - link [ref=f60e1436] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/2298540657569997/
+                - generic [ref=f60e1438]:
+                  - link [ref=f60e1441]:
+                    - /url: https://www.facebook.com/events/2298540657569997/?__tn__=%3C
+                  - generic [ref=f60e1448]:
+                    - generic [ref=f60e1449]:
+                      - generic [ref=f60e1450]: Aujourd’hui à 16:00
+                      - generic [ref=f60e1453]: Gâteau
+                    - generic [ref=f60e1457]: 1 invité
+                    - generic [ref=f60e1460]:
+                      - button [ref=f60e1462]:
+                        - generic [ref=f60e1463]: Intéressé(e)
+                      - button [ref=f60e1469]
+              - link [ref=f60e1474] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1678300999961422/
+                - generic [ref=f60e1476]:
+                  - link [ref=f60e1479]:
+                    - /url: https://www.facebook.com/events/1678300999961422/?__tn__=%3C
+                  - generic [ref=f60e1486]:
+                    - generic [ref=f60e1487]:
+                      - generic [ref=f60e1488]: Ven, 9 oct. - 11 oct.
+                      - generic [ref=f60e1491]: Week-end Post-Partum Mum Break
+                      - generic [ref=f60e1494]: Bellegarde-Poussieu, Rhone-Alpes, France
+                    - generic [ref=f60e1498]: 1 invité
+                    - generic [ref=f60e1501]:
+                      - button [ref=f60e1503]:
+                        - generic [ref=f60e1504]: Intéressé(e)
+                      - button [ref=f60e1510]
+              - link [ref=f60e1515] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1123508643949244/
+                - generic [ref=f60e1517]:
+                  - link [ref=f60e1520]:
+                    - /url: https://www.facebook.com/events/1123508643949244/?__tn__=%3C
+                  - generic [ref=f60e1527]:
+                    - generic [ref=f60e1528]:
+                      - generic [ref=f60e1529]: Aujourd’hui à 20:30
+                      - generic [ref=f60e1532]: Pièce de théâtre "les hommes se cachent pour mentir"
+                      - generic [ref=f60e1535]: Pont-De-L'Isère
+                    - generic [ref=f60e1539]: 1 invité
+                    - generic [ref=f60e1542]:
+                      - button [ref=f60e1544]:
+                        - generic [ref=f60e1545]: Intéressé(e)
+                      - button [ref=f60e1551]
+              - link [ref=f60e1556] [cursor=pointer]:
+                - /url: /groups/364121577670337/events/
+                - generic [ref=f60e1557]: Voir tout
+          - generic [ref=f60e1564]:
+            - heading [level=2] [ref=f60e1574]:
+              - generic [ref=f60e1575]: Contenu multimédia récent
+            - generic [ref=f60e1577]:
+              - generic [ref=f60e1579]:
+                - link [ref=f60e1585] [cursor=pointer]:
+                  - /url: /photo/?fbid=10234790829613521&set=g.364121577670337
+                - link [ref=f60e1592] [cursor=pointer]:
+                  - /url: /photo/?fbid=959301507232463&set=g.364121577670337
+                - link [ref=f60e1599] [cursor=pointer]:
+                  - /url: /photo/?fbid=2311003879721800&set=g.364121577670337
+                - link [ref=f60e1606] [cursor=pointer]:
+                  - /url: /photo/?fbid=2311003803055141&set=g.364121577670337
+              - link [ref=f60e1609] [cursor=pointer]:
+                - /url: /groups/364121577670337/media/
+                - generic [ref=f60e1610]: Voir tout
+    - dialog [ref=f60e1621]:
+      - generic [ref=f60e1629]:
+        - generic [ref=f60e1630]:
+          - dialog "Créer une publication" [ref=f60e1631]:
+            - heading "Créer une publication" [level=2] [ref=f60e1633]
+            - button "Fermer la boîte de dialogue de l’éditeur" [ref=f60e1639] [cursor=pointer]
+          - generic [ref=f60e1649]:
+            - button "Dani Noti" [ref=f60e1651] [cursor=pointer]
+            - generic [ref=f60e1658]:
+              - button "Modifier la confidentialité. Partage avec Groupe public." [disabled] [ref=f60e1662]:
+                - generic [ref=f60e1663]: Groupe public
+              - button "Ajouter des groupes" [ref=f60e1671] [cursor=pointer]
+        - generic [ref=f60e1681]:
+          - generic [ref=f60e1684]:
+            - textbox "Créez une publication publique..." [active] [ref=f60e1685]:
+              - paragraph [ref=f60e1686]
+            - generic: Créez une publication publique...
+          - button "Emoji" [ref=f60e1693] [cursor=pointer]:
+            - img "Emoji" [ref=f60e1699]
+          - generic [ref=f60e1701]:
+            - group "Contenu multimédia joint" [ref=f60e1702]:
+              - img "exo.JPG" [ref=f60e1706]
+              - button "Modifier le contenu multimédia" [ref=f60e1711] [cursor=pointer]:
+                - generic [ref=f60e1712]: Modifier
+            - button "Supprimer la pièce jointe de la publication" [ref=f60e1718] [cursor=pointer]
+        - generic [ref=f60e1722]:
+          - generic [ref=f60e1723]:
+            - button "Ajouter à votre publication" [ref=f60e1725] [cursor=pointer]
+            - generic [ref=f60e1727]:
+              - button "Photo/Vidéo" [ref=f60e1731] [cursor=pointer]
+              - button "Identifier des personnes" [ref=f60e1741] [cursor=pointer]
+              - button "Je suis là" [ref=f60e1751] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f60e1761] [cursor=pointer]
+              - button "Autres options de publication" [ref=f60e1771] [cursor=pointer]
+          - button "Publier" [ref=f60e1782] [cursor=pointer]
+    - button "Nouveau message" [ref=f60e1788] [cursor=pointer]
+  - button "Choose File" [ref=f60e1792]
+  - generic:
+    - list

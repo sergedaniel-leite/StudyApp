@@ -1,0 +1,80 @@
+[     319ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[     320ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[     320ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[     742ms] [ERROR] ErrorUtils caught an error:
+
+ServerJS payload nonce validation failed:  v/s UceFjnOo
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. {column: 17896, clientTime: 1791553940, extra: Object, guardList: Array(2), hash: 4yujp4} @ https://static.xx.fbcdn.net/rsrc.php/v4/yn/r/vJ8-3rauoHC.js:84
+[    1160ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[    1160ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[    1160ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[    1178ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/yK/r/DdnOsKut7pj.js:337
+[    2005ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[    2005ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[    2006ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[    2006ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[    2345ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at cr (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:28824)
+    at ys (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:96717)
+    at xd (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:144352)
+    at Id (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:143479)
+    at kd (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:143390)
+    at Ed (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:143246)
+    at cd (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:138330)
+    at Xr (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:35758)
+    at MessagePort.N (https://static.xx.fbcdn.net/rsrc.php/v4/yn/r/vJ8-3rauoHC.js:241:1878)
+[    6451ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[    6451ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[    6451ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[    7173ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[    7173ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[    7173ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[    7213ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/yK/r/DdnOsKut7pj.js:337
+[    8164ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at cr (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:28824)
+    at ys (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:96717)
+    at xd (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:144352)
+    at Id (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:143479)
+    at kd (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:143390)
+    at Ed (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:143246)
+    at cd (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:138330)
+    at Xr (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:35758)
+    at MessagePort.N (https://static.xx.fbcdn.net/rsrc.php/v4/yn/r/vJ8-3rauoHC.js:241:1878)
+[    9047ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[    9047ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[    9047ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[    9047ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[   12575ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[   12575ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[   12575ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[   13423ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[   13423ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[   13424ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[   13444ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/yK/r/DdnOsKut7pj.js:337
+[   14255ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at cr (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:28824)
+    at ys (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:96717)
+    at xd (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:144352)
+    at Id (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:143479)
+    at kd (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:143390)
+    at Ed (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:143246)
+    at cd (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:138330)
+    at Xr (https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1126:35758)
+    at MessagePort.N (https://static.xx.fbcdn.net/rsrc.php/v4/yn/r/vJ8-3rauoHC.js:241:1878)
+[   15151ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[   15151ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[   15151ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141
+[   15151ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4i2MC4/yq/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDpuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFu.js:1141

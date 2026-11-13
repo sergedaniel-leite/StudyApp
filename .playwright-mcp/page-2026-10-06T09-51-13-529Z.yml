@@ -1,0 +1,750 @@
+- generic [ref=f42e1]:
+  - generic [ref=f42e5]:
+    - banner:
+      - generic [ref=f42e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f42e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f42e16]:
+        - generic [ref=f42e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f42e20]
+      - navigation "Facebook" [ref=f42e24]:
+        - list [ref=f42e25]:
+          - listitem [ref=f42e26]:
+            - link "Accueil" [ref=f42e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f42e33]:
+            - link "Reels" [ref=f42e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f42e41]:
+            - link "Ami(e)s" [ref=f42e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f42e48]:
+            - link "Marketplace" [ref=f42e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f42e55]:
+            - link "Groupes" [ref=f42e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f42e63]:
+        - button "Menu Facebook" [ref=f42e68] [cursor=pointer]
+        - button "Messenger" [ref=f42e75] [cursor=pointer]
+        - button "Notifications" [ref=f42e82] [cursor=pointer]
+        - button "Votre profil" [ref=f42e87] [cursor=pointer]:
+          - img "Votre profil" [ref=f42e89]
+    - main [ref=f42e103]:
+      - generic [ref=f42e104]:
+        - link "Photo de couverture" [ref=f42e116] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=122147347718785591&set=p.122147347718785591
+        - generic [ref=f42e125]:
+          - generic [ref=f42e129]:
+            - generic [ref=f42e131]:
+              - heading "Albi et Tarn 81 – Annonces, ventes, commerces" [level=1] [ref=f42e133]
+              - generic [ref=f42e140]:
+                - generic [ref=f42e141]: Groupe (Public)
+                - generic [ref=f42e147]: ·
+                - link "5,8 K membres" [ref=f42e151] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/members/
+            - list [ref=f42e155]:
+              - listitem [ref=f42e156]:
+                - link [ref=f42e160] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/1838301741/
+                  - img "Elisabeth Lacour Peixoto" [ref=f42e162]
+              - listitem [ref=f42e166]:
+                - link [ref=f42e170] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100095721871222/
+                  - img "Amina Remil" [ref=f42e172]
+              - listitem [ref=f42e176]:
+                - link [ref=f42e180] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100095596682770/
+                  - img "Lyli Maestri" [ref=f42e182]
+              - listitem [ref=f42e186]:
+                - link [ref=f42e190] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100095580818026/
+                  - img "Yvon Marcus" [ref=f42e192]
+              - listitem [ref=f42e196]:
+                - link [ref=f42e200] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100095580451771/
+                  - img "Samantha Dubois" [ref=f42e202]
+              - listitem [ref=f42e206]:
+                - link [ref=f42e210] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100095211003199/
+                  - img "J.Clean & Services" [ref=f42e212]
+              - listitem [ref=f42e216]:
+                - link [ref=f42e220] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100095150472022/
+                  - img "Maellys Balogh" [ref=f42e222]
+              - listitem [ref=f42e226]:
+                - link [ref=f42e230] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100095139703576/
+                  - img "West Denys" [ref=f42e232]
+              - listitem [ref=f42e236]:
+                - link [ref=f42e240] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094926235661/
+                  - img "Janine Bernad" [ref=f42e242]
+              - listitem [ref=f42e246]:
+                - link [ref=f42e250] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094922621913/
+                  - img "Barbara Td" [ref=f42e252]
+              - listitem [ref=f42e256]:
+                - link [ref=f42e260] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094731926709/
+                  - img "Alycia Imbert" [ref=f42e262]
+              - listitem [ref=f42e266]:
+                - link [ref=f42e270] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094702243815/
+                  - img "Headspa Albi" [ref=f42e272]
+              - listitem [ref=f42e276]:
+                - link [ref=f42e280] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094573892494/
+                  - img "Lucie Tgl" [ref=f42e282]
+              - listitem [ref=f42e286]:
+                - link [ref=f42e290] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094433222103/
+                  - img "Fernande Garcia" [ref=f42e292]
+              - listitem [ref=f42e296]:
+                - link [ref=f42e300] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094418019886/
+                  - img "Thiziri Boussaa" [ref=f42e302]
+              - listitem [ref=f42e306]:
+                - link [ref=f42e310] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094391396232/
+                  - img "Jean-Michel Falieres" [ref=f42e312]
+              - listitem [ref=f42e316]:
+                - link [ref=f42e320] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094362567340/
+                  - img "L'As De Fleur Fleuriste" [ref=f42e322]
+              - listitem [ref=f42e326]:
+                - link [ref=f42e330] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094288181805/
+                  - img "Metiist Art" [ref=f42e332]
+              - listitem [ref=f42e337]:
+                - link [ref=f42e341] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094254764484/
+                  - img "Sand Fabe" [ref=f42e343]
+              - listitem [ref=f42e348]:
+                - link [ref=f42e352] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/user/100094224063241/
+                  - img "Bruno Élagage Espaces Verts" [ref=f42e354]
+              - listitem:
+                - link "Voir tout le monde" [ref=f42e358] [cursor=pointer]:
+                  - /url: /groups/3762740624017621/members/
+          - generic [ref=f42e364]:
+            - button "Inviter" [ref=f42e367] [cursor=pointer]
+            - button "Partager le groupe" [ref=f42e374] [cursor=pointer]:
+              - generic [ref=f42e375]: Partager
+            - button "Membre" [ref=f42e382] [cursor=pointer]
+        - generic [ref=f42e394]:
+          - generic [ref=f42e397]:
+            - heading "Groupes associés" [level=2] [ref=f42e398]
+            - link "Découvrir plus de groupes" [ref=f42e400] [cursor=pointer]:
+              - /url: /groups/discover/
+          - generic [ref=f42e403]:
+            - generic [aria-hidden]:
+              - button [disabled]
+            - generic [ref=f42e406]:
+              - generic [ref=f42e413]:
+                - generic [ref=f42e415]:
+                  - link [ref=f42e417] [cursor=pointer]:
+                    - /url: /groups/138436439550205/?action_source=group_mall_recommendation_affordance
+                    - img "Photo du groupe" [ref=f42e420]
+                  - generic [ref=f42e422]:
+                    - link "Language Exchange In Taiwan 語言交換在台灣(LEIT)" [ref=f42e428] [cursor=pointer]:
+                      - /url: /groups/138436439550205/?action_source=group_mall_recommendation_affordance
+                    - generic [ref=f42e429]: 142 K membres • 5 publications par jour
+                    - generic [ref=f42e431]: Groupe (Public)
+                  - button "Rejoindre le groupe" [ref=f42e441] [cursor=pointer]
+                - button "Supprimer la recommandation pour Language Exchange In Taiwan 語言交換在台灣(LEIT)" [ref=f42e447] [cursor=pointer]
+              - generic [ref=f42e455]:
+                - generic [ref=f42e457]:
+                  - link [ref=f42e459] [cursor=pointer]:
+                    - /url: /groups/321573953848/?action_source=group_mall_recommendation_affordance
+                    - img "Photo du groupe" [ref=f42e462]
+                  - generic [ref=f42e464]:
+                    - link "SNCF - les usagers de la ligne H (entraide)" [ref=f42e470] [cursor=pointer]:
+                      - /url: /groups/321573953848/?action_source=group_mall_recommendation_affordance
+                    - generic [ref=f42e471]: 26 K membres • 3 publications par jour
+                    - generic [ref=f42e473]: Groupe (Public)
+                  - button "Rejoindre le groupe" [ref=f42e483] [cursor=pointer]
+                - button "Supprimer la recommandation pour SNCF - les usagers de la ligne H (entraide)" [ref=f42e489] [cursor=pointer]
+              - generic [ref=f42e497]:
+                - generic [ref=f42e499]:
+                  - link [ref=f42e501] [cursor=pointer]:
+                    - /url: /groups/472456476948665/?action_source=group_mall_recommendation_affordance
+                    - img "Photo du groupe" [ref=f42e504]
+                  - generic [ref=f42e506]:
+                    - link "Fitmates - randonnées île de France" [ref=f42e512] [cursor=pointer]:
+                      - /url: /groups/472456476948665/?action_source=group_mall_recommendation_affordance
+                    - generic [ref=f42e513]: 94 K membres • 2 publications par jour
+                    - generic [ref=f42e515]: Groupe (Public)
+                  - button "Rejoindre le groupe" [ref=f42e525] [cursor=pointer]
+                - button "Supprimer la recommandation pour Fitmates - randonnées île de France" [ref=f42e531] [cursor=pointer]
+              - generic [ref=f42e539]:
+                - generic [ref=f42e541]:
+                  - link [ref=f42e543] [cursor=pointer]:
+                    - /url: /groups/211991288860352/?action_source=group_mall_recommendation_affordance
+                    - img "Photo du groupe" [ref=f42e546]
+                  - generic [ref=f42e548]:
+                    - 'link "FSIT: Foreign Students in Taiwan" [ref=f42e554] [cursor=pointer]':
+                      - /url: /groups/211991288860352/?action_source=group_mall_recommendation_affordance
+                    - generic [ref=f42e555]: 18 K membres
+                    - generic [ref=f42e557]: Groupe (Privé)
+                  - button "Rejoindre le groupe" [ref=f42e568] [cursor=pointer]
+                - 'button "Supprimer la recommandation pour FSIT: Foreign Students in Taiwan" [ref=f42e574] [cursor=pointer]'
+              - generic [ref=f42e582]:
+                - generic [ref=f42e584]:
+                  - link [ref=f42e586] [cursor=pointer]:
+                    - /url: /groups/329759343787003/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f42e591]:
+                    - link [ref=f42e597] [cursor=pointer]:
+                      - /url: /groups/329759343787003/?action_source=group_mall_recommendation_affordance
+                      - text: "Taipei: Buy, Sell, Trade"
+                    - generic [ref=f42e598]: 45 K membres • Plus de 10 publications par jour
+                    - generic [ref=f42e600]: Groupe (Privé)
+                  - button [ref=f42e611] [cursor=pointer]:
+                    - generic [ref=f42e612]: Rejoindre le groupe
+                - button [ref=f42e617] [cursor=pointer]
+              - generic [ref=f42e625]:
+                - generic [ref=f42e627]:
+                  - link [ref=f42e629] [cursor=pointer]:
+                    - /url: /groups/7582330765/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f42e634]:
+                    - link [ref=f42e640] [cursor=pointer]:
+                      - /url: /groups/7582330765/?action_source=group_mall_recommendation_affordance
+                      - text: Need a Sub Teacher or Want to Sub Teacher in Taiwan?
+                    - generic [ref=f42e641]: 10 K membres
+                    - generic [ref=f42e643]: Groupe (Privé)
+                  - button [ref=f42e654] [cursor=pointer]:
+                    - generic [ref=f42e655]: Rejoindre le groupe
+                - button [ref=f42e660] [cursor=pointer]
+              - generic [ref=f42e668]:
+                - generic [ref=f42e670]:
+                  - link [ref=f42e672] [cursor=pointer]:
+                    - /url: /groups/765905120214590/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f42e677]:
+                    - link [ref=f42e683] [cursor=pointer]:
+                      - /url: /groups/765905120214590/?action_source=group_mall_recommendation_affordance
+                      - text: La culture générale
+                    - generic [ref=f42e684]: 868 K membres • Plus de 10 publications par jour
+                    - generic [ref=f42e686]: Groupe (Public)
+                  - button [ref=f42e696] [cursor=pointer]:
+                    - generic [ref=f42e697]: Rejoindre le groupe
+                - button [ref=f42e702] [cursor=pointer]
+              - generic [ref=f42e710]:
+                - generic [ref=f42e712]:
+                  - link [ref=f42e714] [cursor=pointer]:
+                    - /url: /groups/269860588041146/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f42e719]:
+                    - link [ref=f42e725] [cursor=pointer]:
+                      - /url: /groups/269860588041146/?action_source=group_mall_recommendation_affordance
+                      - text: Receitas da Cozinha Tradicional Portuguesa
+                    - generic [ref=f42e726]: 447 K membres • Plus de 10 publications par jour
+                    - generic [ref=f42e728]: Groupe (Public)
+                  - button [ref=f42e738] [cursor=pointer]:
+                    - generic [ref=f42e739]: Rejoindre le groupe
+                - button [ref=f42e744] [cursor=pointer]
+              - generic [ref=f42e752]:
+                - generic [ref=f42e754]:
+                  - link [ref=f42e756] [cursor=pointer]:
+                    - /url: /groups/33169044258/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f42e761]:
+                    - link [ref=f42e767] [cursor=pointer]:
+                      - /url: /groups/33169044258/?action_source=group_mall_recommendation_affordance
+                      - text: Hsinchu English Teachers
+                    - generic [ref=f42e768]: 7,1 K membres
+                    - generic [ref=f42e770]: Groupe (Privé)
+                  - button [ref=f42e781] [cursor=pointer]:
+                    - generic [ref=f42e782]: Rejoindre le groupe
+                - button [ref=f42e787] [cursor=pointer]
+              - generic [ref=f42e795]:
+                - generic [ref=f42e797]:
+                  - link [ref=f42e799] [cursor=pointer]:
+                    - /url: /groups/273692386142571/?action_source=group_mall_recommendation_affordance
+                  - generic [ref=f42e804]:
+                    - link [ref=f42e810] [cursor=pointer]:
+                      - /url: /groups/273692386142571/?action_source=group_mall_recommendation_affordance
+                      - text: Tu Sais Que Tu Viens Du Portugal Quand...
+                    - generic [ref=f42e811]: 33 K membres
+                    - generic [ref=f42e813]: Groupe (Privé)
+                  - button [ref=f42e824] [cursor=pointer]:
+                    - generic [ref=f42e825]: Rejoindre le groupe
+                - button [ref=f42e830] [cursor=pointer]
+            - button "Éléments suivants" [ref=f42e835] [cursor=pointer]
+      - generic [ref=f42e844]:
+        - generic [ref=f42e850]:
+          - link "Albi et Tarn 81 – Annonces, ventes, commerces" [ref=f42e853] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/3762740624017621/
+          - button "Inviter" [ref=f42e870] [cursor=pointer]
+          - button "Partager le groupe" [ref=f42e877] [cursor=pointer]:
+            - generic [ref=f42e878]: Partager
+          - button "Membre" [ref=f42e885] [cursor=pointer]
+        - generic [ref=f42e894]:
+          - button "Rechercher dans ce groupe" [ref=f42e896] [cursor=pointer]
+          - button "Plus" [ref=f42e902] [cursor=pointer]
+      - generic [ref=f42e910]:
+        - generic [ref=f42e911]:
+          - generic [ref=f42e915]:
+            - generic [ref=f42e916]:
+              - button "Choisir l’identité du groupe" [ref=f42e918] [cursor=pointer]
+              - button "Exprimez-vous..." [active] [ref=f42e926] [cursor=pointer]
+            - generic [ref=f42e930]:
+              - button "Publication anonyme" [ref=f42e931] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f42e936] [cursor=pointer]
+              - button "Sondage" [ref=f42e941] [cursor=pointer]
+          - generic [ref=f42e946]:
+            - generic [ref=f42e952]:
+              - generic [ref=f42e954]:
+                - generic [ref=f42e955]: À la une
+                - generic [ref=f42e959]:
+                  - text: 1 nouveaux
+                  - generic [ref=f42e960]: Badge de contenu à la une
+              - button "À propos de la section À la une" [ref=f42e963] [cursor=pointer]
+              - button "Augmenter/réduire la section À la une" [ref=f42e967] [cursor=pointer]
+            - article [ref=f42e974]:
+              - generic [ref=f42e982]:
+                - generic [ref=f42e984]:
+                  - link [aria-hidden] [ref=f42e987] [cursor=pointer]:
+                    - /url: /groups/3762740624017621/user/100003699299074/?__cft__[0]=AZiyeNhBWUV40puZWGQK23pKMg11jtkiU--tl1Ypi9iIt1egRNC5dxurT7Y_Sc8KnVHSR2y19-EcScC133EaVK_eT6pLLY6eFeL_tSRy3qfHczCLrcGwVyZZg8IoTKF4l2RazmZ33A2oUHOk&__tn__=%3C%2CP-R
+                    - link [ref=f42e992]:
+                      - /url: /groups/3762740624017621/user/100003699299074/?__cft__[0]=AZiyeNhBWUV40puZWGQK23pKMg11jtkiU--tl1Ypi9iIt1egRNC5dxurT7Y_Sc8KnVHSR2y19-EcScC133EaVK_eT6pLLY6eFeL_tSRy3qfHczCLrcGwVyZZg8IoTKF4l2RazmZ33A2oUHOk&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f42e999]:
+                    - heading [level=2] [ref=f42e1003]:
+                      - link "Dani Noti" [ref=f42e1010] [cursor=pointer]:
+                        - /url: /groups/3762740624017621/user/100003699299074/?__cft__[0]=AZiyeNhBWUV40puZWGQK23pKMg11jtkiU--tl1Ypi9iIt1egRNC5dxurT7Y_Sc8KnVHSR2y19-EcScC133EaVK_eT6pLLY6eFeL_tSRy3qfHczCLrcGwVyZZg8IoTKF4l2RazmZ33A2oUHOk&__tn__=-UC%2CP-R
+                    - generic [ref=f42e1014]:
+                      - link "À l’instant" [ref=f42e1018] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/3762740624017621/posts/4167009403590739/?__cft__[0]=AZiyeNhBWUV40puZWGQK23pKMg11jtkiU--tl1Ypi9iIt1egRNC5dxurT7Y_Sc8KnVHSR2y19-EcScC133EaVK_eT6pLLY6eFeL_tSRy3qfHczCLrcGwVyZZg8IoTKF4l2RazmZ33A2oUHOk&__tn__=%2CO%2CP-R
+                      - generic [ref=f42e1019]: ·
+                      - 'img "Partagé avec : Groupe public" [ref=f42e1025]'
+                  - button "Actions pour cette publication de Dani Noti" [ref=f42e1033] [cursor=pointer]
+                - generic [ref=f42e1037]:
+                  - generic [ref=f42e1046]:
+                    - img "📚" [ref=f42e1048]
+                    - text: Votre enfant bloque sur ses exercices de maths ?…
+                    - button "En voir plus" [ref=f42e1049] [cursor=pointer]
+                  - link [ref=f42e1052] [cursor=pointer]:
+                    - /url: https://www.facebook.com/photo/?fbid=4116327355167200&set=gm.4167009403590739&idorvanity=3762740624017621&__cft__[0]=AZiyeNhBWUV40puZWGQK23pKMg11jtkiU--tl1Ypi9iIt1egRNC5dxurT7Y_Sc8KnVHSR2y19-EcScC133EaVK_eT6pLLY6eFeL_tSRy3qfHczCLrcGwVyZZg8IoTKF4l2RazmZ33A2oUHOk&__tn__=EH-R
+                    - img "Aucune description de photo disponible." [ref=f42e1057]
+                - generic [ref=f42e1060]:
+                  - generic [ref=f42e1064]:
+                    - generic [ref=f42e1065]:
+                      - button "Réagir avec J’aime à la publication de Dani Noti" [ref=f42e1066] [cursor=pointer]:
+                        - generic [ref=f42e1067]: J’aime
+                      - button "Réagir à la publication de Dani Noti" [ref=f42e1073] [cursor=pointer]
+                    - button "Commenter la publication de Dani Noti" [ref=f42e1077] [cursor=pointer]:
+                      - generic [ref=f42e1078]: Commenter
+                    - button "Partager la publication de Dani Noti" [ref=f42e1084] [cursor=pointer]:
+                      - generic [ref=f42e1085]: Partager
+                  - generic [ref=f42e1096]:
+                    - button "Commenter en tant que, choisir le profil" [ref=f42e1098] [cursor=pointer]
+                    - generic [ref=f42e1108]:
+                      - generic [ref=f42e1112]:
+                        - textbox "Commenter en tant que Dani Noti" [ref=f42e1113]:
+                          - paragraph [ref=f42e1114]
+                        - generic: Commenter en tant que Dani Noti
+                      - list [ref=f42e1116]:
+                        - listitem [ref=f42e1117]:
+                          - button "Commentez avec un sticker avatar" [ref=f42e1119] [cursor=pointer]
+                        - listitem [ref=f42e1121]:
+                          - button "Insérez un emoji" [ref=f42e1123] [cursor=pointer]
+                        - listitem [ref=f42e1127]:
+                          - button "Joignez une photo ou une vidéo" [ref=f42e1129] [cursor=pointer]
+                        - listitem [ref=f42e1131]:
+                          - button "Commentez avec un GIF" [ref=f42e1133] [cursor=pointer]
+                        - listitem [ref=f42e1135]:
+                          - button "Commentez avec un sticker" [ref=f42e1137] [cursor=pointer]
+            - feed [ref=f42e1139]:
+              - article [ref=f42e1144]:
+                - generic [ref=f42e1152]:
+                  - generic [ref=f42e1154]:
+                    - link [aria-hidden] [ref=f42e1157] [cursor=pointer]:
+                      - /url: /groups/3762740624017621/user/100055651611952/?__cft__[0]=AZibVtpSvoCJcBd7EoSYZpWzzgbMjTEYkf7J1R47Mo_bVADWm_JbKzD79bMsvoJm4fG3uM8xhdX4t2ec9RQHm0C3_ITDGiEtc7rv31jyuJ8nSY-yvjU9_C7SNYff7OLq1vqtC-uMAOuiGHjiWzQR87y85x-1MEImCQ0yCsV-oykE7rDg9f6TWVPssBkiKbcF&__tn__=%3C%2CP-R
+                      - link [ref=f42e1162]:
+                        - /url: /groups/3762740624017621/user/100055651611952/?__cft__[0]=AZibVtpSvoCJcBd7EoSYZpWzzgbMjTEYkf7J1R47Mo_bVADWm_JbKzD79bMsvoJm4fG3uM8xhdX4t2ec9RQHm0C3_ITDGiEtc7rv31jyuJ8nSY-yvjU9_C7SNYff7OLq1vqtC-uMAOuiGHjiWzQR87y85x-1MEImCQ0yCsV-oykE7rDg9f6TWVPssBkiKbcF&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f42e1169]:
+                      - heading [level=2] [ref=f42e1173]:
+                        - link "Eden De Brito" [ref=f42e1180] [cursor=pointer]:
+                          - /url: /groups/3762740624017621/user/100055651611952/?__cft__[0]=AZibVtpSvoCJcBd7EoSYZpWzzgbMjTEYkf7J1R47Mo_bVADWm_JbKzD79bMsvoJm4fG3uM8xhdX4t2ec9RQHm0C3_ITDGiEtc7rv31jyuJ8nSY-yvjU9_C7SNYff7OLq1vqtC-uMAOuiGHjiWzQR87y85x-1MEImCQ0yCsV-oykE7rDg9f6TWVPssBkiKbcF&__tn__=-UC%2CP-R
+                      - generic [ref=f42e1184]:
+                        - generic [ref=f42e1187]:
+                          - generic [aria-hidden] [ref=f42e1188]: il y a 2 minutes
+                          - link "il y a 2 minutes" [ref=f42e1189] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/3762740624017621/posts/4167007650257581/?__cft__[0]=AZibVtpSvoCJcBd7EoSYZpWzzgbMjTEYkf7J1R47Mo_bVADWm_JbKzD79bMsvoJm4fG3uM8xhdX4t2ec9RQHm0C3_ITDGiEtc7rv31jyuJ8nSY-yvjU9_C7SNYff7OLq1vqtC-uMAOuiGHjiWzQR87y85x-1MEImCQ0yCsV-oykE7rDg9f6TWVPssBkiKbcF&__tn__=%2CO%2CP-R
+                            - text: 2 min
+                        - generic [ref=f42e1190]: ·
+                        - 'img "Partagé avec : Groupe public" [ref=f42e1196]'
+                    - button "Actions pour cette publication de Eden De Brito" [ref=f42e1204] [cursor=pointer]
+                  - generic [ref=f42e1208]:
+                    - generic [ref=f42e1212]:
+                      - heading [level=3] [ref=f42e1214]:
+                        - strong [ref=f42e1217]: Bonjour je donne un jeune chat noir de 4 mois sur albi, c’est une femelle , je l’ai vermifugé chez le vétérinaire, je donne également le bac de litière et les gamelle qui vont avec.
+                      - generic [ref=f42e1218]: Bonjour je donne un jeune chat noir de 4 mois sur albi, c’est une femelle , je l’ai vermifugé chez le vétérinaire, je donne également le bac de litière et les gamelle qui vont avec.
+                      - generic [ref=f42e1220]: Si intéressé veuillez me contacter au 07 69 84 17 85.
+                      - generic [ref=f42e1222]: Eden de brito
+                    - generic [ref=f42e1228]:
+                      - link "Peut être une image de chat" [ref=f42e1230] [cursor=pointer]:
+                        - /url: https://www.facebook.com/photo/?fbid=1670628518135519&set=pcb.4167007650257581&__cft__[0]=AZibVtpSvoCJcBd7EoSYZpWzzgbMjTEYkf7J1R47Mo_bVADWm_JbKzD79bMsvoJm4fG3uM8xhdX4t2ec9RQHm0C3_ITDGiEtc7rv31jyuJ8nSY-yvjU9_C7SNYff7OLq1vqtC-uMAOuiGHjiWzQR87y85x-1MEImCQ0yCsV-oykE7rDg9f6TWVPssBkiKbcF&__tn__=*b0H-R
+                      - link "Peut être une image de chat" [ref=f42e1235] [cursor=pointer]:
+                        - /url: https://www.facebook.com/photo/?fbid=1670628578135513&set=pcb.4167007650257581&__cft__[0]=AZibVtpSvoCJcBd7EoSYZpWzzgbMjTEYkf7J1R47Mo_bVADWm_JbKzD79bMsvoJm4fG3uM8xhdX4t2ec9RQHm0C3_ITDGiEtc7rv31jyuJ8nSY-yvjU9_C7SNYff7OLq1vqtC-uMAOuiGHjiWzQR87y85x-1MEImCQ0yCsV-oykE7rDg9f6TWVPssBkiKbcF&__tn__=*b1H-R
+                      - link "Peut être une image de chat" [ref=f42e1240] [cursor=pointer]:
+                        - /url: https://www.facebook.com/photo/?fbid=1670628631468841&set=pcb.4167007650257581&__cft__[0]=AZibVtpSvoCJcBd7EoSYZpWzzgbMjTEYkf7J1R47Mo_bVADWm_JbKzD79bMsvoJm4fG3uM8xhdX4t2ec9RQHm0C3_ITDGiEtc7rv31jyuJ8nSY-yvjU9_C7SNYff7OLq1vqtC-uMAOuiGHjiWzQR87y85x-1MEImCQ0yCsV-oykE7rDg9f6TWVPssBkiKbcF&__tn__=*b2H-R
+                  - generic [ref=f42e1246]:
+                    - generic [ref=f42e1250]:
+                      - generic [ref=f42e1251]:
+                        - button "Réagir avec J’aime à la publication de Eden De Brito" [ref=f42e1252] [cursor=pointer]:
+                          - generic [ref=f42e1253]: J’aime
+                        - button "Réagir à la publication de Eden De Brito" [ref=f42e1259] [cursor=pointer]
+                      - button "Commenter la publication de Eden De Brito" [ref=f42e1263] [cursor=pointer]:
+                        - generic [ref=f42e1264]: Commenter
+                      - button "Partager la publication de Eden De Brito" [ref=f42e1270] [cursor=pointer]:
+                        - generic [ref=f42e1271]: Partager
+                    - generic [ref=f42e1282]:
+                      - button "Commenter en tant que, choisir le profil" [ref=f42e1284] [cursor=pointer]
+                      - generic [ref=f42e1294]:
+                        - generic [ref=f42e1298]:
+                          - textbox "Commenter en tant que Dani Noti" [ref=f42e1299]:
+                            - paragraph [ref=f42e1300]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f42e1302]:
+                          - listitem [ref=f42e1303]:
+                            - button "Commentez avec un sticker avatar" [ref=f42e1305] [cursor=pointer]
+                          - listitem [ref=f42e1307]:
+                            - button "Insérez un emoji" [ref=f42e1309] [cursor=pointer]
+                          - listitem [ref=f42e1313]:
+                            - button "Joignez une photo ou une vidéo" [ref=f42e1315] [cursor=pointer]
+                          - listitem [ref=f42e1317]:
+                            - button "Commentez avec un GIF" [ref=f42e1319] [cursor=pointer]
+                          - listitem [ref=f42e1321]:
+                            - button "Commentez avec un sticker" [ref=f42e1323] [cursor=pointer]
+              - article [ref=f42e1329]:
+                - generic [ref=f42e1337]:
+                  - generic [ref=f42e1339]:
+                    - link [aria-hidden] [ref=f42e1342] [cursor=pointer]:
+                      - /url: /groups/3762740624017621/user/100000995886885/?__cft__[0]=AZhgYTCnSpwG4P_DxB0qe3-EApfAruUJ5kp_dxQG56wyOIN2yfwZh2Y1QOAYjCpPF4m5ii614VzAkVPLsTKHwyBMx-xBeLfdnp4SEEVcoBatIfmHnRoWYGrKcvLix49advHsR4WKvO_nu2ETkpck3CxXEKE2aWi8gxvyKfk9PaKoht4b_AEo960hCKq8FZ-lp7WyDa8zHjAhoEA&__tn__=%3C%2CP-R
+                      - link [ref=f42e1347]:
+                        - /url: /groups/3762740624017621/user/100000995886885/?__cft__[0]=AZhgYTCnSpwG4P_DxB0qe3-EApfAruUJ5kp_dxQG56wyOIN2yfwZh2Y1QOAYjCpPF4m5ii614VzAkVPLsTKHwyBMx-xBeLfdnp4SEEVcoBatIfmHnRoWYGrKcvLix49advHsR4WKvO_nu2ETkpck3CxXEKE2aWi8gxvyKfk9PaKoht4b_AEo960hCKq8FZ-lp7WyDa8zHjAhoEA&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f42e1354]:
+                      - heading [level=2] [ref=f42e1358]:
+                        - link "Axelle Epembia" [ref=f42e1365] [cursor=pointer]:
+                          - /url: /groups/3762740624017621/user/100000995886885/?__cft__[0]=AZhgYTCnSpwG4P_DxB0qe3-EApfAruUJ5kp_dxQG56wyOIN2yfwZh2Y1QOAYjCpPF4m5ii614VzAkVPLsTKHwyBMx-xBeLfdnp4SEEVcoBatIfmHnRoWYGrKcvLix49advHsR4WKvO_nu2ETkpck3CxXEKE2aWi8gxvyKfk9PaKoht4b_AEo960hCKq8FZ-lp7WyDa8zHjAhoEA&__tn__=-UC%2CP-R
+                      - generic [ref=f42e1369]:
+                        - generic [ref=f42e1372]:
+                          - generic [aria-hidden] [ref=f42e1373]: il y a 21 minutes
+                          - link "il y a 21 minutes" [ref=f42e1374] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/3762740624017621/posts/4166993643592315/?__cft__[0]=AZhgYTCnSpwG4P_DxB0qe3-EApfAruUJ5kp_dxQG56wyOIN2yfwZh2Y1QOAYjCpPF4m5ii614VzAkVPLsTKHwyBMx-xBeLfdnp4SEEVcoBatIfmHnRoWYGrKcvLix49advHsR4WKvO_nu2ETkpck3CxXEKE2aWi8gxvyKfk9PaKoht4b_AEo960hCKq8FZ-lp7WyDa8zHjAhoEA&__tn__=%2CO%2CP-R
+                            - text: 21 min
+                        - generic [ref=f42e1375]: ·
+                        - 'img "Partagé avec : Groupe public" [ref=f42e1381]'
+                    - button "Actions pour cette publication de Axelle Epembia" [ref=f42e1389] [cursor=pointer]
+                  - generic [ref=f42e1395]:
+                    - generic [ref=f42e1397]:
+                      - link "Axelle Epembia" [ref=f42e1401] [cursor=pointer]:
+                        - /url: /groups/3762740624017621/user/100000995886885/?__cft__[0]=AZhgYTCnSpwG4P_DxB0qe3-EApfAruUJ5kp_dxQG56wyOIN2yfwZh2Y1QOAYjCpPF4m5ii614VzAkVPLsTKHwyBMx-xBeLfdnp4SEEVcoBatIfmHnRoWYGrKcvLix49advHsR4WKvO_nu2ETkpck3CxXEKE2aWi8gxvyKfk9PaKoht4b_AEo960hCKq8FZ-lp7WyDa8zHjAhoEA&__tn__=%3C%3C%2CP-y-R
+                        - img "Axelle Epembia" [ref=f42e1403]
+                      - generic [ref=f42e1408]:
+                        - heading "Axelle Epembia se sent chanceuse à l'eco-bidule de Puydart ." [level=3] [ref=f42e1411]:
+                          - generic [ref=f42e1414]:
+                            - link "Axelle Epembia" [ref=f42e1420] [cursor=pointer]:
+                              - /url: /groups/3762740624017621/user/100000995886885/?__cft__[0]=AZhgYTCnSpwG4P_DxB0qe3-EApfAruUJ5kp_dxQG56wyOIN2yfwZh2Y1QOAYjCpPF4m5ii614VzAkVPLsTKHwyBMx-xBeLfdnp4SEEVcoBatIfmHnRoWYGrKcvLix49advHsR4WKvO_nu2ETkpck3CxXEKE2aWi8gxvyKfk9PaKoht4b_AEo960hCKq8FZ-lp7WyDa8zHjAhoEA&__tn__=-]C%2CP-y-R
+                            - text: se sent chanceuse à
+                            - link "l'eco-bidule de Puydart" [ref=f42e1427] [cursor=pointer]:
+                              - /url: /groups/3762740624017621/user/61572446895844/?__cft__[0]=AZhgYTCnSpwG4P_DxB0qe3-EApfAruUJ5kp_dxQG56wyOIN2yfwZh2Y1QOAYjCpPF4m5ii614VzAkVPLsTKHwyBMx-xBeLfdnp4SEEVcoBatIfmHnRoWYGrKcvLix49advHsR4WKvO_nu2ETkpck3CxXEKE2aWi8gxvyKfk9PaKoht4b_AEo960hCKq8FZ-lp7WyDa8zHjAhoEA&__tn__=-]C%2CP-y-R
+                            - text: .
+                        - generic [ref=f42e1430]:
+                          - generic [ref=f42e1433]:
+                            - generic [aria-hidden] [ref=f42e1434]: il y a 26 minutes
+                            - link "il y a 26 minutes" [ref=f42e1435] [cursor=pointer]:
+                              - /url: https://www.facebook.com/axelle.epembia/posts/pfbid02FqfBuMoi6v6t48VVvR8fwtyRz5iVpGGwV2sqkLwnqXUoSJfx1EfjAf7tnJv3NmCkl?__cft__[0]=AZhgYTCnSpwG4P_DxB0qe3-EApfAruUJ5kp_dxQG56wyOIN2yfwZh2Y1QOAYjCpPF4m5ii614VzAkVPLsTKHwyBMx-xBeLfdnp4SEEVcoBatIfmHnRoWYGrKcvLix49advHsR4WKvO_nu2ETkpck3CxXEKE2aWi8gxvyKfk9PaKoht4b_AEo960hCKq8FZ-lp7WyDa8zHjAhoEA&__tn__=%2CO%2CP-y-R
+                              - text: 26 min
+                          - generic [ref=f42e1436]: ·
+                          - link "Puydarrieux" [ref=f42e1439] [cursor=pointer]:
+                            - /url: https://www.facebook.com/pages/Puydarrieux-Midi-Pyrenees-France/111415405547635?__cft__[0]=AZhgYTCnSpwG4P_DxB0qe3-EApfAruUJ5kp_dxQG56wyOIN2yfwZh2Y1QOAYjCpPF4m5ii614VzAkVPLsTKHwyBMx-xBeLfdnp4SEEVcoBatIfmHnRoWYGrKcvLix49advHsR4WKvO_nu2ETkpck3CxXEKE2aWi8gxvyKfk9PaKoht4b_AEo960hCKq8FZ-lp7WyDa8zHjAhoEA&__tn__=%2CP-y-R
+                          - generic [ref=f42e1440]: ·
+                          - 'img "Partagé avec : Public" [ref=f42e1446]'
+                    - generic [ref=f42e1461]:
+                      - text: Bonjour à tous, …
+                      - button "En voir plus" [ref=f42e1462] [cursor=pointer]
+                    - generic [ref=f42e1463]:
+                      - generic [ref=f42e1464]:
+                        - link "Ma vision du tantra et du soin tantrique" [ref=f42e1467] [cursor=pointer]:
+                          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fyoutube.com%2Fwatch%3Fv%3D6TZKu4Ejyok%26is%3DFD2G9CQZuHVxgVfr%26fbclid%3DIwZXh0bgNhZW0CMTEAcGRvZgVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeJJ44svvJ0g3FD-syPm17UFP4NTovJq1YXXxSRvs-kVvLvJXnNCiULT8cthU_aem_meT0dA6xdrNynNchJXwzdA&h=AUAQf8DJQV5qGGLBuqiE_ZD6vSB8zT6Ng_-b2HyInPIADHZbxVfjV-KcyJI-A27o1odhvIH0v_iGTAqIBmDh7eU3PvdbjhEOkkfauNowbYqt-rCliLIyaw-FYqNBT0o9Rz7d217aCxEjB2ylAK3hFW0YEsOhU6F8&__tn__=H-y-R&c[0]=AUDLMmJbXXHClHO63FLNBdnemwT8rPocBba-5VcmP7SQNyQVq_OP3_wziaEpyoikP98O78fh99QgjPgOvEnz4EGZiRZJB39Z4_16fPqUc42cO4q131f8LBgqPtOKD7yJX-8hoPs6bxqTyThINjhPiQwh8Cg0V8p78Nye0oWlbF17zz5iJTTEQ9ImiL1m76UAB1L6QHERv-X8hIb_9nNMr5JWg2tAoG0BFzTfNqffl_V6aA
+                          - img "Ma vision du tantra et du soin tantrique" [ref=f42e1472]
+                        - button "Plus" [ref=f42e1474] [cursor=pointer]
+                      - link "youtube.com Ma vision du tantra et du soin tantrique" [ref=f42e1481] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fyoutube.com%2Fwatch%3Fv%3D6TZKu4Ejyok%26is%3DFD2G9CQZuHVxgVfr%26fbclid%3DIwZXh0bgNhZW0CMTEAcGRvZgVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeJJ44svvJ0g3FD-syPm17UFP4NTovJq1YXXxSRvs-kVvLvJXnNCiULT8cthU_aem_meT0dA6xdrNynNchJXwzdA&h=AUAQf8DJQV5qGGLBuqiE_ZD6vSB8zT6Ng_-b2HyInPIADHZbxVfjV-KcyJI-A27o1odhvIH0v_iGTAqIBmDh7eU3PvdbjhEOkkfauNowbYqt-rCliLIyaw-FYqNBT0o9Rz7d217aCxEjB2ylAK3hFW0YEsOhU6F8&__tn__=%2CmH-y-R&c[0]=AUDLMmJbXXHClHO63FLNBdnemwT8rPocBba-5VcmP7SQNyQVq_OP3_wziaEpyoikP98O78fh99QgjPgOvEnz4EGZiRZJB39Z4_16fPqUc42cO4q131f8LBgqPtOKD7yJX-8hoPs6bxqTyThINjhPiQwh8Cg0V8p78Nye0oWlbF17zz5iJTTEQ9ImiL1m76UAB1L6QHERv-X8hIb_9nNMr5JWg2tAoG0BFzTfNqffl_V6aA
+                        - generic [ref=f42e1484]:
+                          - generic [ref=f42e1485]: youtube.com
+                          - generic [ref=f42e1488]: Ma vision du tantra et du soin tantrique
+                  - generic [ref=f42e1496]:
+                    - generic [ref=f42e1500]:
+                      - generic [ref=f42e1501]:
+                        - button "Réagir avec J’aime à la publication de Axelle Epembia" [ref=f42e1502] [cursor=pointer]:
+                          - generic [ref=f42e1503]: J’aime
+                        - button "Réagir à la publication de Axelle Epembia" [ref=f42e1509] [cursor=pointer]
+                      - button "Commenter la publication de Axelle Epembia" [ref=f42e1513] [cursor=pointer]:
+                        - generic [ref=f42e1514]: Commenter
+                      - button "Partager la publication de Axelle Epembia" [ref=f42e1520] [cursor=pointer]:
+                        - generic [ref=f42e1521]: Partager
+                    - generic [ref=f42e1532]:
+                      - button "Commenter en tant que, choisir le profil" [ref=f42e1534] [cursor=pointer]
+                      - generic [ref=f42e1544]:
+                        - generic [ref=f42e1548]:
+                          - textbox "Commenter en tant que Dani Noti" [ref=f42e1549]:
+                            - paragraph [ref=f42e1550]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f42e1552]:
+                          - listitem [ref=f42e1553]:
+                            - button "Commentez avec un sticker avatar" [ref=f42e1555] [cursor=pointer]
+                          - listitem [ref=f42e1557]:
+                            - button "Insérez un emoji" [ref=f42e1559] [cursor=pointer]
+                          - listitem [ref=f42e1563]:
+                            - button "Joignez une photo ou une vidéo" [ref=f42e1565] [cursor=pointer]
+                          - listitem [ref=f42e1567]:
+                            - button "Commentez avec un GIF" [ref=f42e1569] [cursor=pointer]
+                          - listitem [ref=f42e1571]:
+                            - button "Commentez avec un sticker" [ref=f42e1573] [cursor=pointer]
+              - article [ref=f42e1579]:
+                - generic [ref=f42e1587]:
+                  - generic [ref=f42e1589]:
+                    - link [aria-hidden] [ref=f42e1592] [cursor=pointer]:
+                      - /url: /groups/3762740624017621/user/100022626678076/?__cft__[0]=AZjCIaAauhJBh0kdB0TajUHzE60I8XtPOyvNDW9y2UmYv-IbFJDgxn5J24A8UiyS9aezrCCNVeXnBlntUoxQdgCou4inW6cx70E8UEQLDz2vGlIMhuIpaPs3efftaJ4cte7yQD3X7vln-JzbADnsRd4E110wwWqxsLUopboCLSMhnpm5-aKtXOE8DJWHk6mocVY9AxBJy1udbZyeKAD6g9tPX5q8wl57GMgcVnPIh_ddkbEBZ4ZWbmVSJq-buvQVp_BKWZsnSbW6wI1ztUU&__tn__=%3C%2CP-R
+                      - link [ref=f42e1597]:
+                        - /url: /groups/3762740624017621/user/100022626678076/?__cft__[0]=AZjCIaAauhJBh0kdB0TajUHzE60I8XtPOyvNDW9y2UmYv-IbFJDgxn5J24A8UiyS9aezrCCNVeXnBlntUoxQdgCou4inW6cx70E8UEQLDz2vGlIMhuIpaPs3efftaJ4cte7yQD3X7vln-JzbADnsRd4E110wwWqxsLUopboCLSMhnpm5-aKtXOE8DJWHk6mocVY9AxBJy1udbZyeKAD6g9tPX5q8wl57GMgcVnPIh_ddkbEBZ4ZWbmVSJq-buvQVp_BKWZsnSbW6wI1ztUU&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f42e1604]:
+                      - heading [level=2] [ref=f42e1608]:
+                        - link "Оля Іванова" [ref=f42e1615] [cursor=pointer]:
+                          - /url: /groups/3762740624017621/user/100022626678076/?__cft__[0]=AZjCIaAauhJBh0kdB0TajUHzE60I8XtPOyvNDW9y2UmYv-IbFJDgxn5J24A8UiyS9aezrCCNVeXnBlntUoxQdgCou4inW6cx70E8UEQLDz2vGlIMhuIpaPs3efftaJ4cte7yQD3X7vln-JzbADnsRd4E110wwWqxsLUopboCLSMhnpm5-aKtXOE8DJWHk6mocVY9AxBJy1udbZyeKAD6g9tPX5q8wl57GMgcVnPIh_ddkbEBZ4ZWbmVSJq-buvQVp_BKWZsnSbW6wI1ztUU&__tn__=-UC%2CP-R
+                      - generic [ref=f42e1619]:
+                        - generic [ref=f42e1622]:
+                          - generic [aria-hidden] [ref=f42e1623]: il y a 30 minutes
+                          - link "il y a 30 minutes" [ref=f42e1624] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/3762740624017621/posts/4166987340259612/?__cft__[0]=AZjCIaAauhJBh0kdB0TajUHzE60I8XtPOyvNDW9y2UmYv-IbFJDgxn5J24A8UiyS9aezrCCNVeXnBlntUoxQdgCou4inW6cx70E8UEQLDz2vGlIMhuIpaPs3efftaJ4cte7yQD3X7vln-JzbADnsRd4E110wwWqxsLUopboCLSMhnpm5-aKtXOE8DJWHk6mocVY9AxBJy1udbZyeKAD6g9tPX5q8wl57GMgcVnPIh_ddkbEBZ4ZWbmVSJq-buvQVp_BKWZsnSbW6wI1ztUU&__tn__=%2CO%2CP-R
+                            - text: 30 min
+                        - generic [ref=f42e1625]: ·
+                        - 'img "Partagé avec : Groupe public" [ref=f42e1631]'
+                    - button "Actions pour cette publication de Оля Іванова" [ref=f42e1639] [cursor=pointer]
+                  - generic [ref=f42e1645]:
+                    - generic [ref=f42e1647]:
+                      - link "Chez Julie, voir la story" [ref=f42e1651] [cursor=pointer]:
+                        - /url: /stories/105871658189091/UzpfSVNDOjEwOTczNDI1NDk4ODcwNDg=/?view_single=false&__cft__[0]=AZjCIaAauhJBh0kdB0TajUHzE60I8XtPOyvNDW9y2UmYv-IbFJDgxn5J24A8UiyS9aezrCCNVeXnBlntUoxQdgCou4inW6cx70E8UEQLDz2vGlIMhuIpaPs3efftaJ4cte7yQD3X7vln-JzbADnsRd4E110wwWqxsLUopboCLSMhnpm5-aKtXOE8DJWHk6mocVY9AxBJy1udbZyeKAD6g9tPX5q8wl57GMgcVnPIh_ddkbEBZ4ZWbmVSJq-buvQVp_BKWZsnSbW6wI1ztUU&__tn__=%3C%3C%2CP-y-R
+                        - img "Chez Julie, voir la story" [ref=f42e1653]
+                      - generic [ref=f42e1659]:
+                        - heading [level=3] [ref=f42e1662]:
+                          - generic [ref=f42e1665]:
+                            - link "Chez Julie" [ref=f42e1671] [cursor=pointer]:
+                              - /url: /groups/3762740624017621/user/100062987723588/?__cft__[0]=AZjCIaAauhJBh0kdB0TajUHzE60I8XtPOyvNDW9y2UmYv-IbFJDgxn5J24A8UiyS9aezrCCNVeXnBlntUoxQdgCou4inW6cx70E8UEQLDz2vGlIMhuIpaPs3efftaJ4cte7yQD3X7vln-JzbADnsRd4E110wwWqxsLUopboCLSMhnpm5-aKtXOE8DJWHk6mocVY9AxBJy1udbZyeKAD6g9tPX5q8wl57GMgcVnPIh_ddkbEBZ4ZWbmVSJq-buvQVp_BKWZsnSbW6wI1ztUU&__tn__=-]C%2CP-y-R
+                            - text: a ajouté une story vidéo.
+                        - generic [ref=f42e1674]:
+                          - generic [ref=f42e1677]:
+                            - generic [aria-hidden] [ref=f42e1678]: il y a 58 minutes
+                            - link "il y a 58 minutes" [ref=f42e1679] [cursor=pointer]:
+                              - /url: https://www.facebook.com/stories/105871658189091/UzpfSVNDOjEwOTczNDI1NDk4ODcwNDg=/?view_single=1&__cft__[0]=AZjCIaAauhJBh0kdB0TajUHzE60I8XtPOyvNDW9y2UmYv-IbFJDgxn5J24A8UiyS9aezrCCNVeXnBlntUoxQdgCou4inW6cx70E8UEQLDz2vGlIMhuIpaPs3efftaJ4cte7yQD3X7vln-JzbADnsRd4E110wwWqxsLUopboCLSMhnpm5-aKtXOE8DJWHk6mocVY9AxBJy1udbZyeKAD6g9tPX5q8wl57GMgcVnPIh_ddkbEBZ4ZWbmVSJq-buvQVp_BKWZsnSbW6wI1ztUU&__tn__=%2CO%2CP-y-R
+                              - text: 58 min
+                          - generic [ref=f42e1680]: ·
+                          - 'img "Partagé avec : Chez Julie" [ref=f42e1686]'
+                    - group "Video player" [ref=f42e1714] [cursor=pointer]
+                  - generic [ref=f42e1717]:
+                    - generic [ref=f42e1721]:
+                      - generic [ref=f42e1722]:
+                        - button "Réagir avec J’aime à la publication de Оля Іванова" [ref=f42e1723] [cursor=pointer]:
+                          - generic [ref=f42e1724]: J’aime
+                        - button "Réagir à la publication de Оля Іванова" [ref=f42e1730] [cursor=pointer]
+                      - button "Commenter la publication de Оля Іванова" [ref=f42e1734] [cursor=pointer]:
+                        - generic [ref=f42e1735]: Commenter
+                    - generic [ref=f42e1746]:
+                      - button "Commenter en tant que, choisir le profil" [ref=f42e1748] [cursor=pointer]
+                      - generic [ref=f42e1758]:
+                        - generic [ref=f42e1762]:
+                          - textbox "Commenter en tant que Dani Noti" [ref=f42e1763]:
+                            - paragraph [ref=f42e1764]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f42e1766]:
+                          - listitem [ref=f42e1767]:
+                            - button "Commentez avec un sticker avatar" [ref=f42e1769] [cursor=pointer]
+                          - listitem [ref=f42e1771]:
+                            - button "Insérez un emoji" [ref=f42e1773] [cursor=pointer]
+                          - listitem [ref=f42e1777]:
+                            - button "Joignez une photo ou une vidéo" [ref=f42e1779] [cursor=pointer]
+                          - listitem [ref=f42e1781]:
+                            - button "Commentez avec un GIF" [ref=f42e1783] [cursor=pointer]
+                          - listitem [ref=f42e1785]:
+                            - button "Commentez avec un sticker" [ref=f42e1787] [cursor=pointer]
+              - article [ref=f42e1793]:
+                - generic [ref=f42e1801]:
+                  - generic [ref=f42e1803]:
+                    - link [aria-hidden] [ref=f42e1806] [cursor=pointer]:
+                      - /url: /groups/3762740624017621/user/100051069195467/?__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=%3C%2CP-R
+                      - link [ref=f42e1811]:
+                        - /url: /stories/168177134894592/UzpfSVNDOjE3MTIxNTA0MDA2MjczMTM=/?view_single=false&__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f42e1819]:
+                      - heading [level=2] [ref=f42e1823]:
+                        - link "David Blondeel Immobilier Graulhet" [ref=f42e1830] [cursor=pointer]:
+                          - /url: /groups/3762740624017621/user/100051069195467/?__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=-UC%2CP-R
+                      - generic [ref=f42e1834]:
+                        - generic [ref=f42e1837]:
+                          - generic [aria-hidden] [ref=f42e1838]: il y a 36 minutes
+                          - link "il y a 36 minutes" [ref=f42e1839] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/3762740624017621/posts/4166982946926718/?__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=%2CO%2CP-R
+                            - text: 36 min
+                        - generic [ref=f42e1840]: ·
+                        - 'img "Partagé avec : Groupe public" [ref=f42e1846]'
+                    - button "Actions pour cette publication de David Blondeel Immobilier Graulhet" [ref=f42e1854] [cursor=pointer]
+                  - generic [ref=f42e1861]:
+                    - generic [ref=f42e1866]:
+                      - link "Aucune description de photo disponible." [ref=f42e1868] [cursor=pointer]:
+                        - /url: https://www.facebook.com/photo/?fbid=1742652480780375&set=pcb.1742654564113500&__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=*b0H-y-R
+                      - link "Aucune description de photo disponible." [ref=f42e1873] [cursor=pointer]:
+                        - /url: https://www.facebook.com/photo/?fbid=1742652110780412&set=pcb.1742654564113500&__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=*b1H-y-R
+                      - link "Peut être une image de intérieur et texte" [ref=f42e1878] [cursor=pointer]:
+                        - /url: https://www.facebook.com/photo/?fbid=1742652677447022&set=pcb.1742654564113500&__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=*b2H-y-R
+                      - link "Peut être une image de texte" [ref=f42e1883] [cursor=pointer]:
+                        - /url: https://www.facebook.com/photo/?fbid=1742652534113703&set=pcb.1742654564113500&__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=*b3H-y-R
+                      - link "Peut être une image de texte, 10 éléments restants" [ref=f42e1888] [cursor=pointer]:
+                        - /url: https://www.facebook.com/photo/?fbid=1742652614113695&set=pcb.1742654564113500&__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=*b4H-y-R
+                        - generic: "+10"
+                    - generic [ref=f42e1893]:
+                      - link "David Blondeel Immobilier Graulhet, voir la story" [ref=f42e1897] [cursor=pointer]:
+                        - /url: /stories/168177134894592/UzpfSVNDOjE3MTIxNTA0MDA2MjczMTM=/?view_single=false&__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=%3C%3C%2CP-y-R
+                        - img "David Blondeel Immobilier Graulhet, voir la story" [ref=f42e1899]
+                      - generic [ref=f42e1904]:
+                        - heading [level=3] [ref=f42e1908]:
+                          - link "David Blondeel Immobilier Graulhet" [ref=f42e1914] [cursor=pointer]:
+                            - /url: https://www.facebook.com/David.Blondeel.Immobilier?__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=-UC%2CP-y-R
+                        - generic [ref=f42e1918]:
+                          - generic [ref=f42e1921]:
+                            - generic [aria-hidden] [ref=f42e1922]: il y a 48 minutes
+                            - link "il y a 48 minutes" [ref=f42e1923] [cursor=pointer]:
+                              - /url: https://www.facebook.com/David.Blondeel.Immobilier/posts/pfbid033excJg1wC3ndvvFAFexBBHErtmnNWzupKs8BvQCUjF1oXYbUhoac4KoD2Cs97MUZl?__cft__[0]=AZj055prgqxyzOcTzGHfhtVACaQWP6zARHugrsh3u1HLbAAm9wrPsHv-hlAVyF5Mz4_JL3Stj4J0oBnmlba0KC4subpFBW9hhZbgXFrnEt_1AO2duKkZ5DtbFZ2s71BfI42oX4cffGD5NaN-sOPcfIG_f91ObqFMlE3E2XY-0vT07uvyI4K6_ufnSsRJwSf4wTWyxCpC31otg8WtafwV15mSt8-xGDDTlg3BIvhc79LlLTmE9go21O5yoH6SwdlItHN_&__tn__=%2CO%2CP-y-R
+                              - text: 48 min
+                          - generic [ref=f42e1924]: ·
+                          - 'img "Partagé avec : Public" [ref=f42e1930]'
+                    - generic [ref=f42e1945]:
+                      - img "👋" [ref=f42e1947]
+                      - text: Salut les amis…
+                      - button "En voir plus" [ref=f42e1948] [cursor=pointer]
+                  - generic [ref=f42e1951]:
+                    - generic [ref=f42e1955]:
+                      - generic [ref=f42e1956]:
+                        - button "Réagir avec J’aime à la publication de David Blondeel Immobilier Graulhet" [ref=f42e1957] [cursor=pointer]:
+                          - generic [ref=f42e1958]: J’aime
+                        - button "Réagir à la publication de David Blondeel Immobilier Graulhet" [ref=f42e1964] [cursor=pointer]
+                      - button "Commenter la publication de David Blondeel Immobilier Graulhet" [ref=f42e1968] [cursor=pointer]:
+                        - generic [ref=f42e1969]: Commenter
+                      - button "Partager la publication de David Blondeel Immobilier Graulhet" [ref=f42e1975] [cursor=pointer]:
+                        - generic [ref=f42e1976]: Partager
+                    - generic [ref=f42e1987]:
+                      - button "Commenter en tant que, choisir le profil" [ref=f42e1989] [cursor=pointer]
+                      - generic [ref=f42e1999]:
+                        - generic [ref=f42e2003]:
+                          - textbox "Commenter en tant que Dani Noti" [ref=f42e2004]:
+                            - paragraph [ref=f42e2005]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f42e2007]:
+                          - listitem [ref=f42e2008]:
+                            - button "Commentez avec un sticker avatar" [ref=f42e2010] [cursor=pointer]
+                          - listitem [ref=f42e2012]:
+                            - button "Insérez un emoji" [ref=f42e2014] [cursor=pointer]
+                          - listitem [ref=f42e2018]:
+                            - button "Joignez une photo ou une vidéo" [ref=f42e2020] [cursor=pointer]
+                          - listitem [ref=f42e2022]:
+                            - button "Commentez avec un GIF" [ref=f42e2024] [cursor=pointer]
+                          - listitem [ref=f42e2026]:
+                            - button "Commentez avec un sticker" [ref=f42e2028] [cursor=pointer]
+              - generic [ref=f42e2031]:
+                - article [ref=f42e2032]:
+                  - status "Chargement…" [ref=f42e2033]
+                - article [ref=f42e2045]:
+                  - status "Chargement…" [ref=f42e2046]
+        - generic [ref=f42e2059]:
+          - generic [ref=f42e2065]:
+            - heading "À propos" [level=2] [ref=f42e2075]
+            - generic [ref=f42e2078]:
+              - generic [ref=f42e2089]:
+                - generic [ref=f42e2090]: Bienvenue sur Albi et Tarn 81 – Annonces, ventes, commerces !
+                - generic [ref=f42e2091]:
+                  - text: Ce groupe est l’espace idéal pour les habitants d’Albi et de tout le Tarn qui souh…
+                  - button "En voir plus" [ref=f42e2092] [cursor=pointer]
+              - generic [ref=f42e2102]:
+                - generic [ref=f42e2103]: Public
+                - generic [ref=f42e2106]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f42e2118]:
+                - generic [ref=f42e2119]: Visible
+                - generic [ref=f42e2122]: Tout le monde peut trouver ce groupe.
+          - generic [ref=f42e2128]:
+            - heading "Évènements à venir" [level=2] [ref=f42e2138]
+            - generic [ref=f42e2141]:
+              - 'link "photo de profil de l’évènement Jeu, 8 oct. à 18:30 et 4 autres dates Les POWA NIGHTS : 3 cours de danse, 3 ambiances Zig et Compagnie 22 invités Intéressé(e) Partager cet évènement" [ref=f42e2143] [cursor=pointer]':
+                - /url: https://www.facebook.com/events/1082499537469965/
+                - generic [ref=f42e2145]:
+                  - link "photo de profil de l’évènement" [ref=f42e2148]:
+                    - /url: https://www.facebook.com/events/1082499537469965/?__tn__=%3C
+                  - generic [ref=f42e2155]:
+                    - generic [ref=f42e2156]:
+                      - generic [ref=f42e2157]: Jeu, 8 oct. à 18:30 et 4 autres dates
+                      - generic [ref=f42e2160]: "Les POWA NIGHTS : 3 cours de danse, 3 ambiances"
+                      - generic [ref=f42e2163]: Zig et Compagnie
+                    - generic [ref=f42e2167]: 22 invités
+                    - generic [ref=f42e2170]:
+                      - button "Intéressé(e)" [ref=f42e2172]
+                      - button "Partager cet évènement" [ref=f42e2179]
+              - 'link "photo de profil de l’évènement Ce vendredi à 19:00 Soirée Conte avec Jean Michel Hernandez : LE CONTEUR ET SA VALISE 4 passage Saint Leu, 81000 1 invité Intéressé(e) Partager cet évènement" [ref=f42e2184] [cursor=pointer]':
+                - /url: https://www.facebook.com/events/1075700028388367/
+                - generic [ref=f42e2186]:
+                  - link "photo de profil de l’évènement" [ref=f42e2189]:
+                    - /url: https://www.facebook.com/events/1075700028388367/?__tn__=%3C
+                  - generic [ref=f42e2196]:
+                    - generic [ref=f42e2197]:
+                      - generic [ref=f42e2198]: Ce vendredi à 19:00
+                      - generic [ref=f42e2201]: "Soirée Conte avec Jean Michel Hernandez : LE CONTEUR ET SA VALISE"
+                      - generic [ref=f42e2204]: 4 passage Saint Leu, 81000
+                    - generic [ref=f42e2208]: 1 invité
+                    - generic [ref=f42e2211]:
+                      - button "Intéressé(e)" [ref=f42e2213]
+                      - button "Partager cet évènement" [ref=f42e2220]
+              - link "photo de profil de l’évènement Ce samedi à 05:00 JOURNEE SHOPPING PAS DE LA CASE (DEPART RODEZ-ALBI-ST SULPICE-BALMA) Pas de la Casa Shopping 1 invité Intéressé(e) Partager cet évènement" [ref=f42e2225] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1122625290301582/
+                - generic [ref=f42e2227]:
+                  - link "photo de profil de l’évènement" [ref=f42e2230]:
+                    - /url: https://www.facebook.com/events/1122625290301582/?__tn__=%3C
+                  - generic [ref=f42e2237]:
+                    - generic [ref=f42e2238]:
+                      - generic [ref=f42e2239]: Ce samedi à 05:00
+                      - generic [ref=f42e2242]: JOURNEE SHOPPING PAS DE LA CASE (DEPART RODEZ-ALBI-ST SULPICE-BALMA)
+                      - generic [ref=f42e2245]: Pas de la Casa
+                    - generic [ref=f42e2249]:
+                      - text: Shopping
+                      - generic [ref=f42e2250]: ·
+                      - text: 1 invité
+                    - generic [ref=f42e2254]:
+                      - button "Intéressé(e)" [ref=f42e2256]
+                      - button "Partager cet évènement" [ref=f42e2263]
+              - link "Voir tout" [ref=f42e2268] [cursor=pointer]:
+                - /url: /groups/3762740624017621/events/
+          - generic [ref=f42e2276]:
+            - heading "Contenu multimédia récent" [level=2] [ref=f42e2286]
+            - generic [ref=f42e2289]:
+              - generic [ref=f42e2291]:
+                - link [ref=f42e2297] [cursor=pointer]:
+                  - /url: /photo/?fbid=1670628631468841&set=g.3762740624017621
+                  - img "Peut être une image de chat" [ref=f42e2298]
+                - link [ref=f42e2304] [cursor=pointer]:
+                  - /url: /photo/?fbid=1670628578135513&set=g.3762740624017621
+                  - img "Peut être une image de chat" [ref=f42e2305]
+                - link [ref=f42e2311] [cursor=pointer]:
+                  - /url: /photo/?fbid=1670628518135519&set=g.3762740624017621
+                  - img "Peut être une image de chat" [ref=f42e2312]
+                - link [ref=f42e2318] [cursor=pointer]:
+                  - /url: /photo/?fbid=3360100350839757&set=g.3762740624017621
+                  - img "Peut être une image de texte" [ref=f42e2319]
+              - link "Voir tous les contenus multimédias récents" [ref=f42e2321] [cursor=pointer]:
+                - /url: /groups/3762740624017621/media/
+                - generic [ref=f42e2322]: Voir tout
+    - button "Nouveau message" [ref=f42e2327] [cursor=pointer]
+  - button "Choose File" [ref=f42e2331]
+  - generic:
+    - list

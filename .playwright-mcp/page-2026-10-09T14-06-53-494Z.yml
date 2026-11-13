@@ -1,0 +1,621 @@
+- generic [ref=f114e1]:
+  - generic [ref=f114e5]:
+    - banner:
+      - generic [ref=f114e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f114e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f114e16]:
+        - generic [ref=f114e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f114e20]
+      - navigation "Facebook" [ref=f114e24]:
+        - list [ref=f114e25]:
+          - listitem [ref=f114e26]:
+            - link "Accueil" [ref=f114e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f114e33]:
+            - link "Reels" [ref=f114e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f114e41]:
+            - link "Ami(e)s" [ref=f114e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f114e48]:
+            - link "Marketplace" [ref=f114e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f114e55]:
+            - link "Groupes" [ref=f114e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f114e63]:
+        - button "Menu Facebook" [ref=f114e68] [cursor=pointer]
+        - generic [ref=f114e74]:
+          - button "Messenger, 1 non lus" [ref=f114e75] [cursor=pointer]
+          - button [aria-hidden] [ref=f114e78] [cursor=pointer]:
+            - generic [ref=f114e81]:
+              - generic [ref=f114e82]: 1 discussions non lues
+              - generic [aria-hidden] [ref=f114e83]: "1"
+        - generic [ref=f114e87]:
+          - button "Notifications, 1 non lues" [ref=f114e88] [cursor=pointer]
+          - button [aria-hidden] [ref=f114e91] [cursor=pointer]:
+            - generic [ref=f114e92]:
+              - generic [ref=f114e93]: Nombre de notifications non lues
+              - generic [aria-hidden] [ref=f114e94]: "1"
+        - button "Votre profil" [ref=f114e97] [cursor=pointer]:
+          - img "Votre profil" [ref=f114e99]
+    - main [ref=f114e113]:
+      - generic [ref=f114e114]:
+        - link [ref=f114e126] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=10150687533279987&set=p.10150687533279987
+        - generic [ref=f114e135]:
+          - generic [ref=f114e139]:
+            - generic [ref=f114e141]:
+              - heading [level=1] [ref=f114e143]:
+                - generic [ref=f114e144]: BRIVE La Gaillarde
+              - generic [ref=f114e150]:
+                - generic [ref=f114e151]: Groupe (Public)
+                - generic [ref=f114e157]: ·
+                - link [ref=f114e161] [cursor=pointer]:
+                  - /url: /groups/2370873012/members/
+                  - text: 16,7 K membres
+            - list [ref=f114e165]:
+              - listitem [ref=f114e166]:
+                - link [ref=f114e170] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095604518717/
+              - listitem [ref=f114e176]:
+                - link [ref=f114e180] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095449898300/
+              - listitem [ref=f114e186]:
+                - link [ref=f114e190] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095444974904/
+              - listitem [ref=f114e196]:
+                - link [ref=f114e200] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095437621016/
+              - listitem [ref=f114e206]:
+                - link [ref=f114e210] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095420340785/
+              - listitem [ref=f114e216]:
+                - link [ref=f114e220] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095392098753/
+              - listitem [ref=f114e226]:
+                - link [ref=f114e230] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095371355867/
+              - listitem [ref=f114e236]:
+                - link [ref=f114e240] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095350415677/
+              - listitem [ref=f114e246]:
+                - link [ref=f114e250] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095349136747/
+              - listitem [ref=f114e256]:
+                - link [ref=f114e260] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095298887118/
+              - listitem [ref=f114e266]:
+                - link [ref=f114e270] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095265591635/
+              - listitem [ref=f114e276]:
+                - link [ref=f114e280] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095244453369/
+              - listitem [ref=f114e286]:
+                - link [ref=f114e290] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095240535869/
+              - listitem [ref=f114e296]:
+                - link [ref=f114e300] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095222765607/
+              - listitem [ref=f114e306]:
+                - link [ref=f114e310] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095221699475/
+              - listitem [ref=f114e316]:
+                - link [ref=f114e320] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095212059797/
+              - listitem [ref=f114e326]:
+                - link [ref=f114e330] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095150496593/
+              - listitem [ref=f114e336]:
+                - link [ref=f114e340] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095101600313/
+              - listitem [ref=f114e347]:
+                - link [ref=f114e351] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095098967363/
+              - listitem [ref=f114e358]:
+                - link [ref=f114e362] [cursor=pointer]:
+                  - /url: /groups/2370873012/user/100095060989558/
+              - listitem:
+                - link [ref=f114e368] [cursor=pointer]:
+                  - /url: /groups/2370873012/members/
+          - generic [ref=f114e374]:
+            - button [ref=f114e377] [cursor=pointer]:
+              - generic [ref=f114e378]: Inviter
+            - button [ref=f114e384] [cursor=pointer]:
+              - generic [ref=f114e385]: Partager
+            - button [ref=f114e392] [cursor=pointer]:
+              - generic [ref=f114e393]: Membre
+      - generic [ref=f114e406]:
+        - tablist [ref=f114e414]:
+          - generic [ref=f114e416]:
+            - generic [ref=f114e417]: Plus
+            - tab [ref=f114e423] [cursor=pointer]:
+              - generic [ref=f114e424]: À propos
+            - tab [selected] [ref=f114e427] [cursor=pointer]:
+              - generic [ref=f114e428]: Discussion
+            - tab [ref=f114e431] [cursor=pointer]:
+              - generic [ref=f114e432]: Personnes
+            - tab [ref=f114e435] [cursor=pointer]:
+              - generic [ref=f114e436]: Évènements
+            - tab [ref=f114e439] [cursor=pointer]:
+              - generic [ref=f114e440]: Contenu multimédia
+            - tab [ref=f114e443] [cursor=pointer]:
+              - generic [ref=f114e444]: Fichiers
+        - generic [ref=f114e448]:
+          - button [ref=f114e450] [cursor=pointer]
+          - button [ref=f114e456] [cursor=pointer]
+      - generic [ref=f114e464]:
+        - generic [ref=f114e465]:
+          - generic [ref=f114e469]:
+            - generic [ref=f114e470]:
+              - button [ref=f114e472] [cursor=pointer]
+              - button [ref=f114e480] [cursor=pointer]:
+                - generic [ref=f114e481]: Exprimez-vous...
+            - generic [ref=f114e484]:
+              - button [ref=f114e485] [cursor=pointer]:
+                - generic [ref=f114e486]: Publication anonyme
+              - button [ref=f114e490] [cursor=pointer]:
+                - generic [ref=f114e491]: Humeur/Activité
+              - button [ref=f114e495] [cursor=pointer]:
+                - generic [ref=f114e496]: Sondage
+          - feed [ref=f114e501]:
+            - button [ref=f114e504] [cursor=pointer]:
+              - generic [ref=f114e505]: trier le fil du groupe par
+              - heading [level=2] [ref=f114e506]:
+                - generic [ref=f114e507]: Les plus pertinentes
+            - article [ref=f114e514]:
+              - generic [ref=f114e522]:
+                - generic [ref=f114e524]:
+                  - link [aria-hidden] [ref=f114e527] [cursor=pointer]:
+                    - /url: /groups/2370873012/user/1161618200/?__cft__[0]=AZhB5SV5y0OZwCuvTM_rc6mtlrdiQGdGBPKUqdsc3707yXkAqOfZaudZoMxvEVYVOPvM3pRS5uFpA8_A6TRL5LInFlogILUUB0kssXIusaIV4kECpqj72wA3tycH-TekaOnCWEWOcUJK8M5tMtZPj-yGGj5FVPEbbBIUE4iaokmk4JCGqT2k2Q&__tn__=%3C%2CP-R
+                    - link [ref=f114e532]:
+                      - /url: /stories/1812837132092815/UzpfSVNDOjk0OTk4NTcxMTAzOTY2Ng==/?view_single=false&__cft__[0]=AZhB5SV5y0OZwCuvTM_rc6mtlrdiQGdGBPKUqdsc3707yXkAqOfZaudZoMxvEVYVOPvM3pRS5uFpA8_A6TRL5LInFlogILUUB0kssXIusaIV4kECpqj72wA3tycH-TekaOnCWEWOcUJK8M5tMtZPj-yGGj5FVPEbbBIUE4iaokmk4JCGqT2k2Q&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f114e540]:
+                    - heading [level=2] [ref=f114e544]:
+                      - generic [ref=f114e547]:
+                        - link [ref=f114e553] [cursor=pointer]:
+                          - /url: /groups/2370873012/user/1161618200/?__cft__[0]=AZhB5SV5y0OZwCuvTM_rc6mtlrdiQGdGBPKUqdsc3707yXkAqOfZaudZoMxvEVYVOPvM3pRS5uFpA8_A6TRL5LInFlogILUUB0kssXIusaIV4kECpqj72wA3tycH-TekaOnCWEWOcUJK8M5tMtZPj-yGGj5FVPEbbBIUE4iaokmk4JCGqT2k2Q&__tn__=-]C%2CP-R
+                          - text: Fred Ange Kiz'n Smile
+                        - text: est à
+                        - link [ref=f114e559] [cursor=pointer]:
+                          - /url: /groups/2370873012/user/61562936397557/?__cft__[0]=AZhB5SV5y0OZwCuvTM_rc6mtlrdiQGdGBPKUqdsc3707yXkAqOfZaudZoMxvEVYVOPvM3pRS5uFpA8_A6TRL5LInFlogILUUB0kssXIusaIV4kECpqj72wA3tycH-TekaOnCWEWOcUJK8M5tMtZPj-yGGj5FVPEbbBIUE4iaokmk4JCGqT2k2Q&__tn__=-]C%2CP-R
+                          - text: fit'harmony
+                        - text: .
+                    - generic [ref=f114e562]:
+                      - generic [ref=f114e565]:
+                        - generic [aria-hidden] [ref=f114e566]: il y a 4 minutes
+                        - link [ref=f114e567] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/2370873012/posts/10166327361178013/?__cft__[0]=AZhB5SV5y0OZwCuvTM_rc6mtlrdiQGdGBPKUqdsc3707yXkAqOfZaudZoMxvEVYVOPvM3pRS5uFpA8_A6TRL5LInFlogILUUB0kssXIusaIV4kECpqj72wA3tycH-TekaOnCWEWOcUJK8M5tMtZPj-yGGj5FVPEbbBIUE4iaokmk4JCGqT2k2Q&__tn__=%2CO%2CP-R
+                          - text: 4 min
+                      - generic [ref=f114e568]: ·
+                      - link [ref=f114e571] [cursor=pointer]:
+                        - /url: https://www.facebook.com/pages/Brive-la-Gaillarde/105706636128438?__cft__[0]=AZhB5SV5y0OZwCuvTM_rc6mtlrdiQGdGBPKUqdsc3707yXkAqOfZaudZoMxvEVYVOPvM3pRS5uFpA8_A6TRL5LInFlogILUUB0kssXIusaIV4kECpqj72wA3tycH-TekaOnCWEWOcUJK8M5tMtZPj-yGGj5FVPEbbBIUE4iaokmk4JCGqT2k2Q&__tn__=%2CP-R
+                        - text: Brive-la-Gaillarde
+                      - generic [ref=f114e572]: ·
+                  - button [ref=f114e586] [cursor=pointer]
+                - generic [ref=f114e590]:
+                  - generic [ref=f114e597]:
+                    - generic [ref=f114e598]: ON SE RETROUVE SUR LA PISTE !
+                    - generic [ref=f114e604]: PASSION DANSE 2 salles 2 ambiances
+                    - generic [ref=f114e610]: Coucou les danseurs et danseuses !
+                    - generic [ref=f114e617]:
+                      - text: Sam…
+                      - button [ref=f114e620] [cursor=pointer]: En voir plus
+                  - generic [ref=f114e622]:
+                    - link [ref=f114e624] [cursor=pointer]:
+                      - /url: https://www.facebook.com/events/1130358113268556/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D&__cft__[0]=AZhB5SV5y0OZwCuvTM_rc6mtlrdiQGdGBPKUqdsc3707yXkAqOfZaudZoMxvEVYVOPvM3pRS5uFpA8_A6TRL5LInFlogILUUB0kssXIusaIV4kECpqj72wA3tycH-TekaOnCWEWOcUJK8M5tMtZPj-yGGj5FVPEbbBIUE4iaokmk4JCGqT2k2Q&__tn__=H-R
+                    - link [ref=f114e628] [cursor=pointer]:
+                      - /url: https://www.facebook.com/events/1130358113268556/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D&__cft__[0]=AZhB5SV5y0OZwCuvTM_rc6mtlrdiQGdGBPKUqdsc3707yXkAqOfZaudZoMxvEVYVOPvM3pRS5uFpA8_A6TRL5LInFlogILUUB0kssXIusaIV4kECpqj72wA3tycH-TekaOnCWEWOcUJK8M5tMtZPj-yGGj5FVPEbbBIUE4iaokmk4JCGqT2k2Q&__tn__=H-R
+                      - generic [ref=f114e629]:
+                        - generic [ref=f114e634]:
+                          - generic [ref=f114e635]: Sam, 24 oct. à 20:00
+                          - generic [ref=f114e637]: PASSION DANSE 2 salles 2 ambiances
+                          - generic [ref=f114e648]:
+                            - generic [ref=f114e649]: Brive-la-Gaillarde
+                            - text: Partagé avec Tu es de Malemort, Brive et alentours. Le groupe !
+                        - button [ref=f114e651]:
+                          - generic [ref=f114e652]: Intéressé(e)
+                - generic [ref=f114e659]:
+                  - generic [ref=f114e663]:
+                    - generic [ref=f114e664]:
+                      - button [ref=f114e665] [cursor=pointer]:
+                        - generic [ref=f114e666]: J’aime
+                      - button [ref=f114e672] [cursor=pointer]
+                    - button [ref=f114e676] [cursor=pointer]:
+                      - generic [ref=f114e677]: Commenter
+                    - button [ref=f114e683] [cursor=pointer]:
+                      - generic [ref=f114e684]: Partager
+                  - generic [ref=f114e695]:
+                    - button [ref=f114e697] [cursor=pointer]
+                    - generic [ref=f114e707]:
+                      - generic [ref=f114e711]:
+                        - textbox [ref=f114e712]:
+                          - paragraph [ref=f114e713]
+                        - generic: Commenter en tant que Dani Noti
+                      - list [ref=f114e715]:
+                        - listitem [ref=f114e716]:
+                          - button [ref=f114e718] [cursor=pointer]
+                        - listitem [ref=f114e720]:
+                          - button [ref=f114e722] [cursor=pointer]
+                        - listitem [ref=f114e726]:
+                          - button [ref=f114e728] [cursor=pointer]
+                        - listitem [ref=f114e730]:
+                          - button [ref=f114e732] [cursor=pointer]
+                        - listitem [ref=f114e734]:
+                          - button [ref=f114e736] [cursor=pointer]
+            - article [ref=f114e742]:
+              - generic [ref=f114e750]:
+                - generic [ref=f114e752]:
+                  - link [aria-hidden] [ref=f114e755] [cursor=pointer]:
+                    - /url: /groups/2370873012/user/100005573134499/?__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=%3C%2CP-R
+                    - link [ref=f114e760]:
+                      - /url: /groups/2370873012/user/100005573134499/?__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f114e767]:
+                    - heading [level=2] [ref=f114e771]:
+                      - link [ref=f114e778] [cursor=pointer]:
+                        - /url: /groups/2370873012/user/100005573134499/?__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=-UC%2CP-R
+                        - generic [ref=f114e779]: Jm Pouch
+                    - generic [ref=f114e782]:
+                      - generic [ref=f114e785]:
+                        - generic [aria-hidden] [ref=f114e786]: il y a 15 minutes
+                        - link [ref=f114e787] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/2370873012/posts/10166327315758013/?__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=%2CO%2CP-R
+                          - text: 15 min
+                      - generic [ref=f114e788]: ·
+                  - button [ref=f114e802] [cursor=pointer]
+                - generic [ref=f114e809]:
+                  - generic [ref=f114e814]:
+                    - link [ref=f114e816] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=122228621462437774&set=pcb.122228621492437774&__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=*b0H-y-R
+                    - link [ref=f114e821] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=122228621444437774&set=pcb.122228621492437774&__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=*b1H-y-R
+                    - link [ref=f114e826] [cursor=pointer]:
+                      - /url: https://www.facebook.com/61563133245803/videos/pcb.122228621492437774/1066033586248592?__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=*b2H-y-R
+                      - group [ref=f114e837]:
+                        - button [ref=f114e839]
+                        - generic [ref=f114e841]:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - button
+                            - generic: 0:00 / 0:12
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - button
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - button
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - button
+                    - link [ref=f114e843] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=122228621456437774&set=pcb.122228621492437774&__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=*b3H-y-R
+                    - link [ref=f114e848] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=122228621450437774&set=pcb.122228621492437774&__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=*b4H-y-R
+                      - generic: "+2"
+                  - generic [ref=f114e853]:
+                    - link [ref=f114e857] [cursor=pointer]:
+                      - /url: /groups/2370873012/user/61563133245803/?__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=%3C%3C%2CP-y-R
+                    - generic [ref=f114e863]:
+                      - heading [level=3] [ref=f114e867]:
+                        - link [ref=f114e873] [cursor=pointer]:
+                          - /url: https://www.facebook.com/fdsbrive?__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=-UC%2CP-y-R
+                          - generic [ref=f114e874]: Fabrique de Styles (Brive-la-Gaillarde)
+                      - generic [ref=f114e877]:
+                        - generic [ref=f114e880]:
+                          - generic [aria-hidden] [ref=f114e881]: il y a 50 minutes
+                          - link [ref=f114e882] [cursor=pointer]:
+                            - /url: https://www.facebook.com/fdsbrive/posts/pfbid02kQvZhnU5U92C7B6ncN4ucWKfnADpzGbFEYSzXXitvzscQ4c2eHqeG1dVNtPkMjAql?__cft__[0]=AZiH0bOIh4hEl6xDW-egJ2v9ASNsspZTQfPFHRd1u-FG_slx1FJ5aMYyk582Olk_q_y-gilR_YP1F5glvSl0YZ_W1pKG0nAnF6nKxmuq1b5afP6YtKZWDeAthuC1jpMFy2YvheYACrNaEkpdiG0OztHVovrSGW_Kmw9l-7bK0KPREh4CvrN5L27IZFXtNMphZhltcqiw6Pbnkl6UohCngsznsEXqzOM&__tn__=%2CO%2CP-y-R
+                            - text: 50 min
+                        - generic [ref=f114e883]: ·
+                  - generic [ref=f114e902]:
+                    - generic [ref=f114e903]: Le canapé qui vous ressemble, fabriqué en France !
+                    - generic [ref=f114e912]:
+                      - text: Pa…
+                      - button [ref=f114e913] [cursor=pointer]: En voir plus
+                - generic [ref=f114e916]:
+                  - generic [ref=f114e920]:
+                    - generic [ref=f114e921]:
+                      - button [ref=f114e922] [cursor=pointer]:
+                        - generic [ref=f114e923]: J’aime
+                      - button [ref=f114e929] [cursor=pointer]
+                    - button [ref=f114e933] [cursor=pointer]:
+                      - generic [ref=f114e934]: Commenter
+                    - button [ref=f114e940] [cursor=pointer]:
+                      - generic [ref=f114e941]: Partager
+                  - generic [ref=f114e952]:
+                    - button [ref=f114e954] [cursor=pointer]
+                    - generic [ref=f114e964]:
+                      - generic [ref=f114e968]:
+                        - textbox [ref=f114e969]:
+                          - paragraph [ref=f114e970]
+                        - generic: Commenter en tant que Dani Noti
+                      - list [ref=f114e972]:
+                        - listitem [ref=f114e973]:
+                          - button [ref=f114e975] [cursor=pointer]
+                        - listitem [ref=f114e977]:
+                          - button [ref=f114e979] [cursor=pointer]
+                        - listitem [ref=f114e983]:
+                          - button [ref=f114e985] [cursor=pointer]
+                        - listitem [ref=f114e987]:
+                          - button [ref=f114e989] [cursor=pointer]
+                        - listitem [ref=f114e991]:
+                          - button [ref=f114e993] [cursor=pointer]
+            - article [ref=f114e999]:
+              - generic [ref=f114e1007]:
+                - generic [ref=f114e1009]:
+                  - link [aria-hidden] [ref=f114e1012] [cursor=pointer]:
+                    - /url: /groups/2370873012/user/100001116560413/?__cft__[0]=AZjk0Q-5q6zLQB56ssqmzfvi_htClVJatXqptqn-LRSWyjGmVRInlS4DXEilp_OiklzdtsioRdScIHnh-oshuTHpiG0VytBrLI6_QJ78-Szk4A7-8-n8aDiW8eRcaqUDU7DXHIaM0afMQRcjcrfHYXkGWT3x9GcbsZEhqISu7pVDwb_uVLGJG1CIvzE2BA&__tn__=%3C%2CP-R
+                    - link [ref=f114e1017]:
+                      - /url: /groups/2370873012/user/100001116560413/?__cft__[0]=AZjk0Q-5q6zLQB56ssqmzfvi_htClVJatXqptqn-LRSWyjGmVRInlS4DXEilp_OiklzdtsioRdScIHnh-oshuTHpiG0VytBrLI6_QJ78-Szk4A7-8-n8aDiW8eRcaqUDU7DXHIaM0afMQRcjcrfHYXkGWT3x9GcbsZEhqISu7pVDwb_uVLGJG1CIvzE2BA&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f114e1024]:
+                    - heading [level=2] [ref=f114e1028]:
+                      - generic [ref=f114e1031]:
+                        - link [ref=f114e1037] [cursor=pointer]:
+                          - /url: /groups/2370873012/user/100001116560413/?__cft__[0]=AZjk0Q-5q6zLQB56ssqmzfvi_htClVJatXqptqn-LRSWyjGmVRInlS4DXEilp_OiklzdtsioRdScIHnh-oshuTHpiG0VytBrLI6_QJ78-Szk4A7-8-n8aDiW8eRcaqUDU7DXHIaM0afMQRcjcrfHYXkGWT3x9GcbsZEhqISu7pVDwb_uVLGJG1CIvzE2BA&__tn__=-]C%2CP-R
+                          - text: Cyn Cyn Gyal
+                        - text: est avec
+                        - link [ref=f114e1043] [cursor=pointer]:
+                          - /url: /groups/2370873012/user/61552062245253/?__cft__[0]=AZjk0Q-5q6zLQB56ssqmzfvi_htClVJatXqptqn-LRSWyjGmVRInlS4DXEilp_OiklzdtsioRdScIHnh-oshuTHpiG0VytBrLI6_QJ78-Szk4A7-8-n8aDiW8eRcaqUDU7DXHIaM0afMQRcjcrfHYXkGWT3x9GcbsZEhqISu7pVDwb_uVLGJG1CIvzE2BA&__tn__=-]C%2CP-R
+                          - text: Poz' Créole
+                        - text: .
+                    - generic [ref=f114e1046]:
+                      - generic [ref=f114e1049]:
+                        - generic [aria-hidden] [ref=f114e1050]: il y a 25 minutes
+                        - link [ref=f114e1051] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/2370873012/posts/10166327273428013/?__cft__[0]=AZjk0Q-5q6zLQB56ssqmzfvi_htClVJatXqptqn-LRSWyjGmVRInlS4DXEilp_OiklzdtsioRdScIHnh-oshuTHpiG0VytBrLI6_QJ78-Szk4A7-8-n8aDiW8eRcaqUDU7DXHIaM0afMQRcjcrfHYXkGWT3x9GcbsZEhqISu7pVDwb_uVLGJG1CIvzE2BA&__tn__=%2CO%2CP-R
+                          - text: 25 min
+                      - generic [ref=f114e1052]: ·
+                      - link [ref=f114e1055] [cursor=pointer]:
+                        - /url: "#"
+                        - generic [ref=f114e1056]:
+                          - text: 4 Kampé
+                          - generic [ref=f114e1060]: ·
+                          - text: Joé Dwèt Filé
+                      - generic [ref=f114e1062]: ·
+                  - button [ref=f114e1076] [cursor=pointer]
+                - generic [ref=f114e1080]:
+                  - generic [ref=f114e1081]: Venez déguster les saveurs des antilles
+                  - generic [ref=f114e1091]:
+                    - link [ref=f114e1093] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=28642175308736306&set=gm.10166327273428013&idorvanity=2370873012&__cft__[0]=AZjk0Q-5q6zLQB56ssqmzfvi_htClVJatXqptqn-LRSWyjGmVRInlS4DXEilp_OiklzdtsioRdScIHnh-oshuTHpiG0VytBrLI6_QJ78-Szk4A7-8-n8aDiW8eRcaqUDU7DXHIaM0afMQRcjcrfHYXkGWT3x9GcbsZEhqISu7pVDwb_uVLGJG1CIvzE2BA&__tn__=EH-R
+                    - button [ref=f114e1100] [cursor=pointer]
+                - generic [ref=f114e1105]:
+                  - generic [ref=f114e1107]:
+                    - generic [ref=f114e1110]:
+                      - toolbar [ref=f114e1111]:
+                        - button [ref=f114e1116] [cursor=pointer]
+                      - button [ref=f114e1119] [cursor=pointer]:
+                        - generic [ref=f114e1120]: "Toutes les réactions :"
+                        - generic [ref=f114e1122]: "2"
+                        - generic [ref=f114e1123]: "2"
+                    - generic [ref=f114e1128]:
+                      - generic [ref=f114e1129]:
+                        - button [ref=f114e1130] [cursor=pointer]:
+                          - generic [ref=f114e1131]: J’aime
+                        - button [ref=f114e1137] [cursor=pointer]
+                      - button [ref=f114e1141] [cursor=pointer]:
+                        - generic [ref=f114e1142]: Commenter
+                      - button [ref=f114e1148] [cursor=pointer]:
+                        - generic [ref=f114e1149]: Partager
+                  - generic [ref=f114e1160]:
+                    - button [ref=f114e1162] [cursor=pointer]
+                    - generic [ref=f114e1172]:
+                      - generic [ref=f114e1176]:
+                        - textbox [ref=f114e1177]:
+                          - paragraph [ref=f114e1178]
+                        - generic: Commenter en tant que Dani Noti
+                      - list [ref=f114e1180]:
+                        - listitem [ref=f114e1181]:
+                          - button [ref=f114e1183] [cursor=pointer]
+                        - listitem [ref=f114e1185]:
+                          - button [ref=f114e1187] [cursor=pointer]
+                        - listitem [ref=f114e1191]:
+                          - button [ref=f114e1193] [cursor=pointer]
+                        - listitem [ref=f114e1195]:
+                          - button [ref=f114e1197] [cursor=pointer]
+                        - listitem [ref=f114e1199]:
+                          - button [ref=f114e1201] [cursor=pointer]
+            - article [ref=f114e1207]:
+              - generic [ref=f114e1215]:
+                - generic [ref=f114e1217]:
+                  - link [aria-hidden] [ref=f114e1220] [cursor=pointer]:
+                    - /url: /groups/2370873012/user/100007813638281/?__cft__[0]=AZj5tmpqFyEN0DBLGqMCzecVbU5KROpBfsmnaS8MTWKH6bV0CMUlw1FqJMCogV_U5uqgOr8e81Gy5Iws87SAWVeLdNdsHZAwZ1hEDbwShzIhbiQLUrFVBXl5L8noAA9bXkhmROwpxDTAlFKST3sgIiM6pur7nfxyfZEYx_f-7v4wkN9LIO4VDvwt4TMzL04q5btFJy8EOhuJ4luQUOTolFwaxmGblQ&__tn__=%3C%2CP-R
+                    - link [ref=f114e1225]:
+                      - /url: /groups/2370873012/user/100007813638281/?__cft__[0]=AZj5tmpqFyEN0DBLGqMCzecVbU5KROpBfsmnaS8MTWKH6bV0CMUlw1FqJMCogV_U5uqgOr8e81Gy5Iws87SAWVeLdNdsHZAwZ1hEDbwShzIhbiQLUrFVBXl5L8noAA9bXkhmROwpxDTAlFKST3sgIiM6pur7nfxyfZEYx_f-7v4wkN9LIO4VDvwt4TMzL04q5btFJy8EOhuJ4luQUOTolFwaxmGblQ&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f114e1232]:
+                    - heading [level=2] [ref=f114e1236]:
+                      - link [ref=f114e1243] [cursor=pointer]:
+                        - /url: /groups/2370873012/user/100007813638281/?__cft__[0]=AZj5tmpqFyEN0DBLGqMCzecVbU5KROpBfsmnaS8MTWKH6bV0CMUlw1FqJMCogV_U5uqgOr8e81Gy5Iws87SAWVeLdNdsHZAwZ1hEDbwShzIhbiQLUrFVBXl5L8noAA9bXkhmROwpxDTAlFKST3sgIiM6pur7nfxyfZEYx_f-7v4wkN9LIO4VDvwt4TMzL04q5btFJy8EOhuJ4luQUOTolFwaxmGblQ&__tn__=-UC%2CP-R
+                        - generic [ref=f114e1244]: Thomas Jdu
+                    - generic [ref=f114e1247]:
+                      - generic [ref=f114e1250]:
+                        - generic [aria-hidden] [ref=f114e1251]: il y a 33 minutes
+                        - link [ref=f114e1252] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/2370873012/posts/10166327235123013/?__cft__[0]=AZj5tmpqFyEN0DBLGqMCzecVbU5KROpBfsmnaS8MTWKH6bV0CMUlw1FqJMCogV_U5uqgOr8e81Gy5Iws87SAWVeLdNdsHZAwZ1hEDbwShzIhbiQLUrFVBXl5L8noAA9bXkhmROwpxDTAlFKST3sgIiM6pur7nfxyfZEYx_f-7v4wkN9LIO4VDvwt4TMzL04q5btFJy8EOhuJ4luQUOTolFwaxmGblQ&__tn__=%2CO%2CP-R
+                          - text: 33 min
+                      - generic [ref=f114e1253]: ·
+                  - button [ref=f114e1267] [cursor=pointer]
+                - generic [ref=f114e1274]:
+                  - link [ref=f114e1277] [cursor=pointer]:
+                    - /url: https://www.facebook.com/photo/?fbid=1117924447454637&set=a.176225081624583&__cft__[0]=AZj5tmpqFyEN0DBLGqMCzecVbU5KROpBfsmnaS8MTWKH6bV0CMUlw1FqJMCogV_U5uqgOr8e81Gy5Iws87SAWVeLdNdsHZAwZ1hEDbwShzIhbiQLUrFVBXl5L8noAA9bXkhmROwpxDTAlFKST3sgIiM6pur7nfxyfZEYx_f-7v4wkN9LIO4VDvwt4TMzL04q5btFJy8EOhuJ4luQUOTolFwaxmGblQ&__tn__=EH-y-R
+                  - generic [ref=f114e1284]:
+                    - link [ref=f114e1288] [cursor=pointer]:
+                      - /url: /groups/2370873012/user/100077112777122/?__cft__[0]=AZj5tmpqFyEN0DBLGqMCzecVbU5KROpBfsmnaS8MTWKH6bV0CMUlw1FqJMCogV_U5uqgOr8e81Gy5Iws87SAWVeLdNdsHZAwZ1hEDbwShzIhbiQLUrFVBXl5L8noAA9bXkhmROwpxDTAlFKST3sgIiM6pur7nfxyfZEYx_f-7v4wkN9LIO4VDvwt4TMzL04q5btFJy8EOhuJ4luQUOTolFwaxmGblQ&__tn__=%3C%3C%2CP-y-R
+                    - generic [ref=f114e1294]:
+                      - heading [level=3] [ref=f114e1298]:
+                        - link [ref=f114e1304] [cursor=pointer]:
+                          - /url: https://www.facebook.com/communeSaintSolve?__cft__[0]=AZj5tmpqFyEN0DBLGqMCzecVbU5KROpBfsmnaS8MTWKH6bV0CMUlw1FqJMCogV_U5uqgOr8e81Gy5Iws87SAWVeLdNdsHZAwZ1hEDbwShzIhbiQLUrFVBXl5L8noAA9bXkhmROwpxDTAlFKST3sgIiM6pur7nfxyfZEYx_f-7v4wkN9LIO4VDvwt4TMzL04q5btFJy8EOhuJ4luQUOTolFwaxmGblQ&__tn__=-UC%2CP-y-R
+                          - generic [ref=f114e1305]: Commune de Saint-Solve
+                      - generic [ref=f114e1308]:
+                        - generic [ref=f114e1311]:
+                          - generic [aria-hidden] [ref=f114e1312]: il y a environ une heure
+                          - link [ref=f114e1313] [cursor=pointer]:
+                            - /url: https://www.facebook.com/communeSaintSolve/posts/pfbid0ajat84PZEq6QvB9qFuauYzxXxC55b3qQdauovDVVbS15dfjsA8gv4iquh3v9AqpBl?__cft__[0]=AZj5tmpqFyEN0DBLGqMCzecVbU5KROpBfsmnaS8MTWKH6bV0CMUlw1FqJMCogV_U5uqgOr8e81Gy5Iws87SAWVeLdNdsHZAwZ1hEDbwShzIhbiQLUrFVBXl5L8noAA9bXkhmROwpxDTAlFKST3sgIiM6pur7nfxyfZEYx_f-7v4wkN9LIO4VDvwt4TMzL04q5btFJy8EOhuJ4luQUOTolFwaxmGblQ&__tn__=%2CO%2CP-y-R
+                            - text: 1 h
+                        - generic [ref=f114e1314]: ·
+                - generic [ref=f114e1328]:
+                  - generic [ref=f114e1332]:
+                    - generic [ref=f114e1333]:
+                      - button [ref=f114e1334] [cursor=pointer]:
+                        - generic [ref=f114e1335]: J’aime
+                      - button [ref=f114e1341] [cursor=pointer]
+                    - button [ref=f114e1345] [cursor=pointer]:
+                      - generic [ref=f114e1346]: Commenter
+                    - button [ref=f114e1352] [cursor=pointer]:
+                      - generic [ref=f114e1353]: Partager
+                  - generic [ref=f114e1364]:
+                    - button [ref=f114e1366] [cursor=pointer]
+                    - generic [ref=f114e1376]:
+                      - generic [ref=f114e1380]:
+                        - textbox [ref=f114e1381]:
+                          - paragraph [ref=f114e1382]
+                        - generic: Commenter en tant que Dani Noti
+                      - list [ref=f114e1384]:
+                        - listitem [ref=f114e1385]:
+                          - button [ref=f114e1387] [cursor=pointer]
+                        - listitem [ref=f114e1389]:
+                          - button [ref=f114e1391] [cursor=pointer]
+                        - listitem [ref=f114e1395]:
+                          - button [ref=f114e1397] [cursor=pointer]
+                        - listitem [ref=f114e1399]:
+                          - button [ref=f114e1401] [cursor=pointer]
+                        - listitem [ref=f114e1403]:
+                          - button [ref=f114e1405] [cursor=pointer]
+            - generic [ref=f114e1408]:
+              - article [ref=f114e1409]:
+                - status [ref=f114e1410]
+              - article [ref=f114e1422]:
+                - status [ref=f114e1423]
+        - generic [ref=f114e1436]:
+          - generic [ref=f114e1442]:
+            - heading [level=2] [ref=f114e1452]:
+              - generic [ref=f114e1453]: À propos
+            - generic [ref=f114e1455]:
+              - generic [ref=f114e1456]: La vie dans la CORREZE
+              - generic [ref=f114e1477]:
+                - generic [ref=f114e1478]: Public
+                - generic [ref=f114e1481]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f114e1493]:
+                - generic [ref=f114e1494]: Visible
+                - generic [ref=f114e1497]: Tout le monde peut trouver ce groupe.
+          - generic [ref=f114e1503]:
+            - heading [level=2] [ref=f114e1513]:
+              - generic [ref=f114e1514]: Évènements à venir
+            - generic [ref=f114e1516]:
+              - link [ref=f114e1518] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1088285070355342/
+                - generic [ref=f114e1520]:
+                  - link [ref=f114e1523]:
+                    - /url: https://www.facebook.com/events/1088285070355342/?__tn__=%3C
+                  - generic [ref=f114e1530]:
+                    - generic [ref=f114e1531]:
+                      - generic [ref=f114e1532]: Aujourd’hui à 20:00
+                      - generic [ref=f114e1535]: SPEED DATING
+                    - generic [ref=f114e1539]: Partagé avec BRIVE La Gaillarde
+                    - generic [ref=f114e1542]:
+                      - button [ref=f114e1544]:
+                        - generic [ref=f114e1545]: Intéressé(e)
+                      - button [ref=f114e1551]
+              - link [ref=f114e1556] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/857848784017767/
+                - generic [ref=f114e1558]:
+                  - link [ref=f114e1561]:
+                    - /url: https://www.facebook.com/events/857848784017767/?__tn__=%3C
+                  - generic [ref=f114e1568]:
+                    - generic [ref=f114e1569]:
+                      - generic [ref=f114e1570]: Demain à 18:00
+                      - generic [ref=f114e1573]: FIN DE SAISON POUR LE CARPO. SOIRÉE KARAOKE ET DJ ANNÉE 80
+                      - generic [ref=f114e1576]: Carpo'Guinguette
+                    - generic [ref=f114e1580]: Partagé avec Tu es de Malemort, Brive et alentours. Le groupe !
+                    - generic [ref=f114e1583]:
+                      - button [ref=f114e1585]:
+                        - generic [ref=f114e1586]: Intéressé(e)
+                      - button [ref=f114e1592]
+              - link [ref=f114e1597] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1652645509613485/
+                - generic [ref=f114e1599]:
+                  - link [ref=f114e1602]:
+                    - /url: https://www.facebook.com/events/1652645509613485/?__tn__=%3C
+                  - generic [ref=f114e1609]:
+                    - generic [ref=f114e1610]:
+                      - generic [ref=f114e1611]: Demain à 20:00
+                      - generic [ref=f114e1614]: Concert les Grisous🎵
+                    - generic [ref=f114e1618]: Partagé avec Tu es de Malemort, Brive et alentours. Le groupe !
+                    - generic [ref=f114e1621]:
+                      - button [ref=f114e1623]:
+                        - generic [ref=f114e1624]: Intéressé(e)
+                      - button [ref=f114e1630]
+              - link [ref=f114e1635] [cursor=pointer]:
+                - /url: /groups/2370873012/events/
+                - generic [ref=f114e1636]: Voir tout
+          - generic [ref=f114e1643]:
+            - heading [level=2] [ref=f114e1653]:
+              - generic [ref=f114e1654]: Contenu multimédia récent
+            - generic [ref=f114e1656]:
+              - generic [ref=f114e1658]:
+                - link [ref=f114e1664] [cursor=pointer]:
+                  - /url: /photo/?fbid=28642175308736306&set=g.2370873012
+                - link [ref=f114e1671] [cursor=pointer]:
+                  - /url: /photo/?fbid=122116112199291678&set=g.2370873012
+                - link [ref=f114e1678] [cursor=pointer]:
+                  - /url: /photo/?fbid=28227401420276226&set=g.2370873012
+                - link [ref=f114e1685] [cursor=pointer]:
+                  - /url: /photo/?fbid=1549219337251716&set=g.2370873012
+              - link [ref=f114e1688] [cursor=pointer]:
+                - /url: /groups/2370873012/media/
+                - generic [ref=f114e1689]: Voir tout
+    - dialog [ref=f114e1700]:
+      - generic [ref=f114e1708]:
+        - generic [ref=f114e1709]:
+          - dialog "Créer une publication" [ref=f114e1710]:
+            - heading "Créer une publication" [level=2] [ref=f114e1712]
+            - button "Fermer la boîte de dialogue de l’éditeur" [ref=f114e1718] [cursor=pointer]
+          - generic [ref=f114e1728]:
+            - button "Dani Noti" [ref=f114e1730] [cursor=pointer]
+            - generic [ref=f114e1737]:
+              - button "Modifier la confidentialité. Partage avec Groupe public." [disabled] [ref=f114e1741]:
+                - generic [ref=f114e1742]: Groupe public
+              - button "Ajouter des groupes" [ref=f114e1750] [cursor=pointer]
+        - generic [ref=f114e1760]:
+          - generic [ref=f114e1763]:
+            - textbox "Créez une publication publique..." [active] [ref=f114e1764]:
+              - paragraph [ref=f114e1765]
+            - generic: Créez une publication publique...
+          - button "Emoji" [ref=f114e1772] [cursor=pointer]:
+            - img "Emoji" [ref=f114e1778]
+          - generic [ref=f114e1780]:
+            - group "Contenu multimédia joint" [ref=f114e1781]:
+              - img "exo.JPG" [ref=f114e1785]
+              - button "Modifier le contenu multimédia" [ref=f114e1790] [cursor=pointer]:
+                - generic [ref=f114e1791]: Modifier
+            - button "Supprimer la pièce jointe de la publication" [ref=f114e1797] [cursor=pointer]
+        - generic [ref=f114e1801]:
+          - generic [ref=f114e1802]:
+            - button "Ajouter à votre publication" [ref=f114e1804] [cursor=pointer]
+            - generic [ref=f114e1806]:
+              - button "Photo/Vidéo" [ref=f114e1810] [cursor=pointer]
+              - button "Identifier des personnes" [ref=f114e1820] [cursor=pointer]
+              - button "Je suis là" [ref=f114e1830] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f114e1840] [cursor=pointer]
+              - button "Autres options de publication" [ref=f114e1850] [cursor=pointer]
+          - button "Publier" [ref=f114e1861] [cursor=pointer]
+    - button "Nouveau message" [ref=f114e1867] [cursor=pointer]
+  - button "Choose File" [ref=f114e1871]

@@ -1,0 +1,491 @@
+- generic [ref=e5]:
+  - banner:
+    - generic [ref=e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Rechercher sur Facebook" [ref=e20]
+    - navigation "Facebook" [ref=e24]:
+      - list [ref=e25]:
+        - listitem [ref=e26]:
+          - link "Accueil" [ref=e30] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e34]:
+          - link "Reels" [ref=e37] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=e42]:
+          - link "Ami(e)s" [ref=e45] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=e49]:
+          - link "Marketplace" [ref=e52] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=e56]:
+          - link "Groupes" [ref=e59] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "Contrôles et paramètres du compte" [ref=e64]:
+      - button "Menu Facebook" [ref=e69] [cursor=pointer]
+      - button "Messenger" [ref=e76] [cursor=pointer]
+      - generic [ref=e82]:
+        - button "Notifications, 1 non lues" [ref=e83] [cursor=pointer]
+        - button [aria-hidden] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]:
+            - generic [ref=e88]: Nombre de notifications non lues
+            - generic [aria-hidden] [ref=e89]: "1"
+      - button "Votre profil" [ref=e92] [cursor=pointer]:
+        - img "Votre profil" [ref=e94]
+  - generic [ref=e109]:
+    - navigation "Raccourcis" [ref=e110]:
+      - generic [ref=e113]:
+        - heading "Menu Facebook" [level=2] [ref=e114]
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - generic [ref=e118]:
+              - list [ref=e119]:
+                - listitem [ref=e120]:
+                  - link "Dani Noti" [ref=e124] [cursor=pointer]:
+                    - /url: https://www.facebook.com/dani.noti.5
+                - listitem [ref=e139]:
+                  - link "Meta AI" [ref=e143] [cursor=pointer]:
+                    - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.ai%2F%3Futm_source%3Dfacebook_bookmarks%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETA1Y2Q0eXA5Ylh6b0pRVngwc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHkZBXoy7RgoqHWdRU28XOK4zxQQojrsfrJFNWEUYt2Xw0liC8bo4GPMRvB9h_aem_IscJezcT7VSThkHpXTaF2Q&h=AUCo-0a2ZiwCZXlbgm3y7g7KqNnqOWIwMi-eyQg4T0oZpRJ-6GZOh6EWJJngWlM2HY7mMUos1rjvCNT2Fbr1ty4-UJeeBbc0kN855vx72UibGGp6uVKYC_UhrLyqaGAULFekPEZZg8tJVLRdMjAIsA
+                - listitem [ref=e155]:
+                  - link "Ami(e)s" [ref=e159] [cursor=pointer]:
+                    - /url: https://www.facebook.com/friends/
+                - listitem [ref=e171]:
+                  - link "Souvenirs" [ref=e175] [cursor=pointer]:
+                    - /url: https://www.facebook.com/onthisday/?source=bookmark
+                - listitem [ref=e187]:
+                  - link "Enregistrements" [ref=e191] [cursor=pointer]:
+                    - /url: https://www.facebook.com/saved/?cref=28
+                - listitem [ref=e203]:
+                  - link "Groupes" [ref=e207] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/?ref=bookmarks
+                - listitem [ref=e219]:
+                  - link "Reels" [ref=e223] [cursor=pointer]:
+                    - /url: https://www.facebook.com/reel/?s=tab
+                - listitem [ref=e235]:
+                  - link "Marketplace" [ref=e239] [cursor=pointer]:
+                    - /url: https://www.facebook.com/marketplace/?ref=bookmark
+              - button "Voir plus d’éléments à explorer" [ref=e254] [cursor=pointer]:
+                - generic [ref=e255]: Voir plus
+              - separator [ref=e267]
+            - generic [ref=e268]:
+              - heading "Vos raccourcis" [level=3] [ref=e278]
+              - list [ref=e281]:
+                - listitem [ref=e282]:
+                  - link "J'habite Deuil la barre" [ref=e286] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/1973016586256677/
+                - listitem [ref=e301]:
+                  - link "Les parents de Deuil la Barre" [ref=e305] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/lesparentsdedeuillabarre/
+                - listitem [ref=e320]:
+                  - link "Tu Sais Que Tu Viens De Montmagny quand (Val D'oise France)" [ref=e324] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/1540537492839213/
+                - listitem [ref=e339]:
+                  - link "Tu sais que tu viens d'Eaubonne quand" [ref=e343] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/311824222315697/
+                - listitem [ref=e358]:
+                  - link "Les Super Parents du 16ème" [ref=e362] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/826977161111196/
+              - button "Voir plus de raccourcis" [ref=e380] [cursor=pointer]:
+                - generic [ref=e381]: Voir plus
+          - contentinfo "Facebook" [ref=e394]:
+            - list [ref=e396]:
+              - listitem [ref=e397]:
+                - link "Confidentialité" [ref=e398] [cursor=pointer]:
+                  - /url: /privacy/policy/?entry_point=comet_dropdown
+                - generic [ref=e399]: ·
+              - listitem [ref=e401]:
+                - link "Conditions générales" [ref=e402] [cursor=pointer]:
+                  - /url: /policies?ref=pf
+                - generic [ref=e403]: ·
+              - listitem [ref=e405]:
+                - link "Publicités" [ref=e406] [cursor=pointer]:
+                  - /url: /business/
+                - generic [ref=e407]: ·
+              - listitem [ref=e409]:
+                - link [ref=e410] [cursor=pointer]:
+                  - /url: /help/568137493302217
+                - generic [ref=e415]: ·
+              - listitem [ref=e417]:
+                - link "Cookies" [ref=e418] [cursor=pointer]:
+                  - /url: /policies/cookies/
+                - generic [ref=e419]: ·
+              - listitem [ref=e421]:
+                - button "Plus de liens du pied de page" [ref=e422] [cursor=pointer]: Plus
+    - heading "Accueil" [level=1] [ref=e424]
+    - main [ref=e425]:
+      - generic [ref=e428]:
+        - link:
+          - /url: /?should_open_composer=false
+        - generic [ref=e430]:
+          - region "Créer une publication" [ref=e434]:
+            - generic [ref=e435]:
+              - heading "Créer une publication" [level=3] [ref=e436]
+              - link "Journal de Dani Noti" [ref=e437] [cursor=pointer]:
+                - /url: https://www.facebook.com/dani.noti.5
+              - button "Quoi de neuf, Dani ?" [ref=e444] [cursor=pointer]
+              - generic [ref=e447]:
+                - button "Vidéo en direct" [ref=e449] [cursor=pointer]
+                - button "Photo/Vidéo" [ref=e453] [cursor=pointer]
+                - button "Humeur/Activité" [ref=e457] [cursor=pointer]
+          - region "Stories" [ref=e465]:
+            - heading "Stories" [level=3] [ref=e466]
+            - generic [ref=e467]:
+              - generic [aria-hidden]:
+                - button [disabled]
+              - grid "barre des stories" [ref=e469]:
+                - row [ref=e470]:
+                  - generic [ref=e472]:
+                    - gridcell [ref=e473]:
+                      - link "Créer une story" [ref=e475] [cursor=pointer]:
+                        - /url: /stories/create/
+                    - gridcell [ref=e489]:
+                      - link "Story de Dores Lestree" [ref=e493] [cursor=pointer]:
+                        - /url: /stories/621188831651343/UzpfSVNDOjE0ODM0NjU4NDM2OTcyMjc=/?bucket_count=9&source=story_tray
+                        - generic [ref=e498]:
+                          - generic [ref=e499]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img "Dores Lestree"
+                          - generic [ref=e502]: Dores Lestree
+                    - gridcell [ref=e504]:
+                      - link "Story de Clinique du Grand Paris" [ref=e508] [cursor=pointer]:
+                        - /url: /stories/101865835279377/UzpfSVNDOjIyMDk3Mzk2MjI5MDM0OTk=/?bucket_count=9&source=story_tray
+                        - generic [ref=e510]:
+                          - group "Video player" [ref=e519]
+                          - generic [ref=e521]:
+                            - generic [ref=e522]:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - img "Clinique du Grand Paris"
+                            - generic [ref=e525]: Clinique du Grand Paris
+                    - gridcell [ref=e527]:
+                      - link "Story de Guillaume Flament" [ref=e531] [cursor=pointer]:
+                        - /url: /stories/714321948925154/UzpfSVNDOjE0MTM1NjMxNTQxOTc1MjE=/?bucket_count=9&source=story_tray
+                        - generic [ref=e536]:
+                          - generic [ref=e537]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img "Guillaume Flament"
+                          - generic [ref=e540]: Guillaume Flament
+                    - gridcell [ref=e542]:
+                      - link "Story de Christelle Baker" [ref=e546] [cursor=pointer]:
+                        - /url: /stories/1757811130929136/UzpfSVNDOjEwMjk2MjQ0NjM0MTg4OTg=/?bucket_count=9&source=story_tray
+                        - generic [ref=e551]:
+                          - generic [ref=e552]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img "Christelle Baker"
+                          - generic [ref=e555]: Christelle Baker
+                    - gridcell [aria-hidden] [ref=e557]:
+                      - link [ref=e561] [cursor=pointer]:
+                        - /url: /stories/172179837598715/UzpfSVNDOjEwODMwNTgyNjQ0NDIzOTc=/?bucket_count=9&source=story_tray
+                        - generic [ref=e562]: La Villa TFX
+                    - gridcell [ref=e572]:
+                      - link "Story de Cyril Hanouna" [ref=e576] [cursor=pointer]:
+                        - /url: /stories/173628757460538/UzpfSVNDOjI4NjA1NDk4MjEyNDQ5ODU0/?bucket_count=9&source=story_tray
+                        - generic [ref=e581]:
+                          - generic [ref=e582]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img "Cyril Hanouna"
+                          - generic [ref=e585]: Cyril Hanouna
+                    - gridcell [ref=e587]:
+                      - link "Story de RTL tvi" [ref=e591] [cursor=pointer]:
+                        - /url: /stories/110979234390967/UzpfSVNDOjE0MTI1ODE2MDEwMzk2ODU=/?bucket_count=9&source=story_tray
+                        - generic [ref=e596]:
+                          - generic [ref=e597]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img "RTL tvi"
+                          - generic [ref=e600]: RTL tvi
+                    - gridcell [ref=e602]:
+                      - link "Story de Rev' Dance Club" [ref=e606] [cursor=pointer]:
+                        - /url: /stories/337932314285366/UzpfSVNDOjEzNzM4NjIyNzgxNjM4NDY=/?bucket_count=9&source=story_tray
+                        - generic [ref=e611]:
+                          - generic [ref=e612]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img "Rev' Dance Club"
+                          - generic [ref=e615]: Rev' Dance Club
+                    - gridcell [ref=e617]:
+                      - link "Story de Zheng Simon" [ref=e621] [cursor=pointer]:
+                        - /url: /stories/10221526628129686/UzpfSVNDOjExMjUwMzEwMTY2MTM3MTQ=/?bucket_count=9&source=story_tray
+                        - generic [ref=e626]:
+                          - generic [ref=e627]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img "Zheng Simon"
+                          - generic [ref=e630]: Zheng Simon
+                    - gridcell [ref=e632]:
+                      - link "Story de Capital" [ref=e636] [cursor=pointer]:
+                        - /url: /stories/105434874952549/UzpfSVNDOjk2NDEzOTQ1NjI3NjkxNQ==/?bucket_count=9&source=story_tray
+                        - generic [ref=e641]:
+                          - generic [ref=e642]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img "Capital"
+                          - generic [ref=e645]: Capital
+                    - gridcell [aria-hidden] [ref=e647]:
+                      - status [ref=e649]
+              - button "Éléments suivants" [ref=e659] [cursor=pointer]
+          - feed [ref=e663]:
+            - heading "Publications du Fil" [level=3] [ref=e664]
+            - generic [ref=e665]:
+              - article [ref=e674]:
+                - generic [ref=e682]:
+                  - generic [ref=e686]:
+                    - link "Dores Lestree" [ref=e687] [cursor=pointer]:
+                      - /url: https://www.facebook.com/profile.php?id=100012806948906&__cft__[0]=AZj80wYvy9cxWsLLxtweBcgIXyyJ6WXhxCEwo_jzJpt6qvR9vg-KP5T6bx5kjV-UQHt1eg1DNmwmXvSZUs03C0WygNaI-ikqWH8hFrVZ0HFO3NSyq-OS9YzHJpRMrqGB98-U6FZUmeqXOg1rbAEJ1S0Yz6DwC0LrvEil5X8x58lgrDlh&__tn__=-R
+                    - text: et
+                    - link "Jean-louis Lestree" [ref=e690] [cursor=pointer]:
+                      - /url: https://www.facebook.com/jeanlouis.lestree?__cft__[0]=AZj80wYvy9cxWsLLxtweBcgIXyyJ6WXhxCEwo_jzJpt6qvR9vg-KP5T6bx5kjV-UQHt1eg1DNmwmXvSZUs03C0WygNaI-ikqWH8hFrVZ0HFO3NSyq-OS9YzHJpRMrqGB98-U6FZUmeqXOg1rbAEJ1S0Yz6DwC0LrvEil5X8x58lgrDlh&__tn__=-R
+                    - text: ont été identifiés.
+                  - generic [ref=e694]:
+                    - link "Rose Miranda" [ref=e698] [cursor=pointer]:
+                      - /url: https://www.facebook.com/rose.miranda.3551380?__cft__[0]=AZj80wYvy9cxWsLLxtweBcgIXyyJ6WXhxCEwo_jzJpt6qvR9vg-KP5T6bx5kjV-UQHt1eg1DNmwmXvSZUs03C0WygNaI-ikqWH8hFrVZ0HFO3NSyq-OS9YzHJpRMrqGB98-U6FZUmeqXOg1rbAEJ1S0Yz6DwC0LrvEil5X8x58lgrDlh&__tn__=%3C%3C%2CP-R
+                      - img "Rose Miranda" [ref=e700]
+                    - generic [ref=e705]:
+                      - heading [level=4] [ref=e709]:
+                        - generic [ref=e712]:
+                          - link "Rose Miranda" [ref=e718] [cursor=pointer]:
+                            - /url: https://www.facebook.com/rose.miranda.3551380?__cft__[0]=AZj80wYvy9cxWsLLxtweBcgIXyyJ6WXhxCEwo_jzJpt6qvR9vg-KP5T6bx5kjV-UQHt1eg1DNmwmXvSZUs03C0WygNaI-ikqWH8hFrVZ0HFO3NSyq-OS9YzHJpRMrqGB98-U6FZUmeqXOg1rbAEJ1S0Yz6DwC0LrvEil5X8x58lgrDlh&__tn__=-]C%2CP-R
+                          - text: est avec
+                          - link "Jean-louis Lestree" [ref=e724] [cursor=pointer]:
+                            - /url: https://www.facebook.com/jeanlouis.lestree?__cft__[0]=AZj80wYvy9cxWsLLxtweBcgIXyyJ6WXhxCEwo_jzJpt6qvR9vg-KP5T6bx5kjV-UQHt1eg1DNmwmXvSZUs03C0WygNaI-ikqWH8hFrVZ0HFO3NSyq-OS9YzHJpRMrqGB98-U6FZUmeqXOg1rbAEJ1S0Yz6DwC0LrvEil5X8x58lgrDlh&__tn__=-]C%2CP-R
+                          - text: et
+                          - button "2" [ref=e726] [cursor=pointer]
+                          - text: .
+                      - generic [ref=e731]:
+                        - generic [ref=e734]:
+                          - generic [aria-hidden] [ref=e735]: il y a un jour
+                          - link "il y a un jour" [ref=e736] [cursor=pointer]:
+                            - /url: https://www.facebook.com/rose.miranda.3551380/posts/pfbid02tqJtzhoc6nBwALmptamGiCtPwJzM7PSCjtjU1UBrAGxfeaUDYM7pcHhxJ1MUxHxPl?__cft__[0]=AZj80wYvy9cxWsLLxtweBcgIXyyJ6WXhxCEwo_jzJpt6qvR9vg-KP5T6bx5kjV-UQHt1eg1DNmwmXvSZUs03C0WygNaI-ikqWH8hFrVZ0HFO3NSyq-OS9YzHJpRMrqGB98-U6FZUmeqXOg1rbAEJ1S0Yz6DwC0LrvEil5X8x58lgrDlh&__tn__=%2CO%2CP-R
+                            - text: 1 j
+                        - generic [ref=e737]: ·
+                        - 'img "Partagé avec : Amis de Rose et amis des personnes identifiées" [ref=e743]'
+                    - button "Actions pour cette publication de Rose Miranda" [ref=e748] [cursor=pointer]
+                    - link "Masquer la publication de Rose Miranda" [ref=e754] [cursor=pointer]:
+                      - /url: "#"
+                  - generic [ref=e757]:
+                    - generic [ref=e758]: Bonne soirée avec les copines
+                    - link [ref=e769] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=2644946302619057&set=a.146163715830674&__cft__[0]=AZj80wYvy9cxWsLLxtweBcgIXyyJ6WXhxCEwo_jzJpt6qvR9vg-KP5T6bx5kjV-UQHt1eg1DNmwmXvSZUs03C0WygNaI-ikqWH8hFrVZ0HFO3NSyq-OS9YzHJpRMrqGB98-U6FZUmeqXOg1rbAEJ1S0Yz6DwC0LrvEil5X8x58lgrDlh&__tn__=EH-R
+                      - img "Peut être une image de sèche-cheveu" [ref=e774]
+                  - generic [ref=e779]:
+                    - generic [ref=e781]:
+                      - generic [ref=e782]:
+                        - toolbar "Voir qui a réagi" [ref=e783]:
+                          - generic [ref=e784]:
+                            - 'button "J’aime : 40 personnes" [ref=e788] [cursor=pointer]'
+                            - 'button "J’adore : 8 personnes" [ref=e792] [cursor=pointer]'
+                        - 'button "Toutes les réactions : Dores Lestree, Jean-louis Lestree et 46 autres personnes" [ref=e795] [cursor=pointer]':
+                          - generic [ref=e796]: "Toutes les réactions :"
+                          - generic [ref=e798]: "48"
+                          - generic [ref=e799]: Dores Lestree, Jean-louis Lestree et 46 autres personnes
+                      - button "11" [ref=e806] [cursor=pointer]
+                    - generic [ref=e813]:
+                      - generic [ref=e814]:
+                        - button "Réagir avec J’aime à la publication de Dores Lestree" [ref=e815] [cursor=pointer]:
+                          - generic [ref=e816]: J’aime
+                        - button "Réagir à la publication de Dores Lestree" [ref=e822] [cursor=pointer]
+                      - button "Commenter la publication de Dores Lestree" [ref=e826] [cursor=pointer]:
+                        - generic [ref=e827]: Commenter
+              - generic [ref=e833]:
+                - article [ref=e834]:
+                  - status "Chargement…" [ref=e835]
+                - article [ref=e847]:
+                  - status "Chargement…" [ref=e848]
+    - complementary [ref=e860]:
+      - generic [ref=e864]:
+        - generic [ref=e870]:
+          - heading "Sponsorisé" [level=3] [ref=e879]
+          - generic [ref=e882]:
+            - generic [ref=e886]:
+              - 'link "Use CODE: HEARTBREAKER 🎁 plarium.com" [ref=e887] [cursor=pointer]':
+                - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Flps.plarium.com%2Fen%2Fdesktop%2Fraid%2Frdo%2Fcro%2Freplica_thr_exit05_f038_2stp_jt3843%3Fplid%3D1805214%26pxl%3Dfacebook_web%26sb_src%3DPLGG_RAD_US%252BT1_PP_FEED_21-64_Purch-BidCap-WW-1D_CPA_Bauto_300826_Bnr6945-EN-LP%2520-%2520Copy%26IMG%3D5CDG%26publisherupid%3D120251323393450356%26utm_medium%3Dpaid%26utm_source%3Dfb%26utm_id%3D120251322931330356%26utm_content%3D120251323393450356%26utm_term%3D120251322931340356%26utm_campaign%3D120251322931330356%26fbclid%3DIwZXh0bgNhZW0BMABwZG9mBWFkaWQBqzfxERLKxGJyaWQRMDVjZDR5cDliWHpvSlFWeDBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEerJM0YWVQgWX6kyvEJe1wD383IIMxA_KUU4y4GpOlbGvGnH73jdbcJoMujdQ_aem_xAHHfWPmCT3aTObBHqbyCQ&h=AUCo-0a2ZiwCZXlbgm3y7g7KqNnqOWIwMi-eyQg4T0oZpRJ-6GZOh6EWJJngWlM2HY7mMUos1rjvCNT2Fbr1ty4-UJeeBbc0kN855vx72UibGGp6uVKYC_UhrLyqaGAULFekPEZZg8tJVLRdMjAIsA&__tn__=*I&c[0]=AUAf7q1VbmqtLLFqKrRg01oGmf6-ucv2r93YOSYBzQC2io4laJTl4dzdUTuEuSTHS0334b07aMr9XwePZ2yGLdm4V8nVROjW4HOCrYz0QNFOEFlrrz3Cn4kK4Wz-Ixfp3Xen9kpsDqc7M00QRbUYDaIW4WfD-f0CnhILl1ipjPiPtT1p0txqPl01x4DvH--14lV_Nx63fiykPUzgwTnDQpc
+                - generic [ref=e896]:
+                  - generic [ref=e897]: "Use CODE: HEARTBREAKER 🎁"
+                  - generic [ref=e900]: plarium.com
+              - 'button "Ouvrez le menu pour le contenu sponsorisé de Raid: Shadow Legends" [ref=e906] [cursor=pointer]'
+            - generic [ref=e913]:
+              - link "Un clic. Des couleurs parfaitement harmonisées. adobe.com" [ref=e914] [cursor=pointer]:
+                - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.adobe.com%2Ffr%2Fproducts%2Fphotoshop%2Fexplore.html%3Fsdid%3D7DRZ65J6%26mv%3Dsocial%26mv2%3Dpaidsoc%26utm_medium%3Dpaid%26utm_source%3Dfb%26utm_id%3D120251584338690732_v2_s01_i97938772%26utm_content%3D120251584338610732%26utm_term%3D120251584338690732%26utm_campaign%3D120251584338820732%26fbclid%3DIwZXh0bgNhZW0BMABwZG9mBWFkaWQBqzgtyu_bLGJyaWQRMDVjZDR5cDliWHpvSlFWeDBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEerJM0YWVQgWX6kyvEJe1wD383IIMxA_KUU4y4GpOlbGvGnH73jdbcJoMujdQ_aem_5RVyguHZ80LvUVCRaU4nuw&h=AUCo-0a2ZiwCZXlbgm3y7g7KqNnqOWIwMi-eyQg4T0oZpRJ-6GZOh6EWJJngWlM2HY7mMUos1rjvCNT2Fbr1ty4-UJeeBbc0kN855vx72UibGGp6uVKYC_UhrLyqaGAULFekPEZZg8tJVLRdMjAIsA&__tn__=*I&c[0]=AUAULcGAOaVy5wVQil1qDIP5KS0y55eecWd5b5c2Y3W4x4XzbrHcY56TysCqtR9xWq172qvKIWP76G8FKczv4AE9fe__68muAk4s9f07J7L8PcAmRQcOJLNFeb-R29n3zFtGs6X_MQtuJL9uvzPfS0dWQtvSDkyacv4pLvtEbXhR-4wgHq5eDi0B7ZFIxGpBith2PKHg6Q90HFZdIVGdb8I
+                - generic [ref=e923]:
+                  - generic [ref=e924]: Un clic. Des couleurs parfaitement harmonisées.
+                  - generic [ref=e927]: adobe.com
+              - button "Ouvrez le menu pour le contenu sponsorisé de Adobe Photoshop" [ref=e933] [cursor=pointer]
+        - generic [ref=e940]:
+          - generic [ref=e947]:
+            - heading "Contacts" [level=3] [ref=e949]
+            - generic [ref=e956]:
+              - button "Recherchez par nom ou par groupe" [ref=e959] [cursor=pointer]
+              - button "Plus d’options pour les contacts" [ref=e969] [cursor=pointer]
+          - list [ref=e975]:
+            - listitem [ref=e976]:
+              - link [ref=e980] [cursor=pointer]:
+                - /url: /messages/t/36327,2227039302/
+                - generic [ref=e982]:
+                  - img "Photo de profil Meta AI" [ref=e985]
+                  - generic [ref=e988]:
+                    - text: Meta AI
+                    - img "Compte vérifié" [ref=e991]
+            - listitem [ref=e993]:
+              - link "Sonia Messadi, en ligne" [ref=e999] [cursor=pointer]:
+                - /url: /messages/t/1424604150/
+                - generic [ref=e1001]:
+                  - link "Photo de profil" [ref=e1004]:
+                    - /url: /stories/675240029482574/UzpfSVNDOjE2NTEwNDM3NDMyODA3MDE=/?view_single=false&__tn__=%3C
+                    - generic [aria-hidden] [ref=e1012]:
+                      - generic [ref=e1013]: Indicateur de statut En ligne
+                      - generic [ref=e1016]: En ligne
+                  - heading "Sonia Messadi" [level=3] [ref=e1019]
+            - listitem [ref=e1021]:
+              - link "Lisa Faiza Tebaoui, en ligne" [ref=e1027] [cursor=pointer]:
+                - /url: /messages/t/731495172/
+                - generic [ref=e1029]:
+                  - link "Photo de profil" [ref=e1032]:
+                    - /url: /stories/1464533366968961/UzpfSVNDOjI4NjQ2NjA2NDE1MDIzNjA3/?view_single=false&__tn__=%3C
+                    - generic [aria-hidden] [ref=e1040]:
+                      - generic [ref=e1041]: Indicateur de statut En ligne
+                      - generic [ref=e1044]: En ligne
+                  - heading "Lisa Faiza Tebaoui" [level=3] [ref=e1047]
+            - listitem [ref=e1049]:
+              - link "Aur Ore, en ligne" [ref=e1055] [cursor=pointer]:
+                - /url: /messages/t/1191502660/
+                - generic [ref=e1057]:
+                  - generic [aria-hidden] [ref=e1065]:
+                    - generic [ref=e1066]: Indicateur de statut En ligne
+                    - generic [ref=e1069]: En ligne
+                  - heading "Aur Ore" [level=3] [ref=e1072]
+            - listitem [ref=e1074]:
+              - link "Windy Agreaves Sainvil, en ligne" [ref=e1080] [cursor=pointer]:
+                - /url: /messages/e2ee/t/1346180337703150/
+                - generic [ref=e1082]:
+                  - generic [aria-hidden] [ref=e1090]:
+                    - generic [ref=e1091]: Indicateur de statut En ligne
+                    - generic [ref=e1094]: En ligne
+                  - heading "Windy Agreaves Sainvil" [level=3] [ref=e1097]
+            - listitem [ref=e1099]:
+              - link "Galise Kimpala" [ref=e1105] [cursor=pointer]:
+                - /url: /messages/t/1305076295/
+                - heading "Galise Kimpala" [level=3] [ref=e1116]
+            - listitem [ref=e1118]:
+              - link "Manon Lagrave" [ref=e1124] [cursor=pointer]:
+                - /url: /messages/t/100001985383206/
+                - heading "Manon Lagrave" [level=3] [ref=e1135]
+            - listitem [ref=e1137]:
+              - link "Cindy Leite" [ref=e1143] [cursor=pointer]:
+                - /url: /messages/t/100030276430677/
+                - heading "Cindy Leite" [level=3] [ref=e1154]
+            - listitem [ref=e1156]:
+              - link "Aska Pei-Hsuan Huang, en ligne" [ref=e1162] [cursor=pointer]:
+                - /url: /messages/t/100000098160877/
+                - generic [ref=e1164]:
+                  - generic [aria-hidden] [ref=e1172]:
+                    - generic [ref=e1173]: Indicateur de statut En ligne
+                    - generic [ref=e1176]: En ligne
+                  - heading "Aska Pei-Hsuan Huang" [level=3] [ref=e1179]
+            - listitem [ref=e1181]:
+              - link "Marco Susana Vieira, en ligne" [ref=e1187] [cursor=pointer]:
+                - /url: /messages/t/836239801/
+                - generic [ref=e1189]:
+                  - generic [aria-hidden] [ref=e1197]:
+                    - generic [ref=e1198]: Indicateur de statut En ligne
+                    - generic [ref=e1201]: En ligne
+                  - heading "Marco Susana Vieira" [level=3] [ref=e1204]
+            - listitem [ref=e1206]:
+              - link "Anton Zhang, en ligne" [ref=e1212] [cursor=pointer]:
+                - /url: /messages/t/100001225053417/
+                - generic [ref=e1214]:
+                  - generic [aria-hidden] [ref=e1222]:
+                    - generic [ref=e1223]: Indicateur de statut En ligne
+                    - generic [ref=e1226]: En ligne
+                  - heading "Anton Zhang" [level=3] [ref=e1229]
+            - listitem [ref=e1231]:
+              - link "Aron Noam" [ref=e1237] [cursor=pointer]:
+                - /url: /messages/t/100026601587330/
+                - heading "Aron Noam" [level=3] [ref=e1248]
+            - listitem [ref=e1250]:
+              - link "Faten Ben Slimane" [ref=e1256] [cursor=pointer]:
+                - /url: /messages/t/100015110358219/
+                - generic [ref=e1258]:
+                  - generic "En ligne il y a :" [ref=e1266]:
+                    - generic "il y a 25 minutes" [ref=e1271]: 25 min
+                  - heading "Faten Ben Slimane" [level=3] [ref=e1274]
+            - listitem [ref=e1276]:
+              - link "Kathidja Milla" [ref=e1282] [cursor=pointer]:
+                - /url: /messages/t/100023131718950/
+                - generic [ref=e1284]:
+                  - generic "En ligne il y a :" [ref=e1292]:
+                    - generic "il y a 51 minutes" [ref=e1297]: 51 min
+                  - heading "Kathidja Milla" [level=3] [ref=e1300]
+            - listitem [ref=e1302]:
+              - link "Yaya Cicinho, en ligne" [ref=e1308] [cursor=pointer]:
+                - /url: /messages/t/100001728990763/
+                - generic [ref=e1310]:
+                  - generic [aria-hidden] [ref=e1318]:
+                    - generic [ref=e1319]: Indicateur de statut En ligne
+                    - generic [ref=e1322]: En ligne
+                  - heading "Yaya Cicinho" [level=3] [ref=e1325]
+            - listitem [ref=e1327]:
+              - link "Fella Selami" [ref=e1333] [cursor=pointer]:
+                - /url: /messages/t/100000337324157/
+                - heading "Fella Selami" [level=3] [ref=e1344]
+            - listitem [ref=e1346]:
+              - link "林佳儀" [ref=e1352] [cursor=pointer]:
+                - /url: /messages/t/100001237403624/
+                - generic [ref=e1354]:
+                  - generic "En ligne il y a :" [ref=e1362]:
+                    - generic "il y a 48 minutes" [ref=e1367]: 48 min
+                  - heading "林佳儀" [level=3] [ref=e1370]
+            - listitem [ref=e1372]:
+              - link "Patrícia Pinto" [ref=e1378] [cursor=pointer]:
+                - /url: /messages/t/100001094408849/
+                - generic [ref=e1380]:
+                  - generic "En ligne il y a :" [ref=e1388]:
+                    - generic "il y a 7 minutes" [ref=e1393]: 7 min
+                  - heading "Patrícia Pinto" [level=3] [ref=e1396]
+        - generic [ref=e1400]:
+          - heading "Discussions de groupe" [level=3] [ref=e1409]
+          - generic [ref=e1412]:
+            - list [ref=e1413]:
+              - listitem [ref=e1414]:
+                - button "Prin, Virginie et 21 autres personnes" [ref=e1418] [cursor=pointer]:
+                  - generic [ref=e1420]:
+                    - generic [ref=e1436]:
+                      - generic [ref=e1437]: Indicateur de statut En ligne
+                      - generic [ref=e1440]: En ligne
+                    - generic [ref=e1441]: Prin, Virginie et 21 autres personnes
+              - listitem [ref=e1446]:
+                - button "Cousins / cousines, dernière activité à 36 sem." [ref=e1450] [cursor=pointer]:
+                  - generic [ref=e1452]:
+                    - generic "En ligne il y a :" [ref=e1468]:
+                      - generic "il y a 36 semaines" [ref=e1473]: 36 sem.
+                    - generic [ref=e1474]: Cousins / cousines
+              - listitem [ref=e1479]:
+                - button "Virginie, Stevean et 5 autres personnes" [ref=e1483] [cursor=pointer]:
+                  - generic [ref=e1485]:
+                    - generic [ref=e1501]:
+                      - generic [ref=e1502]: Indicateur de statut En ligne
+                      - generic [ref=e1505]: En ligne
+                    - generic [ref=e1506]: Virginie, Stevean et 5 autres personnes
+            - button "Créer une discussion de groupe" [ref=e1514] [cursor=pointer]
+  - button "Nouveau message" [ref=e1529] [cursor=pointer]

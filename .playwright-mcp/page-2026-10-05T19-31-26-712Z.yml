@@ -1,0 +1,223 @@
+- generic [ref=f84e5]:
+  - banner:
+    - generic [ref=f84e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f84e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f84e16]:
+      - generic [ref=f84e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Rechercher sur Facebook" [ref=f84e20]
+    - navigation "Facebook" [ref=f84e24]:
+      - list [ref=f84e25]:
+        - listitem [ref=f84e26]:
+          - link "Accueil" [ref=f84e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f84e33]:
+          - link "Reels" [ref=f84e36] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=f84e41]:
+          - link "Ami(e)s" [ref=f84e44] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=f84e48]:
+          - link "Marketplace" [ref=f84e51] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=f84e55]:
+          - link "Groupes" [ref=f84e58] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "Contrôles et paramètres du compte" [ref=f84e63]:
+      - button "Menu Facebook" [ref=f84e68] [cursor=pointer]
+      - button "Messenger" [ref=f84e75] [cursor=pointer]
+      - generic [ref=f84e81]:
+        - button "Notifications, 1 non lues" [ref=f84e82] [cursor=pointer]
+        - button [aria-hidden] [ref=f84e85] [cursor=pointer]:
+          - generic [ref=f84e86]:
+            - generic [ref=f84e87]: Nombre de notifications non lues
+            - generic [aria-hidden] [ref=f84e88]: "1"
+      - button "Votre profil" [ref=f84e91] [cursor=pointer]:
+        - img "Votre profil" [ref=f84e93]
+  - generic [ref=f84e107]:
+    - navigation "Zone où la totalité du contenu que vous avez créé dans le groupe est accessible" [ref=f84e108]:
+      - generic [ref=f84e109]:
+        - generic [ref=f84e113]:
+          - navigation "Fil d’Ariane" [ref=f84e115]:
+            - generic [ref=f84e118]:
+              - link "Paris" [ref=f84e120] [cursor=pointer]:
+                - /url: /groups/9175941926/
+              - text: › Votre contenu
+          - generic [ref=f84e121]:
+            - heading "Votre contenu" [level=1] [ref=f84e124]
+            - generic [ref=f84e125]: Gérez et affichez vos publications dans le groupe. Les administrateurs et les modérateurs ont peut-être laissé des commentaires.
+        - generic [ref=f84e129]:
+          - link "En attente Indicateur de nouveau contenu 4 publications" [ref=f84e131] [cursor=pointer]:
+            - /url: /groups/9175941926/my_pending_content/
+            - generic [ref=f84e139]:
+              - generic [ref=f84e140]: En attente
+              - generic [ref=f84e144]:
+                - generic [ref=f84e145]: Indicateur de nouveau contenu
+                - text: 4 publications
+          - link "Publié" [ref=f84e148] [cursor=pointer]:
+            - /url: /groups/9175941926/my_posted_content/
+          - link "Refusé" [ref=f84e160] [cursor=pointer]:
+            - /url: /groups/9175941926/my_declined_content/
+          - link "Supprimé" [ref=f84e172] [cursor=pointer]:
+            - /url: /groups/9175941926/my_removed_content/
+    - main "Zone montrant tout votre contenu pour la catégorie sélectionnée" [ref=f84e183]:
+      - main [ref=f84e186]:
+        - generic [ref=f84e189]:
+          - generic [ref=f84e192]:
+            - generic [ref=f84e195]:
+              - heading "Votre examen est toujours en attente" [level=2] [ref=f84e197]
+              - generic [ref=f84e200]: Pour assurer la sécurité de ce groupe, les admins procèdent à la vérification des nouveaux participants avant que leur contenu ne soit publié.
+            - button "Annuler l’examen" [ref=f84e204] [cursor=pointer]
+          - generic [ref=f84e211]:
+            - generic [ref=f84e213]:
+              - text: En attente
+              - generic [ref=f84e214]:
+                - generic [ref=f84e215]: ·
+                - text: "4"
+            - img "Toute publication envoyée au groupe apparaîtra ici jusqu’à son approbation ou son rejet." [ref=f84e219]
+            - combobox "Trier le contenu du groupe en attente" [ref=f84e223] [cursor=pointer]:
+              - generic [ref=f84e224]: Les plus récents d’abord
+          - generic [ref=f84e227]:
+            - article [ref=f84e232]:
+              - generic [ref=f84e240]:
+                - generic [ref=f84e242]:
+                  - link [aria-hidden] [ref=f84e245] [cursor=pointer]:
+                    - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZihxxc5Mr9gYwW7R2yY6BnLMqUnl8KTMl8pW9gslqArIHNNl14BOjs7_eP_Y9jWyw4oHnB3TsD51uUPN8haLTeHJzME3Tq35y-XlbCjXv4XgrXOjJgbI7E9QF8HMcov--b1hSB1C6HY&__tn__=%3C%2CP-R
+                    - link [ref=f84e250]:
+                      - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZihxxc5Mr9gYwW7R2yY6BnLMqUnl8KTMl8pW9gslqArIHNNl14BOjs7_eP_Y9jWyw4oHnB3TsD51uUPN8haLTeHJzME3Tq35y-XlbCjXv4XgrXOjJgbI7E9QF8HMcov--b1hSB1C6HY&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f84e257]:
+                    - heading "Dani Noti a publié sur Paris" [level=3] [ref=f84e261]:
+                      - generic [ref=f84e263]:
+                        - link "Dani Noti" [ref=f84e269] [cursor=pointer]:
+                          - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZihxxc5Mr9gYwW7R2yY6BnLMqUnl8KTMl8pW9gslqArIHNNl14BOjs7_eP_Y9jWyw4oHnB3TsD51uUPN8haLTeHJzME3Tq35y-XlbCjXv4XgrXOjJgbI7E9QF8HMcov--b1hSB1C6HY&__tn__=-UC%2CP-R
+                        - generic [ref=f84e273]: a publié sur
+                        - link "Paris" [ref=f84e277] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/9175941926/?__cft__[0]=AZihxxc5Mr9gYwW7R2yY6BnLMqUnl8KTMl8pW9gslqArIHNNl14BOjs7_eP_Y9jWyw4oHnB3TsD51uUPN8haLTeHJzME3Tq35y-XlbCjXv4XgrXOjJgbI7E9QF8HMcov--b1hSB1C6HY&__tn__=-UC%2CP-R
+                    - generic [ref=f84e280]:
+                      - link "22 septembre à 19:04" [ref=f84e284] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/9175941926/posts/10162850061916927/?__cft__[0]=AZihxxc5Mr9gYwW7R2yY6BnLMqUnl8KTMl8pW9gslqArIHNNl14BOjs7_eP_Y9jWyw4oHnB3TsD51uUPN8haLTeHJzME3Tq35y-XlbCjXv4XgrXOjJgbI7E9QF8HMcov--b1hSB1C6HY&__tn__=%2CO%2CP-R
+                      - generic [ref=f84e285]: ·
+                      - 'img "Partagé avec : Groupe public" [ref=f84e291]'
+                  - button "Actions pour cette publication de Dani Noti" [ref=f84e299] [cursor=pointer]
+                - generic [ref=f84e303]:
+                  - generic [ref=f84e307]:
+                    - generic [ref=f84e310]:
+                      - img "📚" [ref=f84e312]
+                      - strong [ref=f84e314]: Parents de collégiens, découvrez ExoDéclic !
+                    - generic [ref=f84e315]: Votre enfant est au collège et vous recherchez un moyen simple et efficace de l’aider à progresser en mathématiques et en physique-chimie ?
+                    - generic [ref=f84e319]:
+                      - text: J’ai développé
+                      - strong [ref=f84e321]: ExoDéclic, une plateforme de révision gratuite destinée aux élèves de la 6e à la 3e
+                      - text: ", accessible sur ordinateur, tablette et téléphone."
+                    - button "Voir plus" [ref=f84e322] [cursor=pointer]
+                  - generic [ref=f84e324]:
+                    - generic [ref=f84e326]:
+                      - generic [ref=f84e328]:
+                        - generic [ref=f84e329]: exodeclic.fr
+                        - generic [ref=f84e331]: ExoDéclic — Cours et exercices corrigés du collège
+                      - link "exodeclic.fr ExoDéclic — Cours et exercices corrigés du collège" [ref=f84e335] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.exodeclic.fr%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTEAcGRvZgVicmlkETA1Y2Q0eXA5Ylh6b0pRVngwc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHqZxtfFe8hKi6bUVSePlCHEx76dHMN0SyaqZA60-FATOvR3PICQYoUbrcf5S_aem_UNAgBPhSD18Kp1yKyM_4zA&h=AUArkey4iW6WsrvUk_iReuSJXoJVtfnXnACD23SEMxNOVoRSMxIu-8aJ1W1zLdx-BTDyc0wXOdkCmApQOBVlqA-IsiFZbilLJck2USAGY-V8SptRI5B-weo4Iry-OK7cT63LFabuXj82sJKQiDgJ&__tn__=H-R&c[0]=AUDEi_qK-kJHN3ZI2vW8JLsm_4YQvWgzXTge6g80jchXbtA8CWarMZeNbsj-uhKIzqp3SeAWCzWn17mOFGkyLW4s5p38igXRV43TdTvdWrL9_jnXey2u5kf0buJF5QoLIdiOJZ-Hii_YJaf19AOktoQcaMliEmXhwTgMth7Ymds
+                    - button "Plus" [ref=f84e337] [cursor=pointer]
+                - generic [ref=f84e346]:
+                  - button "Modifier" [active] [ref=f84e348] [cursor=pointer]
+                  - button "Supprimer" [ref=f84e353] [cursor=pointer]
+            - article [ref=f84e361]:
+              - generic [ref=f84e369]:
+                - generic [ref=f84e371]:
+                  - link [aria-hidden] [ref=f84e374] [cursor=pointer]:
+                    - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZgF7bxHzlJYUm3EfIGJC7d3Ma6JXsXY4KT6xyi3rjsICIdlbrIMMtROzY3Mko1xWY5xcyS4_PKCmWksasla4BZYIgfNfI5YTFvM6B-r-5tHZZXAMNljC3AQ-Rk3sltquYuujw&__tn__=%3C%2CP-R
+                    - link [ref=f84e379]:
+                      - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZgF7bxHzlJYUm3EfIGJC7d3Ma6JXsXY4KT6xyi3rjsICIdlbrIMMtROzY3Mko1xWY5xcyS4_PKCmWksasla4BZYIgfNfI5YTFvM6B-r-5tHZZXAMNljC3AQ-Rk3sltquYuujw&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f84e386]:
+                    - heading "Dani Noti a publié sur Paris" [level=3] [ref=f84e390]:
+                      - generic [ref=f84e392]:
+                        - link "Dani Noti" [ref=f84e398] [cursor=pointer]:
+                          - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZgF7bxHzlJYUm3EfIGJC7d3Ma6JXsXY4KT6xyi3rjsICIdlbrIMMtROzY3Mko1xWY5xcyS4_PKCmWksasla4BZYIgfNfI5YTFvM6B-r-5tHZZXAMNljC3AQ-Rk3sltquYuujw&__tn__=-UC%2CP-R
+                        - generic [ref=f84e402]: a publié sur
+                        - link "Paris" [ref=f84e406] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/9175941926/?__cft__[0]=AZgF7bxHzlJYUm3EfIGJC7d3Ma6JXsXY4KT6xyi3rjsICIdlbrIMMtROzY3Mko1xWY5xcyS4_PKCmWksasla4BZYIgfNfI5YTFvM6B-r-5tHZZXAMNljC3AQ-Rk3sltquYuujw&__tn__=-UC%2CP-R
+                    - generic [ref=f84e409]:
+                      - link "2 janvier 2024" [ref=f84e413] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/9175941926/pending_posts/10159433585801927/?__cft__[0]=AZgF7bxHzlJYUm3EfIGJC7d3Ma6JXsXY4KT6xyi3rjsICIdlbrIMMtROzY3Mko1xWY5xcyS4_PKCmWksasla4BZYIgfNfI5YTFvM6B-r-5tHZZXAMNljC3AQ-Rk3sltquYuujw&__tn__=%2CO%2CP-R
+                      - generic [ref=f84e414]: ·
+                      - 'img "Partagé avec : Groupe public" [ref=f84e420]'
+                  - button "Actions pour cette publication de Dani Noti" [ref=f84e428] [cursor=pointer]
+                - generic [ref=f84e439]:
+                  - generic [ref=f84e441]:
+                    - text: Bonjour tout le monde
+                    - img "👋" [ref=f84e443]
+                  - generic [ref=f84e444]: Je suis à la recherche d'idées pour développer une application ou un site qui pourrait aider les gens dans leur quotidien.
+                  - generic [ref=f84e447]:
+                    - text: Quel genre d'appli pourrait faciliter votre quotidien ?…
+                    - button "En voir plus" [ref=f84e448] [cursor=pointer]
+                - generic [ref=f84e453]:
+                  - button "Modifier" [ref=f84e455] [cursor=pointer]
+                  - button "Supprimer" [ref=f84e460] [cursor=pointer]
+            - article [ref=f84e468]:
+              - generic [ref=f84e476]:
+                - generic [ref=f84e478]:
+                  - link [aria-hidden] [ref=f84e481] [cursor=pointer]:
+                    - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZhfbchYxVumcKoT6NhgLNhAATxfFyO6QF2_KTLByHzdElDoZhCr3S4zHmNz6KSItHQ6YWil5skp8kObPJglCupz90lus66980hGyzslPpLYzHoYZxvFf-D5LmXxABjuDGLA2A&__tn__=%3C%2CP-R
+                    - link [ref=f84e486]:
+                      - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZhfbchYxVumcKoT6NhgLNhAATxfFyO6QF2_KTLByHzdElDoZhCr3S4zHmNz6KSItHQ6YWil5skp8kObPJglCupz90lus66980hGyzslPpLYzHoYZxvFf-D5LmXxABjuDGLA2A&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f84e493]:
+                    - heading "Dani Noti a publié sur Paris" [level=3] [ref=f84e497]:
+                      - generic [ref=f84e499]:
+                        - link "Dani Noti" [ref=f84e505] [cursor=pointer]:
+                          - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZhfbchYxVumcKoT6NhgLNhAATxfFyO6QF2_KTLByHzdElDoZhCr3S4zHmNz6KSItHQ6YWil5skp8kObPJglCupz90lus66980hGyzslPpLYzHoYZxvFf-D5LmXxABjuDGLA2A&__tn__=-UC%2CP-R
+                        - generic [ref=f84e509]: a publié sur
+                        - link "Paris" [ref=f84e513] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/9175941926/?__cft__[0]=AZhfbchYxVumcKoT6NhgLNhAATxfFyO6QF2_KTLByHzdElDoZhCr3S4zHmNz6KSItHQ6YWil5skp8kObPJglCupz90lus66980hGyzslPpLYzHoYZxvFf-D5LmXxABjuDGLA2A&__tn__=-UC%2CP-R
+                    - generic [ref=f84e516]:
+                      - link "20 septembre 2023" [ref=f84e520] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/9175941926/pending_posts/10159266146356927/?__cft__[0]=AZhfbchYxVumcKoT6NhgLNhAATxfFyO6QF2_KTLByHzdElDoZhCr3S4zHmNz6KSItHQ6YWil5skp8kObPJglCupz90lus66980hGyzslPpLYzHoYZxvFf-D5LmXxABjuDGLA2A&__tn__=%2CO%2CP-R
+                      - generic [ref=f84e521]: ·
+                      - 'img "Partagé avec : Groupe public" [ref=f84e527]'
+                  - button "Actions pour cette publication de Dani Noti" [ref=f84e535] [cursor=pointer]
+                - generic [ref=f84e546]:
+                  - generic [ref=f84e547]: Cours particuliers MATHS PHYSIQUE
+                  - generic [ref=f84e549]: Bonjour, diplômé d'un master et d'une thèse en physique, je propose de donner des cours à domicile de maths et physique pour toutes les classes du collège ainsi que la classe de seconde.
+                  - generic [ref=f84e552]:
+                    - text: Je donne des cours particuliers depuis de nombreuses années, aussi bien avec des élèves en difficulté qu'avec des élèves ayant plus de facilités mais qui souhaitent approfondir les notions abordées en classes. Je su…
+                    - button "En voir plus" [ref=f84e553] [cursor=pointer]
+                - generic [ref=f84e558]:
+                  - button "Modifier" [ref=f84e560] [cursor=pointer]
+                  - button "Supprimer" [ref=f84e565] [cursor=pointer]
+            - article [ref=f84e573]:
+              - generic [ref=f84e581]:
+                - generic [ref=f84e583]:
+                  - link [aria-hidden] [ref=f84e586] [cursor=pointer]:
+                    - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZgRN_LkSSrPT6cTMiNGdNbQI8UPSEUyyYvzihJMa_0wgTcNdagzZ5Ga5w0A2-9lPKSzcKUIIk_PF_O8EosiU8fQGuzpUG57tNIAEb6WYpZ09hm3vTgt_-0dfHL8768OeEhsuw&__tn__=%3C%2CP-R
+                    - link [ref=f84e591]:
+                      - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZgRN_LkSSrPT6cTMiNGdNbQI8UPSEUyyYvzihJMa_0wgTcNdagzZ5Ga5w0A2-9lPKSzcKUIIk_PF_O8EosiU8fQGuzpUG57tNIAEb6WYpZ09hm3vTgt_-0dfHL8768OeEhsuw&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f84e598]:
+                    - heading "Dani Noti a publié sur Paris" [level=3] [ref=f84e602]:
+                      - generic [ref=f84e604]:
+                        - link "Dani Noti" [ref=f84e610] [cursor=pointer]:
+                          - /url: /groups/9175941926/user/100003699299074/?__cft__[0]=AZgRN_LkSSrPT6cTMiNGdNbQI8UPSEUyyYvzihJMa_0wgTcNdagzZ5Ga5w0A2-9lPKSzcKUIIk_PF_O8EosiU8fQGuzpUG57tNIAEb6WYpZ09hm3vTgt_-0dfHL8768OeEhsuw&__tn__=-UC%2CP-R
+                        - generic [ref=f84e614]: a publié sur
+                        - link "Paris" [ref=f84e618] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/9175941926/?__cft__[0]=AZgRN_LkSSrPT6cTMiNGdNbQI8UPSEUyyYvzihJMa_0wgTcNdagzZ5Ga5w0A2-9lPKSzcKUIIk_PF_O8EosiU8fQGuzpUG57tNIAEb6WYpZ09hm3vTgt_-0dfHL8768OeEhsuw&__tn__=-UC%2CP-R
+                    - generic [ref=f84e621]:
+                      - link "19 novembre 2022" [ref=f84e625] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/9175941926/pending_posts/10158718072866927/?__cft__[0]=AZgRN_LkSSrPT6cTMiNGdNbQI8UPSEUyyYvzihJMa_0wgTcNdagzZ5Ga5w0A2-9lPKSzcKUIIk_PF_O8EosiU8fQGuzpUG57tNIAEb6WYpZ09hm3vTgt_-0dfHL8768OeEhsuw&__tn__=%2CO%2CP-R
+                      - generic [ref=f84e626]: ·
+                      - 'img "Partagé avec : Groupe public" [ref=f84e632]'
+                  - button "Actions pour cette publication de Dani Noti" [ref=f84e640] [cursor=pointer]
+                - generic [ref=f84e651]:
+                  - generic [ref=f84e652]: Cours particuliers MATHS PHYSIQUE
+                  - generic [ref=f84e654]: Bonjour, diplômé d'un master et d'une thèse en physique, je propose de donner des cours à domicile de maths et physique pour toutes les classes du collège (sauf la 6 ème) ainsi que la classe de seconde.
+                  - generic [ref=f84e657]:
+                    - text: Je donne des cours particuliers depuis de nombreuses années, aussi bien avec des élèves en difficulté qu'avec des élèves ayant plus de facilités mais qui souhaitent approfondir les notions abordées …
+                    - button "En voir plus" [ref=f84e658] [cursor=pointer]
+                - generic [ref=f84e663]:
+                  - button "Modifier" [ref=f84e665] [cursor=pointer]
+                  - button "Supprimer" [ref=f84e670] [cursor=pointer]
+  - button "Nouveau message" [ref=f84e676] [cursor=pointer]

@@ -1,0 +1,412 @@
+- generic [ref=f147e1]:
+  - generic [ref=f147e5]:
+    - banner:
+      - generic [ref=f147e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f147e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f147e16]:
+        - generic [ref=f147e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f147e20]
+      - navigation "Facebook" [ref=f147e24]:
+        - list [ref=f147e25]:
+          - listitem [ref=f147e26]:
+            - link "Accueil" [ref=f147e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f147e33]:
+            - link "Reels" [ref=f147e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f147e41]:
+            - link "Ami(e)s" [ref=f147e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f147e48]:
+            - link "Marketplace" [ref=f147e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f147e55]:
+            - link "Groupes" [ref=f147e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f147e63]:
+        - button "Menu Facebook" [ref=f147e68] [cursor=pointer]
+        - button "Messenger" [ref=f147e75] [cursor=pointer]
+        - button "Notifications" [ref=f147e82] [cursor=pointer]
+        - button "Votre profil" [ref=f147e87] [cursor=pointer]:
+          - img "Votre profil" [ref=f147e89]
+    - main [ref=f147e103]:
+      - generic [ref=f147e104]:
+        - link "Photo de couverture" [ref=f147e116] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=1506488476131283&set=p.1506488476131283
+        - generic [ref=f147e125]:
+          - generic [ref=f147e129]:
+            - generic [ref=f147e131]:
+              - 'heading "Collectif Paris 10 - Paris 10e #bonplan #entraide #partage #infolocale" [level=1] [ref=f147e133]'
+              - generic [ref=f147e140]:
+                - generic [ref=f147e141]: Groupe (Privé)
+                - generic [ref=f147e147]: ·
+                - link "13,4 K membres" [ref=f147e151] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/members/
+            - list [ref=f147e155]:
+              - listitem [ref=f147e156]:
+                - link [ref=f147e160] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095600645119/
+                  - img "Myriam Marzouki" [ref=f147e162]
+              - listitem [ref=f147e166]:
+                - link [ref=f147e170] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095425920657/
+                  - img "Houda Belabd" [ref=f147e172]
+              - listitem [ref=f147e176]:
+                - link [ref=f147e180] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095405558678/
+                  - img "Claire Vignon" [ref=f147e182]
+              - listitem [ref=f147e186]:
+                - link [ref=f147e190] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095288694118/
+                  - img "Alter Recrut" [ref=f147e192]
+              - listitem [ref=f147e196]:
+                - link [ref=f147e200] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095220018154/
+                  - img "Cécile Eckert" [ref=f147e202]
+              - listitem [ref=f147e206]:
+                - link [ref=f147e210] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095196310859/
+                  - img "Cen Lah" [ref=f147e212]
+              - listitem [ref=f147e216]:
+                - link [ref=f147e220] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095146838724/
+                  - img "Cécile Cazelles" [ref=f147e222]
+              - listitem [ref=f147e226]:
+                - link [ref=f147e230] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095123846940/
+                  - img "Clotilde Nogues" [ref=f147e232]
+              - listitem [ref=f147e236]:
+                - link [ref=f147e240] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095065382596/
+                  - img "Youcef Daineche" [ref=f147e242]
+              - listitem [ref=f147e246]:
+                - link [ref=f147e250] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095058541783/
+                  - img "Deepcleaning Idf" [ref=f147e252]
+              - listitem [ref=f147e256]:
+                - link [ref=f147e260] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100095037095784/
+                  - img "Triangle Triangle" [ref=f147e262]
+              - listitem [ref=f147e266]:
+                - link [ref=f147e270] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100094979773552/
+                  - img "Oumar Diallo" [ref=f147e272]
+              - listitem [ref=f147e276]:
+                - link [ref=f147e280] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100094941306247/
+                  - img "Mary Smith Deborah" [ref=f147e282]
+              - listitem [ref=f147e286]:
+                - link [ref=f147e290] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100094939915357/
+                  - img "Leslie Annouch" [ref=f147e292]
+              - listitem [ref=f147e296]:
+                - link [ref=f147e300] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100094725167414/
+                  - img "Victor Bach" [ref=f147e302]
+              - listitem [ref=f147e306]:
+                - link [ref=f147e310] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100094699184367/
+                  - img "Gouel Dbabi" [ref=f147e312]
+              - listitem [ref=f147e316]:
+                - link [ref=f147e320] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100094651690112/
+                  - img "Peter John" [ref=f147e322]
+              - listitem [ref=f147e326]:
+                - link [ref=f147e330] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100094581715141/
+                  - img "Josiane Ban" [ref=f147e332]
+              - listitem [ref=f147e337]:
+                - link [ref=f147e341] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100094574798325/
+                  - img "Nelvin Parize" [ref=f147e343]
+              - listitem [ref=f147e348]:
+                - link [ref=f147e352] [cursor=pointer]:
+                  - /url: /groups/2096321303912602/user/100094533236202/
+                  - img "Ousmane Diop" [ref=f147e354]
+              - listitem:
+                - link "Voir tout le monde" [ref=f147e358] [cursor=pointer]:
+                  - /url: /groups/paris10/members/
+          - generic [ref=f147e364]:
+            - button "Inviter" [ref=f147e369] [cursor=pointer]
+            - button "Partager le groupe" [ref=f147e377] [cursor=pointer]:
+              - generic [ref=f147e378]: Partager
+            - button "Membre" [ref=f147e386] [cursor=pointer]
+      - generic [ref=f147e401]:
+        - generic [ref=f147e404]:
+          - tablist [ref=f147e410]:
+            - generic [ref=f147e412]:
+              - generic [ref=f147e414]: Plus
+              - tab [disabled] [aria-hidden] [ref=f147e420] [cursor=pointer]:
+                - generic [ref=f147e421]: À propos
+              - tab [disabled] [selected] [aria-hidden] [ref=f147e424] [cursor=pointer]:
+                - generic [ref=f147e425]: Discussion
+              - tab [disabled] [aria-hidden] [ref=f147e428] [cursor=pointer]:
+                - generic [ref=f147e429]: Questions ouvertes
+              - tab [disabled] [aria-hidden] [ref=f147e432] [cursor=pointer]:
+                - generic [ref=f147e433]: Membres
+              - tab [disabled] [aria-hidden] [ref=f147e436] [cursor=pointer]:
+                - generic [ref=f147e437]: Évènements
+              - tab [disabled] [aria-hidden] [ref=f147e440] [cursor=pointer]:
+                - generic [ref=f147e441]: Contenu multimédia
+              - tab [disabled] [aria-hidden] [ref=f147e444] [cursor=pointer]:
+                - generic [ref=f147e445]: Fichiers
+              - tab [disabled] [selected] [aria-hidden] [ref=f147e448] [cursor=pointer]:
+                - generic [ref=f147e449]: Plus
+          - generic [ref=f147e457]:
+            - 'link "Collectif Paris 10 - Paris 10e #bonplan #entraide #partage #infolocale" [ref=f147e460] [cursor=pointer]':
+              - /url: https://www.facebook.com/groups/paris10/
+            - button "Inviter" [ref=f147e479] [cursor=pointer]
+            - button "Partager le groupe" [ref=f147e487] [cursor=pointer]:
+              - generic [ref=f147e488]: Partager
+            - button "Membre" [ref=f147e496] [cursor=pointer]
+        - generic [ref=f147e506]:
+          - button "Rechercher dans ce groupe" [ref=f147e508] [cursor=pointer]
+          - button "Plus" [ref=f147e514] [cursor=pointer]
+      - generic [ref=f147e523]:
+        - generic [ref=f147e524]:
+          - generic [ref=f147e528]:
+            - generic [ref=f147e529]:
+              - button "Choisir l’identité du groupe" [ref=f147e531] [cursor=pointer]
+              - button "Exprimez-vous..." [active] [ref=f147e539] [cursor=pointer]
+            - generic [ref=f147e543]:
+              - button "Humeur/Activité" [ref=f147e544] [cursor=pointer]
+              - button "Sondage" [ref=f147e549] [cursor=pointer]
+          - generic [ref=f147e554]:
+            - article [ref=f147e559]:
+              - generic [ref=f147e567]:
+                - generic [ref=f147e569]:
+                  - link [aria-hidden] [ref=f147e572] [cursor=pointer]:
+                    - /url: /groups/2096321303912602/user/100003699299074/?__cft__[0]=AZi2lquJiA8J2HDDzHkPQuVnRASVslar-GJL5tqaOOyzeMY3Q3hcL3ukQ3jg1PCnqK6y6D3_np1SnCTjS8oKpgZb5HnR2pfHhqMMqya2k6il3LGGG8vc-oWLdzukuKA1RX1Wx0I_qW8kDxOk&__tn__=%3C%2CP-R
+                    - link [ref=f147e577]:
+                      - /url: /groups/2096321303912602/user/100003699299074/?__cft__[0]=AZi2lquJiA8J2HDDzHkPQuVnRASVslar-GJL5tqaOOyzeMY3Q3hcL3ukQ3jg1PCnqK6y6D3_np1SnCTjS8oKpgZb5HnR2pfHhqMMqya2k6il3LGGG8vc-oWLdzukuKA1RX1Wx0I_qW8kDxOk&__tn__=%3C%3C%2CP-R
+                  - generic [ref=f147e584]:
+                    - heading [level=2] [ref=f147e588]:
+                      - link "Dani Noti" [ref=f147e595] [cursor=pointer]:
+                        - /url: /groups/2096321303912602/user/100003699299074/?__cft__[0]=AZi2lquJiA8J2HDDzHkPQuVnRASVslar-GJL5tqaOOyzeMY3Q3hcL3ukQ3jg1PCnqK6y6D3_np1SnCTjS8oKpgZb5HnR2pfHhqMMqya2k6il3LGGG8vc-oWLdzukuKA1RX1Wx0I_qW8kDxOk&__tn__=-UC%2CP-R
+                    - generic [ref=f147e599]:
+                      - button "Ajouter un sujet" [ref=f147e603] [cursor=pointer]
+                      - generic [ref=f147e610]: ·
+                      - link "À l’instant" [ref=f147e616] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/paris10/posts/4623635311181176/?__cft__[0]=AZi2lquJiA8J2HDDzHkPQuVnRASVslar-GJL5tqaOOyzeMY3Q3hcL3ukQ3jg1PCnqK6y6D3_np1SnCTjS8oKpgZb5HnR2pfHhqMMqya2k6il3LGGG8vc-oWLdzukuKA1RX1Wx0I_qW8kDxOk&__tn__=%2CO%2CP-R
+                      - generic [ref=f147e617]: ·
+                      - 'img "Partagé avec : Groupe privé" [ref=f147e623]'
+                  - button "Actions pour cette publication de Dani Noti" [ref=f147e628] [cursor=pointer]
+                - generic [ref=f147e632]:
+                  - generic [ref=f147e641]:
+                    - img "📚" [ref=f147e643]
+                    - text: Votre enfant bloque sur ses exercices de maths ?…
+                    - button "En voir plus" [ref=f147e644] [cursor=pointer]
+                  - link [ref=f147e647] [cursor=pointer]:
+                    - /url: https://www.facebook.com/photo/?fbid=4115616371904965&set=gm.4623635311181176&idorvanity=2096321303912602&__cft__[0]=AZi2lquJiA8J2HDDzHkPQuVnRASVslar-GJL5tqaOOyzeMY3Q3hcL3ukQ3jg1PCnqK6y6D3_np1SnCTjS8oKpgZb5HnR2pfHhqMMqya2k6il3LGGG8vc-oWLdzukuKA1RX1Wx0I_qW8kDxOk&__tn__=EH-R
+                    - img "Peut être une image de texte" [ref=f147e652]
+                - generic [ref=f147e655]:
+                  - generic [ref=f147e659]:
+                    - generic [ref=f147e660]:
+                      - button "Réagir avec J’aime à la publication de Dani Noti" [ref=f147e661] [cursor=pointer]:
+                        - generic [ref=f147e662]: J’aime
+                      - button "Réagir à la publication de Dani Noti" [ref=f147e668] [cursor=pointer]
+                    - button "Commenter la publication de Dani Noti" [ref=f147e672] [cursor=pointer]:
+                      - generic [ref=f147e673]: Commenter
+                    - button "Envoyer" [ref=f147e679] [cursor=pointer]
+                  - generic [ref=f147e691]:
+                    - button "Commenter en tant que, choisir le profil" [ref=f147e693] [cursor=pointer]
+                    - generic [ref=f147e703]:
+                      - generic [ref=f147e707]:
+                        - textbox "Commenter en tant que Dani Noti" [ref=f147e708]:
+                          - paragraph [ref=f147e709]
+                        - generic: Commenter en tant que Dani Noti
+                      - list [ref=f147e711]:
+                        - listitem [ref=f147e712]:
+                          - button "Commentez avec un sticker avatar" [ref=f147e714] [cursor=pointer]
+                        - listitem [ref=f147e716]:
+                          - button "Insérez un emoji" [ref=f147e718] [cursor=pointer]
+                        - listitem [ref=f147e722]:
+                          - button "Joignez une photo ou une vidéo" [ref=f147e724] [cursor=pointer]
+                        - listitem [ref=f147e726]:
+                          - button "Commentez avec un GIF" [ref=f147e728] [cursor=pointer]
+                        - listitem [ref=f147e730]:
+                          - button "Commentez avec un sticker" [ref=f147e732] [cursor=pointer]
+            - feed [ref=f147e734]:
+              - generic [ref=f147e736]:
+                - button "trier le fil du groupe par Les plus pertinentes" [ref=f147e738] [cursor=pointer]:
+                  - generic [ref=f147e739]: trier le fil du groupe par
+                  - heading "Les plus pertinentes" [level=2] [ref=f147e740]
+                - button "filtrer le fil du groupe par sujet Tous les sujets" [ref=f147e745] [cursor=pointer]:
+                  - generic [ref=f147e746]: filtrer le fil du groupe par sujet
+                  - heading "Tous les sujets" [level=2] [ref=f147e747]
+              - article [ref=f147e755]:
+                - generic [ref=f147e763]:
+                  - generic [ref=f147e765]:
+                    - link [aria-hidden] [ref=f147e768] [cursor=pointer]:
+                      - /url: /groups/2096321303912602/user/742349603/?__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=%3C%2CP-R
+                      - link [ref=f147e773]:
+                        - /url: /groups/2096321303912602/user/742349603/?__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f147e780]:
+                      - heading [level=2] [ref=f147e784]:
+                        - link "Olivia Pons" [ref=f147e791] [cursor=pointer]:
+                          - /url: /groups/2096321303912602/user/742349603/?__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=-UC%2CP-R
+                      - generic [ref=f147e795]:
+                        - link "16 septembre à 15:06" [ref=f147e799] [cursor=pointer]:
+                          - /url: https://www.facebook.com/groups/paris10/posts/4602679106610130/?__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=%2CO%2CP-R
+                        - generic [ref=f147e800]: ·
+                        - 'img "Partagé avec : Groupe privé" [ref=f147e806]'
+                    - button "Actions pour cette publication de Olivia Pons" [ref=f147e811] [cursor=pointer]
+                  - generic [ref=f147e815]:
+                    - generic [ref=f147e819]:
+                      - strong [ref=f147e824]: CHAT PERDU
+                      - generic [ref=f147e825]: Bonjour,
+                      - generic [ref=f147e827]: Notre chat Nioki a disparu hier soir au niveau du 154/156 bd de magenta dans le 10e arrondissement (limite 9ème)Il n’est jamais vraiment sorti dehors donc je crains qu’il soit caché quelque part effrayé. Il est pucé. Si vous voyez un chat qui lui ressemble, s'il vous plait envoyez moi un MP.
+                    - link [ref=f147e832] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=10165241780719604&set=gm.4602679106610130&idorvanity=2096321303912602&__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=EH-R
+                      - img "Peut être une image de chat ragdoll" [ref=f147e837]
+                  - generic [ref=f147e840]:
+                    - generic [ref=f147e842]:
+                      - generic [ref=f147e844]:
+                        - generic [ref=f147e845]:
+                          - toolbar "Voir qui a réagi" [ref=f147e846]:
+                            - generic [ref=f147e847]:
+                              - 'button "Solidaire : 4 personnes" [ref=f147e851] [cursor=pointer]'
+                              - 'button "J’aime : 1 personne" [ref=f147e855] [cursor=pointer]'
+                              - 'button "Triste : 1 personne" [ref=f147e859] [cursor=pointer]'
+                          - 'button "Toutes les réactions : 6" [ref=f147e862] [cursor=pointer]':
+                            - generic [ref=f147e863]: "Toutes les réactions :"
+                            - generic [ref=f147e865]: "6"
+                            - generic [ref=f147e866]: "6"
+                        - button "9" [ref=f147e872] [cursor=pointer]
+                      - generic [ref=f147e879]:
+                        - generic [ref=f147e880]:
+                          - button "Réagir avec J’aime à la publication de Olivia Pons" [ref=f147e881] [cursor=pointer]:
+                            - generic [ref=f147e882]: J’aime
+                          - button "Réagir à la publication de Olivia Pons" [ref=f147e888] [cursor=pointer]
+                        - button "Commenter la publication de Olivia Pons" [ref=f147e892] [cursor=pointer]:
+                          - generic [ref=f147e893]: Commenter
+                        - button "Envoyer" [ref=f147e899] [cursor=pointer]
+                    - generic [ref=f147e905]:
+                      - button "Voir plus de réponses" [ref=f147e909] [cursor=pointer]
+                      - generic [ref=f147e912]:
+                        - article "Commentaire de Arlette Schweitz il y a 2 semaines" [ref=f147e915]:
+                          - link [aria-hidden] [ref=f147e920] [cursor=pointer]:
+                            - /url: /groups/2096321303912602/user/100055193124444/?__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=R-R
+                          - generic [ref=f147e926]:
+                            - generic [ref=f147e928]:
+                              - generic [ref=f147e931]:
+                                - generic [ref=f147e932]:
+                                  - link "Arlette Schweitz" [ref=f147e937] [cursor=pointer]:
+                                    - /url: /groups/2096321303912602/user/100055193124444/?__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=R-R
+                                  - generic [ref=f147e941]:
+                                    - generic [ref=f147e942]: ·
+                                    - link "Mercredi 16 septembre 2026 à 20:42" [ref=f147e948] [cursor=pointer]:
+                                      - /url: https://www.facebook.com/groups/paris10/posts/4602679106610130/?comment_id=4602948126583228&__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=R-R
+                                      - generic [ref=f147e949]: 2 sem.
+                                - generic [ref=f147e953]:
+                                  - text: A certains étages, il y a des balcons filants. Si c'est votre cas, vérifiez auprès de vos voisins de tous les immeubles. Mettez sa litière et un point de nourrissage (bien odorant) si Loki peut refaire le chemin inverse. Ne le vois pas trop errer sur c…
+                                  - button "En voir plus" [ref=f147e954] [cursor=pointer]
+                              - button "Masquer ou signaler un abus cela" [ref=f147e959] [cursor=pointer]
+                            - generic [ref=f147e963]:
+                              - generic [ref=f147e967]:
+                                - button "J’aime" [ref=f147e969] [cursor=pointer]:
+                                  - img "J’aime" [ref=f147e971]
+                                - button "Réagir" [ref=f147e973] [cursor=pointer]
+                              - listitem [ref=f147e976]:
+                                - button "Répondre" [ref=f147e978] [cursor=pointer]
+                              - listitem [ref=f147e980]:
+                                - button "Modifié" [ref=f147e983] [cursor=pointer]
+                        - article "Commentaire de Stefanie B Lebowski il y a 2 semaines" [ref=f147e986]:
+                          - link [aria-hidden] [ref=f147e991] [cursor=pointer]:
+                            - /url: /groups/2096321303912602/user/1341460888/?__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=R-R
+                          - generic [ref=f147e997]:
+                            - generic [ref=f147e999]:
+                              - generic [ref=f147e1002]:
+                                - generic [ref=f147e1003]:
+                                  - link "Stefanie B Lebowski" [ref=f147e1008] [cursor=pointer]:
+                                    - /url: /groups/2096321303912602/user/1341460888/?__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=R-R
+                                  - generic [ref=f147e1012]:
+                                    - generic [ref=f147e1013]: ·
+                                    - link "Vendredi 18 septembre 2026 à 01:38" [ref=f147e1019] [cursor=pointer]:
+                                      - /url: https://www.facebook.com/groups/paris10/posts/4602679106610130/?comment_id=4604131686464872&__cft__[0]=AZgwsMPSp2VqAF-r3VsdpttwL3bgLveU8F4eJ7hnZLYzM9twcNCH45GnwIoq9qAyjylKQixAYqphLPFkRQ1eM9_03IVdo_fCZ09R08tnYYPyUMeBsM4_OOV-ZvdqzUAd4XRh93wAwOjbU7-l_yXFniTJ58j_N0iWiJj0MgK8qIhXgaUhsGKicQ0eqMpMvw&__tn__=R-R
+                                      - generic [ref=f147e1020]: 2 sem.
+                                  - generic [ref=f147e1022]:
+                                    - generic [ref=f147e1023]: ·
+                                    - button "Suivre" [ref=f147e1028] [cursor=pointer]
+                                - generic [ref=f147e1033]:
+                                  - text: Les premières heures, les premiers jours comptent. Restez dehors et appelez le toutes les 5 minutes, il peut vous entendre mais ne pas venir tout de suite, ne vous éloignez pas trop de son dernier point où il a été vu, ça pourrait l'éloigner encore p…
+                                  - button "En voir plus" [ref=f147e1034] [cursor=pointer]
+                              - button "Masquer ou signaler un abus cela" [ref=f147e1039] [cursor=pointer]
+                            - generic [ref=f147e1043]:
+                              - generic [ref=f147e1047]:
+                                - button "J’aime" [ref=f147e1049] [cursor=pointer]:
+                                  - img "J’aime" [ref=f147e1051]
+                                - button "Réagir" [ref=f147e1053] [cursor=pointer]
+                              - listitem [ref=f147e1056]:
+                                - button "Répondre" [ref=f147e1058] [cursor=pointer]
+                      - generic [ref=f147e1064]:
+                        - button "Commenter en tant que, choisir le profil" [ref=f147e1066] [cursor=pointer]
+                        - generic [ref=f147e1076]:
+                          - generic [ref=f147e1080]:
+                            - textbox "Commenter en tant que Dani Noti" [ref=f147e1081]:
+                              - paragraph [ref=f147e1082]
+                            - generic: Commenter en tant que Dani Noti
+                          - list [ref=f147e1084]:
+                            - listitem [ref=f147e1085]:
+                              - button "Commentez avec un sticker avatar" [ref=f147e1087] [cursor=pointer]
+                            - listitem [ref=f147e1089]:
+                              - button "Insérez un emoji" [ref=f147e1091] [cursor=pointer]
+                            - listitem [ref=f147e1095]:
+                              - button "Joignez une photo ou une vidéo" [ref=f147e1097] [cursor=pointer]
+                            - listitem [ref=f147e1099]:
+                              - button "Commentez avec un GIF" [ref=f147e1101] [cursor=pointer]
+                            - listitem [ref=f147e1103]:
+                              - button "Commentez avec un sticker" [ref=f147e1105] [cursor=pointer]
+              - article [ref=f147e1111]
+              - article [ref=f147e1117]
+              - article [ref=f147e1123]
+              - generic [ref=f147e1126]:
+                - article [ref=f147e1127]:
+                  - status "Chargement…" [ref=f147e1128]
+                - article [ref=f147e1140]:
+                  - status "Chargement…" [ref=f147e1141]
+        - generic [ref=f147e1156]:
+          - generic [ref=f147e1162]:
+            - heading "À propos" [level=2] [ref=f147e1172]
+            - generic [ref=f147e1175]:
+              - generic [ref=f147e1185]:
+                - generic [ref=f147e1186]: Bienvenue dans ce groupe !
+                - generic [ref=f147e1189]:
+                  - text: L'idée est de permettre des échanges entre habitants du 10e !…
+                  - button "En voir plus" [ref=f147e1190] [cursor=pointer]
+              - generic [ref=f147e1200]:
+                - generic [ref=f147e1201]: Privé
+                - generic [ref=f147e1204]: Seuls les membres peuvent voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f147e1216]:
+                - generic [ref=f147e1217]: Visible
+                - generic [ref=f147e1220]: Tout le monde peut trouver ce groupe.
+              - generic [ref=f147e1222]: Paris
+          - generic [ref=f147e1238]:
+            - heading "Contenu multimédia récent" [level=2] [ref=f147e1248]
+            - generic [ref=f147e1251]:
+              - generic [ref=f147e1253]:
+                - link [ref=f147e1259] [cursor=pointer]:
+                  - /url: /photo/?fbid=3177580925762450&set=g.2096321303912602
+                  - img "Peut être une image de parfum et texte" [ref=f147e1260]
+                - link [ref=f147e1266] [cursor=pointer]:
+                  - /url: /photo/?fbid=3177580882429121&set=g.2096321303912602
+                  - img "Peut être une image de parfum et texte" [ref=f147e1267]
+                - link [ref=f147e1273] [cursor=pointer]:
+                  - /url: /photo/?fbid=3177580855762457&set=g.2096321303912602
+                  - img "Peut être une image de produit capillaire et texte" [ref=f147e1274]
+                - link [ref=f147e1280] [cursor=pointer]:
+                  - /url: /photo/?fbid=3177580809095795&set=g.2096321303912602
+                  - img "Peut être une image de valise" [ref=f147e1281]
+              - link "Voir tous les contenus multimédias récents" [ref=f147e1283] [cursor=pointer]:
+                - /url: /groups/paris10/media/
+                - generic [ref=f147e1284]: Voir tout
+    - button "Nouveau message" [ref=f147e1289] [cursor=pointer]
+  - button "Choose File" [ref=f147e1293]

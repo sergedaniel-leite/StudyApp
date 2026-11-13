@@ -1,0 +1,551 @@
+- generic [ref=f18e5]:
+  - banner:
+    - generic [ref=f18e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f18e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f18e16]:
+      - generic [ref=f18e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Rechercher sur Facebook" [ref=f18e20] [cursor=pointer]
+    - navigation "Facebook" [ref=f18e24]:
+      - list [ref=f18e25]:
+        - listitem [ref=f18e26]:
+          - link "Accueil" [ref=f18e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f18e33]:
+          - link "Reels" [ref=f18e36] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=f18e41]:
+          - link "Ami(e)s" [ref=f18e44] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=f18e48]:
+          - link "Marketplace" [ref=f18e51] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=f18e55]:
+          - link "Groupes" [ref=f18e59] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "Contrôles et paramètres du compte" [ref=f18e64]:
+      - button "Menu Facebook" [ref=f18e69] [cursor=pointer]
+      - button "Messenger" [ref=f18e76] [cursor=pointer]
+      - generic [ref=f18e82]:
+        - button "Notifications, 1 non lues" [ref=f18e83] [cursor=pointer]
+        - button [aria-hidden] [ref=f18e86] [cursor=pointer]:
+          - generic [ref=f18e87]:
+            - generic [ref=f18e88]: Nombre de notifications non lues
+            - generic [aria-hidden] [ref=f18e89]: "1"
+      - button "Votre profil" [ref=f18e92] [cursor=pointer]:
+        - img "Votre profil" [ref=f18e94]
+  - generic [ref=f18e108]:
+    - navigation "Liste de groupes" [ref=f18e109]:
+      - generic [ref=f18e110]:
+        - generic [ref=f18e113]:
+          - heading "Groupes" [level=1] [ref=f18e118]
+          - button "Modifier les paramètres des groupes" [ref=f18e121] [cursor=pointer]
+        - combobox "Rechercher des groupes" [ref=f18e131]
+        - generic [ref=f18e133]:
+          - generic [ref=f18e135]:
+            - link "Votre fil" [ref=f18e139] [cursor=pointer]:
+              - /url: /groups/feed/
+            - link "Découvrir" [ref=f18e153] [cursor=pointer]:
+              - /url: /groups/discover/
+            - link "Vos groupes" [ref=f18e167] [cursor=pointer]:
+              - /url: /groups/joins/?nav_source=tab&ordering=viewer_added
+            - link "Créer un nouveau groupe" [ref=f18e179] [cursor=pointer]:
+              - /url: /groups/?category=create
+          - separator [ref=f18e184]
+          - heading "Groupes que vous gérez" [level=3] [ref=f18e186]
+          - link "Sorties trentenaire 95 Enghien-Deuil-Montmagny En ligne il y a 3 ans" [ref=f18e192] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/536248421492834/
+            - generic [ref=f18e203]:
+              - generic [ref=f18e204]: Sorties trentenaire 95 Enghien-Deuil-Montmagny
+              - generic [ref=f18e210]:
+                - text: En ligne
+                - generic "il y a 3 ans" [ref=f18e212]
+          - link "sport Montmagny workout En ligne il y a 4 ans" [ref=f18e218] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/369204645340114/
+            - generic [ref=f18e229]:
+              - generic [ref=f18e230]: sport Montmagny workout
+              - generic [ref=f18e236]:
+                - text: En ligne
+                - generic "il y a 4 ans" [ref=f18e238]
+          - separator [ref=f18e240]
+          - generic [ref=f18e250]:
+            - heading "Groupes dont vous êtes membre" [level=2] [ref=f18e252]
+            - link "Tout voir" [ref=f18e259] [cursor=pointer]:
+              - /url: /groups/joins/?nav_source=tab
+          - link "LYON En ligne il y a 2 heures" [ref=f18e265] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/396593937115230/
+            - generic [ref=f18e276]:
+              - generic [ref=f18e277]: LYON
+              - generic [ref=f18e283]:
+                - text: En ligne
+                - generic "il y a 2 heures" [ref=f18e285]
+          - link "Entre Nantais En ligne il y a 30 minutes" [ref=f18e291] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/325902671175590/
+            - generic [ref=f18e302]:
+              - generic [ref=f18e303]: Entre Nantais
+              - generic [ref=f18e309]:
+                - text: En ligne
+                - generic "il y a 30 minutes" [ref=f18e311]
+          - link "Lille (59) En ligne il y a 33 minutes" [ref=f18e317] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/lille59/
+            - generic [ref=f18e328]:
+              - generic [ref=f18e329]: Lille (59)
+              - generic [ref=f18e335]:
+                - text: En ligne
+                - generic "il y a 33 minutes" [ref=f18e337]
+          - link "tu sais que tu viens de Franconville quand ... ;) En ligne il y a 21 heures" [ref=f18e343] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/220812221450361/
+            - generic [ref=f18e354]:
+              - generic [ref=f18e355]: tu sais que tu viens de Franconville quand ... ;)
+              - generic [ref=f18e361]:
+                - text: En ligne
+                - generic "il y a 21 heures" [ref=f18e363]
+          - link "Les amis du 5ème (Paris 5ème) En ligne il y a environ une heure" [ref=f18e369] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/834205380721710/
+            - generic [ref=f18e380]:
+              - generic [ref=f18e381]: Les amis du 5ème (Paris 5ème)
+              - generic [ref=f18e387]:
+                - text: En ligne
+                - generic "il y a environ une heure" [ref=f18e389]
+          - link "Les Papas et Mamans, du 12 eme En ligne il y a environ une heure" [ref=f18e395] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/286041562355456/
+            - generic [ref=f18e406]:
+              - generic [ref=f18e407]: Les Papas et Mamans, du 12 eme
+              - generic [ref=f18e413]:
+                - text: En ligne
+                - generic "il y a environ une heure" [ref=f18e415]
+          - link "Community Argenteuil En ligne il y a 2 heures" [ref=f18e421] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/473962229763799/
+            - generic [ref=f18e432]:
+              - generic [ref=f18e433]: Community Argenteuil
+              - generic [ref=f18e439]:
+                - text: En ligne
+                - generic "il y a 2 heures" [ref=f18e441]
+          - link "MARSEILLE & RÉGION En ligne il y a environ une minute" [ref=f18e447] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/926540050877272/
+            - generic [ref=f18e458]:
+              - generic [ref=f18e459]: MARSEILLE & RÉGION
+              - generic [ref=f18e465]:
+                - text: En ligne
+                - generic "il y a environ une minute" [ref=f18e467]
+          - link "Tu sais que tu viens d'Eaubonne quand En ligne il y a 24 minutes" [ref=f18e473] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/311824222315697/
+            - generic [ref=f18e484]:
+              - generic [ref=f18e485]: Tu sais que tu viens d'Eaubonne quand
+              - generic [ref=f18e491]:
+                - text: En ligne
+                - generic "il y a 24 minutes" [ref=f18e493]
+          - link "Les Super Parents du 16ème En ligne il y a 54 minutes" [ref=f18e499] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/826977161111196/
+            - generic [ref=f18e510]:
+              - generic [ref=f18e511]: Les Super Parents du 16ème
+              - generic [ref=f18e517]:
+                - text: En ligne
+                - generic "il y a 54 minutes" [ref=f18e519]
+          - status "Chargement…" [ref=f18e522]
+    - main "Aperçu d’un groupe" [ref=f18e542]:
+      - main [ref=f18e547]:
+        - generic [ref=f18e550]:
+          - generic [ref=f18e551]:
+            - generic [ref=f18e555]:
+              - heading "Demandes d’adhésion à des groupes en attente (4)" [level=2] [ref=f18e560]
+              - generic [ref=f18e563]: Consultez la liste des groupes et des canaux de publications que vous avez demandé à rejoindre. Certains groupes peuvent vous demander de répondre à des questions afin d’approuver votre demande d’adhésion.
+            - list [ref=f18e567]:
+              - listitem [ref=f18e568]:
+                - generic [ref=f18e569]:
+                  - generic [ref=f18e570]:
+                    - link [ref=f18e572] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1797672273811853/
+                      - img "Les bons plans dans 95" [ref=f18e576]
+                    - generic [ref=f18e581]:
+                      - link "Les bons plans dans 95" [ref=f18e587] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/1797672273811853/
+                      - generic [ref=f18e590]:
+                        - text: "Demande d’adhésion envoyée :"
+                        - generic "il y a 4 ans" [ref=f18e592]
+                  - generic [ref=f18e593]:
+                    - link "Afficher le groupe" [ref=f18e594] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1797672273811853/
+                    - button "Plus" [ref=f18e601] [cursor=pointer]
+              - listitem [ref=f18e604]:
+                - generic [ref=f18e605]:
+                  - generic [ref=f18e606]:
+                    - link [ref=f18e608] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1443102352593655/
+                      - img "Tu es de vincennes si ..." [ref=f18e612]
+                    - generic [ref=f18e617]:
+                      - link "Tu es de vincennes si ..." [ref=f18e623] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/1443102352593655/
+                      - generic [ref=f18e626]:
+                        - text: "Demande d’adhésion envoyée :"
+                        - generic "il y a 7 ans" [ref=f18e628]
+                  - generic [ref=f18e629]:
+                    - button "Répondre aux questions" [ref=f18e630] [cursor=pointer]
+                    - button "Plus" [ref=f18e637] [cursor=pointer]
+              - listitem [ref=f18e640]:
+                - generic [ref=f18e641]:
+                  - generic [ref=f18e642]:
+                    - link [ref=f18e644] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1133792783370700/
+                      - img "Coup De Pouce Le Perreux Sur Marne" [ref=f18e648]
+                    - generic [ref=f18e653]:
+                      - link "Coup De Pouce Le Perreux Sur Marne" [ref=f18e659] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/1133792783370700/
+                      - generic [ref=f18e662]:
+                        - text: "Demande d’adhésion envoyée :"
+                        - generic "il y a 7 ans" [ref=f18e664]
+                  - generic [ref=f18e665]:
+                    - link "Afficher le groupe" [ref=f18e666] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1133792783370700/
+                    - button "Plus" [ref=f18e673] [cursor=pointer]
+              - listitem [ref=f18e676]:
+                - generic [ref=f18e677]:
+                  - generic [ref=f18e678]:
+                    - link [ref=f18e680] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/629666447158201/
+                      - img "Je Suis De Nogent Sur Marne" [ref=f18e684]
+                    - generic [ref=f18e689]:
+                      - link "Je Suis De Nogent Sur Marne" [ref=f18e695] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/629666447158201/
+                      - generic [ref=f18e698]:
+                        - text: "Demande d’adhésion envoyée :"
+                        - generic "il y a 7 ans" [ref=f18e700]
+                  - generic [ref=f18e701]:
+                    - link "Afficher le groupe" [ref=f18e702] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/629666447158201/
+                    - button "Plus" [ref=f18e709] [cursor=pointer]
+            - separator [ref=f18e713]
+          - generic [ref=f18e714]:
+            - generic [ref=f18e721]:
+              - heading "Tous les groupes dont vous êtes membre (130)" [level=2] [ref=f18e723]
+              - button "Trier" [ref=f18e730] [cursor=pointer]
+            - list [ref=f18e733]:
+              - listitem [ref=f18e734]:
+                - generic [ref=f18e735]:
+                  - generic [ref=f18e736]:
+                    - link [ref=f18e738] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/396593937115230/
+                      - img "LYON" [ref=f18e742]
+                    - generic [ref=f18e747]:
+                      - link "LYON" [ref=f18e753] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/396593937115230/
+                      - generic [ref=f18e756]:
+                        - text: Dernière visite
+                        - generic "il y a une semaine" [ref=f18e758]
+                  - generic [ref=f18e759]:
+                    - link "Afficher le groupe" [ref=f18e760] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/396593937115230/
+                    - button "Plus" [ref=f18e767] [cursor=pointer]
+              - listitem [ref=f18e770]:
+                - generic [ref=f18e771]:
+                  - generic [ref=f18e772]:
+                    - link [ref=f18e774] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/661352321429274/
+                      - img "Paris 15eme" [ref=f18e778]
+                    - generic [ref=f18e783]:
+                      - link "Paris 15eme" [ref=f18e789] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/661352321429274/
+                      - generic [ref=f18e792]:
+                        - text: Dernière visite
+                        - generic "il y a 3 ans" [ref=f18e794]
+                  - generic [ref=f18e795]:
+                    - link "Afficher le groupe" [ref=f18e796] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/661352321429274/
+                    - button "Plus" [ref=f18e803] [cursor=pointer]
+              - listitem [ref=f18e806]:
+                - generic [ref=f18e807]:
+                  - generic [ref=f18e808]:
+                    - link [ref=f18e810] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/361694485361326/
+                      - img "Vivre à Vannes" [ref=f18e814]
+                    - generic [ref=f18e819]:
+                      - link "Vivre à Vannes" [ref=f18e825] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/361694485361326/
+                      - generic [ref=f18e828]:
+                        - text: Dernière visite
+                        - generic "il y a une semaine" [ref=f18e830]
+                  - generic [ref=f18e831]:
+                    - link "Afficher le groupe" [ref=f18e832] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/361694485361326/
+                    - button "Plus" [ref=f18e839] [cursor=pointer]
+              - listitem [ref=f18e842]:
+                - generic [ref=f18e843]:
+                  - generic [ref=f18e844]:
+                    - link [ref=f18e846] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1162048728036117/
+                      - img "Strasbourg" [ref=f18e850]
+                    - generic [ref=f18e855]:
+                      - link "Strasbourg" [ref=f18e861] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/1162048728036117/
+                      - generic [ref=f18e864]:
+                        - text: Dernière visite
+                        - generic "il y a 2 semaines" [ref=f18e866]
+                  - generic [ref=f18e867]:
+                    - link "Afficher le groupe" [ref=f18e868] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1162048728036117/
+                    - button "Plus" [ref=f18e875] [cursor=pointer]
+              - listitem [ref=f18e878]:
+                - generic [ref=f18e879]:
+                  - generic [ref=f18e880]:
+                    - link [ref=f18e882] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/325902671175590/
+                      - img "Entre Nantais" [ref=f18e886]
+                    - generic [ref=f18e891]:
+                      - link "Entre Nantais" [ref=f18e897] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/325902671175590/
+                      - generic [ref=f18e900]:
+                        - text: Dernière visite
+                        - generic "il y a une semaine" [ref=f18e902]
+                  - generic [ref=f18e903]:
+                    - link "Afficher le groupe" [ref=f18e904] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/325902671175590/
+                    - button "Plus" [ref=f18e911] [cursor=pointer]
+              - listitem [ref=f18e914]:
+                - generic [ref=f18e915]:
+                  - generic [ref=f18e916]:
+                    - link [ref=f18e918] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/241643326874572/
+                      - img "Bordeaux & Alentours" [ref=f18e922]
+                    - generic [ref=f18e927]:
+                      - link "Bordeaux & Alentours" [ref=f18e933] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/241643326874572/
+                      - generic [ref=f18e936]:
+                        - text: Dernière visite
+                        - generic "il y a 2 semaines" [ref=f18e938]
+                  - generic [ref=f18e939]:
+                    - link "Afficher le groupe" [ref=f18e940] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/241643326874572/
+                    - button "Plus" [ref=f18e947] [cursor=pointer]
+              - listitem [ref=f18e950]:
+                - generic [ref=f18e951]:
+                  - generic [ref=f18e952]:
+                    - link [ref=f18e954] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/7110174769/
+                      - img "Nice Cote d'Azur" [ref=f18e958]
+                    - generic [ref=f18e963]:
+                      - link "Nice Cote d'Azur" [ref=f18e969] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/7110174769/
+                      - generic [ref=f18e972]:
+                        - text: Dernière visite
+                        - generic "il y a une semaine" [ref=f18e974]
+                  - generic [ref=f18e975]:
+                    - link "Afficher le groupe" [ref=f18e976] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/7110174769/
+                    - button "Plus" [ref=f18e983] [cursor=pointer]
+              - listitem [ref=f18e986]:
+                - generic [ref=f18e987]:
+                  - generic [ref=f18e988]:
+                    - link [ref=f18e990] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/6612799905/
+                      - img "FACEBOOK MARSEILLE" [ref=f18e994]
+                    - generic [ref=f18e999]:
+                      - link "FACEBOOK MARSEILLE" [ref=f18e1005] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/6612799905/
+                      - generic [ref=f18e1008]:
+                        - text: Dernière visite
+                        - generic "il y a 2 semaines" [ref=f18e1010]
+                  - generic [ref=f18e1011]:
+                    - link "Afficher le groupe" [ref=f18e1012] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/6612799905/
+                    - button "Plus" [ref=f18e1019] [cursor=pointer]
+              - listitem [ref=f18e1022]:
+                - generic [ref=f18e1023]:
+                  - generic [ref=f18e1024]:
+                    - link [ref=f18e1026] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/926540050877272/
+                      - img "MARSEILLE & RÉGION" [ref=f18e1030]
+                    - generic [ref=f18e1035]:
+                      - link "MARSEILLE & RÉGION" [ref=f18e1041] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/926540050877272/
+                      - generic [ref=f18e1044]:
+                        - text: Dernière visite
+                        - generic "il y a une semaine" [ref=f18e1046]
+                  - generic [ref=f18e1047]:
+                    - link "Afficher le groupe" [ref=f18e1048] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/926540050877272/
+                    - button "Plus" [ref=f18e1055] [cursor=pointer]
+              - listitem [ref=f18e1058]:
+                - generic [ref=f18e1059]:
+                  - generic [ref=f18e1060]:
+                    - link [ref=f18e1062] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/lille59/
+                      - img "Lille (59)" [ref=f18e1066]
+                    - generic [ref=f18e1071]:
+                      - link "Lille (59)" [ref=f18e1077] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/lille59/
+                      - generic [ref=f18e1080]:
+                        - text: Dernière visite
+                        - generic "il y a une semaine" [ref=f18e1082]
+                  - generic [ref=f18e1083]:
+                    - link "Afficher le groupe" [ref=f18e1084] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/lille59/
+                    - button "Plus" [ref=f18e1091] [cursor=pointer]
+              - listitem [ref=f18e1094]:
+                - generic [ref=f18e1095]:
+                  - generic [ref=f18e1096]:
+                    - link [ref=f18e1098] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/444463714066211/
+                      - img "melun ma ville" [ref=f18e1102]
+                    - generic [ref=f18e1107]:
+                      - link "melun ma ville" [ref=f18e1113] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/444463714066211/
+                      - generic [ref=f18e1116]:
+                        - text: Dernière visite
+                        - generic "il y a 2 semaines" [ref=f18e1118]
+                  - generic [ref=f18e1119]:
+                    - link "Afficher le groupe" [ref=f18e1120] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/444463714066211/
+                    - button "Plus" [ref=f18e1127] [cursor=pointer]
+              - listitem [ref=f18e1130]:
+                - generic [ref=f18e1131]:
+                  - generic [ref=f18e1132]:
+                    - link [ref=f18e1134] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/8741796149233016/
+                      - img "Sportifs et Célibataires" [ref=f18e1138]
+                    - generic [ref=f18e1143]:
+                      - link "Sportifs et Célibataires" [ref=f18e1149] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/8741796149233016/
+                      - generic [ref=f18e1152]:
+                        - text: Dernière visite
+                        - generic "il y a 45 semaines" [ref=f18e1154]
+                  - generic [ref=f18e1155]:
+                    - link "Afficher le groupe" [ref=f18e1156] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/8741796149233016/
+                    - button "Plus" [ref=f18e1163] [cursor=pointer]
+              - listitem [ref=f18e1166]:
+                - generic [ref=f18e1167]:
+                  - generic [ref=f18e1168]:
+                    - link [ref=f18e1170] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/913899148702352/
+                      - img "Sorties Entre Amis" [ref=f18e1174]
+                    - generic [ref=f18e1179]:
+                      - link "Sorties Entre Amis" [ref=f18e1185] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/913899148702352/
+                      - generic [ref=f18e1188]:
+                        - text: Dernière visite
+                        - generic "il y a un an" [ref=f18e1190]
+                  - generic [ref=f18e1191]:
+                    - link "Afficher le groupe" [ref=f18e1192] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/913899148702352/
+                    - button "Plus" [ref=f18e1199] [cursor=pointer]
+              - listitem [ref=f18e1202]:
+                - generic [ref=f18e1203]:
+                  - generic [ref=f18e1204]:
+                    - link [ref=f18e1206] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1008402465885021/
+                      - img "Sorties à Marseille (Restaurants, bars, boîtes, musées et concerts)" [ref=f18e1210]
+                    - generic [ref=f18e1215]:
+                      - link "Sorties à Marseille (Restaurants, bars, boîtes, musées et concerts)" [ref=f18e1221] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/1008402465885021/
+                      - generic [ref=f18e1224]:
+                        - text: Dernière visite
+                        - generic "il y a un an" [ref=f18e1226]
+                  - generic [ref=f18e1227]:
+                    - link "Afficher le groupe" [ref=f18e1228] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1008402465885021/
+                    - button "Plus" [ref=f18e1235] [cursor=pointer]
+              - listitem [ref=f18e1238]:
+                - generic [ref=f18e1239]:
+                  - generic [ref=f18e1240]:
+                    - link [ref=f18e1242] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1690602441100139/
+                      - img "Love Experience���" [ref=f18e1246]
+                    - generic [ref=f18e1251]:
+                      - link "Love Experience���" [ref=f18e1257] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/1690602441100139/
+                      - generic [ref=f18e1260]:
+                        - text: Dernière visite
+                        - generic "il y a 33 semaines" [ref=f18e1262]
+                  - generic [ref=f18e1263]:
+                    - link "Afficher le groupe" [ref=f18e1264] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1690602441100139/
+                    - button "Plus" [ref=f18e1271] [cursor=pointer]
+              - listitem [ref=f18e1274]:
+                - generic [ref=f18e1275]:
+                  - generic [ref=f18e1276]:
+                    - link [ref=f18e1278] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/157041051092143/
+                      - img "Pour Tous Les Portugais De Fafe !!!" [ref=f18e1282]
+                    - generic [ref=f18e1287]:
+                      - link "Pour Tous Les Portugais De Fafe !!!" [ref=f18e1293] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/157041051092143/
+                      - generic [ref=f18e1296]:
+                        - text: Dernière visite
+                        - generic "il y a 2 ans" [ref=f18e1298]
+                  - generic [ref=f18e1299]:
+                    - link "Afficher le groupe" [ref=f18e1300] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/157041051092143/
+                    - button "Plus" [ref=f18e1307] [cursor=pointer]
+              - listitem [ref=f18e1310]:
+                - generic [ref=f18e1311]:
+                  - generic [ref=f18e1312]:
+                    - link [ref=f18e1314] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/844579465568455/
+                      - img "Tu sais que tu viens de Franconville quand..." [ref=f18e1318]
+                    - generic [ref=f18e1323]:
+                      - link "Tu sais que tu viens de Franconville quand..." [ref=f18e1329] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/844579465568455/
+                      - generic [ref=f18e1332]:
+                        - text: Dernière visite
+                        - generic "il y a 2 semaines" [ref=f18e1334]
+                  - generic [ref=f18e1335]:
+                    - link "Afficher le groupe" [ref=f18e1336] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/844579465568455/
+                    - button "Plus" [ref=f18e1343] [cursor=pointer]
+              - listitem [ref=f18e1346]:
+                - generic [ref=f18e1347]:
+                  - generic [ref=f18e1348]:
+                    - link [ref=f18e1350] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1457958647773651/
+                      - img "Tu sais que tu viens de pierrefitte quand" [ref=f18e1354]
+                    - generic [ref=f18e1359]:
+                      - link "Tu sais que tu viens de pierrefitte quand" [ref=f18e1365] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/1457958647773651/
+                      - generic [ref=f18e1368]:
+                        - text: Dernière visite
+                        - generic "il y a 12 semaines" [ref=f18e1370]
+                  - generic [ref=f18e1371]:
+                    - link "Afficher le groupe" [ref=f18e1372] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/1457958647773651/
+                    - button "Plus" [ref=f18e1379] [cursor=pointer]
+              - listitem [ref=f18e1382]:
+                - generic [ref=f18e1383]:
+                  - generic [ref=f18e1384]:
+                    - link [ref=f18e1386] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/714820893986484/
+                      - img "FM 24 MOBILE" [ref=f18e1390]
+                    - generic [ref=f18e1395]:
+                      - link "FM 24 MOBILE" [ref=f18e1401] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/714820893986484/
+                      - generic [ref=f18e1404]:
+                        - text: Dernière visite
+                        - generic "il y a 2 ans" [ref=f18e1406]
+                  - generic [ref=f18e1407]:
+                    - link "Afficher le groupe" [ref=f18e1408] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/714820893986484/
+                    - button "Plus" [ref=f18e1415] [cursor=pointer]
+              - listitem [ref=f18e1418]:
+                - generic [ref=f18e1419]:
+                  - generic [ref=f18e1420]:
+                    - link [ref=f18e1422] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/ClamartPanorama.fr/
+                      - img "Clamart Panorama" [ref=f18e1426]
+                    - generic [ref=f18e1431]:
+                      - link "Clamart Panorama" [ref=f18e1437] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/ClamartPanorama.fr/
+                      - generic [ref=f18e1440]:
+                        - text: Dernière visite
+                        - generic "il y a une semaine" [ref=f18e1442]
+                  - generic [ref=f18e1443]:
+                    - link "Afficher le groupe" [ref=f18e1444] [cursor=pointer]:
+                      - /url: https://www.facebook.com/groups/ClamartPanorama.fr/
+                    - button "Plus" [ref=f18e1451] [cursor=pointer]
+            - separator [ref=f18e1455]
+  - button "Nouveau message" [ref=f18e1458] [cursor=pointer]

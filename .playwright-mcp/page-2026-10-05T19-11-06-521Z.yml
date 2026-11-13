@@ -1,0 +1,170 @@
+- generic [ref=f9e5]:
+  - banner:
+    - generic [ref=f9e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f9e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f9e16]:
+      - generic [ref=f9e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Rechercher sur Facebook" [ref=f9e20]
+    - navigation "Facebook" [ref=f9e24]:
+      - list [ref=f9e25]:
+        - listitem [ref=f9e26]:
+          - link "Accueil" [ref=f9e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f9e33]:
+          - link "Reels" [ref=f9e36] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=f9e41]:
+          - link "Ami(e)s" [ref=f9e44] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=f9e48]:
+          - link "Marketplace" [ref=f9e51] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=f9e55]:
+          - link "Groupes" [ref=f9e58] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "Contrôles et paramètres du compte" [ref=f9e63]:
+      - button "Menu Facebook" [ref=f9e68] [cursor=pointer]
+      - button "Messenger" [ref=f9e75] [cursor=pointer]
+      - generic [ref=f9e81]:
+        - button "Notifications, 1 non lues" [ref=f9e82] [cursor=pointer]
+        - button [aria-hidden] [ref=f9e85] [cursor=pointer]:
+          - generic [ref=f9e86]:
+            - generic [ref=f9e87]: Nombre de notifications non lues
+            - generic [aria-hidden] [ref=f9e88]: "1"
+      - button "Votre profil" [ref=f9e91] [cursor=pointer]:
+        - img "Votre profil" [ref=f9e93]
+  - generic [ref=f9e107]:
+    - navigation [ref=f9e339]:
+      - generic [ref=f9e109]:
+        - generic [ref=f9e113]:
+          - navigation [ref=f9e340]:
+            - generic [ref=f9e118]:
+              - link [ref=f9e341] [cursor=pointer]:
+                - /url: /groups/118608822000290/
+                - text: Quand tu vis à Deuil-La Barre...
+              - text: › Votre contenu
+          - generic [ref=f9e121]:
+            - heading [level=1] [ref=f9e342]: Votre contenu
+            - generic [ref=f9e125]: Gérez et affichez vos publications dans le groupe. Les administrateurs et les modérateurs ont peut-être laissé des commentaires.
+        - generic [ref=f9e129]:
+          - link [ref=f9e343] [cursor=pointer]:
+            - /url: /groups/118608822000290/my_pending_content/
+            - generic [ref=f9e139]:
+              - generic [ref=f9e140]: En attente
+              - generic [ref=f9e144]:
+                - generic [ref=f9e145]: Indicateur de nouveau contenu
+                - text: 1 publication
+          - link [ref=f9e344] [cursor=pointer]:
+            - /url: /groups/118608822000290/my_posted_content/
+            - generic [ref=f9e156]:
+              - generic [ref=f9e157]: Publié
+              - generic [ref=f9e161]:
+                - generic [ref=f9e162]: Indicateur de nouveau contenu
+                - text: 12 publications
+          - link [ref=f9e345] [cursor=pointer]:
+            - /url: /groups/118608822000290/my_declined_content/
+            - generic [ref=f9e166]: Refusé avec avis
+          - link [ref=f9e346] [cursor=pointer]:
+            - /url: /groups/118608822000290/my_removed_content/
+            - generic [ref=f9e178]: Supprimés avec avis
+    - main [ref=f9e347]:
+      - main [ref=f9e191]:
+        - generic [ref=f9e194]:
+          - generic [ref=f9e198]:
+            - generic [ref=f9e200]:
+              - text: En attente
+              - generic [ref=f9e201]:
+                - generic [ref=f9e202]: ·
+                - text: "1"
+            - combobox [ref=f9e349] [cursor=pointer]:
+              - generic [ref=f9e211]: Les plus récents d’abord
+          - article [ref=f9e219]:
+            - generic [ref=f9e227]:
+              - generic [ref=f9e229]:
+                - link [aria-hidden] [ref=f9e232] [cursor=pointer]:
+                  - /url: /groups/118608822000290/user/100003699299074/?__cft__[0]=AZj9oSvuMP5e-6bc1lokOdzt9i77bDNS66Ujzw_fEAhctWLHqavQeHW61TklgmOtvCyCkw_cv3G72VsJ3pHjKX4DtVKuit3GbGGX-gUmeqaqIB4OVS6mkEQHnESoFw72VQTCyy0kYd8hT5I&__tn__=%3C%2CP-R
+                  - link [ref=f9e237]:
+                    - /url: /groups/118608822000290/user/100003699299074/?__cft__[0]=AZj9oSvuMP5e-6bc1lokOdzt9i77bDNS66Ujzw_fEAhctWLHqavQeHW61TklgmOtvCyCkw_cv3G72VsJ3pHjKX4DtVKuit3GbGGX-gUmeqaqIB4OVS6mkEQHnESoFw72VQTCyy0kYd8hT5I&__tn__=%3C%3C%2CP-R
+                - generic [ref=f9e244]:
+                  - heading [level=3] [ref=f9e350]:
+                    - generic [ref=f9e250]:
+                      - link [ref=f9e351] [cursor=pointer]:
+                        - /url: /groups/118608822000290/user/100003699299074/?__cft__[0]=AZj9oSvuMP5e-6bc1lokOdzt9i77bDNS66Ujzw_fEAhctWLHqavQeHW61TklgmOtvCyCkw_cv3G72VsJ3pHjKX4DtVKuit3GbGGX-gUmeqaqIB4OVS6mkEQHnESoFw72VQTCyy0kYd8hT5I&__tn__=-UC%2CP-R
+                        - text: Dani Noti
+                      - generic [ref=f9e260]: a publié sur
+                      - link [ref=f9e352] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/118608822000290/?__cft__[0]=AZj9oSvuMP5e-6bc1lokOdzt9i77bDNS66Ujzw_fEAhctWLHqavQeHW61TklgmOtvCyCkw_cv3G72VsJ3pHjKX4DtVKuit3GbGGX-gUmeqaqIB4OVS6mkEQHnESoFw72VQTCyy0kYd8hT5I&__tn__=-UC%2CP-R
+                        - text: Quand tu vis à Deuil-La Barre...
+                  - generic [ref=f9e267]:
+                    - generic [ref=f9e270]:
+                      - generic [aria-hidden] [ref=f9e271]: il y a 4 jours
+                      - link [ref=f9e353] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/118608822000290/posts/2453439841850498/?__cft__[0]=AZj9oSvuMP5e-6bc1lokOdzt9i77bDNS66Ujzw_fEAhctWLHqavQeHW61TklgmOtvCyCkw_cv3G72VsJ3pHjKX4DtVKuit3GbGGX-gUmeqaqIB4OVS6mkEQHnESoFw72VQTCyy0kYd8hT5I&__tn__=%2CO%2CP-R
+                        - text: 4 j
+                    - generic [ref=f9e273]: ·
+                - button [ref=f9e355] [cursor=pointer]
+              - generic [ref=f9e288]:
+                - generic [ref=f9e292]:
+                  - strong [ref=f9e299]: Votre enfant est au collège ?
+                  - generic [ref=f9e302]:
+                    - text: J’ai créé
+                    - strong [ref=f9e304]: ExoDéclic
+                    - text: ", un site gratuit pour progresser en"
+                    - strong [ref=f9e306]: maths et physique-chimie
+                    - text: ", de la 6e à la 3e"
+                  - generic [ref=f9e307]: cours, exercices corrigés, indices et suivi de progression.
+                  - button [ref=f9e357] [cursor=pointer]: Voir plus
+                - link [ref=f9e358] [cursor=pointer]:
+                  - /url: https://www.facebook.com/photo/?fbid=4108842672582335&set=gm.2453439841850498&idorvanity=118608822000290&__cft__[0]=AZj9oSvuMP5e-6bc1lokOdzt9i77bDNS66Ujzw_fEAhctWLHqavQeHW61TklgmOtvCyCkw_cv3G72VsJ3pHjKX4DtVKuit3GbGGX-gUmeqaqIB4OVS6mkEQHnESoFw72VQTCyy0kYd8hT5I&__tn__=EH-R
+              - generic [ref=f9e322]:
+                - button [ref=f9e360] [cursor=pointer]:
+                  - generic [ref=f9e325]: Modifier
+                - button [ref=f9e361] [cursor=pointer]:
+                  - generic [ref=f9e330]: Supprimer
+  - dialog [ref=f9e370]:
+    - generic [ref=f9e376]:
+      - generic [ref=f9e377]:
+        - dialog "Modifier la publication" [ref=f9e378]:
+          - heading "Modifier la publication" [level=2] [ref=f9e380]
+          - button "Fermer la boîte de dialogue de l’éditeur" [ref=f9e386] [cursor=pointer]
+        - generic [ref=f9e389]:
+          - link "Journal de Dani Noti" [ref=f9e391] [cursor=pointer]:
+            - /url: https://www.facebook.com/dani.noti.5?__tn__=%3C
+          - generic [ref=f9e397]:
+            - generic [ref=f9e398]: Dani Noti
+            - button "Modifier la confidentialité. Partage avec Groupe privé." [disabled] [ref=f9e404]:
+              - generic [ref=f9e405]: Groupe privé
+      - generic [ref=f9e415]:
+        - textbox [ref=f9e419]:
+          - paragraph [ref=f9e420]:
+            - text: 📚 Votre enfant bloque sur ses exercices de maths ? J’ai créé ExoDéclic, un site gratuit pour progresser en maths et physique-chimie, de la 6e à la 3e. ✅ Cours clairs ✏️ Exercices corrigés 💡 Indices et suivi de progression 👉
+            - link "https://www.exodeclic.fr/" [ref=f9e527]:
+              - /url: https://www.exodeclic.fr/
+            - text: Vos retours sont les bienvenus !
+        - button "Emoji" [ref=f9e437] [cursor=pointer]:
+          - img "Emoji" [ref=f9e443]
+        - generic [ref=f9e528]:
+          - group "Contenu multimédia joint" [ref=f9e529]:
+            - img "exo.JPG" [ref=f9e533]
+            - button "Modifier le contenu multimédia" [ref=f9e538] [cursor=pointer]:
+              - generic [ref=f9e539]: Modifier
+          - button "Supprimer la pièce jointe de la publication" [ref=f9e545] [cursor=pointer]
+      - generic [ref=f9e465]:
+        - generic [ref=f9e466]:
+          - button "Ajouter à votre publication" [ref=f9e468] [cursor=pointer]
+          - generic [ref=f9e470]:
+            - button "Photo/Vidéo" [active] [ref=f9e474] [cursor=pointer]
+            - button "Identifier des personnes" [ref=f9e484] [cursor=pointer]
+            - button "Je suis là" [ref=f9e494] [cursor=pointer]
+            - button "Humeur/Activité" [ref=f9e504] [cursor=pointer]
+            - button "Autres options de publication" [ref=f9e514] [cursor=pointer]
+        - button "Enregistrer" [ref=f9e523] [cursor=pointer]
+  - button "Nouveau message" [ref=f9e335] [cursor=pointer]

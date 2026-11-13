@@ -1,0 +1,271 @@
+- generic [active] [ref=f195e1]:
+  - generic [ref=f195e5]:
+    - banner:
+      - generic [ref=f195e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f195e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f195e16]:
+        - generic [ref=f195e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f195e20]
+      - navigation "Facebook" [ref=f195e24]:
+        - list [ref=f195e25]:
+          - listitem [ref=f195e26]:
+            - link "Accueil" [ref=f195e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f195e33]:
+            - link "Reels" [ref=f195e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f195e41]:
+            - link "Ami(e)s" [ref=f195e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f195e48]:
+            - link "Marketplace" [ref=f195e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f195e55]:
+            - link "Groupes" [ref=f195e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f195e63]:
+        - button "Menu Facebook" [ref=f195e68] [cursor=pointer]
+        - button "Messenger" [ref=f195e75] [cursor=pointer]
+        - button "Notifications" [ref=f195e82] [cursor=pointer]
+        - button "Votre profil" [ref=f195e87] [cursor=pointer]:
+          - img "Votre profil" [ref=f195e89]
+    - main [ref=f195e103]:
+      - generic [ref=f195e104]:
+        - link "Photo de couverture" [ref=f195e116] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=830441424658047&set=p.830441424658047
+        - generic [ref=f195e125]:
+          - generic [ref=f195e129]:
+            - generic [ref=f195e131]:
+              - heading "Groupe d'Ermont" [level=1] [ref=f195e133]
+              - generic [ref=f195e140]:
+                - generic [ref=f195e141]: Groupe (Public)
+                - generic [ref=f195e147]: ·
+                - link "14,0 K membres" [ref=f195e151] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/members/
+            - list [ref=f195e155]:
+              - listitem [ref=f195e156]:
+                - link [ref=f195e160] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100000667887178/
+                  - img "Kouider Goudjil" [ref=f195e162]
+              - listitem [ref=f195e166]:
+                - link [ref=f195e170] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/61553908073312/
+                  - img "Direction Le Loft" [ref=f195e172]
+              - listitem [ref=f195e176]:
+                - link [ref=f195e180] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/1106937386/
+                  - img "Ziyed Boukadida" [ref=f195e182]
+              - listitem [ref=f195e186]:
+                - link [ref=f195e190] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/529118611/
+                  - img "Ismahen Nutrivibes" [ref=f195e192]
+              - listitem [ref=f195e196]:
+                - link [ref=f195e200] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095819190807/
+                  - img "Shany Mcn" [ref=f195e202]
+              - listitem [ref=f195e206]:
+                - link [ref=f195e210] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095736123180/
+                  - img "Sultana Bhuiyan" [ref=f195e212]
+              - listitem [ref=f195e216]:
+                - link [ref=f195e220] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095556660701/
+                  - img "Mounir Mounir" [ref=f195e222]
+              - listitem [ref=f195e226]:
+                - link [ref=f195e230] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095507018407/
+                  - img "Virtuo Plomberie" [ref=f195e232]
+              - listitem [ref=f195e236]:
+                - link [ref=f195e240] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095468470702/
+                  - img "Samuel HRénovation" [ref=f195e242]
+              - listitem [ref=f195e246]:
+                - link [ref=f195e250] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095432471941/
+                  - img "Cantine Cantine" [ref=f195e252]
+              - listitem [ref=f195e256]:
+                - link [ref=f195e260] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095427736415/
+                  - img "SSH Smarthome" [ref=f195e262]
+              - listitem [ref=f195e266]:
+                - link [ref=f195e270] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095308531718/
+                  - img "Jerry Juico" [ref=f195e272]
+              - listitem [ref=f195e276]:
+                - link [ref=f195e280] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095273310283/
+                  - img "You Youssef" [ref=f195e282]
+              - listitem [ref=f195e286]:
+                - link [ref=f195e290] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095230060565/
+                  - img "Clara Lara" [ref=f195e292]
+              - listitem [ref=f195e296]:
+                - link [ref=f195e300] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095200483525/
+                  - img "Je Vis À Saint-Denis" [ref=f195e302]
+              - listitem [ref=f195e306]:
+                - link [ref=f195e310] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095181986576/
+                  - img "Rodriguez Rodriguez" [ref=f195e312]
+              - listitem [ref=f195e316]:
+                - link [ref=f195e320] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095149641712/
+                  - img "Romée Kuczynski" [ref=f195e322]
+              - listitem [ref=f195e326]:
+                - link [ref=f195e330] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100095024992982/
+                  - img "Boulenouar Lif" [ref=f195e332]
+              - listitem [ref=f195e337]:
+                - link [ref=f195e341] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100094885508992/
+                  - img "Emkata Georgiev" [ref=f195e343]
+              - listitem [ref=f195e348]:
+                - link [ref=f195e352] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/user/100094818533862/
+                  - img "Daouda Solo" [ref=f195e354]
+              - listitem:
+                - link "Voir tout le monde" [ref=f195e358] [cursor=pointer]:
+                  - /url: /groups/1274631149644955/members/
+          - generic [ref=f195e364]:
+            - button "Inviter" [ref=f195e367] [cursor=pointer]
+            - button "Partager le groupe" [ref=f195e374] [cursor=pointer]:
+              - generic [ref=f195e375]: Partager
+            - button "Membre" [ref=f195e382] [cursor=pointer]
+      - generic [ref=f195e396]:
+        - tablist [ref=f195e404]:
+          - generic [ref=f195e406]:
+            - generic [ref=f195e407]: Plus
+            - tab "À propos" [ref=f195e413] [cursor=pointer]
+            - tab "Discussion" [selected] [ref=f195e417] [cursor=pointer]
+            - tab "À la une" [ref=f195e421] [cursor=pointer]
+            - tab "Personnes" [ref=f195e425] [cursor=pointer]
+            - tab "Évènements" [ref=f195e429] [cursor=pointer]
+            - tab "Contenu multimédia" [ref=f195e433] [cursor=pointer]
+            - tab "Fichiers" [ref=f195e437] [cursor=pointer]
+        - generic [ref=f195e442]:
+          - button "Rechercher dans ce groupe" [ref=f195e444] [cursor=pointer]
+          - button "Plus" [ref=f195e450] [cursor=pointer]
+      - generic [ref=f195e458]:
+        - generic [ref=f195e459]:
+          - generic [ref=f195e463]:
+            - generic [ref=f195e464]:
+              - button "Choisir l’identité du groupe" [ref=f195e466] [cursor=pointer]
+              - button "Publier en tant que WhitePeacock776…" [ref=f195e474] [cursor=pointer]
+            - generic [ref=f195e478]:
+              - button "Humeur/Activité" [ref=f195e479] [cursor=pointer]
+              - button "Sondage" [ref=f195e484] [cursor=pointer]
+          - generic [ref=f195e489]:
+            - generic [ref=f195e495]:
+              - generic [ref=f195e496]: À la une
+              - button "À propos de la section À la une" [ref=f195e501] [cursor=pointer]
+              - button "Augmenter/réduire la section À la une" [ref=f195e505] [cursor=pointer]
+            - feed [ref=f195e508]:
+              - button "trier le fil du groupe par Les plus pertinentes" [ref=f195e511] [cursor=pointer]:
+                - generic [ref=f195e512]: trier le fil du groupe par
+                - heading "Les plus pertinentes" [level=2] [ref=f195e513]
+              - article [ref=f195e521]:
+                - generic [ref=f195e529]:
+                  - generic [ref=f195e531]:
+                    - link [aria-hidden] [ref=f195e534] [cursor=pointer]:
+                      - /url: /groups/1274631149644955/user/100090929830699/?__cft__[0]=AZh1BCtYGFCJ12esgxODxBkRpv57jxS7tiMa0i-ONmnnd7K7lDEiI_TH7UPzJVcKwYghKrV8No2YQ7Y54NiIaln1QfheOEmIp3L39m9DaLN0EtLUN0gwSOnOoSMHUbLhLimTKUlBS36Vmy6lm8mUDmyfrgveG947KsgmbaF6e1h3WDJkf0VIbrl0VQ&__tn__=%3C%2CP-R
+                      - link [ref=f195e539]:
+                        - /url: /groups/1274631149644955/user/100090929830699/?__cft__[0]=AZh1BCtYGFCJ12esgxODxBkRpv57jxS7tiMa0i-ONmnnd7K7lDEiI_TH7UPzJVcKwYghKrV8No2YQ7Y54NiIaln1QfheOEmIp3L39m9DaLN0EtLUN0gwSOnOoSMHUbLhLimTKUlBS36Vmy6lm8mUDmyfrgveG947KsgmbaF6e1h3WDJkf0VIbrl0VQ&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f195e546]:
+                      - heading [level=2] [ref=f195e550]:
+                        - link "Flavie Tout Court" [ref=f195e557] [cursor=pointer]:
+                          - /url: /groups/1274631149644955/user/100090929830699/?__cft__[0]=AZh1BCtYGFCJ12esgxODxBkRpv57jxS7tiMa0i-ONmnnd7K7lDEiI_TH7UPzJVcKwYghKrV8No2YQ7Y54NiIaln1QfheOEmIp3L39m9DaLN0EtLUN0gwSOnOoSMHUbLhLimTKUlBS36Vmy6lm8mUDmyfrgveG947KsgmbaF6e1h3WDJkf0VIbrl0VQ&__tn__=-UC%2CP-R
+                      - generic [ref=f195e561]:
+                        - generic [ref=f195e564]:
+                          - generic [aria-hidden] [ref=f195e565]: il y a 7 heures
+                          - link "il y a 7 heures" [ref=f195e566] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/1274631149644955/posts/2601336273641096/?__cft__[0]=AZh1BCtYGFCJ12esgxODxBkRpv57jxS7tiMa0i-ONmnnd7K7lDEiI_TH7UPzJVcKwYghKrV8No2YQ7Y54NiIaln1QfheOEmIp3L39m9DaLN0EtLUN0gwSOnOoSMHUbLhLimTKUlBS36Vmy6lm8mUDmyfrgveG947KsgmbaF6e1h3WDJkf0VIbrl0VQ&__tn__=%2CO%2CP-R
+                            - text: 7 h
+                        - generic [ref=f195e567]: ·
+                        - 'img "Partagé avec : Groupe public" [ref=f195e573]'
+                    - button "Actions pour cette publication de Flavie Tout Court" [ref=f195e581] [cursor=pointer]
+                  - generic [ref=f195e593]:
+                    - generic [ref=f195e594]: Bonjour je cherche une personne douée en couture pour me coudre des cœur avec des initiales dessus de préférence deux cœur merci d'avance
+                    - generic [ref=f195e595]: (Rémunéré)
+                  - status "Chargement…" [ref=f195e599]
+              - generic [ref=f195e604]:
+                - article [ref=f195e605]:
+                  - status "Chargement…" [ref=f195e606]
+                - article [ref=f195e618]:
+                  - status "Chargement…" [ref=f195e619]
+        - generic [ref=f195e632]:
+          - generic [ref=f195e638]:
+            - heading "À propos" [level=2] [ref=f195e648]
+            - generic [ref=f195e651]:
+              - generic [ref=f195e661]:
+                - generic [ref=f195e662]: Bienvenue sur le groupe de discussion d' Ermont
+                - generic [ref=f195e665]:
+                  - text: Vous pouvez y déposer vos publications dans le respect de tous. …
+                  - button "En voir plus" [ref=f195e666] [cursor=pointer]
+              - generic [ref=f195e676]:
+                - generic [ref=f195e677]: Public
+                - generic [ref=f195e680]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f195e692]:
+                - generic [ref=f195e693]: Visible
+                - generic [ref=f195e696]: Tout le monde peut trouver ce groupe.
+              - generic [ref=f195e698]: Ermont
+          - generic [ref=f195e714]:
+            - heading "Évènements à venir" [level=2] [ref=f195e724]
+            - generic [ref=f195e727]:
+              - link "photo de profil de l’évènement Ce samedi à 20:30 COFFEE BREAK - CONCERT Maison pour Tous, 64 rue du Château, 95320 Saint-Leu-la-Forêt, France Partagé avec Groupe d'Ermont Intéressé(e) Partager cet évènement" [ref=f195e729] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/2559369387808272/
+                - generic [ref=f195e731]:
+                  - link "photo de profil de l’évènement" [ref=f195e734]:
+                    - /url: https://www.facebook.com/events/2559369387808272/?__tn__=%3C
+                  - generic [ref=f195e741]:
+                    - generic [ref=f195e742]:
+                      - generic [ref=f195e743]: Ce samedi à 20:30
+                      - generic [ref=f195e746]: COFFEE BREAK - CONCERT
+                      - generic [ref=f195e749]: Maison pour Tous, 64 rue du Château, 95320 Saint-Leu-la-Forêt, France
+                    - generic [ref=f195e753]: Partagé avec Groupe d'Ermont
+                    - generic [ref=f195e756]:
+                      - button "Intéressé(e)" [ref=f195e758]
+                      - button "Partager cet évènement" [ref=f195e765]
+              - link "photo de profil de l’évènement Jeu, 22 oct. à 14:30 ATELIER D'ART FLUIDE HALLOWEEN Méry-sur-Oise Partagé avec Groupe d'Ermont Intéressé(e) Partager cet évènement" [ref=f195e770] [cursor=pointer]:
+                - /url: https://www.facebook.com/events/1517382880196811/
+                - generic [ref=f195e772]:
+                  - link "photo de profil de l’évènement" [ref=f195e775]:
+                    - /url: https://www.facebook.com/events/1517382880196811/?__tn__=%3C
+                  - generic [ref=f195e782]:
+                    - generic [ref=f195e783]:
+                      - generic [ref=f195e784]: Jeu, 22 oct. à 14:30
+                      - generic [ref=f195e787]: ATELIER D'ART FLUIDE HALLOWEEN
+                      - generic [ref=f195e790]: Méry-sur-Oise
+                    - generic [ref=f195e794]: Partagé avec Groupe d'Ermont
+                    - generic [ref=f195e797]:
+                      - button "Intéressé(e)" [ref=f195e799]
+                      - button "Partager cet évènement" [ref=f195e806]
+              - link "Voir tout" [ref=f195e811] [cursor=pointer]:
+                - /url: /groups/1274631149644955/events/
+          - generic [ref=f195e819]:
+            - heading "Contenu multimédia récent" [level=2] [ref=f195e829]
+            - generic [ref=f195e832]:
+              - generic [ref=f195e834]:
+                - link [ref=f195e840] [cursor=pointer]:
+                  - /url: /photo/?fbid=122261105684344111&set=g.1274631149644955
+                  - img "Peut être une image de texte" [ref=f195e841]
+                - link [ref=f195e847] [cursor=pointer]:
+                  - /url: /photo/?fbid=29799779546277439&set=g.1274631149644955
+                  - img "Peut être un dessin de boisson et texte" [ref=f195e848]
+                - link [ref=f195e854] [cursor=pointer]:
+                  - /url: /photo/?fbid=10235265271116516&set=g.1274631149644955
+                  - img "Peut être une image de texte" [ref=f195e855]
+                - link [ref=f195e861] [cursor=pointer]:
+                  - /url: /photo/?fbid=10244489064950109&set=g.1274631149644955
+                  - img "Peut être une image de étudier et texte" [ref=f195e862]
+              - link "Voir tous les contenus multimédias récents" [ref=f195e864] [cursor=pointer]:
+                - /url: /groups/1274631149644955/media/
+                - generic [ref=f195e865]: Voir tout
+  - button "Choose File" [ref=f195e868]

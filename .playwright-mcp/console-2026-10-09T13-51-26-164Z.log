@@ -1,0 +1,15 @@
+[     466ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[     466ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[     466ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[    2622ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[    2622ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[    2622ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[    2650ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/yK/r/DdnOsKut7pj.js:337
+[    5177ms] [LOG] 
+%cStop ! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4iNaa4/yI/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDprS39h47DcWNuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFukhE35MsKjFjXWjPwq2cDqS.js:1141
+[    5177ms] [LOG] 
+%cIl s’agit d’une fonctionnalité de navigateur conçue pour les développeurs. Si quelqu’un vous a invité(e) à copier-coller quelque chose ici pour activer une fonctionnalité Facebook ou soit-disant pirater le compte d’un tiers, sachez que c’est une arnaque permettant à cette personne d’accéder à votre compte Facebook. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4iNaa4/yI/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDprS39h47DcWNuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFukhE35MsKjFjXWjPwq2cDqS.js:1141
+[    5178ms] [LOG] 
+%cConsultez https://www.facebook.com/selfxss pour plus d’informations. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4iNaa4/yI/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDprS39h47DcWNuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFukhE35MsKjFjXWjPwq2cDqS.js:1141
+[    5178ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4iNaa4/yI/l/fr_FR-j/6o7j_-8HGDns8mwz0WOQ33e6mmP9sd34S8KYa2R06n8Ntf_ZzVTQkd-0eLRrXBLKbDV1QuqxXagC_VqUUFIB1QDprS39h47DcWNuDSc43Dhs8zm1sAWulmVAuHIr3cB-H-7lmqXBliQNGVqqxfMd_sMawOtGYSi1cupHdA9rBbTq8sFCgQtkW82Pgy1M1jzW5pMQejHSBayWh3hFukhE35MsKjFjXWjPwq2cDqS.js:1141

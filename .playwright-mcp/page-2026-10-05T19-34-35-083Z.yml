@@ -1,0 +1,278 @@
+- generic [active] [ref=f117e1]:
+  - generic [ref=f117e5]:
+    - banner:
+      - generic [ref=f117e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f117e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f117e16]:
+        - generic [ref=f117e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Rechercher sur Facebook" [ref=f117e20]
+      - navigation "Facebook" [ref=f117e24]:
+        - list [ref=f117e25]:
+          - listitem [ref=f117e26]:
+            - link "Accueil" [ref=f117e29] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f117e33]:
+            - link "Reels" [ref=f117e36] [cursor=pointer]:
+              - /url: /reel/?s=tab
+          - listitem [ref=f117e41]:
+            - link "Ami(e)s" [ref=f117e44] [cursor=pointer]:
+              - /url: /friends/
+          - listitem [ref=f117e48]:
+            - link "Marketplace" [ref=f117e51] [cursor=pointer]:
+              - /url: /marketplace/?ref=app_tab
+          - listitem [ref=f117e55]:
+            - link "Groupes" [ref=f117e58] [cursor=pointer]:
+              - /url: /groups/
+      - navigation "Contrôles et paramètres du compte" [ref=f117e63]:
+        - button "Menu Facebook" [ref=f117e68] [cursor=pointer]
+        - button "Messenger" [ref=f117e75] [cursor=pointer]
+        - generic [ref=f117e81]:
+          - button "Notifications, 1 non lues" [ref=f117e82] [cursor=pointer]
+          - button [aria-hidden] [ref=f117e85] [cursor=pointer]:
+            - generic [ref=f117e86]:
+              - generic [ref=f117e87]: Nombre de notifications non lues
+              - generic [aria-hidden] [ref=f117e88]: "1"
+        - button "Votre profil" [ref=f117e91] [cursor=pointer]:
+          - img "Votre profil" [ref=f117e93]
+    - main [ref=f117e107]:
+      - generic [ref=f117e108]:
+        - link "Photo de couverture" [ref=f117e120] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=771761766170206&set=p.771761766170206
+        - generic [ref=f117e129]:
+          - generic [ref=f117e133]:
+            - generic [ref=f117e135]:
+              - heading "Tu sais que tu viens d'Eaubonne quand" [level=1] [ref=f117e137]
+              - generic [ref=f117e144]:
+                - generic [ref=f117e145]: Groupe (Public)
+                - generic [ref=f117e151]: ·
+                - link "6,0 K membres" [ref=f117e155] [cursor=pointer]:
+                  - /url: /groups/311824222315697/members/
+            - list [ref=f117e159]:
+              - listitem [ref=f117e160]:
+                - link [ref=f117e164] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100044714332044/
+                  - img "Pascaline Leite Dacosta" [ref=f117e166]
+              - listitem [ref=f117e170]:
+                - link [ref=f117e174] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100046167640761/
+                  - img "Laura Nunes" [ref=f117e176]
+              - listitem [ref=f117e180]:
+                - link [ref=f117e184] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100013383662848/
+                  - img "Marie Isabelle Ventura" [ref=f117e186]
+              - listitem [ref=f117e190]:
+                - link [ref=f117e194] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/1160649918/
+                  - img "David Castro" [ref=f117e196]
+              - listitem [ref=f117e200]:
+                - link [ref=f117e204] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100068557781548/
+                  - img "Emma Hudson" [ref=f117e206]
+              - listitem [ref=f117e210]:
+                - link [ref=f117e214] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100003801360831/
+                  - img "Gille Nnh" [ref=f117e216]
+              - listitem [ref=f117e220]:
+                - link [ref=f117e224] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100000667887178/
+                  - img "Kouider Goudjil" [ref=f117e226]
+              - listitem [ref=f117e230]:
+                - link [ref=f117e234] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/61553908073312/
+                  - img "Direction Le Loft" [ref=f117e236]
+              - listitem [ref=f117e240]:
+                - link [ref=f117e244] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/1595794907/
+                  - img "Giz Zouzou" [ref=f117e246]
+              - listitem [ref=f117e250]:
+                - link [ref=f117e254] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/1595245486/
+                  - img "Ghislaine Genies" [ref=f117e256]
+              - listitem [ref=f117e260]:
+                - link [ref=f117e264] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/1106937386/
+                  - img "Ziyed Boukadida" [ref=f117e266]
+              - listitem [ref=f117e270]:
+                - link [ref=f117e274] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/624634019/
+                  - img "Gaelle David Hoba" [ref=f117e276]
+              - listitem [ref=f117e280]:
+                - link [ref=f117e284] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100095657731100/
+                  - img "Caro Till" [ref=f117e286]
+              - listitem [ref=f117e290]:
+                - link [ref=f117e294] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100095530892417/
+                  - img "Yelhane Maouche" [ref=f117e296]
+              - listitem [ref=f117e300]:
+                - link [ref=f117e304] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100095427736415/
+                  - img "SSH Smarthome" [ref=f117e306]
+              - listitem [ref=f117e310]:
+                - link [ref=f117e314] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100095371003026/
+                  - img "Kat Flower" [ref=f117e316]
+              - listitem [ref=f117e320]:
+                - link [ref=f117e324] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100095298336693/
+                  - img "Yann Levasseur" [ref=f117e326]
+              - listitem [ref=f117e330]:
+                - link [ref=f117e334] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100095230060565/
+                  - img "Clara Lara" [ref=f117e336]
+              - listitem [ref=f117e341]:
+                - link [ref=f117e345] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100095200483525/
+                  - img "Je Vis À Saint-Denis" [ref=f117e347]
+              - listitem [ref=f117e352]:
+                - link [ref=f117e356] [cursor=pointer]:
+                  - /url: /groups/311824222315697/user/100095133383645/
+                  - img "JLcouverture95" [ref=f117e358]
+              - listitem:
+                - link "Voir tout le monde" [ref=f117e362] [cursor=pointer]:
+                  - /url: /groups/311824222315697/members/
+          - generic [ref=f117e368]:
+            - button "Inviter" [ref=f117e371] [cursor=pointer]
+            - button "Partager le groupe" [ref=f117e378] [cursor=pointer]:
+              - generic [ref=f117e379]: Partager
+            - button "Membre" [ref=f117e386] [cursor=pointer]
+      - generic [ref=f117e400]:
+        - tablist [ref=f117e408]:
+          - generic [ref=f117e410]:
+            - generic [ref=f117e411]: Plus
+            - tab "À propos" [ref=f117e417] [cursor=pointer]
+            - tab "Discussion" [selected] [ref=f117e421] [cursor=pointer]
+            - tab "Personnes" [ref=f117e425] [cursor=pointer]
+            - tab "Évènements" [ref=f117e429] [cursor=pointer]
+            - tab "Contenu multimédia" [ref=f117e433] [cursor=pointer]
+            - tab "Fichiers" [ref=f117e437] [cursor=pointer]
+        - generic [ref=f117e442]:
+          - button "Rechercher dans ce groupe" [ref=f117e444] [cursor=pointer]
+          - button "Plus" [ref=f117e450] [cursor=pointer]
+      - generic [ref=f117e458]:
+        - generic [ref=f117e459]:
+          - generic [ref=f117e463]:
+            - generic [ref=f117e464]:
+              - button "Choisir l’identité du groupe" [ref=f117e466] [cursor=pointer]
+              - button "Exprimez-vous..." [ref=f117e474] [cursor=pointer]
+            - generic [ref=f117e478]:
+              - button "Publication anonyme" [ref=f117e479] [cursor=pointer]
+              - button "Humeur/Activité" [ref=f117e484] [cursor=pointer]
+              - button "Sondage" [ref=f117e489] [cursor=pointer]
+          - generic [ref=f117e494]:
+            - generic [ref=f117e500]:
+              - generic [ref=f117e501]: À la une
+              - button "À propos de la section À la une" [ref=f117e506] [cursor=pointer]
+              - button "Augmenter/réduire la section À la une" [ref=f117e510] [cursor=pointer]
+            - feed [ref=f117e513]:
+              - button "trier le fil du groupe par Les plus pertinentes" [ref=f117e516] [cursor=pointer]:
+                - generic [ref=f117e517]: trier le fil du groupe par
+                - heading "Les plus pertinentes" [level=2] [ref=f117e518]
+              - article [ref=f117e526]:
+                - generic [ref=f117e534]:
+                  - generic [ref=f117e536]:
+                    - link [aria-hidden] [ref=f117e539] [cursor=pointer]:
+                      - /url: /groups/311824222315697/user/61594311251959/?__cft__[0]=AZgZOCXvU3_UO5VQH7pDIHRR0FDMHOirzxg4MbO_zE0JnnkB3pudKOXAkCLkFJ0XMd3sWsA5X4r_69u0EY1trIv5JEeNYrCGnKAWYAG5t4wvwrXXXZzbr0jde7d_-uwjGSVeDpU85qjhHrbXOyVyP6ov7fpMaInWvlg7i_JTv3pIoXj8sp1BtOanYRyuzcCfeNwY&__tn__=%3C%2CP-R
+                      - link [ref=f117e544]:
+                        - /url: /groups/311824222315697/user/61594311251959/?__cft__[0]=AZgZOCXvU3_UO5VQH7pDIHRR0FDMHOirzxg4MbO_zE0JnnkB3pudKOXAkCLkFJ0XMd3sWsA5X4r_69u0EY1trIv5JEeNYrCGnKAWYAG5t4wvwrXXXZzbr0jde7d_-uwjGSVeDpU85qjhHrbXOyVyP6ov7fpMaInWvlg7i_JTv3pIoXj8sp1BtOanYRyuzcCfeNwY&__tn__=%3C%3C%2CP-R
+                    - generic [ref=f117e551]:
+                      - heading [level=2] [ref=f117e555]:
+                        - link "Djénerida fait son cinéma" [ref=f117e562] [cursor=pointer]:
+                          - /url: /groups/311824222315697/user/61594311251959/?__cft__[0]=AZgZOCXvU3_UO5VQH7pDIHRR0FDMHOirzxg4MbO_zE0JnnkB3pudKOXAkCLkFJ0XMd3sWsA5X4r_69u0EY1trIv5JEeNYrCGnKAWYAG5t4wvwrXXXZzbr0jde7d_-uwjGSVeDpU85qjhHrbXOyVyP6ov7fpMaInWvlg7i_JTv3pIoXj8sp1BtOanYRyuzcCfeNwY&__tn__=-UC%2CP-R
+                      - generic [ref=f117e566]:
+                        - generic [ref=f117e569]:
+                          - generic [aria-hidden] [ref=f117e570]: il y a 45 minutes
+                          - link "il y a 45 minutes" [ref=f117e571] [cursor=pointer]:
+                            - /url: https://www.facebook.com/groups/311824222315697/posts/3623648344466585/?__cft__[0]=AZgZOCXvU3_UO5VQH7pDIHRR0FDMHOirzxg4MbO_zE0JnnkB3pudKOXAkCLkFJ0XMd3sWsA5X4r_69u0EY1trIv5JEeNYrCGnKAWYAG5t4wvwrXXXZzbr0jde7d_-uwjGSVeDpU85qjhHrbXOyVyP6ov7fpMaInWvlg7i_JTv3pIoXj8sp1BtOanYRyuzcCfeNwY&__tn__=%2CO%2CP-R
+                            - text: 45 min
+                        - generic [ref=f117e572]: ·
+                        - 'img "Partagé avec : Groupe public" [ref=f117e578]'
+                    - button "Actions pour cette publication de Djénerida fait son cinéma" [ref=f117e586] [cursor=pointer]
+                  - generic [ref=f117e590]:
+                    - generic [ref=f117e599]:
+                      - text: Bonjour
+                      - img "🍒" [ref=f117e601]
+                      - text: …
+                      - button "En voir plus" [ref=f117e602] [cursor=pointer]
+                    - generic [ref=f117e603]:
+                      - generic [ref=f117e604]:
+                        - link "Voyage sonore" [ref=f117e607] [cursor=pointer]:
+                          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.momoyoga.com%2Fmartinewellness%2Fevent%2Fffe60e7a-b9cb-4123-b6dd-6d77ce23eab6%3Ffbclid%3DIwZXh0bgNhZW0CMTEAcGRvZgVicmlkETA1Y2Q0eXA5Ylh6b0pRVngwc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHjwNRbF5ffjTrIxdWxKcPPmNCaFhumKYiYNi0ICkuef6XBlGsA_xT2_O6XLv_aem_4hedm60ElamRfxHLTkTzzA&h=AUD0StczC0qNm5gtJovbqqjm_cQM4eobOSuPdESQC2_On-yYeis30xOrR-dLrZWSAoO4ZVUCHm_qzzqzoQ2tjIAKUGKwM_pHhVcUEYyyGdYsOd5inhWI3eEWMFTCaPA9Z-qoBVk66qaWezS9F5fo&__tn__=H-R&c[0]=AUDtKBeURDpFkP6_5OdDGZuAhoMrds-IZmTYMCQtf47v-tvUuUP6PUHLGgT6xES79_5IeeX3OesdW5SsV_7HPDjpdl_HT56prET0MQ9NEbsP5MsTSEz5LNXyb7IOxG12xG38rxD7EXistSeNMCFN_QeEnFdkR2ejvM1WEwfUxz2MmSHTFKjeTWMUBE2zqdOZvLjVsf3c6IHR-ViAjzwz5qc0cQvvbzuyfnM
+                          - img "Voyage sonore" [ref=f117e612]
+                        - button "Plus" [ref=f117e614] [cursor=pointer]
+                      - link "momoyoga.com Voyage sonore" [ref=f117e621] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.momoyoga.com%2Fmartinewellness%2Fevent%2Fffe60e7a-b9cb-4123-b6dd-6d77ce23eab6%3Ffbclid%3DIwZXh0bgNhZW0CMTEAcGRvZgVicmlkETA1Y2Q0eXA5Ylh6b0pRVngwc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHjwNRbF5ffjTrIxdWxKcPPmNCaFhumKYiYNi0ICkuef6XBlGsA_xT2_O6XLv_aem_4hedm60ElamRfxHLTkTzzA&h=AUD0StczC0qNm5gtJovbqqjm_cQM4eobOSuPdESQC2_On-yYeis30xOrR-dLrZWSAoO4ZVUCHm_qzzqzoQ2tjIAKUGKwM_pHhVcUEYyyGdYsOd5inhWI3eEWMFTCaPA9Z-qoBVk66qaWezS9F5fo&__tn__=%2CmH-R&c[0]=AUDtKBeURDpFkP6_5OdDGZuAhoMrds-IZmTYMCQtf47v-tvUuUP6PUHLGgT6xES79_5IeeX3OesdW5SsV_7HPDjpdl_HT56prET0MQ9NEbsP5MsTSEz5LNXyb7IOxG12xG38rxD7EXistSeNMCFN_QeEnFdkR2ejvM1WEwfUxz2MmSHTFKjeTWMUBE2zqdOZvLjVsf3c6IHR-ViAjzwz5qc0cQvvbzuyfnM
+                        - generic [ref=f117e624]:
+                          - generic [ref=f117e625]: momoyoga.com
+                          - generic [ref=f117e628]: Voyage sonore
+                  - generic [ref=f117e636]:
+                    - generic [ref=f117e640]:
+                      - generic [ref=f117e641]:
+                        - button "Réagir avec J’aime à la publication de Djénerida fait son cinéma" [ref=f117e642] [cursor=pointer]:
+                          - generic [ref=f117e643]: J’aime
+                        - button "Réagir à la publication de Djénerida fait son cinéma" [ref=f117e649] [cursor=pointer]
+                      - button "Commenter la publication de Djénerida fait son cinéma" [ref=f117e653] [cursor=pointer]:
+                        - generic [ref=f117e654]: Commenter
+                      - button "Partager la publication de Djénerida fait son cinéma" [ref=f117e660] [cursor=pointer]:
+                        - generic [ref=f117e661]: Partager
+                    - generic [ref=f117e672]:
+                      - button "Commenter en tant que, choisir le profil" [ref=f117e674] [cursor=pointer]
+                      - generic [ref=f117e684]:
+                        - generic [ref=f117e688]:
+                          - textbox "Commenter en tant que Dani Noti" [ref=f117e689]:
+                            - paragraph [ref=f117e690]
+                          - generic: Commenter en tant que Dani Noti
+                        - list [ref=f117e692]:
+                          - listitem [ref=f117e693]:
+                            - button "Commentez avec un sticker avatar" [ref=f117e695] [cursor=pointer]
+                          - listitem [ref=f117e697]:
+                            - button "Insérez un emoji" [ref=f117e699] [cursor=pointer]
+                          - listitem [ref=f117e703]:
+                            - button "Joignez une photo ou une vidéo" [ref=f117e705] [cursor=pointer]
+                          - listitem [ref=f117e707]:
+                            - button "Commentez avec un GIF" [ref=f117e709] [cursor=pointer]
+                          - listitem [ref=f117e711]:
+                            - button "Commentez avec un sticker" [ref=f117e713] [cursor=pointer]
+              - generic [ref=f117e716]:
+                - article [ref=f117e717]:
+                  - status "Chargement…" [ref=f117e718]
+                - article [ref=f117e730]:
+                  - status "Chargement…" [ref=f117e731]
+        - generic [ref=f117e744]:
+          - generic [ref=f117e750]:
+            - heading "À propos" [level=2] [ref=f117e760]
+            - generic [ref=f117e763]:
+              - generic [ref=f117e773]:
+                - generic [ref=f117e774]: Public
+                - generic [ref=f117e777]: Tout le monde peut voir qui est dans le groupe et ce qui est publié.
+              - generic [ref=f117e789]:
+                - generic [ref=f117e790]: Visible
+                - generic [ref=f117e793]: Tout le monde peut trouver ce groupe.
+          - generic [ref=f117e799]:
+            - heading "Contenu multimédia récent" [level=2] [ref=f117e809]
+            - generic [ref=f117e812]:
+              - generic [ref=f117e814]:
+                - link [ref=f117e820] [cursor=pointer]:
+                  - /url: /photo/?fbid=29799784039610323&set=g.311824222315697
+                  - img "Peut être un dessin de boisson et texte" [ref=f117e821]
+                - link [ref=f117e827] [cursor=pointer]:
+                  - /url: /photo/?fbid=1844544893208257&set=g.311824222315697
+                  - img "Peut être un graphique de texte" [ref=f117e828]
+                - link [ref=f117e834] [cursor=pointer]:
+                  - /url: /photo/?fbid=1844544889874924&set=g.311824222315697
+                  - img "Peut être une image de texte" [ref=f117e835]
+                - link [ref=f117e841] [cursor=pointer]:
+                  - /url: /photo/?fbid=3244579162418992&set=g.311824222315697
+                  - img "Aucune description de photo disponible." [ref=f117e842]
+              - link "Voir tous les contenus multimédias récents" [ref=f117e844] [cursor=pointer]:
+                - /url: /groups/311824222315697/media/
+                - generic [ref=f117e845]: Voir tout
+  - button "Choose File" [ref=f117e848]
