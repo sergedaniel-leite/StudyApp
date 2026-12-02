@@ -1,8 +1,9 @@
 import { setPageSeo } from '../seo';
 import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BookOpenCheck, Dumbbell, Zap } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpenCheck, Dumbbell } from 'lucide-react';
 import { api } from '../api';
+import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
 import { trackEvent } from '../analytics';
 import { getChapterIllustration } from '../chapterIllustrations';
@@ -28,9 +29,9 @@ export default function PublicChapter() {
   const illustration = getChapterIllustration({ subjectSlug: data.subject.slug, title: data.title, level: data.level });
 
   return (
-    <div className="public-page">
-      <header className="public-nav"><Link className="brand" to="/"><span className="brand-mark"><Zap size={21} /></span><span>ExoDéclic</span></Link><nav><Link to="/connexion">Connexion</Link><Link className="primary compact" to="/inscription" onClick={() => trackEvent('cta_click', { cta_name: 'chapter_nav_signup', destination: '/inscription' })}>Créer mon compte</Link></nav></header>
-      <main className="public-content public-chapter">
+    <div className="public-page cahier">
+      <CahierHeader />
+      <main className="public-content public-chapter cahier-main">
         <Link className="back" to="/decouvrir/cours"><ArrowLeft size={17} /> Tous les cours gratuits</Link>
         <header className="chapter-hero">
           <div className={`chapter-hero-split ${illustration ? 'with-visual' : ''}`}>
@@ -50,7 +51,20 @@ export default function PublicChapter() {
           <div className="section-head"><div><h2><BookOpenCheck size={21} /> Le cours</h2><p>Les notions essentielles à connaître.</p></div></div>
           <div className="lesson-list">{data.lessons.map((lesson) => <article className="lesson-card" key={lesson.id}><div className="lesson-tag">Fiche cours</div><h3>{lesson.title}</h3><LessonContent body={lesson.body} /></article>)}</div>
         </section>
-        <section className="public-exercise-cta"><Dumbbell size={26} /><div><h2>{data.exercise_count} exercice(s) pour t'entraîner</h2><p>Crée un compte gratuit pour répondre aux exercices, voir les corrections et enregistrer ta progression.</p></div><Link className="primary" to="/inscription" onClick={() => trackEvent('cta_click', { cta_name: 'chapter_signup', destination: '/inscription', chapter_id: data.id })}>M'entraîner gratuitement <ArrowRight size={17} /></Link></section>
+        {data.exercise_count > 0 && (
+          <section className="cahier-account">
+            <Dumbbell size={24} aria-hidden="true" />
+            <h2>À toi de jouer</h2>
+            <p>Essaie les exercices corrigés de ce chapitre, sans créer de compte.</p>
+            <div className="cahier-actions">
+              <Link className="cahier-button" to={`/decouvrir/exercices/${data.id}`}
+                onClick={() => trackEvent('cta_click', { cta_name: 'chapter_public_exercises', destination: `/decouvrir/exercices/${data.id}`, chapter_id: data.id })}>
+                Faire les exercices corrigés <ArrowRight size={17} aria-hidden="true" />
+              </Link>
+              <Link className="cahier-text-link" to="/inscription">Garder ma progression</Link>
+            </div>
+          </section>
+        )}
       </main>
       <PublicFooter />
     </div>

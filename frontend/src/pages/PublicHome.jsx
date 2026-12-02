@@ -1,74 +1,84 @@
-import { setPageSeo } from '../seo';
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Atom, BookOpenText, Calculator, CheckCircle2, Dumbbell, Sparkles, Target, Zap } from 'lucide-react';
-import PublicFooter from '../components/PublicFooter';
+import { ArrowRight, ChevronRight } from 'lucide-react';
+import { api } from '../api';
+import { setPageSeo } from '../seo';
 import { trackEvent } from '../analytics';
+import CahierHeader from '../components/CahierHeader';
+import PublicFooter from '../components/PublicFooter';
+import '../cahier.css';
+
+export const levels = ['6e', '5e', '4e', '3e'];
 
 export default function PublicHome() {
+  const [level, setLevel] = useState('4e');
+  const [subjectSlug, setSubjectSlug] = useState('mathematiques');
+  const [catalog, setCatalog] = useState(null);
+  const [error, setError] = useState(false);
+
   useEffect(() => {
     setPageSeo({
       title: 'ExoDéclic — Cours et exercices corrigés du collège',
       description: 'Cours gratuits et exercices corrigés de maths et physique-chimie pour la 6e, 5e, 4e et 3e. Révise à ton rythme avec ExoDéclic.',
       pathname: '/',
     });
+    let active = true;
+    api('/public/catalog').then((data) => { if (active) setCatalog(data); })
+      .catch(() => { if (active) setError(true); });
+    return () => { active = false; };
   }, []);
 
+  const subject = catalog?.find((item) => item.slug === subjectSlug);
+  const chapters = subject?.chapters.filter((chapter) => chapter.level === level) ?? [];
+  const visibleChapters = chapters.filter((chapter) => chapter.exercise_count > 0).slice(0, 6);
+
   return (
-    <div className="public-page">
-      <header className="public-nav">
-        <Link className="brand" to="/"><span className="brand-mark"><Zap size={21} /></span><span>ExoDéclic</span></Link>
-        <nav>
-          <Link to="/decouvrir/cours">Cours gratuits</Link><Link to="/decouvrir/exercices">Exercices corrigés</Link>
-          <Link to="/connexion">Connexion</Link>
-          <Link className="primary compact" to="/inscription" onClick={() => trackEvent('cta_click', { cta_name: 'nav_signup', destination: '/inscription' })}>Créer mon compte</Link>
-        </nav>
-      </header>
-
-      <main>
-        <section className="public-hero public-hero-compact">
-          <div className="public-hero-copy">
-            <span className="public-kicker"><Sparkles size={15} /> Gratuit pendant le lancement</span>
-            <h1>Révise. Entraîne-toi. Progresse.</h1>
-            <p>Maths et physique-chimie de la 6e à la 3e : cours clairs, exercices corrigés et progression personnalisée.</p>
-            <div className="public-actions">
-              <Link className="primary public-cta" to="/inscription" onClick={() => trackEvent('cta_click', { cta_name: 'hero_signup', destination: '/inscription' })}>Commencer gratuitement <ArrowRight size={18} /></Link>
-              <Link className="secondary public-cta" to="/decouvrir/cours" onClick={() => trackEvent('cta_click', { cta_name: 'hero_courses', destination: '/decouvrir/cours' })}>Voir les cours</Link>
-            </div>
-            <div className="public-proof"><CheckCircle2 size={17} /> Aucun paiement demandé pour le moment</div>
+    <div className="public-page cahier">
+      <CahierHeader />
+      <main className="cahier-main">
+        <section className="cahier-intro" aria-labelledby="cahier-title">
+          <div>
+            <p className="cahier-eyebrow">MATHS ET PHYSIQUE-CHIMIE AU COLLÈGE</p>
+            <h1 id="cahier-title">Révise à ton <span className="cahier-highlight">rythme</span></h1>
+            <p className="cahier-lead">Choisis un chapitre et essaie un exercice corrigé. Pas besoin de compte pour commencer.</p>
           </div>
-
-          <div className="public-demo-card">
-            <div className="demo-top"><span>Séance du jour</span><b>3e</b></div>
-            <h2>15 minutes pour avancer</h2>
-            <div className="demo-subject"><span className="demo-icon math"><Calculator size={20} /></span><div><strong>Pythagore</strong><small>3 exercices • priorité à tes lacunes</small></div></div>
-            <div className="demo-subject"><span className="demo-icon physics"><Atom size={20} /></span><div><strong>Énergie et puissance</strong><small>2 exercices • niveau progressif</small></div></div>
-            <div className="bar demo-bar"><span style={{ width: '62%' }} /></div>
-            <div className="demo-footer"><span>Progression du jour</span><b>62 %</b></div>
+          <div className="cahier-sketch" aria-hidden="true">
+            <svg viewBox="0 0 170 130" fill="none">
+              <path d="M37 24V101H138L37 24Z M37 87H51V101" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+              <text x="20" y="67">a</text><text x="85" y="120">b</text><text x="91" y="54">c</text>
+              <text x="74" y="25">c² = a² + b²</text>
+            </svg>
           </div>
         </section>
 
-        <section className="public-section">
-          <div className="public-section-head"><span className="eyebrow">POURQUOI EXODÉCLIC</span><h2>Un outil pensé pour travailler, pas seulement lire.</h2></div>
-          <div className="public-feature-grid">
-            <article><span className="feature-icon"><BookOpenText /></span><h3>Cours essentiels</h3><p>Des fiches courtes et structurées pour revoir la notion avant de passer à la pratique.</p></article>
-            <article><span className="feature-icon"><Dumbbell /></span><h3>Exercices corrigés</h3><p>Travaille par difficulté et retrouve immédiatement les exercices à revoir.</p></article>
-            <article><span className="feature-icon"><Target /></span><h3>Progression personnelle</h3><p>Ton compte mémorise tes réussites, tes chapitres maîtrisés et ton objectif de la semaine.</p></article>
+        <section className="cahier-picker" aria-labelledby="cahier-level">
+          <h2 id="cahier-level">Choisis ta classe</h2>
+          <div className="cahier-switch" role="group" aria-labelledby="cahier-level">
+            {levels.map((item) => <button key={item} type="button" aria-pressed={level === item} onClick={() => setLevel(item)}>{item}</button>)}
           </div>
+          <div className="cahier-subjects" role="group" aria-label="Matière">
+            <button type="button" aria-pressed={subjectSlug === 'mathematiques'} onClick={() => setSubjectSlug('mathematiques')}>Maths</button>
+            <button type="button" aria-pressed={subjectSlug === 'physique-chimie'} onClick={() => setSubjectSlug('physique-chimie')}>Physique-chimie</button>
+          </div>
+          <h2 className="cahier-chapter-title">{subjectSlug === 'mathematiques' ? 'Maths' : 'Physique-chimie'} · {level}</h2>
+          {error ? <p role="status">Le catalogue ne se charge pas. Réessaie dans un instant.</p>
+            : !catalog ? <p role="status">Chargement des chapitres…</p>
+            : !visibleChapters.length ? <p role="status">Aucun exercice public pour cette sélection.</p>
+            : <ul className="cahier-chapter-list">
+              {visibleChapters.map((chapter) => (
+                <li key={chapter.id}><Link to={`/decouvrir/exercices/${chapter.id}`}>
+                  {chapter.title}<ChevronRight aria-hidden="true" size={18} />
+                </Link></li>
+              ))}
+            </ul>}
+          <Link className="cahier-text-link" to={`/decouvrir/cours?niveau=${encodeURIComponent(level)}`}>Tous les cours de {level} <ArrowRight size={17} aria-hidden="true" /></Link>
         </section>
-
-        <section className="public-subjects">
-          <div><span className="subject-logo math"><Calculator size={28} /></span><h3>Mathématiques</h3><p>Calcul, géométrie, fonctions, théorèmes et résolution de problèmes.</p></div>
-          <div><span className="subject-logo physics"><Atom size={28} /></span><h3>Physique-Chimie</h3><p>Énergie, électricité et compréhension des grands phénomènes physiques.</p></div>
-        </section>
-
-        <section className="public-final-cta">
-          <h2>Commence avec une vraie progression personnelle.</h2>
-          <p>Crée ton compte gratuitement et retrouve ton travail à chaque connexion.</p>
-          <Link className="primary public-cta" to="/inscription" onClick={() => trackEvent('cta_click', { cta_name: 'final_signup', destination: '/inscription' })}>Créer mon espace <ArrowRight size={18} /></Link>
+        <section className="cahier-account" aria-labelledby="cahier-account-title">
+          <h2 id="cahier-account-title">Tu veux garder ta progression ?</h2>
+          <p>Crée un compte gratuit pour reprendre là où tu t’es arrêté.</p>
+          <Link className="cahier-text-link" to="/inscription" onClick={() => trackEvent('cta_click', { cta_name: 'final_signup', destination: '/inscription' })}>Créer mon compte <ArrowRight size={17} aria-hidden="true" /></Link>
         </section>
       </main>
-
       <PublicFooter />
     </div>
   );

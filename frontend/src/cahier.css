@@ -1,0 +1,192 @@
+/* V10.16 — public exercise notebook. The signed-in app keeps its existing theme. */
+.public-page.cahier {
+  --cahier-paper: #faf7ed;
+  --cahier-ink: #191815;
+  --cahier-muted: #534d43;
+  --cahier-blue: #1943bf;
+  --cahier-blue-text: #fff;
+  --cahier-line: #bdb5a8;
+  --cahier-highlight: #ffe66c;
+  --cahier-grid: #d3ddf2;
+  --cahier-panel: #fffcf5;
+  color: var(--cahier-ink);
+  background: var(--cahier-paper);
+}
+:root[data-theme='dark'] .public-page.cahier {
+  --cahier-paper: #1c2028;
+  --cahier-ink: #f7f3e8;
+  --cahier-muted: #d2cabc;
+  --cahier-blue: #a6bafe;
+  --cahier-blue-text: #172654;
+  --cahier-line: #66717f;
+  --cahier-highlight: #867023;
+  --cahier-grid: #36445c;
+  --cahier-panel: #222834;
+  background: var(--cahier-paper);
+}
+.cahier :is(button, a, summary):focus-visible {
+  outline: 3px solid var(--cahier-blue);
+  outline-offset: 3px;
+}
+.cahier-header {
+  width: min(100% - 40px, 1050px);
+  margin-inline: auto;
+  padding: 18px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--cahier-line);
+}
+.cahier-wordmark, .cahier h1, .cahier-chapter-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 800;
+  color: var(--cahier-ink);
+}
+.cahier-wordmark {
+  font-size: clamp(24px, 5vw, 35px);
+  line-height: 1.15;
+  border-bottom: 4px solid var(--cahier-highlight);
+}
+.cahier-header nav { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.cahier-header nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--cahier-blue);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.cahier .cahier-main { width: min(100% - 40px, 940px); margin-inline: auto; padding: 28px 0 64px; }
+.cahier :is(h1, h2, h3) { color: var(--cahier-ink); overflow-wrap: anywhere; }
+.cahier h1 {
+  margin: 0;
+  line-height: 1.02;
+  font-size: clamp(2.5rem, 6.6vw, 5rem);
+  letter-spacing: -.05em;
+}
+.cahier h2 { margin: 0 0 10px; }
+.cahier-highlight {
+  box-shadow: inset 0 -.16em var(--cahier-highlight);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.cahier-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(24%, 210px);
+  gap: 14px;
+  align-items: center;
+  padding-block: 18px 24px;
+}
+.cahier-eyebrow {
+  margin: 0 0 12px;
+  color: var(--cahier-blue);
+  letter-spacing: .10em;
+  font-size: .74rem;
+  font-weight: 800;
+}
+.cahier-lead { color: var(--cahier-muted); font-size: clamp(1rem, 2.2vw, 1.18rem); max-width: 48ch; }
+.cahier-sketch { rotate: -5deg; color: var(--cahier-muted); }
+.cahier-sketch svg { width: 100%; }
+.cahier-sketch text { fill: currentColor; font: italic 15px Georgia, serif; }
+.cahier-picker { max-width: 690px; }
+.cahier-switch, .cahier-subjects, .cahier-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.cahier-switch button, .cahier-subjects button {
+  min-height: 44px;
+  min-width: 52px;
+  padding: 8px 14px;
+  border: 1px solid var(--cahier-line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--cahier-ink);
+  font-weight: 750;
+}
+.cahier-switch button[aria-pressed='true'], .cahier-subjects button[aria-pressed='true'] {
+  border-color: var(--cahier-blue);
+  background: var(--cahier-blue);
+  color: var(--cahier-blue-text);
+}
+.cahier-subjects { margin-block: 16px 21px; }
+.cahier-chapter-title { font-size: clamp(1.5rem, 4vw, 2.1rem); }
+.cahier-chapter-list { margin: 0 0 12px; padding: 0; list-style: none; border-top: 1px solid var(--cahier-line); }
+.cahier-chapter-list li { border-bottom: 1px solid var(--cahier-line); }
+.cahier-chapter-list a {
+  color: var(--cahier-ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 47px;
+  padding: 8px 4px;
+  font-weight: 700;
+}
+.cahier-chapter-list a:hover { color: var(--cahier-blue); text-decoration: underline; }
+.cahier-chapter-list svg { flex: 0 0 auto; }
+.cahier-account { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--cahier-line); }
+.cahier-account p, .cahier-exercise-count { color: var(--cahier-muted); }
+.cahier-button, .cahier-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 7px 0;
+  color: var(--cahier-blue);
+  text-decoration: underline;
+  text-underline-offset: .17em;
+  font-weight: 750;
+}
+.cahier-button {
+  background: var(--cahier-blue);
+  color: var(--cahier-blue-text);
+  border-radius: 6px;
+  padding-inline: 14px;
+  text-decoration: none;
+}
+.cahier-actions { column-gap: 18px; }
+.cahier-exercise-intro { margin-block: 16px 22px; }
+.cahier-exercise-list { display: grid; gap: 22px; }
+.cahier-exercise { padding-bottom: 14px; min-width: 0; border-bottom: 1px solid var(--cahier-line); }
+.cahier-paper {
+  border: 1px solid var(--cahier-line);
+  background-color: var(--cahier-panel);
+  background-image: linear-gradient(var(--cahier-grid) 1px, transparent 1px), linear-gradient(90deg, var(--cahier-grid) 1px, transparent 1px);
+  background-size: 21px 21px;
+  border-radius: 6px;
+  padding: clamp(14px, 3vw, 27px);
+  font-size: clamp(1.02rem, 2.7vw, 1.23rem);
+  overflow-x: auto;
+}
+.cahier-paper h2 { font-size: .81rem; letter-spacing: .1em; }
+.cahier-paper h2 span { padding: 4px 6px; background: var(--cahier-highlight); }
+.cahier-disclosures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr)); gap: 8px; align-items: start; margin-top: 10px; }
+.cahier-disclosure { min-width: 0; }
+.cahier-disclosure summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 7px 10px;
+  border: 1px solid var(--cahier-line);
+  border-radius: 6px;
+  font-weight: 750;
+  cursor: pointer;
+  list-style: none;
+}
+.cahier-disclosure summary::-webkit-details-marker { display:none; }
+.cahier-disclosure summary::after { content: '+'; font-size: 1.1em; }
+.cahier-disclosure[open] summary::after { content: '−'; }
+.cahier-disclosure-primary summary { background: var(--cahier-blue); border-color: var(--cahier-blue); color: var(--cahier-blue-text); }
+.cahier-disclosure-content { padding: 8px 11px; margin-top: 6px; background: var(--cahier-panel); border: 1px solid var(--cahier-line); border-radius: 6px; overflow-x: auto; overflow-wrap: anywhere; }
+.cahier .chapter-hero, .cahier .lesson-card { color: var(--cahier-ink); background: var(--cahier-panel); box-shadow: none; border-color: var(--cahier-line); }
+.cahier .chapter-hero p, .cahier .section-head p { color: var(--cahier-muted); }
+.cahier .subject-pill, .cahier .lesson-tag { color: var(--cahier-blue); background: var(--cahier-panel); border: 1px solid var(--cahier-line); }
+.cahier .back { color: var(--cahier-blue); }
+@media (max-width: 480px) {
+  .cahier-header, .cahier .cahier-main { width: calc(100% - 32px); }
+  .cahier-header { padding-block: 10px; }
+  .cahier-intro { padding-top: 4px; }
+  .cahier-intro h1 { font-size: clamp(2.05rem, 10.1vw, 3.05rem); }
+  .cahier-lead { margin-bottom: 0; }
+}

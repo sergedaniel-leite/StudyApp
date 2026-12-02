@@ -33,7 +33,7 @@ from .schemas import (
 )
 from .security import create_session, delete_current_session, get_current_user, hash_password, verify_password
 from .seed import seed
-from .public_seo import document_context, render_index
+from .public_seo import document_context, public_exercise_hint, render_index
 
 ALLOWED_SUBJECT_SLUGS = ("mathematiques", "physique-chimie")
 
@@ -309,7 +309,14 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
     return {
         "id": chapter.id, "title": chapter.title, "summary": chapter.summary, "level": chapter.level,
         "subject": {"id": subject.id, "name": subject.name, "emoji": subject.emoji, "slug": subject.slug},
-        "exercises": [{"id": ex.id, "title": ex.title, "statement": ex.statement, "correction": ex.correction, "difficulty": ex.difficulty} for ex in exercises[:5]],
+        "exercises": [
+            {
+                "id": ex.id, "title": ex.title, "statement": ex.statement,
+                "correction": ex.correction, "difficulty": ex.difficulty,
+                "hint": public_exercise_hint(ex),
+            }
+            for ex in exercises[:5]
+        ],
         "exercise_count": len(exercises),
     }
 

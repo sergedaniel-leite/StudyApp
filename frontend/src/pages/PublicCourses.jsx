@@ -1,6 +1,6 @@
 import { setPageSeo } from '../seo';
 import React, { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Atom, BookOpenText, Calculator, Zap } from 'lucide-react';
 import { api } from '../api';
 import PublicFooter from '../components/PublicFooter';
@@ -11,6 +11,9 @@ const icons = { mathematiques: Calculator, 'physique-chimie': Atom };
 
 export default function PublicCourses() {
   const [data, setData] = useState(null);
+  const [search] = useSearchParams();
+  const rawLevel = search.get('niveau');
+  const level = ['6e', '5e', '4e', '3e'].includes(rawLevel) ? rawLevel : null;
 
   useEffect(() => {
     setPageSeo({
@@ -32,8 +35,9 @@ export default function PublicCourses() {
 
       <main className="public-content">
         <Link className="back" to="/"><ArrowLeft size={17} /> Accueil</Link>
-        <div className="public-course-heading"><span className="eyebrow">COURS GRATUITS</span><h1>Maths et physique-chimie de la 6e à la 3e</h1><p>Découvre les fiches disponibles publiquement. Crée ensuite un compte pour accéder aux exercices corrigés et suivre ta progression.</p></div>
+        <div className="public-course-heading"><span className="eyebrow">COURS GRATUITS</span><h1>Maths et physique-chimie de la 6e à la 3e</h1><p>Découvre les fiches disponibles publiquement. Les exercices corrigés publics sont accessibles sans compte. Un compte sert à suivre ta progression.</p></div>
 
+        {level && <p>Cours de {level} · <Link to="/decouvrir/cours">Afficher toutes les classes</Link></p>}
         <div className="subject-stack">
           {data.map((subject) => {
             const Icon = icons[subject.slug] || BookOpenText;
@@ -41,7 +45,7 @@ export default function PublicCourses() {
               <section key={subject.id}>
                 <div className="subject-title"><div className={`subject-logo ${subject.slug === 'mathematiques' ? 'math' : 'physics'}`}><Icon size={25} /></div><div><h2>{subject.name}</h2><p>{subject.description}</p></div></div>
                 <div className="chapter-grid">
-                  {subject.chapters.map((chapter) => {
+                  {subject.chapters.filter((chapter) => !level || chapter.level === level).map((chapter) => {
                     const illustration = getChapterIllustration({ subjectSlug: subject.slug, title: chapter.title, level: chapter.level });
 
                     return (

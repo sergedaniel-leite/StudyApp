@@ -48,6 +48,20 @@ def lesson_fragment(raw: str) -> str:
     return "".join(f"<p>{esc(part.strip())}</p>" for part in re.split(r"\n+", raw) if part.strip())
 
 
+def public_exercise_hint(exercise: Exercise) -> str:
+    """Expose just the first existing guide hint on a public exercise."""
+    guide = exercise.guide
+    if not guide:
+        return ""
+    try:
+        values = json.loads(guide.hints_json or "[]")
+    except (ValueError, TypeError):
+        return ""
+    if not isinstance(values, list):
+        return ""
+    return next((value.strip() for value in values if isinstance(value, str) and value.strip()), "")
+
+
 def document_context(path: str, db: Session) -> dict | None:
     """Returns search metadata and a readable initial snapshot for public pages."""
     if path == "/":
@@ -58,7 +72,8 @@ def document_context(path: str, db: Session) -> dict | None:
                 "<h1>ExoDéclic : cours et exercices corrigés du collège</h1>"
                 "<p>Progresse en mathématiques et en physique-chimie, de la 6e à la 3e. "
                 "Retrouve des fiches de cours gratuites et entraîne-toi avec des exercices corrigés.</p>"
-                '<p><a href="/decouvrir/cours">Découvrir les cours gratuits</a></p>'
+                '<p><a href="/decouvrir/cours">Découvrir les cours gratuits</a> · '
+                '<a href="/decouvrir/exercices">Faire les exercices corrigés</a></p>'
             ),
         }
     if path == "/decouvrir/cours":
@@ -105,8 +120,11 @@ def document_context(path: str, db: Session) -> dict | None:
                  f'<h1>Exercices corrigés : {esc(chapter.title)} — {esc(chapter.level)}</h1>',
                  f'<p>{esc(chapter.summary)}</p>']
         for i, exercise in enumerate(exercises[:5], 1):
-            parts.append(f'<article><h2>Exercice {i} — {esc(exercise.title)}</h2><p>{esc(exercise.statement)}</p>'
-                         f'<h3>Correction</h3><p>{esc(exercise.correction)}</p></article>')
+            hint = public_exercise_hint(exercise)
+            hint_html = f'<details><summary>Voir un indice</summary>{lesson_fragment(hint)}</details>' if hint else ''
+            parts.append(f'<article><h2>Exercice {i}</h2>{lesson_fragment(exercise.statement)}'
+                         f'{hint_html}<details><summary>Voir la correction</summary>'
+                         f'{lesson_fragment(exercise.correction)}</details></article>')
         parts.append(f'<p><a href="/decouvrir/cours/{chapter.id}">Revoir le cours : {esc(chapter.title)}</a></p>')
         parts.append('<p><a href="/inscription">Créer un compte gratuit pour faire tous les exercices et suivre sa progression</a></p>')
         return {"title": f"{chapter.title} {chapter.level} : exercices corrigés gratuits | ExoDéclic",
@@ -125,7 +143,9 @@ def document_context(path: str, db: Session) -> dict | None:
                  f'<p>{esc(chapter.summary)}</p>']
         for lesson in lesson_rows:
             parts.append(f'<section><h2>{esc(lesson.title)}</h2>{lesson_fragment(lesson.body)}</section>')
-        parts.append(f'<p><a href="/inscription">Créer un compte pour faire des exercices corrigés</a></p>')
+        if db.query(Exercise.id).filter(Exercise.chapter_id == chapter.id).first():
+            parts.append(f'<p><a href="/decouvrir/exercices/{chapter.id}">Faire les exercices corrigés</a> · '
+                         '<a href="/inscription">Garder ma progression</a></p>')
         description = f"{chapter.title} en {chapter.level} : {chapter.summary} Cours gratuit de {subject.name} sur ExoDéclic."
         return {"title": f"{chapter.title} — {subject.name} {chapter.level} | ExoDéclic",
                 "description": description[:225], "content": "".join(parts)}

@@ -1,16 +1,81 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BookOpenCheck, CheckCircle2, Dumbbell, Zap } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { api } from '../api';
 import { setPageSeo } from '../seo';
+import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
 import { LessonContent } from '../components/RichContent';
 
 export default function PublicExercisesChapter() {
- const { id }=useParams(); const [data,setData]=useState(null);
- useEffect(()=>{api(`/public/exercises/${id}`).then(ch=>{setData(ch);setPageSeo({title:`${ch.title} ${ch.level} : exercices corrigés gratuits | ExoDéclic`,description:`Exercices corrigés gratuits sur ${ch.title} en ${ch.level}. Entraîne-toi en ${ch.subject.name} avec ExoDéclic.`,pathname:`/decouvrir/exercices/${id}`});});},[id]);
- if(!data) return <div className="screen-center"><div className="loader"/></div>;
- return <div className="public-page"><header className="public-nav"><Link className="brand" to="/"><span className="brand-mark"><Zap size={21}/></span><span>ExoDéclic</span></Link><nav><Link to="/decouvrir/cours">Cours</Link><Link className="primary compact" to="/inscription">Créer mon compte</Link></nav></header><main className="public-content public-chapter"><Link className="back" to="/decouvrir/exercices"><ArrowLeft size={17}/> Tous les exercices corrigés</Link><header className="chapter-hero"><span className="subject-pill">{data.subject.emoji} {data.subject.name} • {data.level}</span><h1>Exercices corrigés : {data.title}</h1><p>{data.summary}</p><div className="course-kpis"><span>{data.exercise_count} exercices disponibles</span><span>Du facile au difficile</span></div></header>
- <section className="public-lessons"><div className="section-head"><div><h2><Dumbbell size={21}/> Exercices et corrections</h2><p>Voici une sélection gratuite. Essaie d'abord de résoudre chaque exercice avant d'ouvrir mentalement la correction.</p></div></div><div className="lesson-list">{data.exercises.map((ex,i)=><article className="lesson-card public-seo-exercise" key={ex.id}><div className="lesson-tag">Exercice {i+1} • {'★'.repeat(Math.max(1,Math.min(3,ex.difficulty||1)))}</div><h3>{ex.title}</h3><div className="seo-exercise-block"><strong>Énoncé</strong><LessonContent body={ex.statement}/></div><div className="seo-correction"><strong><CheckCircle2 size={17}/> Correction</strong><LessonContent body={ex.correction}/></div></article>)}</div></section>
- <section className="public-exercise-cta"><BookOpenCheck size={26}/><div><h2>Besoin de revoir le cours ?</h2><p>Retrouve la fiche de cours correspondante, puis crée ton compte gratuit pour faire tous les exercices et suivre ta progression.</p></div><div className="seo-cta-actions"><Link className="secondary" to={`/decouvrir/cours/${data.id}`}>Voir le cours</Link><Link className="primary" to="/inscription">Continuer gratuitement <ArrowRight size={17}/></Link></div></section></main><PublicFooter/></div>;
+  const { id } = useParams();
+  const [result, setResult] = useState(null);
+
+  useEffect(() => {
+    let current = true;
+    api(`/public/exercises/${id}`).then((chapter) => {
+      if (!current) return;
+      setResult({ id, chapter });
+      setPageSeo({
+        title: `${chapter.title} ${chapter.level} : exercices corrigés gratuits | ExoDéclic`,
+        description: `Exercices corrigés gratuits sur ${chapter.title} en ${chapter.level}. Entraîne-toi en ${chapter.subject.name} avec ExoDéclic.`,
+        pathname: `/decouvrir/exercices/${id}`,
+      });
+    }).catch(() => { if (current) setResult({ id, error: true }); });
+    return () => { current = false; };
+  }, [id]);
+
+  const data = result?.id === id ? result.chapter : null;
+  const error = result?.id === id && result.error;
+
+  return (
+    <div className="public-page cahier">
+      <CahierHeader />
+      <main className="cahier-main">
+        <Link className="cahier-text-link" to="/decouvrir/exercices"><ArrowLeft size={17} aria-hidden="true" /> Tous les exercices</Link>
+        {error ? <p role="status">Ce chapitre ne se charge pas. Réessaie ou choisis un autre chapitre.</p>
+          : !data ? <p role="status">Chargement des exercices…</p> : (
+            <>
+              <header className="cahier-exercise-intro">
+                <p className="cahier-eyebrow">{data.subject.name} / {data.level}</p>
+                <h1><span className="cahier-highlight">{data.title}</span></h1>
+                <p className="cahier-lead">{data.summary}</p>
+                <p className="cahier-exercise-count">{data.exercises.length} / {data.exercise_count} en accès libre</p>
+              </header>
+              <section aria-label="Exercices en accès libre" className="cahier-exercise-list">
+                {data.exercises.length === 0 && <p>Aucun exercice n’est disponible pour ce chapitre.</p>}
+                {data.exercises.map((exercise, index) => (
+                  <article className="cahier-exercise" key={exercise.id}>
+                    <div className="cahier-paper">
+                      <h2><span>EXERCICE {String(index + 1).padStart(2, '0')}</span></h2>
+                      <LessonContent body={exercise.statement} />
+                    </div>
+                    <div className="cahier-disclosures">
+                      {exercise.hint && (
+                        <details className="cahier-disclosure">
+                          <summary>Voir un indice</summary>
+                          <div className="cahier-disclosure-content"><LessonContent body={exercise.hint} /></div>
+                        </details>
+                      )}
+                      <details className="cahier-disclosure cahier-disclosure-primary">
+                        <summary>Voir la correction</summary>
+                        <div className="cahier-disclosure-content"><LessonContent body={exercise.correction} /></div>
+                      </details>
+                    </div>
+                  </article>
+                ))}
+              </section>
+              <section className="cahier-account">
+                <h2>Besoin de revoir le cours ?</h2>
+                <div className="cahier-actions">
+                  <Link className="cahier-text-link" to={`/decouvrir/cours/${data.id}`}>Voir le cours <ArrowRight size={17} aria-hidden="true" /></Link>
+                  <Link className="cahier-text-link" to="/inscription">Garder ma progression</Link>
+                </div>
+              </section>
+            </>
+          )}
+      </main>
+      <PublicFooter />
+    </div>
+  );
 }
