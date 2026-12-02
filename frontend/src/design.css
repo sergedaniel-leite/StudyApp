@@ -1,0 +1,4 @@
+/* Older feature/layout rules remain available below the Studio system. */
+@import './styles.css' layer(legacy);
+@import './cahier.css' layer(legacy);
+@import './studio.css';

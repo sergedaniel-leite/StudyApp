@@ -1,7 +1,8 @@
 import { setPageSeo } from '../seo';
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ShieldCheck, Zap } from 'lucide-react';
+import { ArrowLeft, ShieldCheck } from 'lucide-react';
+import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
 import { openCookiePreferences } from '../analytics';
 
@@ -16,10 +17,7 @@ export default function Privacy() {
 
   return (
     <div className="public-page">
-      <header className="public-nav">
-        <Link className="brand" to="/"><span className="brand-mark"><Zap size={21} /></span><span>ExoDéclic</span></Link>
-        <nav><Link to="/decouvrir/cours">Cours gratuits</Link><Link to="/connexion">Connexion</Link></nav>
-      </header>
+      <CahierHeader />
 
       <main className="public-content privacy-page">
         <Link className="back" to="/"><ArrowLeft size={17} /> Accueil</Link>

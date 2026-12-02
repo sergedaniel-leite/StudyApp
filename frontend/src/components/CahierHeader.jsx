@@ -1,14 +1,15 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
+import StudioBrand from './StudioBrand';
 
 export default function CahierHeader() {
   return (
-    <header className="cahier-header">
-      <Link to="/" className="cahier-wordmark">ExoDéclic</Link>
+    <header className="studio-public-header">
+      <StudioBrand />
       <nav aria-label="Navigation principale">
-        <Link to="/decouvrir/cours">Cours</Link>
-        <Link to="/decouvrir/exercices">Exercices</Link>
-        <Link to="/connexion">Connexion</Link>
+        <NavLink to="/decouvrir/cours">Cours</NavLink>
+        <NavLink to="/decouvrir/exercices">Exercices</NavLink>
+        <NavLink to="/connexion">Connexion</NavLink>
       </nav>
     </header>
   );

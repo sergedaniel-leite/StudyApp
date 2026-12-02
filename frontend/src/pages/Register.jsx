@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CheckCircle2, Zap } from 'lucide-react';
+import { CheckCircle2 } from 'lucide-react';
+import StudioBrand from '../components/StudioBrand';
 import { api } from '../api';
 import { useAuth } from '../App';
 import { appBadges } from '../subjectMeta';
@@ -49,13 +50,13 @@ export default function Register() {
 
       <div className="auth-panel">
         <form className="auth-card" onSubmit={submit} onFocus={() => { if (!startedTracked) { trackEvent('sign_up_started'); setStartedTracked(true); } }}>
-          <div className="brand auth-brand"><span className="brand-mark"><Zap size={20} /></span><span>ExoDéclic</span></div>
+          <StudioBrand className="auth-brand" />
           <h2>Créer mon compte</h2>
           <p className="muted">ExoDéclic accueille pour le moment les élèves de la 6e à la 3e. Le lycée arrivera plus tard.</p>
           {error && <div className="alert error">{error}</div>}
           <div className="form-grid">
             <label>Prénom<input required value={form.first_name} onChange={(e) => setForm({ ...form, first_name: e.target.value })} placeholder="Daniel" /></label>
-            <label>Classe<select value={form.level} onChange={(e) => setForm({ ...form, level: e.target.value })}>{levels.map((level) => <option key={level}>{level}</option>)}</select></label>
+            <label>Classe<select aria-label="Classe" value={form.level} onChange={(e) => setForm({ ...form, level: e.target.value })}>{levels.map((level) => <option key={level}>{level}</option>)}</select></label>
           </div>
           <label>Email<input type="email" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder="eleve@email.fr" /></label>
           <label>Mot de passe<input type="password" minLength="8" required value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} placeholder="8 caractères minimum" /></label>

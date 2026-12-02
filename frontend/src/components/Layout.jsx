@@ -2,16 +2,17 @@ import React, { useState } from 'react';
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
   BookOpenText, ChartNoAxesColumnIncreasing, Clock3, LogOut, MoonStar,
-  SunMedium, UserRound, Zap, Dumbbell, Sparkles, ShieldCheck, Award,
+  SunMedium, UserRound, Dumbbell, Sparkles, ShieldCheck, Award,
   House, Ellipsis, X, MessageCircleHeart,
 } from 'lucide-react';
+import StudioBrand from './StudioBrand';
 import { api } from '../api';
 import { useAuth, useTheme } from '../App';
 import { openCookiePreferences } from '../analytics';
 import { OPEN_FEEDBACK_EVENT } from './FeedbackWidget';
 
 const navItems = [
-  ['/dashboard', ChartNoAxesColumnIncreasing, 'Progression'],
+  ['/dashboard', ChartNoAxesColumnIncreasing, 'Accueil'],
   ['/seance', Sparkles, 'Séance du jour'],
   ['/cours', BookOpenText, 'Cours'],
   ['/exercices', Dumbbell, 'Exercices'],
@@ -24,7 +25,7 @@ const mobileItems = [
   ['/dashboard', House, 'Accueil'],
   ['/cours', BookOpenText, 'Cours'],
   ['/exercices', Dumbbell, 'Exercices'],
-  ['/recompenses', Award, 'Badges'],
+  ['/profil', UserRound, 'Profil'],
 ];
 
 export default function Layout() {
@@ -45,13 +46,13 @@ export default function Layout() {
     ...navItems,
     ...(user?.role === 'admin' ? [['/admin', ShieldCheck, 'Admin'], ['/admin/avis', MessageCircleHeart, 'Avis utilisateurs']] : []),
   ];
-  const moreActive = ['/seance', '/historique', '/profil', '/admin'].some((route) => location.pathname.startsWith(route));
+  const focusMode = /^\/exercice\/\d+\/?$/.test(location.pathname);
 
   return (
-    <div className="app-shell">
+    <div className={`app-shell${focusMode ? " studio-focus" : ""}`}>
       <aside className="sidebar">
         <div className="brand-row">
-          <div className="brand"><span className="brand-mark"><Zap size={21} /></span><span>ExoDéclic</span></div>
+          <StudioBrand to="/dashboard" />
           <button className="theme-toggle" onClick={toggleTheme} title="Changer de thème" aria-label="Changer de thème">
             {theme === 'dark' ? <SunMedium size={18} /> : <MoonStar size={18} />}
           </button>
@@ -73,10 +74,13 @@ export default function Layout() {
       </aside>
 
       <header className="mobile-app-header">
-        <NavLink className="brand" to="/dashboard"><span className="brand-mark"><Zap size={20} /></span><span>ExoDéclic</span></NavLink>
-        <button className="theme-toggle" onClick={toggleTheme} aria-label="Changer de thème" title="Changer de thème">
-          {theme === 'dark' ? <SunMedium size={19} /> : <MoonStar size={19} />}
-        </button>
+        <StudioBrand to="/dashboard" />
+        <div className="studio-header-actions">
+          <button className="theme-toggle" onClick={toggleTheme} aria-label="Changer de thème" title="Changer de thème">
+            {theme === 'dark' ? <SunMedium size={19} /> : <MoonStar size={19} />}
+          </button>
+          <button type="button" className="theme-toggle" onClick={() => setMoreOpen((open) => !open)} aria-label="Plus de pages" aria-expanded={moreOpen}><Ellipsis size={21} /></button>
+        </div>
       </header>
 
       <main className="main"><Outlet /></main>
@@ -93,9 +97,7 @@ export default function Layout() {
             <Icon size={21} /><span>{label}</span>
           </NavLink>
         ))}
-        <button type="button" className={`mobile-bottom-link ${moreOpen || moreActive ? 'active' : ''}`} onClick={() => setMoreOpen((open) => !open)} aria-label="Plus de pages" aria-expanded={moreOpen}>
-          <Ellipsis size={22} /><span>Plus</span>
-        </button>
+
       </nav>
 
       {moreOpen && <>

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { GraduationCap, Zap } from 'lucide-react';
+import { GraduationCap } from 'lucide-react';
+import StudioBrand from '../components/StudioBrand';
 import { api } from '../api';
 import { useAuth } from '../App';
 import { appBadges } from '../subjectMeta';
@@ -47,8 +48,8 @@ export default function Login() {
 
       <div className="auth-panel">
         <form className="auth-card" onSubmit={submit}>
-          <div className="brand auth-brand"><span className="brand-mark"><Zap size={20} /></span><span>ExoDéclic</span></div>
-          <h2>Bon retour 👋</h2>
+          <StudioBrand className="auth-brand" />
+          <h2>Connexion</h2>
           <p className="muted">Connecte-toi pour reprendre là où tu t'es arrêté.</p>
           {error && <div className="alert error">{error}</div>}
           <label>Email<input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="eleve@email.fr" /></label>

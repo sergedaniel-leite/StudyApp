@@ -54,9 +54,8 @@ export default function Exercise() {
       </div>
       <div className="exercise-shell">
         {fromSession && <div className="session-context"><Sparkles size={15} /> Ta séance du jour</div>}
-        <div className="exercise-meta"><span>{['Facile', 'Intermédiaire', 'Difficile'][data.difficulty - 1]}</span><span>{data.points} POINTS</span></div>
-        <h1>Exercice {ordinal}</h1>
-        <p className="exercise-detail-topic">{data.title.replace(/^Exercice \d+\s*[—·-]\s*/, '')}</p>
+        <div className="exercise-meta"><span>Exercice {ordinal}</span><span>{['Facile', 'Intermédiaire', 'Difficile'][data.difficulty - 1]}</span><span>{data.points} POINTS</span></div>
+        <h1>{data.title.replace(/^Exercice \d+\s*[—·-]\s*/, '') || `Exercice ${ordinal}`}</h1>
         <div className="v9-statement"><RichText text={data.statement} /><GeometryDiagram diagram={data.diagram} /></div>
 
         <form onSubmit={submit}>
@@ -77,21 +76,21 @@ export default function Exercise() {
             </label>
           )}
 
+          {error && <div className="alert error" role="alert">{error}</div>}
+          <button className="primary answer-button v9-submit" disabled={busy || !answer.trim()}>
+            {busy ? 'Vérification…' : <>Vérifier <ArrowRight size={18} /></>}
+          </button>
           {(data.hints?.length > 0) && <div className="v9-hint-panel">
-            <div className="v9-hint-header"><Lightbulb size={18} /><strong>Besoin d’aide ?</strong><span>{hintsShown}/{data.hints?.length || 0} étapes</span></div>
+            {hintsShown > 0 && <div className="v9-hint-header"><Lightbulb size={18} /><strong>Indices</strong><span>{hintsShown}/{data.hints.length}</span></div>}
             {(data.hints || []).slice(0, hintsShown).map((hint, index) => (
               <p key={index} className="v9-hint"><b>Étape {index + 1}.</b> <RichText text={hint} /></p>
             ))}
             {hintsShown < (data.hints?.length || 0) && (
               <button type="button" className="v9-hint-reveal" onClick={() => setHintsShown((count) => count + 1)}>
-                {hintsShown ? 'Guide-moi encore' : 'Guide-moi'} <ChevronDown size={15} />
+                {hintsShown ? 'Voir l’indice suivant' : 'Voir un indice'} <ChevronDown size={15} />
               </button>
             )}
           </div>}
-          {error && <div className="alert error" role="alert">{error}</div>}
-          <button className="primary answer-button v9-submit" disabled={busy || !answer.trim()}>
-            {busy ? 'Vérification…' : <>Valider et voir ma correction <ArrowRight size={18} /></>}
-          </button>
         </form>
       </div>
     </div>

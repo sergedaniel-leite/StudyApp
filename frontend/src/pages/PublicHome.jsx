@@ -6,9 +6,8 @@ import { setPageSeo } from '../seo';
 import { trackEvent } from '../analytics';
 import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
-import '../cahier.css';
 
-export const levels = ['6e', '5e', '4e', '3e'];
+const levels = ['6e', '5e', '4e', '3e'];
 
 export default function PublicHome() {
   const [level, setLevel] = useState('4e');
@@ -39,15 +38,8 @@ export default function PublicHome() {
         <section className="cahier-intro" aria-labelledby="cahier-title">
           <div>
             <p className="cahier-eyebrow">MATHS ET PHYSIQUE-CHIMIE AU COLLÈGE</p>
-            <h1 id="cahier-title">Révise à ton <span className="cahier-highlight">rythme</span></h1>
+            <h1 id="cahier-title">Révise à ton rythme</h1>
             <p className="cahier-lead">Choisis un chapitre et essaie un exercice corrigé. Pas besoin de compte pour commencer.</p>
-          </div>
-          <div className="cahier-sketch" aria-hidden="true">
-            <svg viewBox="0 0 170 130" fill="none">
-              <path d="M37 24V101H138L37 24Z M37 87H51V101" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
-              <text x="20" y="67">a</text><text x="85" y="120">b</text><text x="91" y="54">c</text>
-              <text x="74" y="25">c² = a² + b²</text>
-            </svg>
           </div>
         </section>
 

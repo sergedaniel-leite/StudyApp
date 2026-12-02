@@ -5,7 +5,6 @@ import {
   BookOpenText,
   CheckCircle2,
   Crown,
-  Compass,
   Dumbbell,
   Flame,
   Medal,
@@ -17,8 +16,6 @@ import {
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { api } from '../api';
-import DeclicMascot from '../components/DeclicMascot';
-import { getDeclicProgress } from '../components/declicLevels';
 import { getDashboardMission } from '../dashboardMission';
 
 const badgeIcons = {
@@ -85,7 +82,6 @@ export default function Dashboard() {
     }
   };
 
-  const declic = getDeclicProgress(data.stats.correct);
   const mission = getDashboardMission(session, data.recommended);
 
   const featuredBadges = [...data.badges]
@@ -101,49 +97,29 @@ export default function Dashboard() {
         </div>
       )}
 
-      <section className="dashboard-hero-card dashboard-hero-card-v108 dashboard-hero-simple">
-        <div className="dashboard-hero-copy dashboard-hero-copy-simple">
-          <h1>Bonjour {data.first_name} 👋</h1>
-          <Link className="primary hero-primary hero-continue" to="/seance">Continuer <ArrowRight size={20} /></Link>
-        </div>
-
-        <div className="hero-declic hero-declic-simple" aria-label="Déclic, ton compagnon ExoDéclic">
-          <div className="hero-declic-art"><DeclicMascot correct={data.stats.correct} compact /></div>
-        </div>
-      </section>
-
-      <section className="dashboard-subject-shortcuts" aria-label="Choisir une matière">
-        <Link className="dashboard-subject-card maths" to="/cours#mathematiques">
-          <span className="dashboard-subject-symbol">∠</span>
-          <strong>Maths</strong>
-          <ArrowRight size={21} />
-        </Link>
-        <Link className="dashboard-subject-card physics" to="/cours#physique-chimie">
-          <span className="dashboard-subject-symbol">⚗</span>
-          <strong>Physique-Chimie</strong>
-          <ArrowRight size={21} />
-        </Link>
-      </section>
-
-      <section className="mobile-stats-summary" aria-label="Résumé de ta progression">
-        <div className="mobile-stat-mini"><strong>{data.stats.correct}</strong><span>maîtrisés</span></div>
-        <div className="mobile-stat-mini"><strong>{data.stats.success_rate}%</strong><span>réussite</span></div>
-        <div className="mobile-stat-mini"><strong>{data.stats.streak} j</strong><span>série</span></div>
-      </section>
-
-      <section className={`dashboard-mission-card mission-${mission.status}`} aria-labelledby="dashboard-mission-title">
-        <div className="dashboard-mission-icon"><Compass size={24} /></div>
-        <div className="dashboard-mission-content">
-          <span className="eyebrow">TA PROCHAINE MISSION · {mission.meta}</span>
+      <header className="studio-dashboard-intro">
+        <p className="eyebrow">MON ESPACE</p>
+        <h1>Bonjour {data.first_name}</h1>
+      </header>
+      <section className={`studio-resume mission-${mission.status}`} aria-labelledby="dashboard-mission-title">
+        <div>
+          <span className="studio-resume-label">{mission.status === 'exercise' ? 'À REPRENDRE' : 'MA SÉANCE'}</span>
           <h2 id="dashboard-mission-title">{mission.title}</h2>
           <p>{mission.detail}</p>
-          {mission.status === 'exercise' && (
-            <div className="dashboard-mission-track" role="progressbar" aria-label="Exercices réalisés dans la séance du jour" aria-valuemin={0} aria-valuemax={100} aria-valuenow={mission.percent}>
+          {mission.status === 'exercise' && <>
+            <small>{mission.meta}</small>
+            <div className="studio-resume-progress" role="progressbar" aria-label="Progression de la séance" aria-valuenow={mission.percent}>
               <span style={{ width: `${mission.percent}%` }} />
             </div>
-          )}
+          </>}
         </div>
-        <Link className="primary dashboard-mission-action" to={mission.url}>{mission.action} <ArrowRight size={17} /></Link>
+        <Link className="primary studio-resume-cta" to={mission.url}>{mission.status === 'exercise' ? 'Continuer' : mission.action} <ArrowRight size={19} /></Link>
+      </section>
+
+      <section className="studio-dashboard-links" aria-label="Mes chapitres">
+        <h2>Mes chapitres</h2>
+        <Link to="/cours#mathematiques">Maths <ArrowRight size={19} /></Link>
+        <Link to="/cours#physique-chimie">Physique-chimie <ArrowRight size={19} /></Link>
       </section>
 
       <div className="stats-grid dashboard-stats">

@@ -1,8 +1,10 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowRight, CheckCircle2, Dumbbell, Filter, RotateCcw, Target, XCircle } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Dumbbell, Filter, RotateCcw, Search, Target, XCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { api } from '../api';
 import { getSubjectMeta } from '../subjectMeta';
+
+const searchable = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 const statusLabels = {
   all: 'Tous',
@@ -13,6 +15,7 @@ const statusLabels = {
 
 export default function ExercisesLibrary() {
   const [data, setData] = useState(null);
+  const [query, setQuery] = useState('');
   const [filters, setFilters] = useState({ subject: 'all', chapter: 'all', difficulty: 'all', status: 'all' });
 
   useEffect(() => {
@@ -37,14 +40,16 @@ export default function ExercisesLibrary() {
 
   const filtered = useMemo(() => {
     if (!data) return [];
+    const search = searchable(query.trim());
     return data.filter((exercise) => {
+      if (search && !searchable(`${exercise.title} ${exercise.chapter.title}`).includes(search)) return false;
       if (filters.subject !== 'all' && exercise.subject.slug !== filters.subject) return false;
       if (filters.chapter !== 'all' && String(exercise.chapter.id) !== String(filters.chapter)) return false;
       if (filters.difficulty !== 'all' && String(exercise.difficulty) !== String(filters.difficulty)) return false;
       if (filters.status !== 'all' && exercise.status !== filters.status) return false;
       return true;
     }).sort((a, b) => (a.chapter.id - b.chapter.id) || (a.difficulty - b.difficulty) || ((a.order_index ?? 0) - (b.order_index ?? 0)) || (a.id - b.id));
-  }, [data, filters]);
+  }, [data, filters, query]);
 
   if (!data) return <div className="loader-page"><div className="loader" /></div>;
 
@@ -56,7 +61,10 @@ export default function ExercisesLibrary() {
     exerciseNumber.set(exercise.id, next);
   }
 
-  const reset = () => setFilters({ subject: 'all', chapter: 'all', difficulty: 'all', status: 'all' });
+  const reset = () => {
+    setQuery('');
+    setFilters({ subject: 'all', chapter: 'all', difficulty: 'all', status: 'all' });
+  };
 
   return (
     <>
@@ -69,6 +77,10 @@ export default function ExercisesLibrary() {
         <Link className="primary compact" to="/seance">Séance du jour <ArrowRight size={17} /></Link>
       </header>
 
+      <label className="studio-search studio-exercise-search">
+        <Search size={20} aria-hidden="true" />
+        <input aria-label="Rechercher un exercice" placeholder="Rechercher un exercice" value={query} onChange={(event) => setQuery(event.target.value)} />
+      </label>
       <section className="filter-card">
         <div className="filter-title"><Filter size={18} /><strong>Filtres</strong><span>{filtered.length} exercice{filtered.length > 1 ? 's' : ''}</span></div>
         <div className="filter-grid">
