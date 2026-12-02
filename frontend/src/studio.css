@@ -1,26 +1,26 @@
-/* Parcours: shared public, account, learner and admin design tokens. */
+/* Papier & Cobalt: shared public, learner and admin theme. */
 :root {
   color-scheme: light;
-  --studio-accent: #075c40;
-  --studio-action: #075c40;
-  --studio-action-hover: #06442f;
+  --studio-accent: #2449c5;
+  --studio-action: #2449c5;
+  --studio-action-hover: #193ba5;
   --studio-action-text: #fff;
-  --studio-navy: #093e31;
-  --studio-keyline: #d4e6de;
-  --ink: #142b25;
-  --text: #142b25;
-  --muted: #45635a;
-  --surface: #fff;
+  --studio-navy: #252730;
+  --studio-keyline: #dbdfe7;
+  --ink: #19202b;
+  --text: #19202b;
+  --muted: #526073;
+  --surface: #f6f7f9;
   --card: #fff;
-  --surface-2: #eaf6f0;
-  --soft: #f3faf6;
+  --surface-2: #edf0f4;
+  --soft: #f6f7f9;
   --line: var(--studio-keyline);
-  --line-strong: #94b8a9;
-  --sidebar-bg: #f3faf6;
+  --line-strong: #818b9d;
+  --sidebar-bg: #f6f7f9;
   --shadow: none;
   --purple: var(--studio-accent); /* Compatibility with existing components. */
   --purple2: var(--studio-action-hover);
-  --purple-soft: #dcf5e9;
+  --purple-soft: #eaf0ff;
   --course-accent: var(--text);
   --practice-accent: var(--studio-accent);
   --course-bg: var(--surface-2);
@@ -39,20 +39,22 @@
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --studio-accent: #91dfbe;
-  --studio-action: #075c40;
-  --studio-action-hover: #06442f;
-  --studio-keyline: #335a4e;
-  --ink: #effbf5;
-  --text: #effbf5;
-  --muted: #bdd8cd;
-  --surface: #10251f;
-  --card: #17332a;
-  --surface-2: #1d3d33;
-  --soft: #204438;
-  --line-strong: #779c8e;
-  --sidebar-bg: #10251f;
-  --purple-soft: #214d3d;
+  --studio-accent: #9eb4ff;
+  --studio-action: #9eb4ff;
+  --studio-action-hover: #bfcdff;
+  --studio-action-text: #141c32;
+  --studio-navy: #1c1d22;
+  --studio-keyline: #383a44;
+  --ink: #f3f4f7;
+  --text: #f3f4f7;
+  --muted: #b9bbc4;
+  --surface: #121316;
+  --card: #1c1d22;
+  --surface-2: #24262e;
+  --soft: #24262e;
+  --line-strong: #747888;
+  --sidebar-bg: #121316;
+  --purple-soft: #252d43;
   --green: #8be1b9;
   --green-bg: #183b35;
   --red: #ffa9b1;
@@ -83,8 +85,8 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 .studio-brand svg { color: var(--studio-accent); }
 .studio-public-header {
   min-height: 67px; padding: 8px max(16px, calc((100% - 1040px) / 2));
-  border-bottom: 1px solid var(--line); display: flex; justify-content: space-between;
-  align-items: center; flex-wrap: wrap; gap: 2px 24px; background: var(--card);
+  border-bottom: 1px solid var(--line); display: grid; grid-template-columns: minmax(0,1fr) auto auto;
+  align-items: center; gap: 2px 24px; background: var(--card);
 }
 .studio-public-header nav, .studio-header-actions { display: flex; align-items: center; gap: 16px; }
 .studio-public-header nav a {
@@ -93,6 +95,12 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 }
 .studio-public-header nav a.active { color: var(--studio-accent); border-bottom-color: var(--studio-accent); }
 .studio-public-header nav a:hover { color: var(--studio-accent); }
+.studio-public-header .theme-toggle { width: 44px; height: 44px; color: var(--text); justify-self: end; }
+@media (max-width: 460px) {
+  .studio-public-header { grid-template-columns: minmax(0,1fr) auto; }
+  .studio-public-header nav { grid-row: 2; grid-column: 1 / -1; }
+  .studio-public-header .theme-toggle { grid-row: 1; grid-column: 2; }
+}
 .public-content, .cahier .cahier-main, .studio-content {
   width: min(100% - 32px, 950px); padding: clamp(24px, 5vw, 58px) 0 64px; margin-inline: auto;
 }
@@ -155,7 +163,7 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 .cahier-paper, .cahier-disclosure-content { background: var(--card); border-radius: 9px; }
 .cahier-paper { border: 0; padding-block: 22px; background-image: none; }
 .cahier-paper h2 span { color: var(--text); background: var(--surface-2); border-radius: 5px; padding: 5px 8px; }
-.cahier-exercise { padding: 12px 12px 20px; border: 1px solid var(--line); border-radius: 11px; }
+.cahier-exercise { background: var(--surface-2); padding: 12px 12px 20px; border: 1px solid var(--line); border-radius: 11px; }
 .cahier-disclosure summary { border-radius: 9px; padding-inline: 12px; }
 .cahier-disclosure-primary summary { background: var(--studio-action); border-color: var(--studio-action); color: var(--studio-action-text); }
 .cahier-disclosure-primary summary:hover { background: var(--studio-action-hover); }
@@ -178,12 +186,12 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 .cahier .chapter-hero p, .chapter-hero p { color: var(--muted); }
 .auth-visual { background: var(--studio-navy); color: #fff; }
 .auth-visual::after { display: none; }
-.auth-copy :is(.eyebrow, p) { color: #def5e9; }
+.auth-copy :is(.eyebrow, p) { color: #e6ebff; }
 .auth-panel { background: var(--card); }
 .auth-card h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); }
 .auth-brand { margin-bottom: 24px; }
-.auth-copy .info-badge, .auth-copy .mini-stat { background: #164f3f; border-color: #648c7c; color: #fff; }
-.auth-copy .mini-stat span, .auth-copy .info-badge span { color: #def5e9; }
+.auth-copy .info-badge, .auth-copy .mini-stat { background: #353947; border-color: #636d86; color: #fff; }
+.auth-copy .mini-stat span, .auth-copy .info-badge span { color: #e6ebff; }
 .auth-page .auth-switch a { color: var(--studio-accent); }
 .sidebar { background: var(--sidebar-bg); border-color: var(--line); box-shadow: none; }
 .sidebar .brand, .sidebar .theme-toggle, .sidebar .nav-item, .sidebar .sidebar-user,
@@ -204,15 +212,15 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 .studio-dashboard-intro { margin: 0 0 19px; }
 .studio-dashboard-intro .eyebrow { margin: 0 0 9px; }
 .studio-resume {
-  background: var(--studio-navy); color: #fff; padding: clamp(18px, 4vw, 32px); border-radius: 12px;
+  background: var(--purple-soft); color: var(--text); border: 1px solid var(--line); padding: clamp(18px, 4vw, 32px); border-radius: 12px;
   display: grid; align-items: end; grid-template-columns: minmax(0,1fr) auto; gap: 15px 28px;
 }
-.studio-resume-label { display: inline-flex; font-weight: 800; font-size: .72rem; letter-spacing: .08em; color: #093e31; background: #def5e9; border-radius: 6px; padding: 5px 8px; }
-.studio-resume h2 { color: #fff; margin: 10px 0 5px; font-size: clamp(1.5rem,4vw,2.2rem); }
-.studio-resume p { margin: 0 0 8px; color: #def5e9; }
-.studio-resume small { color: #def5e9; }
-.studio-resume-progress { height: 7px; margin-top: 9px; border-radius: 999px; overflow: hidden; background: #4d7868; }
-.studio-resume-progress span { display: block; height: 100%; background: #96e5bf; }
+.studio-resume-label { display: inline-flex; font-weight: 800; font-size: .72rem; letter-spacing: .08em; color: var(--studio-accent); background: var(--card); border-radius: 6px; padding: 5px 8px; }
+.studio-resume h2 { color: var(--text); margin: 10px 0 5px; font-size: clamp(1.5rem,4vw,2.2rem); }
+.studio-resume p { margin: 0 0 8px; color: var(--muted); }
+.studio-resume small { color: var(--muted); }
+.studio-resume-progress { height: 7px; margin-top: 9px; border-radius: 999px; overflow: hidden; background: var(--card); }
+.studio-resume-progress span { display: block; height: 100%; background: var(--studio-accent); }
 .studio-resume-cta { min-width: 140px; }
 .studio-dashboard-links { margin: 25px 0 24px; }
 .studio-dashboard-links h2 { margin: 0 0 5px; }
@@ -301,10 +309,9 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 }
 .admin-row-main .subject-pill { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 
-/* Parcours: quiet mint surfaces and a continuous chapter track. */
+/* Parcours: neutral surfaces and a continuous chapter track. */
 .parcours-hero {
   background: var(--surface-2);
-  background-image: radial-gradient(ellipse at 115% 0%, var(--purple-soft), transparent 70%);
   border: 1px solid var(--line);
   padding: clamp(18px, 5vw, 36px);
   border-radius: 22px;
@@ -318,7 +325,7 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
   background: var(--card); padding: 6px 15px; text-decoration: none;
 }
 .parcours-levels a:hover { background: var(--surface-2); }
-.parcours-levels a[aria-current] { background: var(--studio-action); color: #fff; border-color: var(--studio-action); }
+.parcours-levels a[aria-current] { background: var(--studio-action); color: var(--studio-action-text); border-color: var(--studio-action); }
 .parcours-preview-title { margin: 26px 0 8px; }
 .parcours-subject, .parcours-dashboard { margin-block: 24px 32px; }
 .parcours-track { list-style: none; padding: 0; margin: 16px 0 0; }
@@ -336,7 +343,7 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 .parcours-card h3 { margin: 0 0 5px; font-size: 1.1rem; }
 .parcours-card p { margin: 0; color: var(--muted); line-height: 1.45; }
 .parcours-stop.is-current .parcours-card { background: var(--purple-soft); border-color: var(--line-strong); }
-.parcours-stop.is-done .parcours-node, .parcours-stop.is-current .parcours-node { background: var(--studio-action); color: #fff; }
+.parcours-stop.is-done .parcours-node, .parcours-stop.is-current .parcours-node { background: var(--studio-action); color: var(--studio-action-text); }
 .parcours-card-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-decoration: none; }
 .parcours-card-link svg { flex: none; color: var(--studio-accent); }
 .parcours-card-link:hover { border-color: var(--studio-accent); }
@@ -361,3 +368,24 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
   .chapter-layout { grid-template-columns: minmax(0,1fr); }
 }
 #chapter-progress, #le-cours, #exercices-libres, #premier-corrige { scroll-margin-top: 85px; }
+
+.fraction-practice {
+  margin-block: 20px 24px; padding: clamp(16px,4vw,25px); min-width: 0;
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px; scroll-margin-top: 85px;
+}
+.fraction-practice h2 { margin: 4px 0 8px; }
+.fraction-practice p { color: var(--muted); }
+.fraction-practice .formula-block { overflow: auto; margin-block: 15px; color: var(--text); }
+.fraction-practice form label { display: block; font-weight: 750; margin-bottom: 6px; }
+.fraction-practice-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.fraction-practice-controls input {
+  flex: 1 1 160px; width: min(100%,160px); min-width: 0; min-height: 46px; padding: 8px 11px;
+  color: var(--text); background: var(--surface); border: 1px solid var(--line-strong); border-radius: 9px;
+}
+.fraction-practice-controls input::placeholder { color: var(--muted); }
+.fraction-practice-controls button { flex: 1 1 auto; }
+.fraction-feedback:not(.is-idle) { display: flex; align-items: center; gap: 7px; padding: 10px 0; font-weight: 750; color: var(--text); }
+.fraction-feedback.is-correct { color: var(--studio-accent); }
+.fraction-feedback:is(.is-zero,.is-format) { color: var(--red); }
+.fraction-practice > details, .fraction-method { margin-top: 10px; padding: 10px; background: var(--surface-2); border-radius: 9px; }
+.fraction-practice-next { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }

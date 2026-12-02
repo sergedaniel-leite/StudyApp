@@ -5,6 +5,7 @@ import { api } from '../api';
 import { setPageSeo } from '../seo';
 import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
+import PublicFractionPractice from '../components/PublicFractionPractice';
 import { LessonContent } from '../components/RichContent';
 
 export default function PublicExercisesChapter() {
@@ -27,6 +28,8 @@ export default function PublicExercisesChapter() {
 
   const data = result?.id === id ? result.chapter : null;
   const error = result?.id === id && result.error;
+  // Pilot only: the existing 4e maths chapter on fractions in production.
+  const fractionPilot = data?.id === 27 && data.level === '4e' && data.subject.slug === 'mathematiques';
 
   return (
     <div className="public-page cahier">
@@ -42,7 +45,7 @@ export default function PublicExercisesChapter() {
                 <p className="cahier-lead">{data.summary}</p>
                 <nav className="parcours-chapter-steps" aria-label="Étapes du chapitre">
                   <Link to={`/decouvrir/cours/${data.id}`}><span>1</span><strong>Comprendre</strong><small>Revoir le cours</small></Link>
-                  <a href="#exercices-libres"><span>2</span><strong>S’entraîner</strong><small>Faire les exercices</small></a>
+                  <a href={fractionPilot ? "#exercice-interactif" : "#exercices-libres"}><span>2</span><strong>S’entraîner</strong><small>Faire les exercices</small></a>
                   <a href="#premier-corrige" onClick={() => {
                     const correction = document.getElementById('premier-corrige');
                     if (correction) correction.open = true;
@@ -51,6 +54,7 @@ export default function PublicExercisesChapter() {
                 <Link className="cahier-text-link" to={`/college/${data.level}`}>Tous les chapitres de {data.level}</Link>
                 <p className="cahier-exercise-count">{data.exercises.length} / {data.exercise_count} en accès libre</p>
               </header>
+              {fractionPilot && <PublicFractionPractice />}
               <section id="exercices-libres" aria-label="Exercices en accès libre" className="cahier-exercise-list">
                 {data.exercises.length === 0 && <p>Aucun exercice n’est disponible pour ce chapitre.</p>}
                 {data.exercises.map((exercise, index) => (
