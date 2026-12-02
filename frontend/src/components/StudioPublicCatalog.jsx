@@ -6,6 +6,7 @@ import { trackEvent } from '../analytics';
 import PublicFooter from './PublicFooter';
 import CahierHeader from './CahierHeader';
 import StudioCatalog from './StudioCatalog';
+import LevelLinks from './LevelLinks';
 
 export default function StudioPublicCatalog({ practice = false }) {
   const [data, setData] = useState(null);
@@ -41,6 +42,7 @@ export default function StudioPublicCatalog({ practice = false }) {
         <h1>{practice ? 'Exercices' : 'Cours'}</h1>
         <p>{practice ? 'Choisis un chapitre, entraîne-toi et ouvre le corrigé quand tu es prêt.' : 'Retrouve les notions essentielles par classe et par matière.'}</p>
       </header>
+      <LevelLinks />
       <StudioCatalog data={data} error={error} initialLevel={initialLevel} publicView practice={practice}
         destination={(chapter) => `/decouvrir/${practice ? 'exercices' : 'cours'}/${chapter.id}`}
         onOpen={practice ? undefined : (chapter, subject) => trackEvent('course_opened', { chapter_id: chapter.id, subject })} />

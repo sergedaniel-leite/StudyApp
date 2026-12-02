@@ -1,0 +1,66 @@
+import React, { useEffect, useState } from 'react';
+import { Link, useParams } from 'react-router-dom';
+import { ArrowRight, BookOpenText, Dumbbell } from 'lucide-react';
+import { api } from '../api';
+import { setPageSeo } from '../seo';
+import CahierHeader from '../components/CahierHeader';
+import PublicFooter from '../components/PublicFooter';
+
+import LevelLinks, { levels } from '../components/LevelLinks';
+
+export default function PublicLevel() {
+  const { level } = useParams();
+  const [catalog, setCatalog] = useState(null);
+  const [error, setError] = useState(false);
+  const valid = levels.includes(level);
+  const title = `Maths ${level} : cours et exercices corrigés`;
+  const description = `Révise les maths en ${level} : retrouve les cours et les exercices corrigés disponibles par chapitre, sans compte. Découvre aussi la physique-chimie.`;
+
+  useEffect(() => {
+    if (!valid) return;
+    let active = true;
+    api('/public/catalog').then((items) => { if (active) setCatalog(items); })
+      .catch(() => { if (active) setError(true); });
+    return () => { active = false; };
+  }, [valid]);
+
+  useEffect(() => {
+    if (valid) setPageSeo({ title: `${title} | ExoDéclic`, description, pathname: `/college/${level}` });
+  }, [description, level, title, valid]);
+
+  const subjects = (catalog ?? []).map((subject) => ({
+    ...subject, chapters: subject.chapters.filter((chapter) => chapter.level === level),
+  })).filter((subject) => subject.chapters.length);
+
+  return <div className="public-page studio-public">
+    <CahierHeader />
+    <main className="public-content studio-content">
+      <header className="studio-page-intro parcours-hero">
+        <p className="eyebrow">LE PARCOURS COLLÈGE</p>
+        <h1>{valid ? title : 'Classe introuvable'}</h1>
+        {valid && <p>Choisis un chapitre pour lire le cours ou essayer un exercice corrigé. Pas besoin de compte pour commencer.</p>}
+      </header>
+      <LevelLinks active={level} />
+      {valid && (error ? <p role="status">Le catalogue ne se charge pas. Réessaie dans un instant.</p>
+        : !catalog ? <p role="status">Chargement des chapitres…</p>
+        : !subjects.length ? <p>Aucun chapitre disponible pour le moment.</p>
+        : subjects.map((subject) => <section key={subject.slug} className="parcours-subject">
+          <h2>{subject.name} · {level}</h2>
+          <ol className="parcours-track">
+            {subject.chapters.map((chapter, i) => <li key={chapter.id} className="parcours-stop">
+              <span className="parcours-node" aria-hidden="true">{i + 1}</span>
+              <article className="parcours-card">
+                <h3>{chapter.title}</h3>
+                <p>{chapter.summary}</p>
+                <div className="parcours-actions">
+                  <Link to={`/decouvrir/cours/${chapter.id}`} aria-label={`Lire le cours : ${chapter.title}`}><BookOpenText size={17} aria-hidden="true" /> Lire le cours</Link>
+                  {chapter.exercise_count > 0 && <Link to={`/decouvrir/exercices/${chapter.id}`} aria-label={`Exercices corrigés : ${chapter.title}`}><Dumbbell size={17} aria-hidden="true" /> Exercices corrigés <ArrowRight size={16} aria-hidden="true" /></Link>}
+                </div>
+              </article>
+            </li>)}
+          </ol>
+        </section>))}
+    </main>
+    <PublicFooter />
+  </div>;
+}

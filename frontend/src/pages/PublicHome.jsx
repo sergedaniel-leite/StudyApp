@@ -6,8 +6,7 @@ import { setPageSeo } from '../seo';
 import { trackEvent } from '../analytics';
 import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
-
-const levels = ['6e', '5e', '4e', '3e'];
+import LevelLinks, { levels } from '../components/LevelLinks';
 
 export default function PublicHome() {
   const [level, setLevel] = useState('4e');
@@ -18,7 +17,7 @@ export default function PublicHome() {
   useEffect(() => {
     setPageSeo({
       title: 'ExoDéclic — Cours et exercices corrigés du collège',
-      description: 'Cours gratuits et exercices corrigés de maths et physique-chimie pour la 6e, 5e, 4e et 3e. Révise à ton rythme avec ExoDéclic.',
+      description: 'Cours gratuits et exercices corrigés de maths et physique-chimie pour la 6e, 5e, 4e et 3e. Un chapitre à la fois avec ExoDéclic.',
       pathname: '/',
     });
     let active = true;
@@ -35,17 +34,19 @@ export default function PublicHome() {
     <div className="public-page cahier">
       <CahierHeader />
       <main className="cahier-main">
-        <section className="cahier-intro" aria-labelledby="cahier-title">
+        <section className="cahier-intro parcours-hero" aria-labelledby="cahier-title">
           <div>
             <p className="cahier-eyebrow">MATHS ET PHYSIQUE-CHIMIE AU COLLÈGE</p>
-            <h1 id="cahier-title">Révise à ton rythme</h1>
+            <h1 id="cahier-title">Un chapitre à la fois</h1>
             <p className="cahier-lead">Choisis un chapitre et essaie un exercice corrigé. Pas besoin de compte pour commencer.</p>
           </div>
         </section>
 
         <section className="cahier-picker" aria-labelledby="cahier-level">
           <h2 id="cahier-level">Choisis ta classe</h2>
-          <div className="cahier-switch" role="group" aria-labelledby="cahier-level">
+          <LevelLinks />
+          <h3 className="parcours-preview-title">Aperçu des exercices</h3>
+          <div className="cahier-switch" role="group" aria-label="Classe de l’aperçu">
             {levels.map((item) => <button key={item} type="button" aria-pressed={level === item} onClick={() => setLevel(item)}>{item}</button>)}
           </div>
           <div className="cahier-subjects" role="group" aria-label="Matière">
@@ -63,7 +64,7 @@ export default function PublicHome() {
                 </Link></li>
               ))}
             </ul>}
-          <Link className="cahier-text-link" to={`/decouvrir/cours?niveau=${encodeURIComponent(level)}`}>Tous les cours de {level} <ArrowRight size={17} aria-hidden="true" /></Link>
+          <Link className="cahier-text-link" to={`/college/${level}`}>Tous les chapitres de {level} <ArrowRight size={17} aria-hidden="true" /></Link>
         </section>
         <section className="cahier-account" aria-labelledby="cahier-account-title">
           <h2 id="cahier-account-title">Tu veux garder ta progression ?</h2>

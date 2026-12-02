@@ -1,4 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ExoDéclic">
-  <rect width="64" height="64" rx="13" fill="#151d2c"/>
-  <path d="M15 46 32 25m0 13 17-21" fill="none" stroke="#fd866a" stroke-linecap="round" stroke-width="8"/>
+  <rect width="64" height="64" rx="13" fill="#075438"/>
+  <path d="M15 46 32 25m0 13 17-21" fill="none" stroke="#b6efd8" stroke-linecap="round" stroke-width="8"/>
 </svg>

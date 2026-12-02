@@ -33,7 +33,7 @@ from .schemas import (
 )
 from .security import create_session, delete_current_session, get_current_user, hash_password, verify_password
 from .seed import seed
-from .public_seo import document_context, public_exercise_hint, render_index
+from .public_seo import COLLEGE_LEVELS, document_context, public_exercise_hint, render_index
 
 ALLOWED_SUBJECT_SLUGS = ("mathematiques", "physique-chimie")
 
@@ -336,6 +336,7 @@ def sitemap_xml(db: Session = Depends(get_db)):
         if subject_ids else []
     )
     urls = [f"{base}/", f"{base}/decouvrir/cours", f"{base}/decouvrir/exercices", f"{base}/confidentialite"]
+    urls += [f"{base}/college/{level}" for level in COLLEGE_LEVELS]
     urls += [f"{base}/decouvrir/cours/{chapter.id}" for chapter in chapters]
     urls += [f"{base}/decouvrir/exercices/{chapter.id}" for chapter in chapters if db.query(Exercise).filter(Exercise.chapter_id == chapter.id).count()]
     rows = "".join(f"<url><loc>{url}</loc></url>" for url in urls)
@@ -1229,8 +1230,8 @@ if _static_dir and _static_dir.exists():
         normalized_path = "/" + full_path.strip("/") if full_path.strip("/") else "/"
         with SessionLocal() as db:
             context = document_context(normalized_path, db)
-        if normalized_path.startswith("/decouvrir/cours/") and context is None:
-            raise HTTPException(404, "Cours introuvable")
+        if normalized_path.startswith(("/decouvrir/cours/", "/decouvrir/exercices/", "/college/")) and context is None:
+            raise HTTPException(404, "Page introuvable")
         base = settings.site_url.rstrip("/")
         html_page = render_index((_static_dir / "index.html").read_text(encoding="utf-8"), context,
                                  base + normalized_path if normalized_path != "/" else base + "/", normalized_path)

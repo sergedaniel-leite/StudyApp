@@ -32,8 +32,8 @@ export default function PublicChapter() {
     <div className="public-page cahier">
       <CahierHeader />
       <main className="public-content public-chapter cahier-main">
-        <Link className="back" to="/decouvrir/cours"><ArrowLeft size={17} /> Tous les cours gratuits</Link>
-        <header className="chapter-hero">
+        <Link className="back" to={`/college/${data.level}`}><ArrowLeft size={17} /> Tous les chapitres de {data.level}</Link>
+        <header className="chapter-hero parcours-hero">
           <div className={`chapter-hero-split ${illustration ? 'with-visual' : ''}`}>
             <div>
               <span className="subject-pill">{data.subject.emoji} {data.subject.name} • {data.level}</span>
@@ -46,8 +46,12 @@ export default function PublicChapter() {
               </div>
             )}
           </div>
+          <nav className="parcours-chapter-steps" aria-label="Étapes du chapitre">
+            <a href="#le-cours"><span>1</span><strong>Comprendre</strong><small>Lire le cours</small></a>
+            {data.exercise_count > 0 && <Link to={`/decouvrir/exercices/${data.id}`}><span>2</span><strong>S’entraîner</strong><small>Exercices corrigés</small></Link>}
+          </nav>
         </header>
-        <section className="public-lessons">
+        <section id="le-cours" className="public-lessons">
           <div className="section-head"><div><h2><BookOpenCheck size={21} /> Le cours</h2><p>Les notions essentielles à connaître.</p></div></div>
           <div className="lesson-list">{data.lessons.map((lesson) => <article className="lesson-card" key={lesson.id}><div className="lesson-tag">Fiche cours</div><h3>{lesson.title}</h3><LessonContent body={lesson.body} /></article>)}</div>
         </section>

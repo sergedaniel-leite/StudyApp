@@ -8,7 +8,6 @@ import {
   Dumbbell,
   Gauge,
   RotateCcw,
-  ScrollText,
   Sparkles,
 } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
@@ -119,22 +118,11 @@ export default function Chapter() {
           <div className="bar"><span style={{ width: `${data.progress.percent}%` }} /></div>
         </div>
 
-        <div className="mode-switch">
-          <a href="#course-zone" className="mode-card course">
-            <ScrollText size={18} />
-            <div>
-              <strong>Partie cours</strong>
-              <span>Lire les rappels et les méthodes</span>
-            </div>
-          </a>
-          <a href="#exercise-zone" className="mode-card practice">
-            <Dumbbell size={18} />
-            <div>
-              <strong>Partie exercices</strong>
-              <span>S'entraîner avec correction</span>
-            </div>
-          </a>
-        </div>
+        <nav className="parcours-chapter-steps" aria-label="Étapes du chapitre">
+          <a href="#course-zone"><span>1</span><strong>Comprendre</strong><small>Lire le cours</small></a>
+          <a href="#exercise-zone"><span>2</span><strong>S’entraîner</strong><small>Faire les exercices</small></a>
+          <a href="#chapter-progress"><span>3</span><strong>Vérifier</strong><small>Faire le point</small></a>
+        </nav>
       </header>
 
       <div className="chapter-layout">
@@ -165,7 +153,7 @@ export default function Chapter() {
               </div>
             </div>
 
-            <div className="chapter-exercise-summary">
+            <div id="chapter-progress" className="chapter-exercise-summary" aria-label="Bilan des exercices">
               <div className="summary-stat success">
                 <CheckCircle2 size={18} />
                 <div><strong>{summary.success}</strong><span>réussis</span></div>

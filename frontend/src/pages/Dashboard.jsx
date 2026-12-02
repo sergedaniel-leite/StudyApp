@@ -116,6 +116,33 @@ export default function Dashboard() {
         <Link className="primary studio-resume-cta" to={mission.url}>{mission.status === 'exercise' ? 'Continuer' : mission.action} <ArrowRight size={19} /></Link>
       </section>
 
+      <section className="parcours-dashboard" aria-labelledby="parcours-dashboard-title">
+        <header className="parcours-hero">
+          <p className="eyebrow">MES RÉVISIONS · {data.level}</p>
+          <h2 id="parcours-dashboard-title">Mon parcours</h2>
+          <p>{data.chapters.filter((chapter) => chapter.total > 0 && chapter.correct === chapter.total).length} chapitre(s) maîtrisé(s)</p>
+        </header>
+        <ol className="parcours-track">
+          {[...data.chapters].filter((chapter) => chapter.total > 0).sort((a, b) => {
+            const priority = (chapter) => chapter.completed > 0 && chapter.correct < chapter.total ? 0
+              : chapter.chapter_id === data.recommended?.chapter_id ? 1 : chapter.correct === chapter.total ? 2 : 3;
+            return priority(a) - priority(b);
+          }).slice(0, 5).map((chapter) => {
+            const done = chapter.correct === chapter.total;
+            const active = !done && chapter.completed > 0;
+            const status = done ? 'Maîtrisé' : active ? 'En cours' : 'À découvrir';
+            return <li key={chapter.chapter_id} className={`parcours-stop ${done ? 'is-done' : active ? 'is-current' : ''}`}>
+              <span className="parcours-node" aria-hidden="true">{done ? '✓' : active ? '●' : '○'}</span>
+              <Link to={`/chapitre/${chapter.chapter_id}`} className="parcours-card parcours-card-link">
+                <div><h3>{chapter.title}</h3><p>{chapter.subject} · {status} · {chapter.correct}/{chapter.total} réussis</p></div>
+                <ArrowRight size={19} aria-hidden="true" />
+              </Link>
+            </li>;
+          })}
+        </ol>
+        {!data.chapters.some((chapter) => chapter.total > 0) && <p>Pas encore d’exercices pour ta classe.</p>}
+      </section>
+
       <section className="studio-dashboard-links" aria-label="Mes chapitres">
         <h2>Mes chapitres</h2>
         <Link to="/cours#mathematiques">Maths <ArrowRight size={19} /></Link>

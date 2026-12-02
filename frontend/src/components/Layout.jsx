@@ -3,7 +3,7 @@ import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
   BookOpenText, ChartNoAxesColumnIncreasing, Clock3, LogOut, MoonStar,
   SunMedium, UserRound, Dumbbell, Sparkles, ShieldCheck, Award,
-  House, Ellipsis, X, MessageCircleHeart,
+  Route as RouteIcon, Ellipsis, X, MessageCircleHeart,
 } from 'lucide-react';
 import StudioBrand from './StudioBrand';
 import { api } from '../api';
@@ -12,7 +12,7 @@ import { openCookiePreferences } from '../analytics';
 import { OPEN_FEEDBACK_EVENT } from './FeedbackWidget';
 
 const navItems = [
-  ['/dashboard', ChartNoAxesColumnIncreasing, 'Accueil'],
+  ['/dashboard', ChartNoAxesColumnIncreasing, 'Parcours'],
   ['/seance', Sparkles, 'Séance du jour'],
   ['/cours', BookOpenText, 'Cours'],
   ['/exercices', Dumbbell, 'Exercices'],
@@ -22,7 +22,7 @@ const navItems = [
 ];
 
 const mobileItems = [
-  ['/dashboard', House, 'Accueil'],
+  ['/dashboard', RouteIcon, 'Parcours'],
   ['/cours', BookOpenText, 'Cours'],
   ['/exercices', Dumbbell, 'Exercices'],
   ['/profil', UserRound, 'Profil'],

@@ -36,13 +36,22 @@ export default function PublicExercisesChapter() {
         {error ? <p role="status">Ce chapitre ne se charge pas. Réessaie ou choisis un autre chapitre.</p>
           : !data ? <p role="status">Chargement des exercices…</p> : (
             <>
-              <header className="cahier-exercise-intro">
+              <header className="cahier-exercise-intro parcours-hero">
                 <p className="cahier-eyebrow">{data.subject.name} / {data.level}</p>
-                <h1><span className="cahier-highlight">{data.title}</span></h1>
+                <h1><span className="cahier-highlight">Exercices corrigés : {data.title} · {data.level}</span></h1>
                 <p className="cahier-lead">{data.summary}</p>
+                <nav className="parcours-chapter-steps" aria-label="Étapes du chapitre">
+                  <Link to={`/decouvrir/cours/${data.id}`}><span>1</span><strong>Comprendre</strong><small>Revoir le cours</small></Link>
+                  <a href="#exercices-libres"><span>2</span><strong>S’entraîner</strong><small>Faire les exercices</small></a>
+                  <a href="#premier-corrige" onClick={() => {
+                    const correction = document.getElementById('premier-corrige');
+                    if (correction) correction.open = true;
+                  }}><span>3</span><strong>Vérifier</strong><small>Ouvrir un corrigé</small></a>
+                </nav>
+                <Link className="cahier-text-link" to={`/college/${data.level}`}>Tous les chapitres de {data.level}</Link>
                 <p className="cahier-exercise-count">{data.exercises.length} / {data.exercise_count} en accès libre</p>
               </header>
-              <section aria-label="Exercices en accès libre" className="cahier-exercise-list">
+              <section id="exercices-libres" aria-label="Exercices en accès libre" className="cahier-exercise-list">
                 {data.exercises.length === 0 && <p>Aucun exercice n’est disponible pour ce chapitre.</p>}
                 {data.exercises.map((exercise, index) => (
                   <article className="cahier-exercise" key={exercise.id}>
@@ -57,7 +66,7 @@ export default function PublicExercisesChapter() {
                           <div className="cahier-disclosure-content"><LessonContent body={exercise.hint} /></div>
                         </details>
                       )}
-                      <details className="cahier-disclosure cahier-disclosure-primary">
+                      <details id={index === 0 ? "premier-corrige" : undefined} className="cahier-disclosure cahier-disclosure-primary">
                         <summary>Voir la correction</summary>
                         <div className="cahier-disclosure-content"><LessonContent body={exercise.correction} /></div>
                       </details>

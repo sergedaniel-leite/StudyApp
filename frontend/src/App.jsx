@@ -18,6 +18,7 @@ import Profile from './pages/Profile';
 import Rewards from './pages/Rewards';
 import Admin from './pages/Admin';
 import PublicHome from './pages/PublicHome';
+import PublicLevel from './pages/PublicLevel';
 import PublicCourses from './pages/PublicCourses';
 import PublicChapter from './pages/PublicChapter';
 import PublicExercises from './pages/PublicExercises';
@@ -89,6 +90,7 @@ export default function App() {
       <AuthContext.Provider value={authValue}>
         <Routes>
           <Route path="/" element={<PublicHome />} />
+          <Route path="/college/:level" element={<PublicLevel />} />
           <Route path="/decouvrir/cours" element={<PublicCourses />} />
           <Route path="/decouvrir/cours/:id" element={<PublicChapter />} />
           <Route path="/decouvrir/exercices" element={<PublicExercises />} />
