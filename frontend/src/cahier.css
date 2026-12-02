@@ -3,11 +3,11 @@
   --cahier-paper: #faf7ed;
   --cahier-ink: #191815;
   --cahier-muted: #534d43;
-  --cahier-blue: #1943bf;
+  --cahier-blue: #17645a;
   --cahier-blue-text: #fff;
   --cahier-line: #bdb5a8;
   --cahier-highlight: #ffe66c;
-  --cahier-grid: #d3ddf2;
+  --cahier-grid: #d0e3db;
   --cahier-panel: #fffcf5;
   color: var(--cahier-ink);
   background: var(--cahier-paper);
@@ -16,11 +16,11 @@
   --cahier-paper: #1c2028;
   --cahier-ink: #f7f3e8;
   --cahier-muted: #d2cabc;
-  --cahier-blue: #a6bafe;
-  --cahier-blue-text: #172654;
+  --cahier-blue: #9cdecd;
+  --cahier-blue-text: #102d26;
   --cahier-line: #66717f;
   --cahier-highlight: #867023;
-  --cahier-grid: #36445c;
+  --cahier-grid: #344c48;
   --cahier-panel: #222834;
   background: var(--cahier-paper);
 }
