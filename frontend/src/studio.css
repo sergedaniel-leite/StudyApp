@@ -1,9 +1,9 @@
-/* Papier & Orange: shared public, learner and admin theme. */
+/* Papier & Cobalt: shared public, learner and admin theme. */
 :root {
   color-scheme: light;
-  --studio-accent: #b34712;
-  --studio-action: #b34712;
-  --studio-action-hover: #963807;
+  --studio-accent: #2449c5;
+  --studio-action: #2449c5;
+  --studio-action-hover: #193ba5;
   --studio-action-text: #fff;
   --studio-navy: #252730;
   --studio-keyline: #dbdfe7;
@@ -20,7 +20,7 @@
   --shadow: none;
   --purple: var(--studio-accent); /* Compatibility with existing components. */
   --purple2: var(--studio-action-hover);
-  --purple-soft: #fff0e6;
+  --purple-soft: #eaf0ff;
   --course-accent: var(--text);
   --practice-accent: var(--studio-accent);
   --course-bg: var(--surface-2);
@@ -39,10 +39,10 @@
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --studio-accent: #ffae73;
-  --studio-action: #ffae73;
-  --studio-action-hover: #ffc49b;
-  --studio-action-text: #29160a;
+  --studio-accent: #9eb4ff;
+  --studio-action: #9eb4ff;
+  --studio-action-hover: #bfcdff;
+  --studio-action-text: #141c32;
   --studio-navy: #1c1d22;
   --studio-keyline: #383a44;
   --ink: #f3f4f7;
@@ -54,7 +54,7 @@
   --soft: #24262e;
   --line-strong: #747888;
   --sidebar-bg: #121316;
-  --purple-soft: #38291f;
+  --purple-soft: #252d43;
   --green: #8be1b9;
   --green-bg: #183b35;
   --red: #ffa9b1;
@@ -186,12 +186,12 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 .cahier .chapter-hero p, .chapter-hero p { color: var(--muted); }
 .auth-visual { background: var(--studio-navy); color: #fff; }
 .auth-visual::after { display: none; }
-.auth-copy :is(.eyebrow, p) { color: #edeaf0; }
+.auth-copy :is(.eyebrow, p) { color: #e6ebff; }
 .auth-panel { background: var(--card); }
 .auth-card h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); }
 .auth-brand { margin-bottom: 24px; }
 .auth-copy .info-badge, .auth-copy .mini-stat { background: #353947; border-color: #636d86; color: #fff; }
-.auth-copy .mini-stat span, .auth-copy .info-badge span { color: #edeaf0; }
+.auth-copy .mini-stat span, .auth-copy .info-badge span { color: #e6ebff; }
 .auth-page .auth-switch a { color: var(--studio-accent); }
 .sidebar { background: var(--sidebar-bg); border-color: var(--line); box-shadow: none; }
 .sidebar .brand, .sidebar .theme-toggle, .sidebar .nav-item, .sidebar .sidebar-user,
