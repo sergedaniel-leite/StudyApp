@@ -167,6 +167,25 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 .cahier-disclosure summary { border-radius: 9px; padding-inline: 12px; }
 .cahier-disclosure-primary summary { background: var(--studio-action); border-color: var(--studio-action); color: var(--studio-action-text); }
 .cahier-disclosure-primary summary:hover { background: var(--studio-action-hover); }
+/* Keep the expanded content in the reading flow, not under a half-width button. */
+.cahier-exercise .cahier-disclosures:has(> .cahier-disclosure[open]) {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (max-width: 600px) {
+  .cahier-exercise .cahier-disclosures { grid-template-columns: minmax(0, 1fr); }
+}
+.cahier-exercise .cahier-disclosure-content {
+  min-width: 0; padding: clamp(12px, 3vw, 18px); overflow: visible;
+  overflow-wrap: anywhere; font-size: 1rem; line-height: 1.65;
+}
+.cahier-exercise .cahier-disclosure-content .formula-block {
+  max-width: 100%; padding: 8px clamp(6px, 2vw, 14px); overflow: visible;
+}
+.cahier-exercise .cahier-disclosure-content .inline-math {
+  display: inline-block; vertical-align: middle; max-width: 100%;
+  overflow-x: auto; overflow-y: hidden;
+}
+
 .cahier .chapter-hero, .chapter-hero, .lesson-card, .panel, .chapter-visual,
 .chapter-hero-visual, .browser-exercise-card, .history-table, .profile-card, .filter-card,
 .stat-card, .achievement-showcase, .weekly-card, .quick-course, .quick-practice,
@@ -243,11 +262,13 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 }
 .v9-hint-reveal { color: var(--studio-accent); background: var(--card); border-color: var(--line-strong); min-height: 44px; }
 .v9-workspace .v9-statement { background: var(--card); border: 0; padding: 10px 0 18px; font-size: clamp(1.08rem,4vw,1.3rem); }
-.v9-workspace .exercise-shell { padding: clamp(10px,4vw,25px) 0; border: 0; }
+.v9-workspace .exercise-shell {
+  min-width: 0; padding: clamp(16px,4vw,28px); border: 0; overflow-wrap: anywhere;
+}
 .v9-workspace form > .primary { margin-top: 17px; }
-.v9-run-progress { padding: 8px 0; border: 0; }
-.v9-workspace .exercise-meta { gap: 8px; }
-.v9-workspace .exercise-meta > span { border: 0; }
+.v9-workspace .v9-run-progress { padding: 12px clamp(16px,4vw,24px); border: 0; }
+.v9-workspace .exercise-meta { gap: 6px 10px; flex-wrap: wrap; }
+.v9-workspace .exercise-meta > span { border: 0; padding-inline: 8px; }
 .studio-focus { display: block; }
 .studio-focus > :is(.sidebar,.mobile-app-header,.mobile-bottom-nav,.mobile-more-backdrop,.mobile-more-sheet) { display: none; }
 .studio-focus .main { max-width: 780px; padding-bottom: 50px; }
