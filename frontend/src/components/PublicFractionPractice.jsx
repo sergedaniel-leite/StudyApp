@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowDown, CheckCircle2 } from 'lucide-react';
 import { Formula } from './RichContent';
+import ChapterCourseReminder from './ChapterCourseReminder';
 import { checkFractionAnswer } from '../fractionPractice';
 
 const feedbackMessages = {
@@ -10,7 +11,7 @@ const feedbackMessages = {
   correct: 'Bravo, ta réponse est juste !',
 };
 
-export default function PublicFractionPractice() {
+export default function PublicFractionPractice({ chapterId }) {
   const [answer, setAnswer] = useState('');
   const [result, setResult] = useState(null);
   const [showMethod, setShowMethod] = useState(false);
@@ -26,6 +27,7 @@ export default function PublicFractionPractice() {
     <h2 id="fraction-practice-title">Entraîne-toi sur les fractions</h2>
     <p>Calcule cette somme et donne le résultat sous forme de fraction.</p>
     <div role="math" aria-label="Trois quarts plus un sixième"><Formula value={String.raw`\frac{3}{4} + \frac{1}{6}`} /></div>
+    <ChapterCourseReminder chapterId={chapterId} />
     <form onSubmit={submit}>
       <label htmlFor="fraction-response">Ta réponse</label>
       <div className="fraction-practice-controls">

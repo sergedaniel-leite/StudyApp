@@ -5,7 +5,8 @@ import { api } from '../api';
 import { RichText } from '../components/RichContent';
 import { correctionToSteps } from '../correctionSteps';
 import GeometryDiagram from '../components/GeometryDiagram';
-import FunctionGraph from '../components/FunctionGraph';
+import FunctionGraph, { FunctionReadingExample } from '../components/FunctionGraph';
+import ChapterCourseReminder from '../components/ChapterCourseReminder';
 import DeclicMascot from '../components/DeclicMascot';
 
 export default function ExerciseCorrection() {
@@ -51,7 +52,9 @@ export default function ExerciseCorrection() {
         <DeclicMascot key={`${id}-${correction.attempt_number}`} correct={mascotCorrect} mood={correction.is_correct ? 'success' : 'encourage'} compact />
       </div>
 
-      <section className="v9-correction-card"><h2>Rappel de l’énoncé</h2><div className="v9-statement"><RichText text={detail.statement} /><GeometryDiagram diagram={detail.diagram} /></div></section>
+      <section className="v9-correction-card"><h2>Rappel de l’énoncé</h2><div className="v9-statement"><RichText text={detail.statement} /><GeometryDiagram diagram={detail.diagram} /></div>
+        <ChapterCourseReminder key={detail.id} chapterId={detail.chapter_id}><FunctionReadingExample diagram={detail.diagram} /></ChapterCourseReminder>
+      </section>
       <div className="v9-answers">
         <section className="v9-answer-card"><small>TA RÉPONSE</small><div><RichText text={correction.user_answer} /></div></section>
         <section className="v9-answer-card expected"><small>RÉPONSE ATTENDUE</small><div><RichText text={correction.correct_answer} /></div></section>

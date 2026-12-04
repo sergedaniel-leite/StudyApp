@@ -6,7 +6,8 @@ import { setPageSeo } from '../seo';
 import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
 import PublicFractionPractice from '../components/PublicFractionPractice';
-import FunctionGraph, { FunctionCourseReminder } from '../components/FunctionGraph';
+import FunctionGraph, { FunctionReadingExample } from '../components/FunctionGraph';
+import ChapterCourseReminder from '../components/ChapterCourseReminder';
 import { LessonContent } from '../components/RichContent';
 
 export default function PublicExercisesChapter() {
@@ -57,7 +58,7 @@ export default function PublicExercisesChapter() {
                 <Link className="cahier-text-link" to={`/college/${data.level}`}>Tous les chapitres de {data.level}</Link>
                 <p className="cahier-exercise-count">{data.exercises.length} / {data.exercise_count} en accès libre</p>
               </header>
-              {fractionPilot && <PublicFractionPractice />}
+              {fractionPilot && <PublicFractionPractice chapterId={data.id} />}
               <section id="exercices-libres" aria-label="Exercices en accès libre" className="cahier-exercise-list">
                 {data.exercises.length === 0 && <p>Aucun exercice n’est disponible pour ce chapitre.</p>}
                 {data.exercises.map((exercise, index) => (
@@ -66,7 +67,7 @@ export default function PublicExercisesChapter() {
                       <h2><span>EXERCICE {String(index + 1).padStart(2, '0')}</span></h2>
                       <LessonContent body={exercise.statement} />
                       <FunctionGraph diagram={exercise.diagram} />
-                      <FunctionCourseReminder diagram={exercise.diagram} />
+                      <ChapterCourseReminder chapterId={data.id}><FunctionReadingExample diagram={exercise.diagram} /></ChapterCourseReminder>
                     </div>
                     <div className="cahier-disclosures">
                       {exercise.hint && (

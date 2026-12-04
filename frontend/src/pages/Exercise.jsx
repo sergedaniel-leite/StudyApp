@@ -5,7 +5,8 @@ import { api } from '../api';
 import { RichText } from '../components/RichContent';
 import { correctionToSteps } from '../correctionSteps';
 import GeometryDiagram from '../components/GeometryDiagram';
-import FunctionGraph, { FunctionCourseReminder } from '../components/FunctionGraph';
+import FunctionGraph, { FunctionReadingExample } from '../components/FunctionGraph';
+import ChapterCourseReminder from '../components/ChapterCourseReminder';
 
 export default function Exercise() {
   const { id } = useParams();
@@ -84,7 +85,7 @@ function ExerciseAttempt({ id, fromSession }) {
         <h1><RichText text={data.title.replace(/^Exercice \d+\s*[—·-]\s*/, '') || `Exercice ${ordinal}`} /></h1>
         <div className="v9-statement"><RichText text={data.statement} /><GeometryDiagram diagram={data.diagram} /></div>
         <FunctionGraph diagram={data.diagram} />
-        <FunctionCourseReminder diagram={data.diagram} />
+        <ChapterCourseReminder chapterId={data.chapter_id}><FunctionReadingExample diagram={data.diagram} /></ChapterCourseReminder>
 
         <form ref={answerForm} onSubmit={submit}>
           {data.exercise_type === 'mcq' ? (

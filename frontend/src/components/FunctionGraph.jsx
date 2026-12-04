@@ -1,5 +1,4 @@
 import React from 'react';
-import { BookOpen } from 'lucide-react';
 
 const graphs = {
   image: { name: 'f', calculate: x => x + 1, yMin: -2, yMax: 5, result: 3, inputs: [2], mode: 'image' },
@@ -80,17 +79,14 @@ export default function FunctionGraph({ diagram, showReading = false }) {
   </figure>;
 }
 
-export function FunctionCourseReminder({ diagram }) {
+export function FunctionReadingExample({ diagram }) {
   if (!isFunctionGraph(diagram)) return null;
   const image = graphs[diagram.variant].mode === 'image';
-  return <details className="function-course-reminder">
-    <summary><BookOpen size={18} aria-hidden="true" /> Rappel de cours</summary>
-    <div className="function-course-copy">
+  return <div className="chapter-course-example">
       <p>{image
         ? 'Pour lire une image, pars de la valeur de x sur l’axe horizontal. Va verticalement jusqu’à la courbe, puis horizontalement jusqu’à l’axe vertical.'
         : 'Pour lire les antécédents, pars de la valeur cherchée sur l’axe vertical. Va horizontalement jusqu’à chaque intersection avec la courbe, puis lis les abscisses.'}</p>
       <p><strong>Autre exemple :</strong> {image ? 'sur cette courbe de g, l’image de −1 est 2.' : 'sur cette courbe de g, un antécédent de 1 est −1.'}</p>
       <FunctionGraph diagram={{ type: 'function_graph', variant: image ? 'rappelImage' : 'rappelAntecedents' }} showReading />
-    </div>
-  </details>;
+  </div>;
 }

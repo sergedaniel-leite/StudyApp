@@ -84,8 +84,7 @@ export function Formula({ value = '' }) {
   return <div className="formula-block" dangerouslySetInnerHTML={{ __html: renderKatex(value, true) }} />;
 }
 
-export function LessonContent({ body = '' }) {
-  const blocks = parseLessonBlocks(body);
+export function LessonContent({ body = '', blocks = parseLessonBlocks(body) }) {
 
   return (
     <div className="lesson-content">
