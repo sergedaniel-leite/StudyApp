@@ -46,10 +46,6 @@ export default function PublicExercisesChapter() {
                 <nav className="parcours-chapter-steps" aria-label="Étapes du chapitre">
                   <Link to={`/decouvrir/cours/${data.id}`}><span>1</span><strong>Comprendre</strong><small>Revoir le cours</small></Link>
                   <a href={fractionPilot ? "#exercice-interactif" : "#exercices-libres"}><span>2</span><strong>S’entraîner</strong><small>Faire les exercices</small></a>
-                  <a href="#premier-corrige" onClick={() => {
-                    const correction = document.getElementById('premier-corrige');
-                    if (correction) correction.open = true;
-                  }}><span>3</span><strong>Vérifier</strong><small>Ouvrir un corrigé</small></a>
                 </nav>
                 <Link className="cahier-text-link" to={`/college/${data.level}`}>Tous les chapitres de {data.level}</Link>
                 <p className="cahier-exercise-count">{data.exercises.length} / {data.exercise_count} en accès libre</p>

@@ -14,7 +14,7 @@ import { Link, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { getSubjectMeta } from '../subjectMeta';
 import { getChapterIllustration } from '../chapterIllustrations';
-import { LessonContent } from '../components/RichContent';
+import { LessonContent, RichText } from '../components/RichContent';
 
 const FILTERS = [
   ['all', 'Tous'],
@@ -121,7 +121,6 @@ export default function Chapter() {
         <nav className="parcours-chapter-steps" aria-label="Étapes du chapitre">
           <a href="#course-zone"><span>1</span><strong>Comprendre</strong><small>Lire le cours</small></a>
           <a href="#exercise-zone"><span>2</span><strong>S’entraîner</strong><small>Faire les exercices</small></a>
-          <a href="#chapter-progress"><span>3</span><strong>Vérifier</strong><small>Faire le point</small></a>
         </nav>
       </header>
 
@@ -206,7 +205,7 @@ export default function Chapter() {
                 <span className="exercise-number">{exercise.originalIndex}</span>
                 <div className="exercise-item-copy">
                   <div className="exercise-item-title-row">
-                    <strong>Exercice {exercise.originalIndex}</strong><small className="exercise-topic-label">{exercise.title.replace(/^Exercice \d+\s*[—·-]\s*/, "")}</small>
+                    <strong>Exercice {exercise.originalIndex}</strong><small className="exercise-topic-label"><RichText text={exercise.title.replace(/^Exercice \d+\s*[—·-]\s*/, "")} /></small>
                     <span className={`exercise-status-badge ${exercise.status}`}>
                       <StatusIcon status={exercise.status} size={14} /> {statusLabel(exercise.status)}
                     </span>

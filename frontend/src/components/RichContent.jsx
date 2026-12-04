@@ -3,14 +3,14 @@ import katex from 'katex';
 import { Lightbulb, BookOpen } from 'lucide-react';
 import { parseLessonBlocks } from '../contentFormat';
 import { explicitMathRegex, splitExampleText } from '../exampleMath';
+import { autoMathRegex, normalizePlainExponents } from '../mathDisplay';
 
 function latexify(expression = '') {
   const raw = String(expression).trim();
   // Les formules déjà écrites en LaTeX (
   // \frac, \sin, \text, etc.) sont conservées telles quelles.
   if (raw.includes('\\')) return raw;
-  return raw
-    .replace(/−/g, '-')
+  return normalizePlainExponents(raw)
     .replace(/×/g, '\\times ')
     .replace(/≈/g, '\\approx ')
     .replace(/≤/g, '\\le ')
@@ -18,7 +18,6 @@ function latexify(expression = '') {
     .replace(/π/g, '\\pi ')
     .replace(/²/g, '^{2}')
     .replace(/³/g, '^{3}')
-    .replace(/\^\(([^)]+)\)/g, '^{$1}')
     .replace(/√\s*([A-Za-z0-9]+)/g, '\\sqrt{$1}');
 }
 
@@ -39,23 +38,15 @@ function renderKatex(expression, displayMode = false) {
       output: 'html',
     });
   } catch {
-    return expression;
+    return katex.renderToString('\\text{Formule indisponible}', { throwOnError: false, displayMode });
   }
 }
-
-// Conservative auto-format: match only actual short mathematical expressions.
-// Never swallow ordinary French words next to an exponent such as « Pour a non nul ».
-const autoMathRegex = /([A-Za-z](?:\([A-Za-z0-9+\-]+\))?|[0-9]+(?:[.,][0-9]+)?)(?:\^\([A-Za-z0-9+\-]+\)|\^[A-Za-z0-9+\-]+|[²³])?(?:\s*[=≈×]\s*(?:[A-Za-z](?:\([A-Za-z0-9+\-]+\))?|[0-9]+(?:[.,][0-9]+)?)(?:\^\([A-Za-z0-9+\-]+\)|\^[A-Za-z0-9+\-]+|[²³])?)+|\b[A-Za-z]\^(?:\([A-Za-z0-9+\-]+\)|[A-Za-z0-9+\-]+)|\b[A-Z]{2}[²³]/g;
 
 function AutoMathText({ text }) {
   const source = String(text || '');
   const parts = [];
   let lastIndex = 0;
   for (const match of source.matchAll(autoMathRegex)) {
-    // Ne coupe jamais un mot français : « somme » ne doit pas devenir « s omme ».
-    const startsInsideWord = /[A-Za-zÀ-ÿ]/.test(source[match.index - 1] || '');
-    const endsInsideWord = /[A-Za-zÀ-ÿ]/.test(source[match.index + match[0].length] || '');
-    if (startsInsideWord || endsInsideWord) continue;
     if (match.index > lastIndex) parts.push(source.slice(lastIndex, match.index));
     parts.push(<span key={match.index} className="inline-math" dangerouslySetInnerHTML={{ __html: renderKatex(match[0], false) }} />);
     lastIndex = match.index + match[0].length;

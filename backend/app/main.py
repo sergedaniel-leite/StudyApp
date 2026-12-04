@@ -1017,6 +1017,16 @@ def answers_match(candidate: str, expected: str, exercise_type: str) -> bool:
         return False
 
 
+def exercise_solution(db: Session, exercise: Exercise):
+    guide = db.query(ExerciseGuide).filter_by(exercise_id=exercise.id).first()
+    return {
+        "correct_answer": exercise.correct_answer,
+        "correction": exercise.correction,
+        "steps": json.loads(guide.steps_json or "[]") if guide else [],
+        "method": guide.method if guide else "",
+    }
+
+
 @app.post("/api/exercises/{exercise_id}/answer")
 def answer_exercise(exercise_id: int, payload: AnswerIn, db: Session = Depends(get_db), user: User = Depends(get_current_user)):
     exercise = db.get(Exercise, exercise_id)
@@ -1024,6 +1034,7 @@ def answer_exercise(exercise_id: int, payload: AnswerIn, db: Session = Depends(g
         raise HTTPException(404, "Exercice introuvable")
     count = db.query(Attempt).filter(Attempt.user_id == user.id, Attempt.exercise_id == exercise_id).count()
     is_correct = answers_match(payload.answer, exercise.correct_answer, exercise.exercise_type)
+    solution = exercise_solution(db, exercise)
     attempt = Attempt(
         user_id=user.id,
         exercise_id=exercise_id,
@@ -1036,8 +1047,8 @@ def answer_exercise(exercise_id: int, payload: AnswerIn, db: Session = Depends(g
     return {
         "is_correct": is_correct,
         "user_answer": payload.answer,
-        "correct_answer": exercise.correct_answer,
-        "correction": exercise.correction,
+        "attempt_number": count + 1,
+        **solution,
         "points": exercise.points if is_correct else 0,
     }
 
@@ -1051,14 +1062,10 @@ def latest_correction(exercise_id: int, db: Session = Depends(get_db), user: Use
             .order_by(Attempt.id.desc()).first())
     if last is None:
         raise HTTPException(404, "Réponds d'abord à l'exercice pour voir la correction")
-    guide = db.query(ExerciseGuide).filter_by(exercise_id=exercise.id).first()
     return {
         "is_correct": last.is_correct,
         "user_answer": last.answer,
-        "correct_answer": exercise.correct_answer,
-        "correction": exercise.correction,
-        "steps": json.loads(guide.steps_json or "[]") if guide else [],
-        "method": guide.method if guide else "",
+        **exercise_solution(db, exercise),
         "attempt_number": last.attempt_number,
     }
 

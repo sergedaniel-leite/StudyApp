@@ -1,3 +1,4 @@
+import { RichText } from '../components/RichContent';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, CheckCircle2, Dumbbell, Filter, RotateCcw, Search, Target, XCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -130,7 +131,7 @@ export default function ExercisesLibrary() {
                 <span className={`status-chip ${status.cls}`}><StatusIcon size={13} /> {status.label}</span>
               </div>
               <small>{exercise.subject.name} • {exercise.chapter.title}</small>
-              <h3>Exercice {exerciseNumber.get(exercise.id)}</h3><p className="exercise-topic-label">{exercise.title.replace(/^Exercice \d+\s*[—·-]\s*/, "")}</p>
+              <h3>Exercice {exerciseNumber.get(exercise.id)}</h3><p className="exercise-topic-label"><RichText text={exercise.title.replace(/^Exercice \d+\s*[—·-]\s*/, "")} /></p>
               <div className="browser-card-foot">
                 <span>{'●'.repeat(exercise.difficulty)}{'○'.repeat(3 - exercise.difficulty)}</span>
                 <span>{exercise.points} pts</span>

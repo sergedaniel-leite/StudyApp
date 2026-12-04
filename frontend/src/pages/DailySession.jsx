@@ -1,3 +1,4 @@
+import { RichText } from '../components/RichContent';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, CheckCircle2, Circle, Clock3, RotateCcw, Sparkles, Target } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -69,7 +70,7 @@ export default function DailySession() {
                     <span>Exercice {exercise.order}</span>
                     <small>{'●'.repeat(exercise.difficulty)}{'○'.repeat(3 - exercise.difficulty)}</small>
                   </div>
-                  <strong>{exercise.title}</strong>
+                  <strong><RichText text={exercise.title} /></strong>
                   <p>{exercise.subject.name} • {exercise.chapter.title}</p>
                 </div>
                 <ArrowRight size={18} />
