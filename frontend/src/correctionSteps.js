@@ -60,3 +60,18 @@ export function numberedCorrectionBlocks(body = '', steps = []) {
   return sources.flatMap(source => parseLessonBlocks(source).flatMap(formatCorrectionBlock))
     .filter(block => block.type === 'list' ? block.items?.some(Boolean) : String(block.content ?? '').trim());
 }
+
+export function numberedCorrectionSteps(body, steps) {
+  const result = [];
+  for (const block of numberedCorrectionBlocks(body, steps)) {
+    const previous = result.at(-1);
+    const intro = previous?.[0];
+    if (previous?.length === 1 && intro.type === 'paragraph' && /:\s*$/.test(intro.content)
+      && (block.type === 'formula' || block.type === 'list')) {
+      previous.push(block);
+    } else {
+      result.push([block]);
+    }
+  }
+  return result;
+}

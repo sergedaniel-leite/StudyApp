@@ -25,3 +25,9 @@ test('numbering follows the displayed blocks with no empty or duplicate steps', 
   assert.deepEqual(numberedCorrectionBlocks(' ', ['', null]), []);
   assert.equal(numberedCorrectionBlocks('Calculer.\n\nComparer.\n\nVérifier.\n\nConclure.').length, 4);
 });
+
+test('a short introduction and the calculation it introduces share one number', async () => {
+  const { numberedCorrectionSteps } = await import('../src/correctionSteps.js');
+  const steps = numberedCorrectionSteps('', ['Choisis le dénominateur commun.', String.raw`Réécris : \(a=1\) et \(b=2\).`, String.raw`Additionne : \(a+b=3\).`]);
+  assert.deepEqual(steps.map(step => step.length), [1, 2, 1, 2]);
+});
