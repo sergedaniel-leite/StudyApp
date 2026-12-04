@@ -11,6 +11,7 @@ import FunctionGraph from '../components/FunctionGraph';
 import ChapterCourseReminder from '../components/ChapterCourseReminder';
 import ExerciseVisual from '../components/ExerciseVisual';
 import { LessonContent } from '../components/RichContent';
+import CorrectionContent from '../components/CorrectionContent';
 
 export default function PublicExercisesChapter() {
   const { id } = useParams();
@@ -84,7 +85,7 @@ export default function PublicExercisesChapter() {
                         <div className="cahier-disclosure-content">
                           <FunctionGraph diagram={exercise.diagram} showReading />
                           <ExerciseVisual statement={exercise.statement} correction />
-                          <LessonContent body={exercise.correction} />
+                          <CorrectionContent body={exercise.correction} />
                         </div>
                       </details>
                     </div>

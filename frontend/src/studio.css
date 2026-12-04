@@ -537,3 +537,28 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 .exercise-visual .visual-pair { fill: var(--studio-text-accent); color: var(--studio-text-accent); }
 .exercise-visual figcaption { margin: 2px 6px 6px; color: var(--muted); font-size: .82rem; }
 .exercise-visual .visual-ratios { text-align: center; margin: 3px 0 8px; font-weight: 750; }
+
+.chapter-loading { color: var(--muted); margin-block: 14px; }
+.chapter-loading > p { font-size: .88rem; margin: 0 0 5px; }
+.chapter-loading-row {
+  display: grid; grid-template-columns: 40px minmax(0, 1fr); align-items: center;
+  gap: 12px; min-height: 72px; border-bottom: 1px solid var(--line); padding-block: 12px;
+}
+.chapter-loading-index, .chapter-loading-copy > span {
+  display: block; border-radius: 6px; background: var(--surface-2);
+  animation: chapter-loading-pulse 1.35s ease-in-out infinite alternate;
+}
+.chapter-loading-index { height: 36px; border: 1px solid var(--line); }
+.chapter-loading-copy > span:first-child { width: min(76%, 310px); height: 13px; }
+.chapter-loading-copy > span:last-child { width: min(54%, 210px); height: 9px; margin-top: 8px; }
+@keyframes chapter-loading-pulse { to { background: var(--purple-soft); opacity: .63; } }
+@media (prefers-reduced-motion: reduce) {
+  .chapter-loading-index, .chapter-loading-copy > span { animation: none; }
+}
+
+.correction-content { min-width: 0; }
+.correction-content .lesson-content > .formula-block {
+  display: block; max-width: 100%; margin-block: 6px; padding-block: 8px;
+  overflow-x: auto; overflow-y: hidden;
+}
+.correction-content .lesson-content > p { margin-block: 6px; }

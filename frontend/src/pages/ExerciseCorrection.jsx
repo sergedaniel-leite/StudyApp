@@ -4,6 +4,7 @@ import { Link, useLocation, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { RichText } from '../components/RichContent';
 import { correctionToSteps } from '../correctionSteps';
+import CorrectionContent from '../components/CorrectionContent';
 import ExerciseVisual from '../components/ExerciseVisual';
 import FunctionGraph from '../components/FunctionGraph';
 import ChapterCourseReminder from '../components/ChapterCourseReminder';
@@ -68,7 +69,7 @@ export default function ExerciseCorrection() {
           {solutionSteps.map((step, index) => (
             <li key={index}>
               <span aria-label={`Étape ${index + 1}`}>{index + 1}</span>
-              <div className="v106-step-content"><RichText text={step} /></div>
+              <div className="v106-step-content"><CorrectionContent body={step} /></div>
             </li>
           ))}
         </ol>

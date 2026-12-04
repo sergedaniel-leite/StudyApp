@@ -1,3 +1,4 @@
+import ChapterLoading from '../components/ChapterLoading';
 import React, { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowRight, BookOpenText, Dumbbell } from 'lucide-react';
@@ -46,7 +47,7 @@ export default function PublicLevel() {
       <LevelLinks active={level} subject={subjectLabel ? slug : undefined} />
       {valid && subjectLabel && <Link className="cahier-text-link" to={`/college/${level}`}>Voir les deux matières en {level} <ArrowRight size={16} aria-hidden="true" /></Link>}
       {valid && (error ? <p role="status">Le catalogue ne se charge pas. Réessaie dans un instant.</p>
-        : !catalog ? <p role="status">Chargement des chapitres…</p>
+        : !catalog ? <ChapterLoading />
         : !subjects.length ? <p>Aucun chapitre disponible pour le moment.</p>
         : subjects.map((subject) => <section key={subject.slug} className="parcours-subject">
           <h2>{subject.name} · {level}</h2>

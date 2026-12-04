@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { ChevronRight, Search } from 'lucide-react';
+import ChapterLoading from './ChapterLoading';
 import { Link } from 'react-router-dom';
 
 const levels = ['6e', '5e', '4e', '3e'];
@@ -41,7 +42,7 @@ export default function StudioCatalog({
         <input aria-label="Rechercher un chapitre" placeholder="Rechercher un chapitre" value={query} onChange={(event) => setQuery(event.target.value)} />
       </label>
       {error ? <p role="status">Le catalogue ne se charge pas. Actualise la page pour réessayer.</p>
-        : !data ? <p role="status">Chargement des chapitres…</p>
+        : !data ? <ChapterLoading />
         : !rows.length ? <p className="empty" role="status">Aucun chapitre pour cette sélection.</p>
         : <ol className="studio-chapters">
           {rows.map((chapter, i) => <li key={chapter.id}>

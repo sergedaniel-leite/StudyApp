@@ -5,6 +5,7 @@ import { api } from '../api';
 import { SHOW_EXERCISE_HINTS } from '../exerciseFlags';
 import { RichText } from '../components/RichContent';
 import { correctionToSteps } from '../correctionSteps';
+import CorrectionContent from '../components/CorrectionContent';
 import ExerciseVisual from '../components/ExerciseVisual';
 import FunctionGraph from '../components/FunctionGraph';
 import ChapterCourseReminder from '../components/ChapterCourseReminder';
@@ -142,7 +143,7 @@ function ExerciseAttempt({ id, fromSession }) {
             {solutionSteps.length > 0 && <ol className="v9-solution-steps">
               {solutionSteps.map((step, index) => <li key={index}>
                 <span aria-label={`Étape ${index + 1}`}>{index + 1}</span>
-                <div className="v106-step-content"><RichText text={step} /></div>
+                <div className="v106-step-content"><CorrectionContent body={step} /></div>
               </li>)}
             </ol>}
             {result.method && <aside className="v9-method"><Sparkles size={20} aria-hidden="true" />
