@@ -2,10 +2,11 @@ import React, { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, CheckCircle2, ChevronDown, Lightbulb, RotateCcw, Sparkles } from 'lucide-react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { api } from '../api';
+import { SHOW_EXERCISE_HINTS } from '../exerciseFlags';
 import { RichText } from '../components/RichContent';
 import { correctionToSteps } from '../correctionSteps';
 import ExerciseVisual from '../components/ExerciseVisual';
-import FunctionGraph, { FunctionReadingExample } from '../components/FunctionGraph';
+import FunctionGraph from '../components/FunctionGraph';
 import ChapterCourseReminder from '../components/ChapterCourseReminder';
 
 export default function Exercise() {
@@ -85,7 +86,7 @@ function ExerciseAttempt({ id, fromSession }) {
         <h1><RichText text={data.title.replace(/^Exercice \d+\s*[—·-]\s*/, '') || `Exercice ${ordinal}`} /></h1>
         <div className="v9-statement"><RichText text={data.statement} /><ExerciseVisual statement={data.statement} diagram={data.diagram} /></div>
         <FunctionGraph diagram={data.diagram} />
-        <ChapterCourseReminder chapterId={data.chapter_id}><FunctionReadingExample diagram={data.diagram} /></ChapterCourseReminder>
+        <ChapterCourseReminder chapterId={data.chapter_id} statement={data.statement} diagram={data.diagram} />
 
         <form ref={answerForm} onSubmit={submit}>
           {data.exercise_type === 'mcq' ? (
@@ -120,7 +121,7 @@ function ExerciseAttempt({ id, fromSession }) {
             {!result.is_correct && <button type="button" className="secondary" onClick={retry}><RotateCcw size={17} aria-hidden="true" /> Réessayer</button>}
             {result.is_correct && canContinue && <Link className="primary" to={onward}>{onwardLabel} <ArrowRight size={17} aria-hidden="true" /></Link>}
           </div>}
-          {(data.hints?.length > 0) && <div className="v9-hint-panel">
+          {SHOW_EXERCISE_HINTS && data.hints?.length > 0 && <div className="v9-hint-panel">
             {hintsShown > 0 && <div className="v9-hint-header"><Lightbulb size={18} /><strong>Indices</strong><span>{hintsShown}/{data.hints.length}</span></div>}
             {(data.hints || []).slice(0, hintsShown).map((hint, index) => (
               <p key={index} className="v9-hint"><b>Étape {index + 1}.</b> <RichText text={hint} /></p>

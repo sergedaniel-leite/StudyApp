@@ -2,11 +2,12 @@ import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { api } from '../api';
+import { SHOW_EXERCISE_HINTS } from '../exerciseFlags';
 import { setPageSeo } from '../seo';
 import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
 import PublicFractionPractice from '../components/PublicFractionPractice';
-import FunctionGraph, { FunctionReadingExample } from '../components/FunctionGraph';
+import FunctionGraph from '../components/FunctionGraph';
 import ChapterCourseReminder from '../components/ChapterCourseReminder';
 import ExerciseVisual from '../components/ExerciseVisual';
 import { LessonContent } from '../components/RichContent';
@@ -69,10 +70,10 @@ export default function PublicExercisesChapter() {
                       <LessonContent body={exercise.statement} />
                       <FunctionGraph diagram={exercise.diagram} />
                       <ExerciseVisual statement={exercise.statement} diagram={exercise.diagram} />
-                      <ChapterCourseReminder chapterId={data.id}><FunctionReadingExample diagram={exercise.diagram} /></ChapterCourseReminder>
+                      <ChapterCourseReminder chapterId={data.id} statement={exercise.statement} diagram={exercise.diagram} />
                     </div>
                     <div className="cahier-disclosures">
-                      {exercise.hint && (
+                      {SHOW_EXERCISE_HINTS && exercise.hint && (
                         <details className="cahier-disclosure">
                           <summary>Voir un indice</summary>
                           <div className="cahier-disclosure-content"><LessonContent body={exercise.hint} /></div>

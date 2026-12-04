@@ -20,6 +20,7 @@ import {
   X,
 } from 'lucide-react';
 import { api } from '../api';
+import { SHOW_EXERCISE_HINTS } from '../exerciseFlags';
 import { Link } from 'react-router-dom';
 import {
   emptyLessonBlocks,
@@ -575,7 +576,7 @@ export default function Admin() {
                   <MathToolbar value={form.correction} onChange={(correction) => setForm({ ...form, correction })} />
                   <div className="v9-admin-guides">
                     <strong>Indices et correction pas à pas (V9)</strong>
-                    <p>Les indices s’affichent avant validation ; les étapes et la méthode apparaissent uniquement après la réponse.</p>
+                    <p>{SHOW_EXERCISE_HINTS ? 'Les indices s’affichent avant validation.' : 'Les indices sont conservés mais masqués pour les élèves.'} Les étapes et la méthode apparaissent uniquement après la réponse.</p>
                     {(form.hints || ['', '']).map((hint, index) => (
                       <label key={index}>Indice {index + 1}
                         <textarea rows="2" value={hint} onChange={(event) => {

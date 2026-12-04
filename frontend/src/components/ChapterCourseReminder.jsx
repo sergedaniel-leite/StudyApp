@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { BookOpen } from 'lucide-react';
 import { api } from '../api';
-import { parseLessonBlocks } from '../contentFormat';
-import { LessonContent } from './RichContent';
+import { courseReminder } from '../courseReminder';
+import { RichText } from './RichContent';
 
 // Both the public and signed-in exercise use the same public course material.
 // Share pending and recently completed reads across exercises from one chapter.
@@ -25,24 +25,7 @@ function loadCourse(chapterId) {
   return entry.promise;
 }
 
-function CourseLesson({ lesson }) {
-  // Some older fiches put a fully worked numerical example in a formula block.
-  // Show the method first so opening the reminder does not reveal it at once.
-  const blocks = parseLessonBlocks(lesson.body);
-  const extended = (block) => block.type === 'example' || block.type === 'formula';
-  const basics = blocks.filter((block) => !extended(block));
-  const supplements = blocks.filter(extended);
-  return <section className="chapter-course-lesson">
-    <p><strong>{lesson.title}</strong></p>
-    <LessonContent blocks={basics} />
-    {supplements.length > 0 && <details className="chapter-course-supplements">
-      <summary>Formules et exemples</summary>
-      <LessonContent blocks={supplements} />
-    </details>}
-  </section>;
-}
-
-function ChapterCourse({ chapterId }) {
+function ChapterCourse({ chapterId, statement, diagram }) {
   const [result, setResult] = useState(null);
   const [attempt, setAttempt] = useState(0);
 
@@ -53,31 +36,24 @@ function ChapterCourse({ chapterId }) {
     return () => { active = false; };
   }, [chapterId, attempt]);
 
-  if (!result) return <p role="status">Chargement de la fiche de cours…</p>;
+  if (!result) return <p role="status">Chargement du rappel…</p>;
   if (result.error) return <div>
-    <p role="status">La fiche de cours ne s’est pas chargée.</p>
+    <p role="status">Le rappel ne s’est pas chargé.</p>
     <button className="secondary" type="button" onClick={() => { setResult(null); setAttempt((n) => n + 1); }}>Réessayer</button>
   </div>;
 
-  const { title, summary, lessons } = result.course;
-  const fiches = lessons.filter((lesson) => String(lesson.body || '').trim());
-  return <>
-    <p className="chapter-course-title"><strong>{title}</strong></p>
-    {fiches.length ? fiches.map((lesson) => <CourseLesson key={lesson.id} lesson={lesson} />) : <>
-      {summary && <p>{summary}</p>}
-      <p>La fiche détaillée n’est pas encore disponible pour ce chapitre.</p>
-    </>}
-  </>;
+  const lines = courseReminder(result.course, { statement, diagram });
+  return lines.length ? lines.map((line) => <p key={line}><RichText text={line} /></p>)
+    : <p>Aucun rappel court n’est disponible pour ce chapitre.</p>;
 }
 
-export default function ChapterCourseReminder({ chapterId, children }) {
+export default function ChapterCourseReminder({ chapterId, statement, diagram }) {
   const [opened, setOpened] = useState(false);
 
   return <details className="chapter-course-reminder" onToggle={(event) => setOpened(event.currentTarget.open)}>
     <summary><BookOpen size={18} aria-hidden="true" /> Rappel de cours</summary>
     {opened && <div className="chapter-course-copy">
-      {children}
-      <ChapterCourse key={chapterId} chapterId={chapterId} />
+      <ChapterCourse key={chapterId} chapterId={chapterId} statement={statement} diagram={diagram} />
     </div>}
   </details>;
 }

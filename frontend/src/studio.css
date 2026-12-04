@@ -482,11 +482,6 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 .chapter-course-reminder > summary svg { vertical-align: middle; margin-right: 4px; }
 .chapter-course-copy { padding: 0 clamp(10px, 3vw, 16px) 12px; overflow-wrap: anywhere; }
 .chapter-course-copy p { margin: 4px 0 8px; color: var(--text); }
-.chapter-course-title { font-size: 1.06rem; }
-.chapter-course-lesson + .chapter-course-lesson, .chapter-course-example + .chapter-course-title { padding-top: 12px; border-top: 1px solid var(--line); }
-.chapter-course-supplements { margin-bottom: 5px; }
-.chapter-course-supplements > summary { min-height: 44px; padding-block: 10px 6px; cursor: pointer; color: var(--studio-accent); font-weight: 650; }
-.chapter-course-lesson :is(.formula-block, .display-math, .katex-display) { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
 
 /* Public home: the subject is the first choice, using existing theme tokens. */
 .exo-home .cahier-main { max-width: 760px; padding-block: clamp(20px, 5vw, 46px) 30px; }

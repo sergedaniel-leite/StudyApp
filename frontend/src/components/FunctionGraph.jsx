@@ -3,8 +3,6 @@ import React from 'react';
 const graphs = {
   image: { name: 'f', calculate: x => x + 1, yMin: -2, yMax: 5, result: 3, inputs: [2], mode: 'image' },
   antecedents: { name: 'f', calculate: x => x * x, yMin: -1, yMax: 9, result: 4, inputs: [-2, 2], mode: 'antecedents' },
-  rappelImage: { name: 'g', calculate: x => 1 - x, yMin: -2, yMax: 5, result: 2, inputs: [-1], mode: 'image' },
-  rappelAntecedents: { name: 'g', calculate: x => x + 2, yMin: -2, yMax: 5, result: 1, inputs: [-1], mode: 'antecedents' },
 };
 
 export function isFunctionGraph(diagram) {
@@ -77,16 +75,4 @@ export default function FunctionGraph({ diagram, showReading = false }) {
       </table>
     </details>}
   </figure>;
-}
-
-export function FunctionReadingExample({ diagram }) {
-  if (!isFunctionGraph(diagram)) return null;
-  const image = graphs[diagram.variant].mode === 'image';
-  return <div className="chapter-course-example">
-      <p>{image
-        ? 'Pour lire une image, pars de la valeur de x sur l’axe horizontal. Va verticalement jusqu’à la courbe, puis horizontalement jusqu’à l’axe vertical.'
-        : 'Pour lire les antécédents, pars de la valeur cherchée sur l’axe vertical. Va horizontalement jusqu’à chaque intersection avec la courbe, puis lis les abscisses.'}</p>
-      <p><strong>Autre exemple :</strong> {image ? 'sur cette courbe de g, l’image de −1 est 2.' : 'sur cette courbe de g, un antécédent de 1 est −1.'}</p>
-      <FunctionGraph diagram={{ type: 'function_graph', variant: image ? 'rappelImage' : 'rappelAntecedents' }} showReading />
-  </div>;
 }
