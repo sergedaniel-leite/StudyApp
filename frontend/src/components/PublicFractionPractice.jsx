@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowDown, CheckCircle2 } from 'lucide-react';
 import { Formula } from './RichContent';
+import CorrectionContent from './CorrectionContent';
 import ChapterCourseReminder from './ChapterCourseReminder';
 import { checkFractionAnswer } from '../fractionPractice';
 import { SHOW_EXERCISE_HINTS } from '../exerciseFlags';
@@ -52,8 +53,11 @@ export default function PublicFractionPractice({ chapterId }) {
       <p>Quel est le plus petit nombre divisible à la fois par 4 et par 6 ? Réécris les deux fractions avec ce dénominateur.</p>
     </details>}
     <div className="fraction-method" id="fraction-method" hidden={!showMethod}>
-      <p>Le plus petit dénominateur commun à 4 et 6 est 12. On réécrit 3/4 en 9/12 et 1/6 en 2/12, puis on additionne les numérateurs.</p>
-      <div role="math" aria-label="Neuf douzièmes plus deux douzièmes égale onze douzièmes"><Formula value={String.raw`\frac{9}{12} + \frac{2}{12} = \frac{11}{12}`} /></div>
+      <CorrectionContent steps={[
+        'On choisit 12 comme dénominateur commun de 4 et 6.',
+        String.raw`On réécrit les fractions : \(\frac{3}{4}=\frac{9}{12}\) et \(\frac{1}{6}=\frac{2}{12}\).`,
+        String.raw`On additionne les numérateurs : \(\frac{9}{12}+\frac{2}{12}=\frac{11}{12}\).`,
+      ]} />
     </div>
   </section>;
 }

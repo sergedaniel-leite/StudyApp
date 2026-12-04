@@ -4,7 +4,6 @@ import { Link, useLocation, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { SHOW_EXERCISE_HINTS } from '../exerciseFlags';
 import { RichText } from '../components/RichContent';
-import { correctionToSteps } from '../correctionSteps';
 import CorrectionContent from '../components/CorrectionContent';
 import ExerciseVisual from '../components/ExerciseVisual';
 import FunctionGraph from '../components/FunctionGraph';
@@ -53,7 +52,6 @@ function ExerciseAttempt({ id, fromSession }) {
   const onwardLabel = upcoming ? 'Exercice suivant' : fromSession
     ? (sessionUnavailable ? 'Retour à la séance' : 'Voir mon bilan') : 'Retour au chapitre';
   const canContinue = !fromSession || session || sessionUnavailable;
-  const solutionSteps = result ? correctionToSteps(result.steps, result.correction) : [];
   const retry = () => {
     setResult(null);
     setAnswer('');
@@ -140,12 +138,7 @@ function ExerciseAttempt({ id, fromSession }) {
             <p><strong>Réponse attendue :</strong> <RichText text={result.correct_answer} /></p>
             <FunctionGraph diagram={data.diagram} showReading />
             <ExerciseVisual statement={data.statement} correction />
-            {solutionSteps.length > 0 && <ol className="v9-solution-steps">
-              {solutionSteps.map((step, index) => <li key={index}>
-                <span aria-label={`Étape ${index + 1}`}>{index + 1}</span>
-                <div className="v106-step-content"><CorrectionContent body={step} /></div>
-              </li>)}
-            </ol>}
+            <CorrectionContent body={result.correction} steps={result.steps} />
             {result.method && <aside className="v9-method"><Sparkles size={20} aria-hidden="true" />
               <div><strong>Méthode à retenir</strong><p><RichText text={result.method} /></p></div>
             </aside>}

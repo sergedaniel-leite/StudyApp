@@ -17,3 +17,11 @@ test('decimal commas, equality chains and explanatory prose are preserved', () =
     ['Comparer les côtés qui correspondent et vérifier les valeurs.']);
   assert.equal(format(String.raw`\(\frac{3}{2}=1,5\) et \(x=3\)`).length, 2);
 });
+
+test('numbering follows the displayed blocks with no empty or duplicate steps', async () => {
+  const { numberedCorrectionBlocks } = await import('../src/correctionSteps.js');
+  const blocks = numberedCorrectionBlocks('Une ancienne correction', [' ', '3²+4²=25, donc √25=5.', 'La longueur est 5 cm.']);
+  assert.deepEqual(blocks.map(x => x.content), ['3²+4²=25', String.raw`Donc \(√25=5\).`, 'La longueur est 5 cm.']);
+  assert.deepEqual(numberedCorrectionBlocks(' ', ['', null]), []);
+  assert.equal(numberedCorrectionBlocks('Calculer.\n\nComparer.\n\nVérifier.\n\nConclure.').length, 4);
+});

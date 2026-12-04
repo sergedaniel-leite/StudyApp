@@ -3,7 +3,6 @@ import { ArrowLeft, ArrowRight, BookOpenCheck, CheckCircle2, RotateCcw, Sparkles
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { RichText } from '../components/RichContent';
-import { correctionToSteps } from '../correctionSteps';
 import CorrectionContent from '../components/CorrectionContent';
 import ExerciseVisual from '../components/ExerciseVisual';
 import FunctionGraph from '../components/FunctionGraph';
@@ -42,7 +41,6 @@ export default function ExerciseCorrection() {
     : detail.next_exercise_id;
   const onward = upcoming ? `/exercice/${upcoming}${fromSession ? '?from=seance' : ''}` : fromSession ? '/seance/bilan' : `/chapitre/${detail.chapter_id}#exercices`;
   const onwardLabel = upcoming ? 'Exercice suivant' : fromSession ? 'Voir mon bilan' : 'Retour au chapitre';
-  const solutionSteps = correctionToSteps(correction.steps, correction.correction);
 
   return (
     <div className="exercise-page v9-correction-page">
@@ -65,14 +63,7 @@ export default function ExerciseCorrection() {
         <h2><BookOpenCheck size={21} /> Correction pas à pas</h2>
         <FunctionGraph diagram={detail.diagram} showReading />
         <ExerciseVisual statement={detail.statement} correction />
-        <ol className="v9-solution-steps">
-          {solutionSteps.map((step, index) => (
-            <li key={index}>
-              <span aria-label={`Étape ${index + 1}`}>{index + 1}</span>
-              <div className="v106-step-content"><CorrectionContent body={step} /></div>
-            </li>
-          ))}
-        </ol>
+        <CorrectionContent body={correction.correction} steps={correction.steps} />
       </section>
       {correction.method && <aside className="v9-method"><Sparkles size={21} /><div><strong>Méthode à retenir</strong><p><RichText text={correction.method} /></p></div></aside>}
       <div className="v9-correction-actions">

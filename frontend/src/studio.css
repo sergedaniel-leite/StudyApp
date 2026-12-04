@@ -556,9 +556,25 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
   .chapter-loading-index, .chapter-loading-copy > span { animation: none; }
 }
 
-.correction-content { min-width: 0; }
-.correction-content .lesson-content > .formula-block {
-  display: block; max-width: 100%; margin-block: 6px; padding-block: 8px;
-  overflow-x: auto; overflow-y: hidden;
+/* One numbered card per calculation or explanation, on every exercise route. */
+.correction-content {
+  list-style: none; display: grid; min-width: 0; gap: 8px; padding: 0; margin: 10px 0 0;
 }
-.correction-content .lesson-content > p { margin-block: 6px; }
+.correction-content > .correction-step {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start;
+  gap: clamp(8px, 2vw, 13px); padding: clamp(9px, 2.5vw, 14px);
+  border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2);
+}
+.correction-step-number {
+  display: grid; place-items: center; min-width: 28px; height: 28px; padding-inline: 5px;
+  color: var(--studio-accent); background: var(--card); border: 1px solid var(--line);
+  border-radius: 7px; font-size: .88rem; font-weight: 800; line-height: 1;
+}
+.correction-step .lesson-content { min-width: 0; margin: 0; overflow-wrap: anywhere; }
+.correction-step .lesson-content > p { margin: 1px 0 0; }
+.correction-step .lesson-content > .formula-block {
+  display: block; max-width: 100%; margin: 0; padding: 2px 0 3px;
+  background: none; border: 0; overflow-x: auto; overflow-y: hidden;
+}
+.correction-step .formula-block .katex-display { margin: 0; }
+.correction-step .formula-block .katex-display > .katex { text-align: left; }
