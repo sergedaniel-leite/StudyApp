@@ -5,6 +5,7 @@ import { api } from '../api';
 import { RichText } from '../components/RichContent';
 import { correctionToSteps } from '../correctionSteps';
 import GeometryDiagram from '../components/GeometryDiagram';
+import FunctionGraph from '../components/FunctionGraph';
 import DeclicMascot from '../components/DeclicMascot';
 
 export default function ExerciseCorrection() {
@@ -58,6 +59,7 @@ export default function ExerciseCorrection() {
 
       <section className="v9-correction-card">
         <h2><BookOpenCheck size={21} /> Correction pas à pas</h2>
+        <FunctionGraph diagram={detail.diagram} showReading />
         <ol className="v9-solution-steps">
           {solutionSteps.map((step, index) => (
             <li key={index}>

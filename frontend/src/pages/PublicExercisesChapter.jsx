@@ -6,6 +6,7 @@ import { setPageSeo } from '../seo';
 import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
 import PublicFractionPractice from '../components/PublicFractionPractice';
+import FunctionGraph, { FunctionCourseReminder } from '../components/FunctionGraph';
 import { LessonContent } from '../components/RichContent';
 
 export default function PublicExercisesChapter() {
@@ -58,6 +59,8 @@ export default function PublicExercisesChapter() {
                     <div className="cahier-paper">
                       <h2><span>EXERCICE {String(index + 1).padStart(2, '0')}</span></h2>
                       <LessonContent body={exercise.statement} />
+                      <FunctionGraph diagram={exercise.diagram} />
+                      <FunctionCourseReminder diagram={exercise.diagram} />
                     </div>
                     <div className="cahier-disclosures">
                       {exercise.hint && (
@@ -68,7 +71,10 @@ export default function PublicExercisesChapter() {
                       )}
                       <details id={index === 0 ? "premier-corrige" : undefined} className="cahier-disclosure cahier-disclosure-primary">
                         <summary>Voir la correction</summary>
-                        <div className="cahier-disclosure-content"><LessonContent body={exercise.correction} /></div>
+                        <div className="cahier-disclosure-content">
+                          <FunctionGraph diagram={exercise.diagram} showReading />
+                          <LessonContent body={exercise.correction} />
+                        </div>
                       </details>
                     </div>
                   </article>

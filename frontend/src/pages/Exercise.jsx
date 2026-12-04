@@ -5,6 +5,7 @@ import { api } from '../api';
 import { RichText } from '../components/RichContent';
 import { correctionToSteps } from '../correctionSteps';
 import GeometryDiagram from '../components/GeometryDiagram';
+import FunctionGraph, { FunctionCourseReminder } from '../components/FunctionGraph';
 
 export default function Exercise() {
   const { id } = useParams();
@@ -82,6 +83,8 @@ function ExerciseAttempt({ id, fromSession }) {
         <div className="exercise-meta"><span>Exercice {ordinal}</span><span>{['Facile', 'Intermédiaire', 'Difficile'][data.difficulty - 1]}</span><span>{data.points} POINTS</span></div>
         <h1><RichText text={data.title.replace(/^Exercice \d+\s*[—·-]\s*/, '') || `Exercice ${ordinal}`} /></h1>
         <div className="v9-statement"><RichText text={data.statement} /><GeometryDiagram diagram={data.diagram} /></div>
+        <FunctionGraph diagram={data.diagram} />
+        <FunctionCourseReminder diagram={data.diagram} />
 
         <form ref={answerForm} onSubmit={submit}>
           {data.exercise_type === 'mcq' ? (
@@ -132,6 +135,7 @@ function ExerciseAttempt({ id, fromSession }) {
           <summary>Voir la correction</summary>
           <div className="exercise-inline-solution">
             <p><strong>Réponse attendue :</strong> <RichText text={result.correct_answer} /></p>
+            <FunctionGraph diagram={data.diagram} showReading />
             {solutionSteps.length > 0 && <ol className="v9-solution-steps">
               {solutionSteps.map((step, index) => <li key={index}>
                 <span aria-label={`Étape ${index + 1}`}>{index + 1}</span>

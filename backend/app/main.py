@@ -306,6 +306,22 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
     if not subject or subject.slug not in ALLOWED_SUBJECT_SLUGS:
         raise HTTPException(404, "Chapitre introuvable")
     exercises = db.query(Exercise).filter(Exercise.chapter_id == chapter_id).order_by(Exercise.order_index, Exercise.id).all()
+    visible_exercises = exercises[:5]
+    guides = {
+        guide.exercise_id: guide
+        for guide in db.query(ExerciseGuide).filter(
+            ExerciseGuide.exercise_id.in_([exercise.id for exercise in visible_exercises])
+        ).all()
+    } if visible_exercises else {}
+
+    def public_context(exercise):
+        guide = guides.get(exercise.id)
+        diagram = json.loads(guide.diagram_json or "null") if guide else None
+        if not isinstance(diagram, dict) or diagram.get("type") != "function_graph":
+            return {"hint": public_exercise_hint(exercise)}
+        hints = json.loads(guide.hints_json or "[]")
+        return {"diagram": diagram, "hint": hints[0] if hints else public_exercise_hint(exercise)}
+
     return {
         "id": chapter.id, "title": chapter.title, "summary": chapter.summary, "level": chapter.level,
         "subject": {"id": subject.id, "name": subject.name, "emoji": subject.emoji, "slug": subject.slug},
@@ -313,9 +329,9 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
             {
                 "id": ex.id, "title": ex.title, "statement": ex.statement,
                 "correction": ex.correction, "difficulty": ex.difficulty,
-                "hint": public_exercise_hint(ex),
+                **public_context(ex),
             }
-            for ex in exercises[:5]
+            for ex in visible_exercises
         ],
         "exercise_count": len(exercises),
     }

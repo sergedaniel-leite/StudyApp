@@ -451,3 +451,34 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 @media (max-width: 460px) {
   .exercise-inline-actions :is(a,button) { width: 100%; }
 }
+
+/* A true coordinate grid, readable without zooming or leaving the exercise. */
+.function-graph {
+  width: min(100%, 380px); box-sizing: border-box; margin: 12px auto;
+  padding: clamp(4px, 2vw, 10px); background: var(--card); color: var(--text);
+  border: 1px solid var(--line); border-radius: 9px;
+}
+.function-graph svg { display: block; width: 100%; height: auto; }
+.function-graph-grid { stroke: var(--line); stroke-width: 1; }
+.function-graph-axes { stroke: var(--text); fill: none; stroke-width: 1.65; }
+.function-graph-labels { font: 650 14px var(--ui-font); fill: var(--text); }
+.function-graph-curve { fill: none; stroke: var(--studio-accent); stroke-width: 3; }
+.function-graph-guide-line, .function-graph-guide-tip { fill: none; stroke: var(--studio-text-accent); stroke-width: 2.3; }
+.function-graph-guide-line { stroke-dasharray: 4 3; }
+.function-graph-mark { fill: var(--studio-text-accent); stroke: var(--card); stroke-width: 1.5; }
+.function-graph figcaption { margin: 4px 5px 8px; color: var(--muted); font-size: .82rem; }
+.function-graph-coordinates summary, .function-course-reminder summary {
+  min-height: 44px; cursor: pointer; font-weight: 700;
+}
+.function-graph-coordinates summary { padding: 9px 5px; font-size: .85rem; }
+.function-graph-coordinates table { width: 100%; border-collapse: collapse; text-align: center; }
+.function-graph-coordinates caption { padding: 8px 0; font-size: .82rem; color: var(--muted); }
+.function-graph-coordinates :is(th,td) { border: 1px solid var(--line); padding: 4px; }
+.function-course-reminder {
+  margin-block: 12px 16px; border: 1px solid var(--line); border-radius: 9px;
+  background: var(--surface-2); color: var(--text);
+}
+.function-course-reminder summary { padding: 10px 12px; }
+.function-course-reminder summary svg { vertical-align: middle; margin-right: 4px; }
+.function-course-copy { padding: 0 12px 8px; overflow-wrap: anywhere; }
+.function-course-copy p { margin: 4px 0 8px; color: var(--text); }

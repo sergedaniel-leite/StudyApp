@@ -1,0 +1,49 @@
+{
+  "pack_id": "3e_2026_graph_reading_v1",
+  "title": "Lecture graphique de fonctions en 3e",
+  "subjects": {"mathematiques": {"name": "Mathématiques"}},
+  "chapters": [
+    {
+      "subject": "mathematiques",
+      "level": "3e",
+      "title": "Fonctions : images et antécédents",
+      "exercises": [
+        {
+          "title": "Lire l’image de 2 sur une courbe",
+          "statement": "Lis graphiquement l’image de 2 par la fonction f.",
+          "exercise_type": "text",
+          "correct_answer": "3",
+          "correction": "L’image de 2 est 3. Pars de 2 sur l’axe horizontal, monte verticalement jusqu’à la courbe, puis va horizontalement vers l’axe vertical : tu lis 3.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "hints": ["La valeur 2 est une abscisse : commence sur l’axe horizontal."],
+          "steps": [
+            "Repère 2 sur l’axe horizontal, celui des abscisses.",
+            "Monte verticalement jusqu’à la courbe.",
+            "Va horizontalement jusqu’à l’axe vertical : tu lis 3. Donc f(2) = 3."
+          ],
+          "diagram": {"type": "function_graph", "variant": "image"}
+        },
+        {
+          "title": "Trouver les deux antécédents de 4",
+          "statement": "Quels sont tous les antécédents de 4 par la fonction f ? Lis-les sur la courbe.",
+          "exercise_type": "mcq",
+          "options": ["2 seulement", "−2 et 2", "−4 et 4", "4 seulement"],
+          "correct_answer": "−2 et 2",
+          "correction": "Les antécédents de 4 sont −2 et 2. Pars de 4 sur l’axe vertical et trace mentalement une horizontale : elle coupe la courbe en deux points. Descends verticalement depuis chacun pour lire −2 et 2 sur l’axe horizontal.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "hints": ["Pars de 4 sur l’axe vertical, puis cherche toutes les intersections à cette hauteur."],
+          "steps": [
+            "Repère 4 sur l’axe vertical, celui des ordonnées.",
+            "Va horizontalement des deux côtés : tu rencontres deux points de la courbe.",
+            "Descends verticalement depuis chaque point vers l’axe horizontal. Tu lis −2 et 2."
+          ],
+          "diagram": {"type": "function_graph", "variant": "antecedents"}
+        }
+      ]
+    }
+  ]
+}
