@@ -582,6 +582,7 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 /* Quiet company next to the button; a short reaction after the answer. */
 .exercise-answer-controls {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center;
+  margin-block-start: 14px;
 }
 .exercise-answer-controls .v9-submit { min-width: 0; margin: 0; }
 .answer-companion { display: grid; place-items: center; flex: none; width: clamp(43px, 13vw, 56px); }
