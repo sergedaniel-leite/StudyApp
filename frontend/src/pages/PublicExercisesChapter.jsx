@@ -8,6 +8,7 @@ import PublicFooter from '../components/PublicFooter';
 import PublicFractionPractice from '../components/PublicFractionPractice';
 import FunctionGraph, { FunctionReadingExample } from '../components/FunctionGraph';
 import ChapterCourseReminder from '../components/ChapterCourseReminder';
+import ExerciseVisual from '../components/ExerciseVisual';
 import { LessonContent } from '../components/RichContent';
 
 export default function PublicExercisesChapter() {
@@ -67,6 +68,7 @@ export default function PublicExercisesChapter() {
                       <h2><span>EXERCICE {String(index + 1).padStart(2, '0')}</span></h2>
                       <LessonContent body={exercise.statement} />
                       <FunctionGraph diagram={exercise.diagram} />
+                      <ExerciseVisual statement={exercise.statement} diagram={exercise.diagram} />
                       <ChapterCourseReminder chapterId={data.id}><FunctionReadingExample diagram={exercise.diagram} /></ChapterCourseReminder>
                     </div>
                     <div className="cahier-disclosures">
@@ -80,6 +82,7 @@ export default function PublicExercisesChapter() {
                         <summary>Voir la correction</summary>
                         <div className="cahier-disclosure-content">
                           <FunctionGraph diagram={exercise.diagram} showReading />
+                          <ExerciseVisual statement={exercise.statement} correction />
                           <LessonContent body={exercise.correction} />
                         </div>
                       </details>

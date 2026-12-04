@@ -4,7 +4,7 @@ import { Link, useLocation, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { RichText } from '../components/RichContent';
 import { correctionToSteps } from '../correctionSteps';
-import GeometryDiagram from '../components/GeometryDiagram';
+import ExerciseVisual from '../components/ExerciseVisual';
 import FunctionGraph, { FunctionReadingExample } from '../components/FunctionGraph';
 import ChapterCourseReminder from '../components/ChapterCourseReminder';
 
@@ -83,7 +83,7 @@ function ExerciseAttempt({ id, fromSession }) {
         {fromSession && <div className="session-context"><Sparkles size={15} /> Ta séance du jour</div>}
         <div className="exercise-meta"><span>Exercice {ordinal}</span><span>{['Facile', 'Intermédiaire', 'Difficile'][data.difficulty - 1]}</span><span>{data.points} POINTS</span></div>
         <h1><RichText text={data.title.replace(/^Exercice \d+\s*[—·-]\s*/, '') || `Exercice ${ordinal}`} /></h1>
-        <div className="v9-statement"><RichText text={data.statement} /><GeometryDiagram diagram={data.diagram} /></div>
+        <div className="v9-statement"><RichText text={data.statement} /><ExerciseVisual statement={data.statement} diagram={data.diagram} /></div>
         <FunctionGraph diagram={data.diagram} />
         <ChapterCourseReminder chapterId={data.chapter_id}><FunctionReadingExample diagram={data.diagram} /></ChapterCourseReminder>
 
@@ -137,6 +137,7 @@ function ExerciseAttempt({ id, fromSession }) {
           <div className="exercise-inline-solution">
             <p><strong>Réponse attendue :</strong> <RichText text={result.correct_answer} /></p>
             <FunctionGraph diagram={data.diagram} showReading />
+            <ExerciseVisual statement={data.statement} correction />
             {solutionSteps.length > 0 && <ol className="v9-solution-steps">
               {solutionSteps.map((step, index) => <li key={index}>
                 <span aria-label={`Étape ${index + 1}`}>{index + 1}</span>

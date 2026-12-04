@@ -4,7 +4,7 @@ import { Link, useLocation, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { RichText } from '../components/RichContent';
 import { correctionToSteps } from '../correctionSteps';
-import GeometryDiagram from '../components/GeometryDiagram';
+import ExerciseVisual from '../components/ExerciseVisual';
 import FunctionGraph, { FunctionReadingExample } from '../components/FunctionGraph';
 import ChapterCourseReminder from '../components/ChapterCourseReminder';
 import DeclicMascot from '../components/DeclicMascot';
@@ -52,7 +52,7 @@ export default function ExerciseCorrection() {
         <DeclicMascot key={`${id}-${correction.attempt_number}`} correct={mascotCorrect} mood={correction.is_correct ? 'success' : 'encourage'} compact />
       </div>
 
-      <section className="v9-correction-card"><h2>Rappel de l’énoncé</h2><div className="v9-statement"><RichText text={detail.statement} /><GeometryDiagram diagram={detail.diagram} /></div>
+      <section className="v9-correction-card"><h2>Rappel de l’énoncé</h2><div className="v9-statement"><RichText text={detail.statement} /><ExerciseVisual statement={detail.statement} diagram={detail.diagram} /></div>
         <ChapterCourseReminder key={detail.id} chapterId={detail.chapter_id}><FunctionReadingExample diagram={detail.diagram} /></ChapterCourseReminder>
       </section>
       <div className="v9-answers">
@@ -63,6 +63,7 @@ export default function ExerciseCorrection() {
       <section className="v9-correction-card">
         <h2><BookOpenCheck size={21} /> Correction pas à pas</h2>
         <FunctionGraph diagram={detail.diagram} showReading />
+        <ExerciseVisual statement={detail.statement} correction />
         <ol className="v9-solution-steps">
           {solutionSteps.map((step, index) => (
             <li key={index}>

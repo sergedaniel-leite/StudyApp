@@ -521,3 +521,24 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 .home-trial details[open] summary svg { transform: rotate(90deg); }
 .home-trial details nav { display: flex; flex-wrap: wrap; column-gap: 22px; padding-inline: 8px; }
 .home-account { margin: 25px 0 0; padding-top: 9px; border-top: 1px solid var(--line); }
+
+/* Geometry sketches: the exercise text is authoritative, not the scale of the SVG. */
+.exercise-visual {
+  width: min(100%, 350px); box-sizing: border-box; margin: 12px auto;
+  padding: clamp(4px, 2vw, 10px); background: var(--card); color: var(--text);
+  border: 1px solid var(--line); border-radius: 9px;
+}
+.exercise-visual svg { display: block; width: 100%; height: auto; font: 700 16px var(--ui-font); fill: currentColor; }
+.exercise-visual .visual-edge, .exercise-visual .visual-hidden,
+.exercise-visual .visual-measure, .exercise-visual .visual-other { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.exercise-visual .visual-edge { stroke: currentColor; stroke-width: 2.4; }
+.exercise-visual .visual-hidden { stroke: var(--line-strong); stroke-width: 1.8; stroke-dasharray: 4 5; }
+.exercise-visual .visual-face { fill: var(--surface-2); }
+.exercise-visual .visual-highlight { fill: var(--purple-soft); stroke: var(--studio-accent); stroke-width: 1.2; stroke-dasharray: 4 5; }
+.exercise-visual .visual-measure { stroke: var(--studio-accent); stroke-width: 2; }
+.exercise-visual .visual-other { stroke: var(--studio-text-accent); stroke-width: 2; }
+.exercise-visual .visual-dot { fill: var(--studio-accent); }
+.exercise-visual .visual-target { fill: var(--studio-accent); color: var(--studio-accent); }
+.exercise-visual .visual-pair { fill: var(--studio-text-accent); color: var(--studio-text-accent); }
+.exercise-visual figcaption { margin: 2px 6px 6px; color: var(--muted); font-size: .82rem; }
+.exercise-visual .visual-ratios { text-align: center; margin: 3px 0 8px; font-weight: 750; }
