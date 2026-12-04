@@ -58,8 +58,9 @@ export default function FeedbackWidget() {
     }
   }
 
+  const footerFeedback = pathname === '/' || /^\/decouvrir\/exercices\/\d+\/?$/.test(pathname);
   return <>
-    {pathname !== '/' && <button type="button" className={`feedback-fab ${isPrivateMobile ? 'private-page' : ''}`} onClick={() => { setOpen(true); setForm(initial); setError(''); setStatus('idle'); }}>
+    {!footerFeedback && <button type="button" className={`feedback-fab ${isPrivateMobile ? 'private-page' : ''}`} onClick={() => { setOpen(true); setForm(initial); setError(''); setStatus('idle'); }}>
       <MessageCircleHeart size={19} aria-hidden="true"/><span>Donner mon avis</span>
     </button>}
 

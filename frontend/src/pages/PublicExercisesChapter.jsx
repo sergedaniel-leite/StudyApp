@@ -102,7 +102,7 @@ export default function PublicExercisesChapter() {
             </>
           )}
       </main>
-      <PublicFooter />
+      <PublicFooter showFeedback />
     </div>
   );
 }
