@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useLocation, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { api } from '../api';
 import { setPageSeo } from '../seo';
@@ -11,6 +11,7 @@ import { LessonContent } from '../components/RichContent';
 
 export default function PublicExercisesChapter() {
   const { id } = useParams();
+  const { hash } = useLocation();
   const [result, setResult] = useState(null);
 
   useEffect(() => {
@@ -31,6 +32,11 @@ export default function PublicExercisesChapter() {
   const error = result?.id === id && result.error;
   // Pilot only: the existing 4e maths chapter on fractions in production.
   const fractionPilot = data?.id === 27 && data.level === '4e' && data.subject.slug === 'mathematiques';
+
+  useEffect(() => {
+    if (!data || !['#exercice-interactif', '#exercices-libres'].includes(hash)) return;
+    document.getElementById(hash.slice(1))?.scrollIntoView({ block: 'start' });
+  }, [data, hash]);
 
   return (
     <div className="public-page cahier">

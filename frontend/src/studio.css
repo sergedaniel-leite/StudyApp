@@ -482,3 +482,37 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 .function-course-reminder summary svg { vertical-align: middle; margin-right: 4px; }
 .function-course-copy { padding: 0 12px 8px; overflow-wrap: anywhere; }
 .function-course-copy p { margin: 4px 0 8px; color: var(--text); }
+
+/* Public home: the subject is the first choice, using existing theme tokens. */
+.exo-home .cahier-main { max-width: 760px; padding-block: clamp(20px, 5vw, 46px) 30px; }
+.exo-home .cahier-intro { max-width: none; padding: clamp(18px, 4vw, 32px); }
+.exo-home .cahier-intro h1 { max-width: 23ch; font-size: clamp(1.6rem, 4.2vw, 2.45rem); overflow-wrap: normal; }
+.exo-home .cahier-eyebrow { margin-bottom: 8px; text-transform: uppercase; }
+.exo-home .cahier-lead { margin-top: 9px; font-size: 1rem; }
+.home-subjects { margin-top: 22px; }
+.exo-home :is(.home-subjects, .home-trial) h2 { font-size: 1.15rem; margin-bottom: 10px; }
+.home-subject-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.home-subject-card {
+  position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between;
+  gap: 8px; min-height: 82px; padding: 11px 12px; text-align: left; color: var(--text); background: var(--card);
+  border: 1px solid var(--line); border-radius: 12px; font-size: .96rem; font-weight: 750; cursor: pointer;
+}
+.home-subject-card svg { color: var(--studio-accent); flex: none; }
+.home-subject-card .home-subject-chevron { position: absolute; top: 15px; right: 11px; }
+.home-subject-card:hover, .home-subject-card[aria-pressed='true'] { border-color: var(--studio-accent); background: var(--purple-soft); }
+.home-level-panel { margin-top: 10px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.home-level-panel h3 { margin: 0; font-size: .96rem; }
+.home-level-panel h3 span { color: var(--muted); font-weight: 550; }
+.home-level-panel .parcours-levels { margin: 8px 0 0; }
+.home-trial { margin-top: 24px; }
+.home-trial details { max-width: 420px; }
+.home-trial summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 9px; min-height: 44px;
+  padding: 9px 13px; border: 1px solid var(--line-strong); border-radius: 10px; cursor: pointer;
+  background: var(--card); color: var(--studio-accent); font-weight: 750; font-size: .93rem; list-style: none;
+}
+.home-trial summary::-webkit-details-marker { display: none; }
+.home-trial summary svg { flex: none; }
+.home-trial details[open] summary svg { transform: rotate(90deg); }
+.home-trial details nav { display: flex; flex-wrap: wrap; column-gap: 22px; padding-inline: 8px; }
+.home-account { margin: 25px 0 0; padding-top: 9px; border-top: 1px solid var(--line); }

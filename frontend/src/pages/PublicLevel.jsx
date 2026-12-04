@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowRight, BookOpenText, Dumbbell } from 'lucide-react';
 import { api } from '../api';
 import { setPageSeo } from '../seo';
@@ -10,6 +10,9 @@ import LevelLinks, { levels } from '../components/LevelLinks';
 
 export default function PublicLevel() {
   const { level } = useParams();
+  const [search] = useSearchParams();
+  const slug = search.get('matiere');
+  const subjectLabel = slug === 'physique-chimie' ? 'Physique-chimie' : slug === 'mathematiques' ? 'Maths' : null;
   const [catalog, setCatalog] = useState(null);
   const [error, setError] = useState(false);
   const valid = levels.includes(level);
@@ -30,17 +33,18 @@ export default function PublicLevel() {
 
   const subjects = (catalog ?? []).map((subject) => ({
     ...subject, chapters: subject.chapters.filter((chapter) => chapter.level === level),
-  })).filter((subject) => subject.chapters.length);
+  })).filter((subject) => subject.chapters.length && (!subjectLabel || subject.slug === slug));
 
   return <div className="public-page studio-public">
     <CahierHeader />
     <main className="public-content studio-content">
       <header className="studio-page-intro parcours-hero">
         <p className="eyebrow">LE PARCOURS COLLÈGE</p>
-        <h1>{valid ? title : 'Classe introuvable'}</h1>
+        <h1>{valid ? (subjectLabel ? `${subjectLabel} ${level} : cours et exercices corrigés` : title) : 'Classe introuvable'}</h1>
         {valid && <p>Choisis un chapitre pour lire le cours ou essayer un exercice corrigé. Pas besoin de compte pour commencer.</p>}
       </header>
-      <LevelLinks active={level} />
+      <LevelLinks active={level} subject={subjectLabel ? slug : undefined} />
+      {valid && subjectLabel && <Link className="cahier-text-link" to={`/college/${level}`}>Voir les deux matières en {level} <ArrowRight size={16} aria-hidden="true" /></Link>}
       {valid && (error ? <p role="status">Le catalogue ne se charge pas. Réessaie dans un instant.</p>
         : !catalog ? <p role="status">Chargement des chapitres…</p>
         : !subjects.length ? <p>Aucun chapitre disponible pour le moment.</p>

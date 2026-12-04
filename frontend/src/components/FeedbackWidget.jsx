@@ -59,9 +59,9 @@ export default function FeedbackWidget() {
   }
 
   return <>
-    <button type="button" className={`feedback-fab ${isPrivateMobile ? 'private-page' : ''}`} onClick={() => { setOpen(true); setForm(initial); setError(''); setStatus('idle'); }}>
+    {pathname !== '/' && <button type="button" className={`feedback-fab ${isPrivateMobile ? 'private-page' : ''}`} onClick={() => { setOpen(true); setForm(initial); setError(''); setStatus('idle'); }}>
       <MessageCircleHeart size={19} aria-hidden="true"/><span>Donner mon avis</span>
-    </button>
+    </button>}
 
     {open && <div className="feedback-overlay" onMouseDown={() => { if (!sending) setOpen(false); }}>
       <section className="feedback-dialog" role="dialog" aria-modal="true" aria-labelledby={headingId} onMouseDown={(event) => event.stopPropagation()}>
