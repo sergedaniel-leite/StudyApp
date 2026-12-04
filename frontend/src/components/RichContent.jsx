@@ -6,18 +6,15 @@ import { explicitMathRegex, splitExampleText } from '../exampleMath';
 import { autoMathRegex, normalizePlainExponents } from '../mathDisplay';
 
 function latexify(expression = '') {
-  const raw = String(expression).trim();
-  // Les formules déjà écrites en LaTeX (
-  // \frac, \sin, \text, etc.) sont conservées telles quelles.
+  const raw = normalizePlainExponents(String(expression).trim());
+  // Conserver les commandes déjà écrites en LaTeX.
   if (raw.includes('\\')) return raw;
-  return normalizePlainExponents(raw)
+  return raw
     .replace(/×/g, '\\times ')
     .replace(/≈/g, '\\approx ')
     .replace(/≤/g, '\\le ')
     .replace(/≥/g, '\\ge ')
     .replace(/π/g, '\\pi ')
-    .replace(/²/g, '^{2}')
-    .replace(/³/g, '^{3}')
     .replace(/√\s*([A-Za-z0-9]+)/g, '\\sqrt{$1}');
 }
 

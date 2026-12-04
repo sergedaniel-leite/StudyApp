@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { ArrowDown, CheckCircle2 } from 'lucide-react';
 import { Formula } from './RichContent';
 import CorrectionContent from './CorrectionContent';
+import AnswerCompanion from './AnswerCompanion';
 import ChapterCourseReminder from './ChapterCourseReminder';
 import { checkFractionAnswer } from '../fractionPractice';
 import { SHOW_EXERCISE_HINTS } from '../exerciseFlags';
@@ -42,7 +43,8 @@ export default function PublicFractionPractice({ chapterId }) {
     </form>
     <div id="fraction-feedback" className={`fraction-feedback is-${result || 'idle'}`} role="status" aria-atomic="true">
       {result === 'correct' && <CheckCircle2 size={18} aria-hidden="true" />}
-      {result && feedbackMessages[result]}
+      {result && <span>{feedbackMessages[result]}</span>}
+      {(result === 'correct' || result === 'retry') && <AnswerCompanion mood={result === 'correct' ? 'success' : 'encourage'} />}
     </div>
     {result === 'correct' ? <div className="fraction-practice-next">
       <button className="secondary" type="button" aria-expanded={showMethod} aria-controls="fraction-method"

@@ -35,7 +35,7 @@ export function splitCalculationLines(text, isFormula = false) {
 function asEquation(text) {
   const raw = text.trim().replace(/[.!?]$/u, '').trim();
   if (/^\\\([\s\S]*\\\)$|^\\\[[\s\S]*\\\]$/u.test(raw)) return raw.slice(2, -2);
-  if (!calculations.test(raw) || !/^[a-z0-9πρ√²³⁰⁻¹⁴⁵⁶⁷⁸⁹.,=≈≤≥<>+×÷−*\/()^{}\-\s]+$/iu.test(raw)
+  if (!calculations.test(raw) || !/^[a-z0-9πρ√²³⁰⁺⁻¹⁴⁵⁶⁷⁸⁹.,=≈≤≥<>+×÷−*\/()^{}\-\s]+$/iu.test(raw)
     || /[a-z]{3,}/i.test(raw)) return null;
   return raw;
 }

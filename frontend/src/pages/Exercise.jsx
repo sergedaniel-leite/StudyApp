@@ -8,6 +8,7 @@ import CorrectionContent from '../components/CorrectionContent';
 import ExerciseVisual from '../components/ExerciseVisual';
 import FunctionGraph from '../components/FunctionGraph';
 import ChapterCourseReminder from '../components/ChapterCourseReminder';
+import AnswerCompanion from '../components/AnswerCompanion';
 
 export default function Exercise() {
   const { id } = useParams();
@@ -106,14 +107,18 @@ function ExerciseAttempt({ id, fromSession }) {
           )}
 
           {error && <div className="alert error" role="alert">{error}</div>}
-          {!result && <button className="primary answer-button v9-submit" disabled={busy || !answer.trim()}>
-            {busy ? 'Vérification…' : <>Vérifier ma réponse <ArrowRight size={18} /></>}
-          </button>}
+          {!result && <div className="exercise-answer-controls">
+            <button className="primary answer-button v9-submit" disabled={busy || !answer.trim()}>
+              {busy ? 'Vérification…' : <>Vérifier ma réponse <ArrowRight size={18} /></>}
+            </button>
+            <AnswerCompanion />
+          </div>}
           <div className="exercise-answer-status" role="status" aria-atomic="true">
             {result && <div className={`exercise-answer-result ${result.is_correct ? 'is-correct' : 'is-incorrect'}`}>
               {result.is_correct ? <CheckCircle2 size={20} aria-hidden="true" /> : <Lightbulb size={20} aria-hidden="true" />}
               <div><strong>{result.is_correct ? 'Bonne réponse !' : 'Pas encore'}</strong>
                 {!result.is_correct && <p>Tu peux réessayer ou regarder la méthode.</p>}</div>
+              <AnswerCompanion mood={result.is_correct ? 'success' : 'encourage'} />
             </div>}
           </div>
           {result && <div className="exercise-inline-actions">

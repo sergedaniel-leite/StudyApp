@@ -1,11 +1,12 @@
-import React from 'react';
+import React, { useId } from 'react';
 import { getDeclicProgress } from './declicLevels';
 
 /** Le niveau repose sur le nombre d'exercices distincts réussis (statistiques serveur).
  * L'humeur ne change qu'à l'affichage du résultat d'une tentative.
  * Sans nouvel appel réseau ni données sensibles dans le navigateur.
  */
-export default function DeclicMascot({ correct = 0, mood = 'idle', compact = false }) {
+export default function DeclicMascot({ correct = 0, mood = 'idle', compact = false, inExercise = false }) {
+  const gradient = useId();
   const progress = getDeclicProgress(correct);
   const stage = progress.level - 1;
   const state = ['idle', 'success', 'encourage'].includes(mood) ? mood : 'idle';
@@ -20,7 +21,7 @@ export default function DeclicMascot({ correct = 0, mood = 'idle', compact = fal
     <div className={`declic-mascot stage-${stage} mood-${state} ${compact ? 'compact' : ''}`} role="img" aria-label={aria}>
       <svg viewBox="0 0 200 190" aria-hidden="true" focusable="false">
         <defs>
-          <linearGradient id="declic-coat" x1="0" y1="0" x2="1" y2="1">
+          <linearGradient id={gradient} x1="0" y1="0" x2="1" y2="1">
             <stop offset="0%" stopColor={stage >= 4 ? '#ffe8ac' : stage > 1 ? '#a9f6e8' : '#c7c2ff'} />
             <stop offset="100%" stopColor={stage >= 4 ? '#ffca69' : stage > 1 ? '#5cdaca' : '#8478ef'} />
           </linearGradient>
@@ -30,7 +31,7 @@ export default function DeclicMascot({ correct = 0, mood = 'idle', compact = fal
           <path d="M65 133 L54 153 Q50 162 58 164 L76 156 M135 133 L145 154 Q150 162 141 165 L123 157" fill="none" stroke="#7668da" strokeWidth="13" strokeLinecap="round" />
           <path className="declic-arm-left" d="M52 113 Q28 104 25 85" fill="none" stroke="#8275e9" strokeWidth="13" strokeLinecap="round" />
           <path className="declic-arm-right" d="M147 112 Q169 112 176 91" fill="none" stroke="#8275e9" strokeWidth="13" strokeLinecap="round" />
-          <ellipse cx="100" cy="108" rx="58" ry="61" fill="url(#declic-coat)" />
+          <ellipse cx="100" cy="108" rx="58" ry="61" fill={`url(#${gradient})`} />
           <path d="M62 103 Q100 123 139 103 L135 137 Q99 157 65 137Z" fill="#fff" opacity=".38" />
           <path d="M64 65 Q101 48 136 67" fill="none" stroke="#fff" strokeWidth="7" strokeLinecap="round" opacity=".65" />
           <rect x="73" y="38" width="54" height="18" rx="8" fill="#8479e3" />
@@ -41,7 +42,7 @@ export default function DeclicMascot({ correct = 0, mood = 'idle', compact = fal
           {state === 'encourage' ? (
             <>
               <path d="M71 99 Q79 91 87 99 M113 99 Q121 91 129 99" fill="none" stroke="#342d60" strokeWidth="4" strokeLinecap="round" />
-              <path d="M89 130 Q100 121 111 130" fill="none" stroke="#342d60" strokeWidth="4" strokeLinecap="round" />
+              <path d={inExercise ? "M89 126 Q100 139 111 126" : "M89 130 Q100 121 111 130"} fill="none" stroke="#342d60" strokeWidth="4" strokeLinecap="round" />
             </>
           ) : (
             <>

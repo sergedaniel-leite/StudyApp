@@ -578,3 +578,23 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 }
 .correction-step .formula-block .katex-display { margin: 0; }
 .correction-step .formula-block .katex-display > .katex { text-align: left; }
+
+/* Quiet company next to the button; a short reaction after the answer. */
+.exercise-answer-controls {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center;
+}
+.exercise-answer-controls .v9-submit { min-width: 0; margin: 0; }
+.answer-companion { display: grid; place-items: center; flex: none; width: clamp(43px, 13vw, 56px); }
+.answer-companion .declic-mascot svg { display: block; width: 100%; height: auto; margin: 0; }
+.exercise-answer-result .answer-companion, .fraction-feedback .answer-companion { align-self: center; margin-inline-start: auto; }
+.exercise-answer-result > div:first-of-type:not(.answer-companion) { min-width: 0; }
+.answer-companion .mood-idle .declic-body { animation: answer-companion-idle 5.2s ease-in-out infinite; }
+.answer-companion .mood-success .declic-body { animation: declic-happy 720ms ease-out 1; }
+.answer-companion .mood-success .declic-arm-right { animation: declic-wave 620ms ease-in-out 1; }
+.answer-companion .mood-encourage .declic-body { animation: declic-nod 850ms ease-out 1; }
+.answer-companion .mood-encourage .declic-arm-left { animation: declic-wave 750ms ease-out 1; }
+.answer-companion .declic-confetti { animation: declic-confetti 850ms ease-out 1 both; }
+@keyframes answer-companion-idle {
+  0%, 74%, 100% { transform: translateY(0); }
+  87% { transform: translateY(-4px) rotate(2deg); }
+}
