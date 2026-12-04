@@ -1,6 +1,8 @@
 /* Papier & Cobalt: shared public, learner and admin theme. */
 :root {
   color-scheme: light;
+  --ui-font: 'DM Sans', system-ui, sans-serif;
+  --ui-title-size: clamp(2rem, 3.3vw, 2.5rem);
   --studio-accent: #2449c5;
   --studio-text-accent: #79482f;
   --studio-action: #2449c5;
@@ -36,7 +38,7 @@
   --red-bg: #fbeced;
   color: var(--text);
   background: var(--surface);
-  font-family: 'DM Sans', system-ui, sans-serif;
+  font-family: var(--ui-font);
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
@@ -65,10 +67,10 @@
 body, .app-shell, .public-page, .auth-page { background: var(--surface); color: var(--text); }
 ::selection { background: var(--purple-soft); color: var(--text); }
 h1, h2, h3, .brand, .cahier-wordmark, .cahier-chapter-title, .cahier h1 {
-  font-family: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  font-family: var(--ui-font);
 }
-h1, h2, h3 { overflow-wrap: anywhere; }
-h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em; }
+h1, h2, h3 { overflow-wrap: anywhere; font-weight: 650; }
+h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em; }
 :is(a, button, input, select, textarea, summary):focus-visible {
   outline: 3px solid var(--studio-accent); outline-offset: 3px;
 }
@@ -138,7 +140,7 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 .studio-chapters a:hover { background: var(--soft); }
 .studio-index { display: grid; place-items: center; width: 40px; height: 40px; background: var(--surface-2); color: var(--text); font-weight: 800; border-radius: 8px; }
 .studio-chapter-copy { display: grid; min-width: 0; gap: 4px; overflow-wrap: anywhere; }
-.studio-chapter-copy strong { font-family: Manrope, system-ui, sans-serif; font-size: 1.05rem; }
+.studio-chapter-copy strong { font-family: var(--ui-font); font-size: 1.05rem; }
 .studio-chapter-copy span, .studio-chapter-copy small { color: var(--muted); }
 .studio-chapter-copy span { font-size: .9rem; }
 .studio-chevron { color: var(--studio-accent); }
@@ -154,7 +156,7 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
   --cahier-highlight: transparent;
   background: var(--surface);
 }
-.cahier h1 { font-size: clamp(2rem, 6vw, 3.9rem); }
+.cahier h1, .auth-copy h1, .dashboard-hero-copy-simple h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em; }
 .cahier-highlight { box-shadow: none; }
 .cahier-intro { display: block; padding-block: 12px 24px; max-width: 670px; }
 .cahier-chapter-title { letter-spacing: -.035em; }
@@ -313,7 +315,7 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
   .studio-catalog-tools { gap: 2px 16px; }
   .studio-tabs { gap: 16px; }
   .v9-workspace form .primary { min-height: 50px; }
-  .cahier h1 { font-size: clamp(2rem, 8.6vw, 3.3rem); }
+  :root { --ui-title-size: clamp(1.625rem, 7vw, 1.75rem); }
 }
 @media (max-width: 385px) {
   .studio-public-header { gap: 2px 11px; }
@@ -329,7 +331,7 @@ h1 { font-size: clamp(2rem,4vw,3rem); line-height: 1.06; letter-spacing: -.05em;
 .v9-workspace .v9-hint-panel { margin-top: 12px; background: transparent; padding: 0; border: 0; }
 .v9-workspace .v9-hint-reveal { display: flex; margin: 0 auto; border: 0; background: transparent; text-decoration: underline; text-underline-offset: .2em; }
 .v9-workspace .v9-hint-header { padding-top: 10px; }
-.v9-workspace .exercise-shell > h1 { font-size: clamp(1.7rem,5vw,2.4rem); margin-top: 12px; }
+.v9-workspace .exercise-shell > h1 { font-size: min(var(--ui-title-size), 2rem); margin-top: 12px; }
 /* Long chapter selectors and editor controls must fit a phone. */
 @media (max-width: 760px) {
   .admin-toolbar, .admin-filters, .admin-panel, .admin-row-main, .admin-form, .admin-form-grid > * { min-width: 0; }
