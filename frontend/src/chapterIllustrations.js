@@ -47,7 +47,22 @@ const V10_ILLUSTRATIONS = {
     "Sons et vibrations": '/illustrations/physics/v10/5e-10.svg',
   },
  };
+const SECONDE_ILLUSTRATIONS = {
+  "Mesures, unités et incertitudes": '/illustrations/physics/seconde/mesures.webp',
+  "Corps purs, mélanges et solutions aqueuses": '/illustrations/physics/seconde/solutions.webp',
+  "Atomes, ions et classification périodique": '/illustrations/physics/seconde/atomes.webp',
+  "Molécules, schémas de Lewis et quantité de matière": '/illustrations/physics/seconde/molecules.webp',
+  "Transformations physiques, nucléaires et énergie": '/illustrations/physics/seconde/transformations-physiques.webp',
+  "Réactions chimiques, réactif limitant et synthèse": '/illustrations/physics/seconde/reactions.webp',
+  "Décrire un mouvement": '/illustrations/physics/seconde/mouvement.webp',
+  "Forces, gravitation et principe d’inertie": '/illustrations/physics/seconde/forces.webp',
+  "Sons, fréquence et perception": '/illustrations/physics/seconde/sons.webp',
+  "Lumière, réfraction et images": '/illustrations/physics/seconde/lumiere.webp',
+  "Circuits électriques et capteurs": '/illustrations/physics/seconde/circuits.webp',
+};
+
 export function getChapterIllustration({ subjectSlug, title, level }) {
   if (subjectSlug !== 'physique-chimie') return null;
+  if (level === '2nde') return SECONDE_ILLUSTRATIONS[title] || null;
   return V10_ILLUSTRATIONS[level]?.[title] || PHYSICS_ILLUSTRATIONS[title] || null;
 }
