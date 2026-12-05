@@ -1,0 +1,1857 @@
+{
+  "pack_id": "exodeclic-seconde-physique-chimie-v1",
+  "title": "ExoDéclic : Physique-Chimie en seconde générale et technologique",
+  "level": "2nde",
+  "sources": [
+    "https://www.education.gouv.fr/bo/19/Special1/MENE1901634A.htm"
+  ],
+  "subjects": {
+    "physique-chimie": {
+      "name": "Physique-Chimie",
+      "emoji": "⚛️",
+      "description": "Cours et exercices corrigés de physique-chimie."
+    }
+  },
+  "chapters": [
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 1,
+      "title": "Mesures, unités et incertitudes",
+      "summary": "Exploiter une série de mesures, écrire un résultat et discuter sa précision.",
+      "lessons": [
+        {
+          "title": "Convertir et écrire une mesure",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une grandeur s’exprime par une valeur et une unité. Avant un calcul, convertir toutes les données dans des unités compatibles. En écriture scientifique, le coefficient est compris entre 1 inclus et 10 exclu.\"},{\"type\":\"note\",\"content\":\"Par exemple, 24 mm = 2,4 × 10⁻² m. Dans 2,40 × 10⁻² m, le zéro final indique la précision de l’écriture.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Moyenne, dispersion et incertitude",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"La moyenne est le centre de la série ; l’écart-type décrit la dispersion des mesures. Un histogramme indique les effectifs par classe. Pour des mesures répétées et indépendantes, une estimation de l’incertitude-type sur la moyenne est u = s/√N, où s est l’écart-type expérimental et N le nombre de mesures.\"},{\"type\":\"note\",\"content\":\"Par exemple, s = 0,4 cm pour 16 mesures donne u = 0,1 cm. Écrire la moyenne au même rang décimal que u. Une mesure précise n’est pas nécessairement juste si l’instrument est mal réglé.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Épaisseur d’un carton",
+          "statement": "0,84 mm exprimé en mètres correspond à quelle valeur ?",
+          "exercise_type": "mcq",
+          "options": [
+            "8,4 × 10⁻⁴ m",
+            "8,4 × 10⁻³ m",
+            "8,4 × 10⁻⁵ m"
+          ],
+          "correct_answer": "8,4 × 10⁻⁴ m",
+          "correction": "1 mm = 10⁻³ m. 0,84 × 10⁻³ m = 8,4 × 10⁻⁴ m.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "1 mm = 10⁻³ m.",
+            "0,84 × 10⁻³ m = 8,4 × 10⁻⁴ m."
+          ]
+        },
+        {
+          "title": "Cinq durées",
+          "statement": "On mesure 1,4 ; 1,6 ; 1,5 ; 1,7 et 1,3 s. Quelle est la moyenne en secondes ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1,5",
+          "correction": "Additionner les mesures : 7,5 s. Diviser par 5 : 1,5 s.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "Additionner les mesures : 7,5 s.",
+            "Diviser par 5 : 1,5 s."
+          ]
+        },
+        {
+          "title": "Comparer deux protocoles",
+          "statement": "La série A est 20,0 ; 20,1 ; 19,9 mL. La série B est 19,5 ; 20,6 ; 19,9 mL. Quelle série est la moins dispersée ?",
+          "exercise_type": "mcq",
+          "options": [
+            "B",
+            "Elles sont aussi dispersées",
+            "A"
+          ],
+          "correct_answer": "A",
+          "correction": "Les deux séries ont la même moyenne : 20,0 mL. Les valeurs de A sont toutes à moins de 0,2 mL de la moyenne, contrairement à B.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Les deux séries ont la même moyenne : 20,0 mL.",
+            "Les valeurs de A sont toutes à moins de 0,2 mL de la moyenne, contrairement à B."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Mesure",
+              "1",
+              "2",
+              "3"
+            ],
+            "rows": [
+              [
+                "A (mL)",
+                "20,0",
+                "20,1",
+                "19,9"
+              ],
+              [
+                "B (mL)",
+                "19,5",
+                "20,6",
+                "19,9"
+              ]
+            ],
+            "caption": "Deux séries réalisées avec des protocoles différents."
+          }
+        },
+        {
+          "title": "Incertitude de la moyenne",
+          "statement": "Sur 25 mesures indépendantes, l’écart-type expérimental vaut 0,30 s. Calculer u = s/√N en secondes.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,06",
+          "correction": "√25 = 5. u = 0,30/5 = 0,06 s.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "√25 = 5.",
+            "u = 0,30/5 = 0,06 s."
+          ]
+        },
+        {
+          "title": "Résultat d’une longueur",
+          "statement": "Une moyenne vaut 12,346 cm et u = 0,08 cm. Écrire le résultat avec la moyenne arrondie au même rang décimal que l’incertitude.",
+          "exercise_type": "mcq",
+          "options": [
+            "(12,346 ± 0,08) cm",
+            "(12,35 ± 0,08) cm",
+            "(12,3 ± 0,08) cm"
+          ],
+          "correct_answer": "(12,35 ± 0,08) cm",
+          "correction": "L’incertitude est écrite au centième de centimètre. Arrondir la moyenne au centième : (12,35 ± 0,08) cm.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "L’incertitude est écrite au centième de centimètre.",
+            "Arrondir la moyenne au centième : (12,35 ± 0,08) cm."
+          ]
+        },
+        {
+          "title": "Référence et dispersion",
+          "statement": "On obtient (10,0 ± 0,2) cm et la référence est 10,7 cm. L’écart est-il petit par rapport à u ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Oui, car l’écart est inférieur à u",
+            "Oui, car le dernier chiffre est après la virgule",
+            "Non"
+          ],
+          "correct_answer": "Non",
+          "correction": "L’écart à la référence vaut 0,7 cm. C’est 3,5 fois u ; ce n’est pas un petit écart, et un biais du protocole mérite d’être recherché.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "L’écart à la référence vaut 0,7 cm.",
+            "C’est 3,5 fois u ; ce n’est pas un petit écart, et un biais du protocole mérite d’être recherché."
+          ]
+        },
+        {
+          "title": "Lire un histogramme",
+          "statement": "L’histogramme associe les classes [0;1[, [1;2[, [2;3[ et [3;4[ aux effectifs respectifs 1, 3, 5 et 1. Dans quelle classe tombe la mesure 2,7 s ?",
+          "exercise_type": "mcq",
+          "options": [
+            "[2 ; 3[",
+            "[1 ; 2[",
+            "[3 ; 4["
+          ],
+          "correct_answer": "[2 ; 3[",
+          "correction": "La borne 2 est incluse et la borne 3 ne l’est pas. 2 ≤ 2,7 < 3 : la classe est [2 ; 3[.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 7,
+          "steps": [
+            "La borne 2 est incluse et la borne 3 ne l’est pas.",
+            "2 ≤ 2,7 < 3 : la classe est [2 ; 3[."
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 2,
+      "title": "Corps purs, mélanges et solutions aqueuses",
+      "summary": "Identifier des espèces, calculer une concentration et exploiter un étalonnage.",
+      "lessons": [
+        {
+          "title": "Reconnaître une espèce",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Un corps pur contient une seule espèce chimique. Un mélange homogène ne présente qu’une phase visible à l’œil nu. Une masse volumique ou une température de changement d’état se compare à une référence dans les mêmes conditions.\"},{\"type\":\"note\",\"content\":\"L’eau liquide vaut environ 1,0 g/mL ; l’air environ 1 kg/m³ à température ambiante, majoritairement diazote (≈ 78 %) et dioxygène (≈ 21 %) en volume. L’eau de chaux se trouble en présence de dioxyde de carbone.\"},{\"type\":\"list\",\"items\":[\"L’eau fait bleuir le sulfate de cuivre anhydre, initialement blanc.\",\"Le dioxygène ravive une bûchette incandescente.\",\"Le test du dihydrogène produit une légère détonation au contact d’une flamme, dans un protocole encadré par le professeur.\"]}]",
+          "order_index": 1
+        },
+        {
+          "title": "Préparer et doser une solution",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"La concentration massique est cₘ = m(soluté)/V(solution). En dilution, la masse de soluté prélevée reste la même : cₘ,mère × V(prélevé) = cₘ,fille × V(final).\"},{\"type\":\"note\",\"content\":\"Une fiole jaugée fixe le volume final ; une pipette jaugée mesure un prélèvement précis. Pour un dosage par étalonnage, comparer le signal (teinte, masse volumique…) à des solutions de concentration connue.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Un mélange à observer",
+          "statement": "On agite eau et huile, puis on laisse reposer : deux couches réapparaissent. Le mélange est-il homogène ou hétérogène ?",
+          "exercise_type": "mcq",
+          "options": [
+            "homogène",
+            "hétérogène",
+            "C’est un corps pur"
+          ],
+          "correct_answer": "hétérogène",
+          "correction": "Deux phases sont visibles. Le mélange est donc hétérogène, même s’il paraît uniforme un instant après agitation.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Deux phases sont visibles.",
+            "Le mélange est donc hétérogène, même s’il paraît uniforme un instant après agitation."
+          ]
+        },
+        {
+          "title": "Identifier un échantillon",
+          "statement": "Un liquide de 25 mL a une masse de 20 g. Références : eau 1,00 g/mL ; éthanol 0,80 g/mL ; glycérol 1,26 g/mL. Quel liquide est compatible avec la mesure ?",
+          "exercise_type": "mcq",
+          "options": [
+            "eau",
+            "glycérol",
+            "éthanol"
+          ],
+          "correct_answer": "éthanol",
+          "correction": "ρ = 20/25 = 0,80 g/mL. C’est la valeur de référence de l’éthanol ; la mesure seule ne prouve pas sa pureté.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "ρ = 20/25 = 0,80 g/mL.",
+            "C’est la valeur de référence de l’éthanol ; la mesure seule ne prouve pas sa pureté."
+          ]
+        },
+        {
+          "title": "À la recherche d’un gaz",
+          "statement": "On fait barboter un gaz dans l’eau de chaux : elle se trouble. Quelle espèce le test met-il en évidence ?",
+          "exercise_type": "mcq",
+          "options": [
+            "dioxyde de carbone",
+            "dihydrogène",
+            "dioxygène"
+          ],
+          "correct_answer": "dioxyde de carbone",
+          "correction": "Le trouble est le résultat positif du test à l’eau de chaux. On met en évidence du dioxyde de carbone, sans prouver que le gaz est pur.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 3,
+          "steps": [
+            "Le trouble est le résultat positif du test à l’eau de chaux.",
+            "On met en évidence du dioxyde de carbone, sans prouver que le gaz est pur."
+          ]
+        },
+        {
+          "title": "Un sirop préparé au labo",
+          "statement": "On dissout 3,0 g de sucre pour obtenir 150 mL de solution. Quelle est sa concentration massique en g/L ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "20",
+          "correction": "150 mL = 0,150 L. cₘ = 3,0/0,150 = 20 g/L.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "150 mL = 0,150 L.",
+            "cₘ = 3,0/0,150 = 20 g/L."
+          ]
+        },
+        {
+          "title": "Une dilution en fiole",
+          "statement": "Une pipette prélève 10,0 mL à 80,0 g/L, et une fiole porte le volume final à 100,0 mL. Quelle est la concentration finale en g/L ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "8",
+          "correction": "Le volume final est dix fois celui du prélèvement. La masse de soluté restant constante, cₘ,fille = 80,0/10 = 8,0 g/L.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Le volume final est dix fois celui du prélèvement.",
+            "La masse de soluté restant constante, cₘ,fille = 80,0/10 = 8,0 g/L."
+          ]
+        },
+        {
+          "title": "Étalonnage par la masse volumique",
+          "statement": "Dans une plage supposée linéaire : 10 g/L donnent 1,004 g/mL et 30 g/L donnent 1,012 g/mL. L’échantillon donne 1,006 g/mL. Estimer cₘ en g/L.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "15",
+          "correction": "Le signal est à (1,006 − 1,004)/(1,012 − 1,004) = 1/4 de l’intervalle. cₘ ≈ 10 + (30 − 10)/4 = 15 g/L.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "Le signal est à (1,006 − 1,004)/(1,012 − 1,004) = 1/4 de l’intervalle.",
+            "cₘ ≈ 10 + (30 − 10)/4 = 15 g/L."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Concentration (g/L)",
+              "Masse volumique (g/mL)"
+            ],
+            "rows": [
+              [
+                "10",
+                "1,004"
+              ],
+              [
+                "30",
+                "1,012"
+              ],
+              [
+                "Échantillon",
+                "1,006"
+              ]
+            ],
+            "caption": "Mesures à la même température."
+          }
+        },
+        {
+          "title": "Vérifier la saturation",
+          "statement": "Dans l’eau à la température étudiée, la concentration maximale d’un soluté est 36 g/L. On tente d’obtenir 250 mL de solution avec 12 g de soluté. Quelle masse maximale peut se dissoudre pour ce volume, en g ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "9",
+          "correction": "V = 0,250 L. m_max = 36 × 0,250 = 9,0 g : tout le soluté ne peut pas se dissoudre.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 7,
+          "steps": [
+            "V = 0,250 L.",
+            "m_max = 36 × 0,250 = 9,0 g : tout le soluté ne peut pas se dissoudre."
+          ]
+        },
+        {
+          "title": "Composition massique d’une boisson",
+          "statement": "Un mélange de 200 g contient 16 g de sucre. Quel est le pourcentage massique de sucre ? Donner la valeur en pour cent.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "8",
+          "correction": "Diviser la masse de sucre par la masse du mélange : 16/200 = 0,08. Multiplier par 100 : la proportion massique est de 8 %.",
+          "difficulty": 2,
+          "points": 15,
+          "steps": [
+            "Diviser la masse de sucre par la masse du mélange : 16/200 = 0,08.",
+            "Multiplier par 100 : la proportion massique est de 8 %."
+          ],
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 3,
+      "title": "Atomes, ions et classification périodique",
+      "summary": "Relier la structure d’un atome à sa place et aux charges des ions.",
+      "lessons": [
+        {
+          "title": "Le noyau et ses électrons",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Le nombre de protons Z définit l’élément. Le nombre de nucléons A compte protons + neutrons : il y a A − Z neutrons. L’atome neutre compte aussi Z électrons. La majeure partie de sa masse est dans le noyau.\"},{\"type\":\"note\",\"content\":\"Un atome mesure environ 10⁻¹⁰ m, son noyau environ 10⁻¹⁵ m. Deux noyaux du même élément peuvent avoir des nombres de neutrons différents : ce sont des isotopes.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Configuration de valence, familles et ions",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Pour Z ≤ 18, l’écriture des sous-couches suit 1s, 2s, 2p, 3s, 3p ; s contient au plus 2 électrons et p au plus 6. La plus grande couche occupée donne la période et contient les électrons de valence.\"},{\"type\":\"note\",\"content\":\"Un anion a gagné des électrons ; un cation en a perdu. Par exemple, Na⁺ a 10 électrons et Cl⁻ en a 18. Dans un composé ionique, les charges positives et négatives se compensent.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Compter dans un noyau",
+          "statement": "Un noyau d’aluminium a A = 27 et Z = 13. Combien contient-il de neutrons ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "14",
+          "correction": "Repérer A et Z. A − Z = 27 − 13 = 14.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Repérer A et Z.",
+            "A − Z = 27 − 13 = 14."
+          ]
+        },
+        {
+          "title": "Électrons du magnésium",
+          "statement": "Z(Mg) = 12. Combien d’électrons possède Mg²⁺ ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "10",
+          "correction": "L’atome neutre en possède 12. L’ion de charge +2 en a perdu deux : 10.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "L’atome neutre en possède 12.",
+            "L’ion de charge +2 en a perdu deux : 10."
+          ]
+        },
+        {
+          "title": "Associer des ions",
+          "statement": "Quelle formule neutre associe Ca²⁺ et Cl⁻ ?",
+          "exercise_type": "mcq",
+          "options": [
+            "CaCl",
+            "CaCl₂",
+            "Ca₂Cl"
+          ],
+          "correct_answer": "CaCl₂",
+          "correction": "Un ion Ca²⁺ apporte +2 charges élémentaires. Deux ions Cl⁻ apportent −2 : la formule est CaCl₂.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Un ion Ca²⁺ apporte +2 charges élémentaires.",
+            "Deux ions Cl⁻ apportent −2 : la formule est CaCl₂."
+          ]
+        },
+        {
+          "title": "Lire la période",
+          "statement": "La configuration du phosphore est 1s² 2s² 2p⁶ 3s² 3p³. À quelle période appartient-il ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "Le numéro de la couche la plus externe occupée est 3. Le phosphore se situe donc dans la troisième période.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "Le numéro de la couche la plus externe occupée est 3.",
+            "Le phosphore se situe donc dans la troisième période."
+          ]
+        },
+        {
+          "title": "Lire les électrons de valence",
+          "statement": "La configuration du soufre est 1s² 2s² 2p⁶ 3s² 3p⁴. Combien d’électrons de valence possède-t-il ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "6",
+          "correction": "Ne compter que la couche de plus grand numéro, ici 3. 3s² et 3p⁴ apportent 2 + 4 = 6 électrons de valence.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Ne compter que la couche de plus grand numéro, ici 3.",
+            "3s² et 3p⁴ apportent 2 + 4 = 6 électrons de valence."
+          ]
+        },
+        {
+          "title": "Grand à l’échelle de l’atome",
+          "statement": "Un atome mesure environ 10⁻¹⁰ m et son noyau 10⁻¹⁵ m. Par quel facteur environ la taille de l’atome dépasse-t-elle celle du noyau ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "100000",
+          "correction": "Diviser la taille de l’atome par celle du noyau. 10⁻¹⁰/10⁻¹⁵ = 10⁵, soit environ 100 000.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "Diviser la taille de l’atome par celle du noyau.",
+            "10⁻¹⁰/10⁻¹⁵ = 10⁵, soit environ 100 000."
+          ]
+        },
+        {
+          "title": "Identifier un halogène",
+          "statement": "Parmi argon, sodium et chlore, quel élément forme couramment un anion de charge −1 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "argon",
+            "sodium",
+            "chlore"
+          ],
+          "correct_answer": "chlore",
+          "correction": "Le chlore a sept électrons de valence, et gagne couramment un électron pour atteindre la configuration de l’argon. Il forme l’anion Cl⁻, de charge −1.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 7,
+          "steps": [
+            "Le chlore a sept électrons de valence, et gagne couramment un électron pour atteindre la configuration de l’argon.",
+            "Il forme l’anion Cl⁻, de charge −1."
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 4,
+      "title": "Molécules, schémas de Lewis et quantité de matière",
+      "summary": "Lire un schéma moléculaire et relier une masse au nombre d’entités.",
+      "lessons": [
+        {
+          "title": "Lire un schéma de Lewis",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Un tiret entre deux atomes représente un doublet d’électrons partagé. Un doublet non liant appartient à un seul atome. Dans les molécules étudiées, l’hydrogène est entouré de 2 électrons et de nombreux autres atomes de 8.\"},{\"type\":\"note\",\"content\":\"Dans H–O–H, l’oxygène a deux doublets liants et deux non liants. Rompre une liaison nécessite un apport d’énergie.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Compter avec la mole",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une mole contient exactement 6,022 140 76 × 10²³ entités. On utilise en général Nₐ ≈ 6,02 × 10²³ mol⁻¹. Si chaque entité a une masse mₑ, le nombre d’entités vaut N = m/mₑ ; la quantité de matière vaut n = N/Nₐ.\"},{\"type\":\"note\",\"content\":\"Les deux masses doivent être dans la même unité. La masse d’une molécule s’obtient en additionnant les masses de ses atomes.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Les liaisons de l’eau",
+          "statement": "Le schéma de l’eau est H–O–H, avec deux doublets non liants sur O. Combien de doublets liants contient la molécule entière ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "Repérer les deux traits O–H. Chaque trait représente un doublet liant : 2 au total.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Repérer les deux traits O–H.",
+            "Chaque trait représente un doublet liant : 2 au total."
+          ]
+        },
+        {
+          "title": "Le carbone dans CO₂",
+          "statement": "Dans O=C=O, chaque signe = représente deux doublets partagés. Combien de doublets liants entourent le carbone ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "4",
+          "correction": "Le carbone est au centre entre deux doubles liaisons. Il est entouré de 2 + 2 = 4 doublets liants.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "Le carbone est au centre entre deux doubles liaisons.",
+            "Il est entouré de 2 + 2 = 4 doublets liants."
+          ]
+        },
+        {
+          "title": "Deux moles de molécules",
+          "statement": "Quelle valeur approchée donne le nombre de molécules dans 2,00 mol ? Nₐ ≈ 6,02 × 10²³ mol⁻¹.",
+          "exercise_type": "mcq",
+          "options": [
+            "1,20 × 10²³",
+            "3,01 × 10²³",
+            "1,20 × 10²⁴"
+          ],
+          "correct_answer": "1,20 × 10²⁴",
+          "correction": "N = n × Nₐ. 2,00 × 6,02 × 10²³ = 1,204 × 10²⁴, soit environ 1,20 × 10²⁴.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "N = n × Nₐ.",
+            "2,00 × 6,02 × 10²³ = 1,204 × 10²⁴, soit environ 1,20 × 10²⁴."
+          ]
+        },
+        {
+          "title": "Masse d’une molécule de dioxygène",
+          "statement": "Un atome d’oxygène a pour masse 2,66 × 10⁻²⁶ kg. Quelle est la masse d’une molécule O₂ ?",
+          "exercise_type": "mcq",
+          "options": [
+            "5,32 × 10⁻²⁶ kg",
+            "2,66 × 10⁻²⁶ kg",
+            "5,32 × 10⁻²⁵ kg"
+          ],
+          "correct_answer": "5,32 × 10⁻²⁶ kg",
+          "correction": "Une molécule de dioxygène contient deux atomes d’oxygène. Sa masse vaut 2 × 2,66 × 10⁻²⁶ = 5,32 × 10⁻²⁶ kg.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "Une molécule de dioxygène contient deux atomes d’oxygène.",
+            "Sa masse vaut 2 × 2,66 × 10⁻²⁶ = 5,32 × 10⁻²⁶ kg."
+          ]
+        },
+        {
+          "title": "Compte moléculaire",
+          "statement": "Un échantillon de 3,00 g d’eau est constitué de molécules de masse 2,99 × 10⁻²⁶ kg. Quel est l’ordre de grandeur du nombre de molécules ?",
+          "exercise_type": "mcq",
+          "options": [
+            "10²⁰",
+            "10²³",
+            "10²⁶"
+          ],
+          "correct_answer": "10²³",
+          "correction": "Convertir 3,00 g = 3,00 × 10⁻³ kg. N ≈ (3,00/2,99) × 10²³ ≈ 10²³.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Convertir 3,00 g = 3,00 × 10⁻³ kg.",
+            "N ≈ (3,00/2,99) × 10²³ ≈ 10²³."
+          ]
+        },
+        {
+          "title": "Du nombre d’atomes aux moles",
+          "statement": "On compte environ 3,01 × 10²³ atomes dans un gaz formé exclusivement de molécules N₂. Combien de moles de molécules cela représente-t-il ? Nₐ ≈ 6,02 × 10²³ mol⁻¹.",
+          "exercise_type": "mcq",
+          "options": [
+            "0,50 mol",
+            "1,00 mol",
+            "0,25 mol"
+          ],
+          "correct_answer": "0,25 mol",
+          "correction": "Chaque molécule contient deux atomes : N ≈ 1,505 × 10²³ molécules. n ≈ 1,505/6,02 = 0,25 mol.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "Chaque molécule contient deux atomes : N ≈ 1,505 × 10²³ molécules.",
+            "n ≈ 1,505/6,02 = 0,25 mol."
+          ]
+        },
+        {
+          "title": "Énergie et liaison",
+          "statement": "Pour rompre la liaison de la molécule H₂, faut-il fournir de l’énergie ou en récupère-t-on ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Il faut fournir de l’énergie",
+            "On récupère de l’énergie",
+            "La rupture ne met en jeu aucune énergie"
+          ],
+          "correct_answer": "Il faut fournir de l’énergie",
+          "correction": "Les deux atomes liés constituent une entité plus stable que les atomes séparés. Rompre la liaison nécessite un apport d’énergie.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 7,
+          "steps": [
+            "Les deux atomes liés constituent une entité plus stable que les atomes séparés.",
+            "Rompre la liaison nécessite un apport d’énergie."
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 5,
+      "title": "Transformations physiques, nucléaires et énergie",
+      "summary": "Distinguer les transformations et interpréter un transfert d’énergie.",
+      "lessons": [
+        {
+          "title": "Changements d’état et transfert thermique",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Lors d’un changement d’état, les entités chimiques ne changent pas. La fusion et la vaporisation absorbent de l’énergie ; la solidification et la liquéfaction en cèdent au milieu extérieur.\"},{\"type\":\"note\",\"content\":\"Pour la fusion, l’énergie reçue par la matière vaut Q = m × L_fus. Avec m en kg et L_fus en J/kg, Q est en J. Dissoudre du sel dans l’eau n’est pas le faire fondre.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Isotopes et réactions nucléaires",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une transformation nucléaire modifie les noyaux. Dans une équation nucléaire, la somme des nombres de nucléons et celle des numéros atomiques sont conservées.\"},{\"type\":\"note\",\"content\":\"Dans le Soleil, la fusion assemble des noyaux légers ; une centrale nucléaire actuelle exploite de la fission, qui scinde des noyaux lourds.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Un bâton de glace",
+          "statement": "Un glaçon devient liquide dans un verre. Quel changement d’état a lieu ?",
+          "exercise_type": "mcq",
+          "options": [
+            "dissolution",
+            "fusion",
+            "solidification"
+          ],
+          "correct_answer": "fusion",
+          "correction": "L’eau passe de l’état solide à l’état liquide. Ce changement se nomme la fusion.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "L’eau passe de l’état solide à l’état liquide.",
+            "Ce changement se nomme la fusion."
+          ]
+        },
+        {
+          "title": "Température et énergie",
+          "statement": "Pendant la solidification de l’eau, l’eau reçoit-elle ou cède-t-elle de l’énergie par transfert thermique ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Elle reçoit de l’énergie",
+            "Pas de transfert thermique",
+            "Elle cède de l’énergie"
+          ],
+          "correct_answer": "Elle cède de l’énergie",
+          "correction": "L’eau passe de l’état liquide à l’état solide. Ici le transfert se fait de l’eau vers le milieu extérieur : transformation exothermique pour l’eau.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "L’eau passe de l’état liquide à l’état solide.",
+            "Ici le transfert se fait de l’eau vers le milieu extérieur : transformation exothermique pour l’eau."
+          ]
+        },
+        {
+          "title": "Alimenter une glacière",
+          "statement": "Calculer l’énergie reçue par 0,25 kg de glace qui fond à 0 °C. Donnée : L_fus = 334 kJ/kg. Donner la valeur en kJ.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "83,5",
+          "correction": "Le changement est la fusion et l’énergie recherchée vaut m × L_fus. Q = 0,25 × 334 = 83,5 kJ.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Le changement est la fusion et l’énergie recherchée vaut m × L_fus.",
+            "Q = 0,25 × 334 = 83,5 kJ."
+          ]
+        },
+        {
+          "title": "Reconnaître deux isotopes",
+          "statement": "Parmi ²³Na (Z = 11), ²⁴Na (Z = 11) et ²⁴Mg (Z = 12), quels noyaux sont isotopes l’un de l’autre ?",
+          "exercise_type": "mcq",
+          "options": [
+            "²⁴Na et ²⁴Mg",
+            "²³Na et ²⁴Na",
+            "²³Na et ²⁴Mg"
+          ],
+          "correct_answer": "²³Na et ²⁴Na",
+          "correction": "Des isotopes ont le même nombre de protons, mais pas le même nombre de neutrons. Les deux noyaux de sodium ont Z = 11 et des A différents.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "Des isotopes ont le même nombre de protons, mais pas le même nombre de neutrons.",
+            "Les deux noyaux de sodium ont Z = 11 et des A différents."
+          ]
+        },
+        {
+          "title": "Lire une équation de désintégration",
+          "statement": "Un noyau de A = 222 et Z = 86 émet un noyau d’hélium (A = 4, Z = 2). Quel est le couple (A ; Z) du noyau restant ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(226 ; 88)",
+            "(218 ; 86)",
+            "(218 ; 84)"
+          ],
+          "correct_answer": "(218 ; 84)",
+          "correction": "Conserver chaque nombre séparément. A = 222 − 4 = 218 et Z = 86 − 2 = 84.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5,
+          "steps": [
+            "Conserver chaque nombre séparément.",
+            "A = 222 − 4 = 218 et Z = 86 − 2 = 84."
+          ]
+        },
+        {
+          "title": "Identifier une famille de transformation",
+          "statement": "De la vapeur d’eau se transforme en gouttelettes sur un miroir. Est-ce une transformation physique, chimique ou nucléaire ?",
+          "exercise_type": "mcq",
+          "options": [
+            "physique",
+            "chimique",
+            "nucléaire"
+          ],
+          "correct_answer": "physique",
+          "correction": "Les molécules restent H₂O avant et après. La liquéfaction est un changement d’état, donc une transformation physique.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 6,
+          "steps": [
+            "Les molécules restent H₂O avant et après.",
+            "La liquéfaction est un changement d’état, donc une transformation physique."
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 6,
+      "title": "Réactions chimiques, réactif limitant et synthèse",
+      "summary": "Ajuster des équations, identifier le réactif limitant et analyser une synthèse.",
+      "lessons": [
+        {
+          "title": "Modéliser une réaction",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"À gauche de la flèche figurent les réactifs consommés ; à droite les produits formés. Ajuster les coefficients, jamais les indices des formules. Le nombre d’atomes de chaque élément et la charge totale se conservent.\"},{\"type\":\"note\",\"content\":\"Une espèce spectatrice reste inchangée et n’apparaît pas dans l’équation simplifiée. Par exemple, pour une neutralisation, H₃O⁺ + HO⁻ → 2 H₂O.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Bilan, synthèse et composition",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Dans une transformation totale, comparer les rapports quantité initiale/coefficient des réactifs : le plus petit s’épuise en premier. Dans un montage à reflux, les vapeurs se condensent et retombent dans le ballon.\"},{\"type\":\"note\",\"content\":\"En chromatographie sur couche mince, une tache au même niveau qu’un témoin suggère la même espèce dans les mêmes conditions. Une seconde tache indique une autre espèce détectée.\"},{\"type\":\"paragraph\",\"content\":\"On peut comparer une espèce extraite d’une plante à un produit fabriqué par réaction en laboratoire. Placer les deux dépôts sur la même plaque et utiliser le même éluant permet de comparer leurs migrations ; un résultat compatible ne prouve pas à lui seul l’identité.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Brûler du méthane",
+          "statement": "Ajuster CH₄ + x O₂ → CO₂ + 2 H₂O. Que vaut x ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "À droite, on compte quatre atomes d’oxygène au total. Chaque O₂ en apporte deux, donc x = 2.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 1,
+          "steps": [
+            "À droite, on compte quatre atomes d’oxygène au total.",
+            "Chaque O₂ en apporte deux, donc x = 2."
+          ]
+        },
+        {
+          "title": "Neutralisation et ions spectateurs",
+          "statement": "On mélange une solution contenant H₃O⁺ et Cl⁻ et une autre contenant Na⁺ et HO⁻. H₃O⁺ et HO⁻ produisent de l’eau. Quels ions sont spectateurs ?",
+          "exercise_type": "mcq",
+          "options": [
+            "H₃O⁺ et HO⁻",
+            "Cl⁻ et HO⁻",
+            "Na⁺ et Cl⁻"
+          ],
+          "correct_answer": "Na⁺ et Cl⁻",
+          "correction": "Repérer les espèces consommées : H₃O⁺ et HO⁻. Na⁺ et Cl⁻ sont inchangés, donc spectateurs.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Repérer les espèces consommées : H₃O⁺ et HO⁻.",
+            "Na⁺ et Cl⁻ sont inchangés, donc spectateurs."
+          ]
+        },
+        {
+          "title": "Réactif limitant d’une combustion",
+          "statement": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. On dispose de 3,0 mol de CH₄ et de 4,0 mol de O₂. Quel est le réactif limitant ?",
+          "exercise_type": "mcq",
+          "options": [
+            "O₂",
+            "CH₄",
+            "Aucun"
+          ],
+          "correct_answer": "O₂",
+          "correction": "Les rapports n/coefficient valent 3,0 pour CH₄ et 2,0 pour O₂. O₂ a le plus petit rapport et est donc épuisé en premier.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 3,
+          "steps": [
+            "Les rapports n/coefficient valent 3,0 pour CH₄ et 2,0 pour O₂.",
+            "O₂ a le plus petit rapport et est donc épuisé en premier."
+          ]
+        },
+        {
+          "title": "Un réactif présent après l’expérience",
+          "statement": "Une transformation totale consomme A et B pour produire C. À la fin, on détecte encore B et on ne détecte plus A. Quel réactif est limitant ?",
+          "exercise_type": "mcq",
+          "options": [
+            "B",
+            "A",
+            "C"
+          ],
+          "correct_answer": "A",
+          "correction": "B n’a pas été entièrement consommé. Dans le modèle de réaction totale, A est donc le réactif limitant.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "B n’a pas été entièrement consommé.",
+            "Dans le modèle de réaction totale, A est donc le réactif limitant."
+          ]
+        },
+        {
+          "title": "À quoi sert le réfrigérant ?",
+          "statement": "Dans un montage à reflux, pourquoi les vapeurs sont-elles refroidies au-dessus du ballon ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Pour augmenter la pression dans le ballon",
+            "Pour évacuer les vapeurs dans la salle",
+            "Pour les condenser et les faire retomber dans le ballon"
+          ],
+          "correct_answer": "Pour les condenser et les faire retomber dans le ballon",
+          "correction": "Les vapeurs arrivent dans le réfrigérant. Refroidies, elles se condensent puis retombent, ce qui limite la perte de matière.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 5,
+          "steps": [
+            "Les vapeurs arrivent dans le réfrigérant.",
+            "Refroidies, elles se condensent puis retombent, ce qui limite la perte de matière."
+          ]
+        },
+        {
+          "title": "Analyser une chromatographie",
+          "statement": "Une espèce aromatique a été extraite d’une plante et sert de témoin : elle donne une tache à 3,0 cm. Pour le produit synthétisé au labo, on voit deux taches à 3,0 et 5,2 cm sous les mêmes conditions. Quelle conclusion est la mieux justifiée ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Le produit contient probablement l’arôme et au moins une autre espèce",
+            "Le produit est sûrement pur",
+            "Le produit ne contient certainement pas l’arôme"
+          ],
+          "correct_answer": "Le produit contient probablement l’arôme et au moins une autre espèce",
+          "correction": "La tache à 3,0 cm correspond à la migration du témoin : c’est un indice que l’arôme est présent. L’autre tache révèle au moins une autre espèce détectée.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "La tache à 3,0 cm correspond à la migration du témoin : c’est un indice que l’arôme est présent.",
+            "L’autre tache révèle au moins une autre espèce détectée."
+          ]
+        },
+        {
+          "title": "Détartrer avec un acide",
+          "statement": "Lors de l’action d’un acide sur le calcaire, on modélise la réaction par CaCO₃ + x H₃O⁺ → Ca²⁺ + CO₂ + 3 H₂O. Déterminer le coefficient x.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "La charge totale à droite vaut +2, et CaCO₃ est neutre. Il faut donc 2 H₃O⁺. En comptant aussi les atomes, on retrouve 6 H et 5 O de chaque côté.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7,
+          "steps": [
+            "La charge totale à droite vaut +2, et CaCO₃ est neutre.",
+            "Il faut donc 2 H₃O⁺. En comptant aussi les atomes, on retrouve 6 H et 5 O de chaque côté."
+          ]
+        },
+        {
+          "title": "Interpréter une hausse de température",
+          "statement": "Dans un récipient supposé thermiquement isolé, sans chauffage ni autre effet thermique notable, la température du mélange augmente nettement après l’ajout d’un réactif. La réaction est-elle endothermique ou exothermique ?",
+          "exercise_type": "mcq",
+          "options": [
+            "endothermique",
+            "exothermique",
+            "sans effet thermique"
+          ],
+          "correct_answer": "exothermique",
+          "correction": "Le mélange s’échauffe alors qu’aucune énergie n’est fournie de l’extérieur. La réaction libère de l’énergie et contribue à la hausse de température : elle est exothermique.",
+          "difficulty": 2,
+          "points": 15,
+          "steps": [
+            "Le mélange s’échauffe alors qu’aucune énergie n’est fournie de l’extérieur.",
+            "La réaction libère de l’énergie et contribue à la hausse de température : elle est exothermique."
+          ],
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 7,
+      "title": "Décrire un mouvement",
+      "summary": "Choisir un référentiel et exploiter des positions datées ou un vecteur vitesse.",
+      "lessons": [
+        {
+          "title": "Système, référentiel et trajectoire",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Le système est l’objet étudié ; le référentiel fixe le repère choisi pour décrire le mouvement. On peut représenter un système par un point si sa taille et sa rotation ne sont pas pertinentes.\"},{\"type\":\"note\",\"content\":\"Assis dans un tram qui avance, on est immobile par rapport au tram et en mouvement par rapport à la rue.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Vitesse moyenne et vecteur vitesse",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"La valeur moyenne de la vitesse est la distance parcourue divisée par la durée. Pour approcher la vitesse en Mᵢ avec des points rapprochés, utiliser le déplacement de Mᵢ à Mᵢ₊₁ divisé par la durée correspondante.\"},{\"type\":\"note\",\"content\":\"Le vecteur vitesse est tangent à la trajectoire, orienté dans le sens du mouvement, et sa longueur graphique dépend de l’échelle choisie.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Choisir le référentiel",
+          "statement": "Une passagère est assise dans un tram en marche. Dans quel référentiel est-elle immobile : tram ou chaussée ?",
+          "exercise_type": "mcq",
+          "options": [
+            "chaussée",
+            "Les deux référentiels",
+            "tram"
+          ],
+          "correct_answer": "tram",
+          "correction": "La position de la passagère ne varie pas par rapport au siège. Le siège est immobile dans le référentiel du tram.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "La position de la passagère ne varie pas par rapport au siège.",
+            "Le siège est immobile dans le référentiel du tram."
+          ]
+        },
+        {
+          "title": "Courir une courte distance",
+          "statement": "Un élève parcourt 150 m en 25 s. Calculer sa vitesse moyenne en m/s.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "6",
+          "correction": "La vitesse moyenne est distance/durée. 150/25 = 6 m/s.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "La vitesse moyenne est distance/durée.",
+            "150/25 = 6 m/s."
+          ]
+        },
+        {
+          "title": "Lire une chronophotographie",
+          "statement": "Toutes les 0,20 s, on relève des positions sur une même droite, dans l’ordre : 0 ; 2 ; 5 ; 9 cm. La valeur de la vitesse augmente-t-elle ou diminue-t-elle ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Elle diminue",
+            "Elle augmente",
+            "Elle reste constante"
+          ],
+          "correct_answer": "Elle augmente",
+          "correction": "Les distances successives valent 2, 3 et 4 cm. La durée est constante : quand ces distances augmentent, la vitesse augmente.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Les distances successives valent 2, 3 et 4 cm.",
+            "La durée est constante : quand ces distances augmentent, la vitesse augmente."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Date (s)",
+              "0,00",
+              "0,20",
+              "0,40",
+              "0,60"
+            ],
+            "rows": [
+              [
+                "Position (cm)",
+                "0",
+                "2",
+                "5",
+                "9"
+              ]
+            ],
+            "caption": "Positions sur une droite à intervalles réguliers."
+          }
+        },
+        {
+          "title": "Approcher une vitesse sur un plan",
+          "statement": "Entre deux images espacées de 0,50 s, un point se déplace de 0,60 m horizontalement vers la droite. Quelle est la valeur du vecteur vitesse approché en m/s ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1,2",
+          "correction": "Le vecteur est horizontal et orienté vers la droite. Sa valeur approchée est 0,60/0,50 = 1,2 m/s.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "Le vecteur est horizontal et orienté vers la droite.",
+            "Sa valeur approchée est 0,60/0,50 = 1,2 m/s."
+          ]
+        },
+        {
+          "title": "Mouvement circulaire régulier",
+          "statement": "Un point sur le bord d’une roue tourne à vitesse de valeur constante. Le vecteur vitesse reste-t-il identique ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Non, sa direction change",
+            "Oui, car sa norme reste constante",
+            "Non, sa norme change mais pas sa direction"
+          ],
+          "correct_answer": "Non, sa direction change",
+          "correction": "La trajectoire est un cercle. Le vecteur est tangent au cercle : sa direction change même si sa norme reste constante.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "La trajectoire est un cercle.",
+            "Le vecteur est tangent au cercle : sa direction change même si sa norme reste constante."
+          ]
+        },
+        {
+          "title": "Mesurer un trajet avec des positions",
+          "statement": "On lit x = 1, 3, 5 puis 7 m aux dates 0, 1, 2 et 3 s sur une trajectoire droite sans demi-tour. Quelle est la vitesse moyenne en km/h ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "7,2",
+          "correction": "La distance est 7 − 1 = 6 m en 3 s : v = 2 m/s. Multiplier par 3,6 : 7,2 km/h.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "La distance est 7 − 1 = 6 m en 3 s : v = 2 m/s.",
+            "Multiplier par 3,6 : 7,2 km/h."
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 8,
+      "title": "Forces, gravitation et principe d’inertie",
+      "summary": "Faire un bilan des forces et comprendre leurs effets sur le mouvement.",
+      "lessons": [
+        {
+          "title": "Modéliser une interaction",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une force représente l’action d’un autre objet sur le système. Un vecteur force possède une direction, un sens et une valeur en newtons. Poids et gravitation sont des actions à distance ; une table exerce une action de contact.\"},{\"type\":\"note\",\"content\":\"À proximité du sol, P = m × g. Entre deux objets modélisables par des points séparés de d, F = G × m₁ × m₂/d² : doubler d divise la force par quatre.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Inertie et variation de vitesse",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Dans un référentiel galiléen, un système soumis à une somme des forces nulle reste immobile ou en mouvement rectiligne uniforme ; la réciproque est vraie. Les situations usuelles proches du sol sont souvent étudiées en assimilant le référentiel terrestre à un référentiel galiléen.\"},{\"type\":\"note\",\"content\":\"Si la direction ou la valeur de la vitesse change, les forces ne se compensent pas. En chute libre, le poids est la seule force prise en compte.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Identifier les interactions",
+          "statement": "Un livre immobile repose sur une table horizontale ; négliger l’air. Quels objets exercent une force sur le livre ?",
+          "exercise_type": "mcq",
+          "options": [
+            "La Terre seule",
+            "La table seule",
+            "La Terre et la table"
+          ],
+          "correct_answer": "La Terre et la table",
+          "correction": "La Terre attire le livre vers le bas : c’est le poids. La table exerce une force de contact vers le haut.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "La Terre attire le livre vers le bas : c’est le poids.",
+            "La table exerce une force de contact vers le haut."
+          ]
+        },
+        {
+          "title": "Masse et poids",
+          "statement": "Calculer le poids d’une masse de 3,00 kg pour g = 9,80 N/kg. Donner la valeur en N.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "29,4",
+          "correction": "P = m × g. 3,00 × 9,80 = 29,4 N.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "P = m × g.",
+            "3,00 × 9,80 = 29,4 N."
+          ]
+        },
+        {
+          "title": "Gravitation et distance",
+          "statement": "À masses inchangées, par combien est divisée l’intensité de la force de gravitation si la distance triple ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "9",
+          "correction": "La force varie comme l’inverse du carré de la distance. Si d devient 3d, le dénominateur est multiplié par 9.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "La force varie comme l’inverse du carré de la distance.",
+            "Si d devient 3d, le dénominateur est multiplié par 9."
+          ]
+        },
+        {
+          "title": "Palet quasiment sans frottement",
+          "statement": "Dans un référentiel terrestre supposé galiléen, les forces sur un palet en mouvement se compensent. Comment se poursuit son mouvement ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Il ralentit forcément",
+            "Il suit nécessairement un cercle",
+            "En ligne droite à vitesse constante"
+          ],
+          "correct_answer": "En ligne droite à vitesse constante",
+          "correction": "La somme des forces est nulle. Le vecteur vitesse est constant : le mouvement est rectiligne uniforme.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "La somme des forces est nulle.",
+            "Le vecteur vitesse est constant : le mouvement est rectiligne uniforme."
+          ]
+        },
+        {
+          "title": "En approche d’un virage",
+          "statement": "Une trottinette tourne à vitesse de valeur constante. Les forces qui s’exercent sur elle se compensent-elles ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Non",
+            "Oui, puisque la valeur de la vitesse ne change pas",
+            "Oui, puisqu’elle touche le sol"
+          ],
+          "correct_answer": "Non",
+          "correction": "Le vecteur vitesse change de direction dans le virage. Dans un référentiel supposé galiléen, cette variation implique une somme des forces non nulle.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5,
+          "steps": [
+            "Le vecteur vitesse change de direction dans le virage.",
+            "Dans un référentiel supposé galiléen, cette variation implique une somme des forces non nulle."
+          ]
+        },
+        {
+          "title": "Mouvement d’une boule en chute libre",
+          "statement": "Pendant la montée verticale d’une boule lancée vers le haut, on néglige l’air. Vers où pointe la variation du vecteur vitesse ?",
+          "exercise_type": "mcq",
+          "options": [
+            "vers le haut",
+            "vers le bas",
+            "Elle est nulle"
+          ],
+          "correct_answer": "vers le bas",
+          "correction": "En chute libre, la seule force est le poids, dirigé vers le bas. Le vecteur vitesse initialement dirigé vers le haut diminue en valeur : sa variation est dirigée vers le bas.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "En chute libre, la seule force est le poids, dirigé vers le bas.",
+            "Le vecteur vitesse initialement dirigé vers le haut diminue en valeur : sa variation est dirigée vers le bas."
+          ]
+        },
+        {
+          "title": "Actions réciproques",
+          "statement": "Deux patineurs se repoussent par les mains. Comment comparer les forces que chacun exerce sur l’autre ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Même direction et même sens",
+            "Même valeur mais directions perpendiculaires",
+            "Même direction, même valeur, sens opposés"
+          ],
+          "correct_answer": "Même direction, même valeur, sens opposés",
+          "correction": "Il s’agit des deux actions de la même interaction. Les vecteurs ont la même direction et la même norme, mais des sens opposés et agissent sur deux systèmes différents.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 7,
+          "steps": [
+            "Il s’agit des deux actions de la même interaction.",
+            "Les vecteurs ont la même direction et la même norme, mais des sens opposés et agissent sur deux systèmes différents."
+          ]
+        },
+        {
+          "title": "Faire le bilan sur une masse suspendue",
+          "statement": "Une masse de 0,40 kg est immobile, suspendue à un fil vertical qui la tire vers le haut avec une force de 4,0 N. On prend g = 10 N/kg et on néglige l’air. Quelle est la norme en N de la somme des deux forces ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0",
+          "correction": "P = m × g = 0,40 × 10 = 4,0 N. Le poids est vertical, orienté vers le bas. La force du fil est verticale, orientée vers le haut et vaut aussi 4,0 N. Les deux vecteurs ont des sens opposés : leur somme est nulle. Cela concorde avec l’immobilité du système.",
+          "difficulty": 2,
+          "points": 15,
+          "steps": [
+            "P = m × g = 0,40 × 10 = 4,0 N. Le poids est vertical, orienté vers le bas.",
+            "La force du fil est verticale, orientée vers le haut et vaut aussi 4,0 N.",
+            "Les deux vecteurs ont des sens opposés : leur somme est nulle. Cela concorde avec l’immobilité du système."
+          ],
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 9,
+      "title": "Sons, fréquence et perception",
+      "summary": "Relier propagation, période, fréquence et caractéristiques d’un son.",
+      "lessons": [
+        {
+          "title": "De la vibration à la propagation",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une source sonore vibre. Une caisse de résonance permet de mieux transmettre certaines vibrations à l’air. Le son a besoin d’un milieu matériel et ne se propage pas dans le vide.\"},{\"type\":\"note\",\"content\":\"Dans l’air vers 20 °C, v ≈ 340 m/s ; dans l’eau, environ 1 500 m/s. Avec un écho, le signal parcourt l’aller et le retour.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Lire et reconnaître un son",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Sur un signal périodique, la période T est le plus petit intervalle après lequel le motif se répète. La fréquence vaut f = 1/T, avec T en secondes et f en hertz.\"},{\"type\":\"note\",\"content\":\"La hauteur est liée à la fréquence fondamentale ; le timbre dépend de la forme du signal. L’oreille humaine jeune entend approximativement de 20 Hz à 20 000 Hz. Le risque auditif dépend du niveau sonore et de la durée.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Son dans un milieu",
+          "statement": "Un objet vibre dans une enceinte parfaitement vide. Un microphone placé à côté sans contact détecte-t-il un son transmis par ce milieu ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Non",
+            "Oui, le son se propage même dans le vide",
+            "Oui, si on augmente la fréquence"
+          ],
+          "correct_answer": "Non",
+          "correction": "Il n’y a pas de matière dans le vide pour transmettre la vibration. Un son ne se propage donc pas à travers ce milieu.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Il n’y a pas de matière dans le vide pour transmettre la vibration.",
+            "Un son ne se propage donc pas à travers ce milieu."
+          ]
+        },
+        {
+          "title": "Convertir période en fréquence",
+          "statement": "La période d’un signal vaut 4,0 ms. Calculer sa fréquence en hertz.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "250",
+          "correction": "4,0 ms = 0,0040 s. f = 1/0,0040 = 250 Hz.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "4,0 ms = 0,0040 s.",
+            "f = 1/0,0040 = 250 Hz."
+          ]
+        },
+        {
+          "title": "Mesurer une période sur un signal",
+          "statement": "Sur le tracé, deux sommets consécutifs du signal sont séparés de combien de millisecondes ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "4",
+          "correction": "Choisir deux sommets voisins ayant le même rôle dans le motif. Ils figurent à 1 ms et 5 ms, donc T = 4 ms.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Choisir deux sommets voisins ayant le même rôle dans le motif.",
+            "Ils figurent à 1 ms et 5 ms, donc T = 4 ms."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "xMin": 0,
+            "xMax": 8,
+            "yMin": -2,
+            "yMax": 2,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                0.7
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1.5,
+                0.7
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2.5,
+                -0.7
+              ],
+              [
+                3,
+                -1
+              ],
+              [
+                3.5,
+                -0.7
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4.5,
+                0.7
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5.5,
+                0.7
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6.5,
+                -0.7
+              ],
+              [
+                7,
+                -1
+              ],
+              [
+                7.5,
+                -0.7
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            "caption": "Enregistrement schématisé : deux motifs du même signal.",
+            "xLabel": "Temps (ms)",
+            "yLabel": "Tension (V)"
+          }
+        },
+        {
+          "title": "Déduire une distance d’un écho",
+          "statement": "Un claquement produit un écho après 0,30 s. v(son) ≈ 340 m/s. Quelle est la distance en mètres au mur ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "51",
+          "correction": "Le trajet total mesure 340 × 0,30 = 102 m. L’écho parcourt deux fois la distance au mur : 102/2 = 51 m.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "Le trajet total mesure 340 × 0,30 = 102 m.",
+            "L’écho parcourt deux fois la distance au mur : 102/2 = 51 m."
+          ]
+        },
+        {
+          "title": "Reconnaître un ultrason",
+          "statement": "Un détecteur enregistre 32 kHz. Est-ce un infrason, un son généralement audible ou un ultrason ?",
+          "exercise_type": "mcq",
+          "options": [
+            "infrason",
+            "ultrason",
+            "son généralement audible"
+          ],
+          "correct_answer": "ultrason",
+          "correction": "32 kHz = 32 000 Hz. Au-dessus d’environ 20 000 Hz, on parle d’ultrasons.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 5,
+          "steps": [
+            "32 kHz = 32 000 Hz.",
+            "Au-dessus d’environ 20 000 Hz, on parle d’ultrasons."
+          ]
+        },
+        {
+          "title": "Une note, deux instruments",
+          "statement": "Deux instruments jouent une note de même hauteur ; leurs signaux périodiques n’ont pas la même forme. Quelle caractéristique acoustique diffère ?",
+          "exercise_type": "mcq",
+          "options": [
+            "la hauteur",
+            "la fréquence fondamentale",
+            "le timbre"
+          ],
+          "correct_answer": "le timbre",
+          "correction": "Une même hauteur correspond à la même fréquence fondamentale. La forme différente renseigne sur le timbre, pas sur la hauteur.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "Une même hauteur correspond à la même fréquence fondamentale.",
+            "La forme différente renseigne sur le timbre, pas sur la hauteur."
+          ]
+        },
+        {
+          "title": "Réduire le risque sonore",
+          "statement": "À même niveau sonore élevé, quelle mesure réduit l’exposition : raccourcir l’écoute, prolonger l’écoute ou augmenter le volume ?",
+          "exercise_type": "mcq",
+          "options": [
+            "raccourcir l’écoute",
+            "prolonger l’écoute",
+            "augmenter le volume"
+          ],
+          "correct_answer": "raccourcir l’écoute",
+          "correction": "Le risque dépend notamment de la durée et du niveau. Réduire la durée réduit l’exposition à niveau fixé.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 7,
+          "steps": [
+            "Le risque dépend notamment de la durée et du niveau.",
+            "Réduire la durée réduit l’exposition à niveau fixé."
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 10,
+      "title": "Lumière, réfraction et images",
+      "summary": "Lire un spectre, appliquer les lois de Snell-Descartes et interpréter une lentille.",
+      "lessons": [
+        {
+          "title": "Spectres et propagation de la lumière",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Dans un milieu transparent homogène, le rayon lumineux est modélisé par une droite. Dans le vide ou approximativement dans l’air, c ≈ 3,00 × 10⁸ m/s. Une lumière monochromatique est caractérisée par sa longueur d’onde dans le vide.\"},{\"type\":\"note\",\"content\":\"Le spectre d’un corps chaud est continu ; les émissions d’un gaz atomique excité présentent des raies caractéristiques. Un prisme disperse la lumière : son indice dépend de la longueur d’onde.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Réflexion et réfraction",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Mesurer les angles depuis la normale. En réflexion, r = i. En réfraction, n₁ sin i₁ = n₂ sin i₂. En entrant obliquement dans un milieu d’indice plus grand, la lumière se rapproche de la normale.\"},{\"type\":\"note\",\"content\":\"Pour un rayon à 30° de la normale dans l’air vers un verre d’indice 1,50 : sin i₂ = 0,50/1,50 ; i₂ ≈ 19°.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Former une image avec une lentille convergente",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Un rayon parallèle à l’axe émerge en passant par F′ ; un rayon passant par le centre optique O n’est pas dévié dans le modèle de la lentille mince. Leur intersection donne le point image, si l’image est réelle.\"},{\"type\":\"note\",\"content\":\"Le grandissement signé vaut γ = A′B′/AB avec des longueurs algébriques. Un signe négatif signifie une image renversée. Dans l’œil réduit, la lentille modélise le système convergent et l’écran représente la rétine.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Reconnaître le spectre d’une source",
+          "statement": "Une étoile chaude produit un fond coloré sur une large plage de longueurs d’onde. Ce fond est-il un spectre continu ou un spectre de raies ?",
+          "exercise_type": "mcq",
+          "options": [
+            "spectre de raies",
+            "spectre continu",
+            "lumière monochromatique"
+          ],
+          "correct_answer": "spectre continu",
+          "correction": "Les longueurs d’onde forment une plage sans séparation sur ce fond. Il s’agit d’un spectre continu ; des raies d’absorption peuvent se superposer au fond.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Les longueurs d’onde forment une plage sans séparation sur ce fond.",
+            "Il s’agit d’un spectre continu ; des raies d’absorption peuvent se superposer au fond."
+          ]
+        },
+        {
+          "title": "Mesurer un angle réfléchi",
+          "statement": "Un rayon arrive sur un miroir avec un angle de 37° par rapport à la normale. Quel est l’angle de réflexion en degrés ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "37",
+          "correction": "Identifier la normale comme référence. La loi de la réflexion donne r = i = 37°.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "Identifier la normale comme référence.",
+            "La loi de la réflexion donne r = i = 37°."
+          ]
+        },
+        {
+          "title": "Déterminer un indice optique",
+          "statement": "De l’air (n₁ = 1,00) vers un matériau, on mesure sin i₁ = 0,60 et sin i₂ = 0,40. Quel est l’indice du matériau ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1,5",
+          "correction": "Écrire n₁ sin i₁ = n₂ sin i₂. n₂ = 1,00 × 0,60/0,40 = 1,5.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 3,
+          "steps": [
+            "Écrire n₁ sin i₁ = n₂ sin i₂.",
+            "n₂ = 1,00 × 0,60/0,40 = 1,5."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "optics",
+            "variant": "refraction",
+            "caption": "Passage de l’air (milieu 1) vers le matériau (milieu 2). Les angles se mesurent depuis la normale. Schéma sans échelle."
+          }
+        },
+        {
+          "title": "Air vers eau",
+          "statement": "Un rayon arrive obliquement de l’air, d’indice 1,00, vers l’eau, d’indice 1,33. Le rayon réfracté se rapproche-t-il ou s’éloigne-t-il de la normale ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Il se rapproche de la normale",
+            "Il s’éloigne de la normale",
+            "Il conserve le même angle"
+          ],
+          "correct_answer": "Il se rapproche de la normale",
+          "correction": "L’indice augmente, donc sin i₂ = (n₁/n₂) sin i₁ diminue. Pour un angle entre 0° et 90°, cela signifie que l’angle avec la normale diminue.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "L’indice augmente, donc sin i₂ = (n₁/n₂) sin i₁ diminue.",
+            "Pour un angle entre 0° et 90°, cela signifie que l’angle avec la normale diminue."
+          ]
+        },
+        {
+          "title": "Identifier des raies",
+          "statement": "Un gaz inconnu émet trois raies : 447, 588 et 668 nm. Quel spectre de référence concorde avec ces trois positions ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Hydrogène",
+            "Hélium",
+            "Sodium"
+          ],
+          "correct_answer": "Hélium",
+          "correction": "Comparer les longueurs d’onde une à une. Le triplet 447 ; 588 ; 668 nm coïncide avec celui de l’hélium parmi les références.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Comparer les longueurs d’onde une à une.",
+            "Le triplet 447 ; 588 ; 668 nm coïncide avec celui de l’hélium parmi les références."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Référence",
+              "Raie 1 (nm)",
+              "Raie 2 (nm)",
+              "Raie 3 (nm)"
+            ],
+            "rows": [
+              [
+                "Hydrogène",
+                "434",
+                "486",
+                "656"
+              ],
+              [
+                "Sodium",
+                "498",
+                "589",
+                "616"
+              ],
+              [
+                "Hélium",
+                "447",
+                "588",
+                "668"
+              ]
+            ],
+            "caption": "Sélection de raies d’émission ; longueurs d’onde arrondies."
+          }
+        },
+        {
+          "title": "Rayon parallèle à l’axe",
+          "statement": "Un rayon arrive sur une lentille convergente parallèlement à l’axe optique. Par quel point particulier passe-t-il après la lentille ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Le foyer objet F",
+            "Le centre optique O dans tous les cas",
+            "Le foyer image F′"
+          ],
+          "correct_answer": "Le foyer image F′",
+          "correction": "Avant la lentille, le rayon est parallèle à l’axe. Après cette lentille convergente, il passe par le foyer image F′.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 6,
+          "steps": [
+            "Avant la lentille, le rayon est parallèle à l’axe.",
+            "Après cette lentille convergente, il passe par le foyer image F′."
+          ]
+        },
+        {
+          "title": "Image sur un écran",
+          "statement": "Une lentille produit sur un écran une image renversée de 3,0 cm de haut pour un objet haut de 2,0 cm. Calculer le grandissement signé.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "-1,5",
+          "correction": "Le rapport des hauteurs est 3,0/2,0 = 1,5. L’image est renversée : γ = −1,5.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7,
+          "steps": [
+            "Le rapport des hauteurs est 3,0/2,0 = 1,5.",
+            "L’image est renversée : γ = −1,5."
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "2nde",
+      "order_index": 11,
+      "title": "Circuits électriques et capteurs",
+      "summary": "Appliquer les lois des nœuds et des mailles et exploiter la caractéristique d’un capteur.",
+      "lessons": [
+        {
+          "title": "Intensités et tensions dans un circuit",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"À un nœud, la somme des intensités qui arrivent est égale à la somme de celles qui repartent. Dans une maille, la somme algébrique des tensions est nulle : conserver la convention de signe choisie.\"},{\"type\":\"note\",\"content\":\"L’ampèremètre se branche en série dans la branche étudiée ; le voltmètre se branche aux bornes du dipôle.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Loi d’Ohm et capteurs",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Pour une résistance ohmique, U = R × I, avec U en volts, R en ohms et I en ampères. La caractéristique U en fonction de I est une droite passant par l’origine ; sa pente est R.\"},{\"type\":\"note\",\"content\":\"La résistance d’un capteur peut dépendre de la température ou de la lumière. Une table ou une courbe d’étalonnage associe le signal électrique à la grandeur étudiée.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Brancher un voltmètre",
+          "statement": "Pour lire la tension d’une lampe, où brancher le voltmètre ?",
+          "exercise_type": "mcq",
+          "options": [
+            "En série avec la lampe",
+            "Aux bornes du générateur, dans tous les cas",
+            "En dérivation aux bornes de la lampe"
+          ],
+          "correct_answer": "En dérivation aux bornes de la lampe",
+          "correction": "Une tension mesure une différence de potentiel entre deux bornes. On relie donc le voltmètre à chacune d’elles, en dérivation.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Une tension mesure une différence de potentiel entre deux bornes.",
+            "On relie donc le voltmètre à chacune d’elles, en dérivation."
+          ]
+        },
+        {
+          "title": "Courant dans une dérivation",
+          "statement": "À un nœud, 0,42 A arrive. Deux branches repartent : A transporte 0,15 A. Calculer l’intensité dans la branche B en A.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,27",
+          "correction": "Le courant entrant se répartit entre les deux branches. I_B = 0,42 − 0,15 = 0,27 A.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "Le courant entrant se répartit entre les deux branches.",
+            "I_B = 0,42 − 0,15 = 0,27 A."
+          ]
+        },
+        {
+          "title": "Tensions dans la maille",
+          "statement": "Une pile idéale de 9,0 V alimente les deux lampes en série du schéma. La tension de la première vaut 2,7 V. Quelle est celle de la seconde en V ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "6,3",
+          "correction": "La somme des tensions des récepteurs en série vaut celle du générateur. U₂ = 9,0 − 2,7 = 6,3 V.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "La somme des tensions des récepteurs en série vaut celle du générateur.",
+            "U₂ = 9,0 − 2,7 = 6,3 V."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "circuit",
+            "variant": "series",
+            "caption": "Une pile et deux lampes forment une seule boucle."
+          }
+        },
+        {
+          "title": "Lire une caractéristique",
+          "statement": "Le graphe représente U en fonction de I pour un dipôle. Calculer la résistance en ohms.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "200",
+          "correction": "Lire par exemple U = 4 V pour I = 20 mA. Convertir I = 0,020 A et calculer R = 4/0,020 = 200 Ω.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "Lire par exemple U = 4 V pour I = 20 mA.",
+            "Convertir I = 0,020 A et calculer R = 4/0,020 = 200 Ω."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "xMin": 0,
+            "xMax": 40,
+            "yMin": 0,
+            "yMax": 8,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                20,
+                4
+              ],
+              [
+                30,
+                6
+              ],
+              [
+                40,
+                8
+              ]
+            ],
+            "caption": "Mesures de tension et d’intensité pour un dipôle.",
+            "xLabel": "I (mA)",
+            "yLabel": "U (V)"
+          }
+        },
+        {
+          "title": "Capteur de luminosité",
+          "statement": "La résistance du capteur diminue quand l’éclairement augmente. Sa résistance passe de 2,0 kΩ à 0,5 kΩ. Comment varie l’éclairement ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Il augmente",
+            "Il diminue",
+            "Il ne change pas"
+          ],
+          "correct_answer": "Il augmente",
+          "correction": "La résistance baisse de 2,0 à 0,5 kΩ. D’après la caractéristique décrite, cela correspond à une hausse de l’éclairement.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "La résistance baisse de 2,0 à 0,5 kΩ.",
+            "D’après la caractéristique décrite, cela correspond à une hausse de l’éclairement."
+          ]
+        },
+        {
+          "title": "Estimer une température par étalonnage",
+          "statement": "Une résistance de 1,50 kΩ a été obtenue. On suppose une évolution linéaire entre les points d’étalonnage voisins. Estimer la température en degrés Celsius.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "30",
+          "correction": "La valeur 1,50 kΩ est au milieu de 1,80 et 1,20 kΩ. La température estimée est au milieu de 20 et 40 °C : 30 °C.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "La valeur 1,50 kΩ est au milieu de 1,80 et 1,20 kΩ.",
+            "La température estimée est au milieu de 20 et 40 °C : 30 °C."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Température (°C)",
+              "Résistance (kΩ)"
+            ],
+            "rows": [
+              [
+                "10",
+                "2,20"
+              ],
+              [
+                "20",
+                "1,80"
+              ],
+              [
+                "40",
+                "1,20"
+              ],
+              [
+                "60",
+                "0,82"
+              ]
+            ],
+            "caption": "Étalonnage d’une thermistance."
+          }
+        },
+        {
+          "title": "Comparer deux résistances",
+          "statement": "On trace U sur l’axe vertical et I sur l’axe horizontal pour deux résistances. Quelle droite correspond à la plus grande résistance ?",
+          "exercise_type": "mcq",
+          "options": [
+            "La droite la moins pentue",
+            "Les deux droites correspondent à la même résistance",
+            "La droite la plus pentue"
+          ],
+          "correct_answer": "La droite la plus pentue",
+          "correction": "Dans cette représentation, U = R × I. Le coefficient directeur vaut R : la plus grande résistance donne la pente la plus forte.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 7,
+          "steps": [
+            "Dans cette représentation, U = R × I.",
+            "Le coefficient directeur vaut R : la plus grande résistance donne la pente la plus forte."
+          ]
+        }
+      ]
+    }
+  ]
+}

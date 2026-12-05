@@ -43,6 +43,10 @@ export function courseReminder(course, { statement = '', diagram } = {}) {
     if (/somme|addition|soustra|\+/.test(question)) return ['Choisis un dénominateur commun et réécris chaque fraction sans changer sa valeur.', 'Additionne ou soustrais seulement les numérateurs. Garde le dénominateur commun, puis simplifie si possible.'];
     if (/egale|equivalen/.test(question)) return ['Multiplier ou diviser le numérateur et le dénominateur par un même nombre non nul ne change pas la fraction.', 'Pour comparer deux fractions, tu peux aussi les mettre au même dénominateur et comparer leurs numérateurs.'];
   }
+  if (course.level === '2nde' && /probabilit|frequen/.test(title) && /sachant|parmi|condition|sous.groupe/.test(question)) {
+    return ['Le groupe indiqué après « sachant que » devient le nouveau total.',
+      'Dans ce groupe, compte les cas qui réalisent l’événement demandé, puis divise par l’effectif du groupe.'];
+  }
   if (title.includes('probabilit') && /probabilite|equilibr|equiprobab/.test(question)) {
     return ['Repère d’abord toutes les issues possibles et celles qui réalisent l’événement demandé.', 'Si elles sont toutes aussi probables, divise le nombre d’issues favorables par le nombre total d’issues.'];
   }

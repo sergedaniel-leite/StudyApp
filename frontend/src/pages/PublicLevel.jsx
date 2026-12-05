@@ -7,18 +7,22 @@ import { setPageSeo } from '../seo';
 import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
 
-import LevelLinks, { levels } from '../components/LevelLinks';
+import LevelLinks from '../components/LevelLinks';
+import { collegeLevels, levelPath } from '../schoolLevels';
 
-export default function PublicLevel() {
-  const { level } = useParams();
+export default function PublicLevel({ fixedLevel } = {}) {
+  const params = useParams();
+  const level = fixedLevel || params.level;
+  const seconde = fixedLevel === '2nde';
+  const label = seconde ? 'seconde' : level;
   const [search] = useSearchParams();
   const slug = search.get('matiere');
   const subjectLabel = slug === 'physique-chimie' ? 'Physique-chimie' : slug === 'mathematiques' ? 'Maths' : null;
   const [catalog, setCatalog] = useState(null);
   const [error, setError] = useState(false);
-  const valid = levels.includes(level);
-  const title = `Maths ${level} : cours et exercices corrigés`;
-  const description = `Révise les maths en ${level} : retrouve les cours et les exercices corrigés disponibles par chapitre, sans compte. Découvre aussi la physique-chimie.`;
+  const valid = seconde || collegeLevels.includes(level);
+  const title = seconde ? 'Seconde : cours et exercices corrigés' : `Maths ${level} : cours et exercices corrigés`;
+  const description = seconde ? 'Cours et exercices corrigés de maths et de physique-chimie en seconde générale et technologique. Essaie les exercices sans compte.' : `Révise les maths en ${level} : retrouve les cours et les exercices corrigés disponibles par chapitre, sans compte. Découvre aussi la physique-chimie.`;
 
   useEffect(() => {
     if (!valid) return;
@@ -29,7 +33,7 @@ export default function PublicLevel() {
   }, [valid]);
 
   useEffect(() => {
-    if (valid) setPageSeo({ title: `${title} | ExoDéclic`, description, pathname: `/college/${level}` });
+    if (valid) setPageSeo({ title: `${title} | ExoDéclic`, description, pathname: levelPath(level) });
   }, [description, level, title, valid]);
 
   const subjects = (catalog ?? []).map((subject) => ({
@@ -40,17 +44,17 @@ export default function PublicLevel() {
     <CahierHeader />
     <main className="public-content studio-content">
       <header className="studio-page-intro parcours-hero">
-        <p className="eyebrow">LE PARCOURS COLLÈGE</p>
-        <h1>{valid ? (subjectLabel ? `${subjectLabel} ${level} : cours et exercices corrigés` : title) : 'Classe introuvable'}</h1>
+        <p className="eyebrow">{seconde ? 'LYCÉE · SECONDE GÉNÉRALE ET TECHNOLOGIQUE' : 'LE PARCOURS COLLÈGE'}</p>
+        <h1>{valid ? (subjectLabel ? `${subjectLabel} ${label} : cours et exercices corrigés` : title) : 'Classe introuvable'}</h1>
         {valid && <p>Choisis un chapitre pour lire le cours ou essayer un exercice corrigé. Pas besoin de compte pour commencer.</p>}
       </header>
       <LevelLinks active={level} subject={subjectLabel ? slug : undefined} />
-      {valid && subjectLabel && <Link className="cahier-text-link" to={`/college/${level}`}>Voir les deux matières en {level} <ArrowRight size={16} aria-hidden="true" /></Link>}
+      {valid && subjectLabel && <Link className="cahier-text-link" to={levelPath(level)}>Voir les deux matières en {label} <ArrowRight size={16} aria-hidden="true" /></Link>}
       {valid && (error ? <p role="status">Le catalogue ne se charge pas. Réessaie dans un instant.</p>
         : !catalog ? <ChapterLoading />
         : !subjects.length ? <p>Aucun chapitre disponible pour le moment.</p>
         : subjects.map((subject) => <section key={subject.slug} className="parcours-subject">
-          <h2>{subject.name} · {level}</h2>
+          <h2>{subject.name} · {label}</h2>
           <ol className="parcours-track">
             {subject.chapters.map((chapter, i) => <li key={chapter.id} className="parcours-stop">
               <span className="parcours-node" aria-hidden="true">{i + 1}</span>

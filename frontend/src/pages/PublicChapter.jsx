@@ -1,3 +1,4 @@
+import { levelPath, levelLabel } from '../schoolLevels';
 import { setPageSeo } from '../seo';
 import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
@@ -32,7 +33,7 @@ export default function PublicChapter() {
     <div className="public-page cahier">
       <CahierHeader />
       <main className="public-content public-chapter cahier-main">
-        <Link className="back" to={`/college/${data.level}`}><ArrowLeft size={17} /> Tous les chapitres de {data.level}</Link>
+        <Link className="back" to={levelPath(data.level)}><ArrowLeft size={17} /> Tous les chapitres de {levelLabel(data.level)}</Link>
         <header className="chapter-hero parcours-hero">
           <div className={`chapter-hero-split ${illustration ? 'with-visual' : ''}`}>
             <div>

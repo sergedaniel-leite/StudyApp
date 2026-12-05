@@ -157,7 +157,7 @@ def install_content_pack(db: Session, filename: str) -> dict:
                 )
             db.add(exercise)
             db.flush()
-            if exercise_data.get("hints") or exercise_data.get("steps") or exercise_data.get("method"):
+            if exercise_data.get("hints") or exercise_data.get("steps") or exercise_data.get("method") or exercise_data.get("diagram"):
                 db.add(ExerciseGuide(
                     exercise_id=exercise.id,
                     hints_json=json.dumps(exercise_data.get("hints", []), ensure_ascii=False),
@@ -180,4 +180,6 @@ def install_default_content_packs(db: Session) -> list[dict]:
     results.append(apply_quality_patch(db))
     results.append(apply_math_patch(db))
     results.append(install_content_pack(db, "3e_2026_graph_reading.json"))
+    results.append(install_content_pack(db, "seconde_maths.json"))
+    results.append(install_content_pack(db, "seconde_physique.json"))
     return results

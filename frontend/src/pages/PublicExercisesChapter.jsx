@@ -1,3 +1,4 @@
+import { levelPath, levelLabel } from '../schoolLevels';
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
@@ -58,7 +59,7 @@ export default function PublicExercisesChapter() {
                   <Link to={`/decouvrir/cours/${data.id}`}><span>1</span><strong>Comprendre</strong><small>Revoir le cours</small></Link>
                   <a href={fractionPilot ? "#exercice-interactif" : "#exercices-libres"}><span>2</span><strong>S’entraîner</strong><small>Faire les exercices</small></a>
                 </nav>
-                <Link className="cahier-text-link" to={`/college/${data.level}`}>Tous les chapitres de {data.level}</Link>
+                <Link className="cahier-text-link" to={levelPath(data.level)}>Tous les chapitres de {levelLabel(data.level)}</Link>
                 <p className="cahier-exercise-count">{data.exercises.length} / {data.exercise_count} en accès libre</p>
               </header>
               {fractionPilot && <PublicFractionPractice chapterId={data.id} />}
@@ -69,6 +70,9 @@ export default function PublicExercisesChapter() {
                     <div className="cahier-paper">
                       <h2><span>EXERCICE {String(index + 1).padStart(2, '0')}</span></h2>
                       <LessonContent body={exercise.statement} />
+                      {exercise.options?.length > 0 && <ul className="seconde-preview-options" aria-label="Réponses proposées">
+                        {exercise.options.map((option, i) => <li key={i}><LessonContent body={option} /></li>)}
+                      </ul>}
                       <FunctionGraph diagram={exercise.diagram} />
                       <ExerciseVisual statement={exercise.statement} diagram={exercise.diagram} />
                       <ChapterCourseReminder chapterId={data.id} statement={exercise.statement} diagram={exercise.diagram} />
@@ -85,7 +89,7 @@ export default function PublicExercisesChapter() {
                         <div className="cahier-disclosure-content">
                           <FunctionGraph diagram={exercise.diagram} showReading />
                           <ExerciseVisual statement={exercise.statement} correction />
-                          <CorrectionContent body={exercise.correction} />
+                          <CorrectionContent body={exercise.correction} steps={exercise.steps} />
                         </div>
                       </details>
                     </div>

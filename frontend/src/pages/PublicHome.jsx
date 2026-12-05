@@ -17,8 +17,8 @@ export default function PublicHome() {
 
   useEffect(() => {
     setPageSeo({
-      title: 'ExoDéclic — Cours et exercices corrigés du collège',
-      description: 'Cours gratuits et exercices corrigés de maths et de physique-chimie, de la 6e à la 3e. Essaie un exercice sans compte.',
+      title: 'ExoDéclic — Cours et exercices corrigés du collège à la seconde',
+      description: 'Cours gratuits et exercices corrigés de maths et de physique-chimie, de la 6e à la seconde. Essaie un exercice sans compte.',
       pathname: '/',
     });
   }, []);
@@ -28,8 +28,8 @@ export default function PublicHome() {
       <CahierHeader />
       <main className="cahier-main">
         <section className="cahier-intro parcours-hero" aria-labelledby="cahier-title">
-          <p className="cahier-eyebrow">De la 6e à la 3e</p>
-          <h1 id="cahier-title">Maths et physique-chimie au collège</h1>
+          <p className="cahier-eyebrow">De la 6e à la seconde</p>
+          <h1 id="cahier-title">Maths et physique-chimie</h1>
           <p className="cahier-lead">Cours et exercices corrigés.</p>
         </section>
 
@@ -52,6 +52,8 @@ export default function PublicHome() {
             </>}
           </div>
         </section>
+
+        <Link className="cahier-text-link home-seconde-link" to="/lycee/seconde">Nouveau : découvrir la seconde <ArrowRight size={17} aria-hidden="true" /></Link>
 
         <section className="home-trial" aria-labelledby="home-trial-label">
           <h2 id="home-trial-label">Tu veux juste essayer ?</h2>

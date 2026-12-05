@@ -7,21 +7,22 @@ import PublicFooter from './PublicFooter';
 import CahierHeader from './CahierHeader';
 import StudioCatalog from './StudioCatalog';
 import LevelLinks from './LevelLinks';
+import { levels } from '../schoolLevels';
 
 export default function StudioPublicCatalog({ practice = false }) {
   const [data, setData] = useState(null);
   const [error, setError] = useState(false);
   const [search] = useSearchParams();
   const level = search.get('niveau');
-  const initialLevel = ['6e', '5e', '4e', '3e', 'all'].includes(level) ? level : '4e';
+  const initialLevel = [...levels, 'all'].includes(level) ? level : '4e';
 
   useEffect(() => {
     setPageSeo(practice ? {
-      title: 'Exercices maths collège corrigés gratuits (6e à 3e) | ExoDéclic',
-      description: 'Exercices corrigés gratuits de maths et physique-chimie pour le collège, de la 6e à la 3e.',
+      title: 'Exercices corrigés de maths et physique-chimie (6e à seconde) | ExoDéclic',
+      description: 'Exercices corrigés gratuits de maths et physique-chimie de la 6e à la seconde.',
       pathname: '/decouvrir/exercices',
     } : {
-      title: 'Cours gratuits de maths et physique-chimie (6e à 3e) | ExoDéclic',
+      title: 'Cours gratuits de maths et physique-chimie (6e à seconde) | ExoDéclic',
       description: 'Découvre les cours gratuits de maths et physique-chimie du collège.',
       pathname: '/decouvrir/cours',
     });

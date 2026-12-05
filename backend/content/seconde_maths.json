@@ -1,0 +1,2571 @@
+{
+  "pack_id": "fr-2nde-maths-2026-v1",
+  "title": "ExoDéclic — Mathématiques, seconde générale et technologique",
+  "level": "2nde",
+  "subjects": {
+    "mathematiques": {
+      "name": "Mathématiques",
+      "emoji": "📐",
+      "description": "Mathématiques collège et lycée."
+    }
+  },
+  "chapters": [
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 1,
+      "title": "Arithmétique et divisibilité",
+      "summary": "Décomposer les entiers, simplifier des fractions et résoudre des problèmes de multiples.",
+      "lessons": [
+        {
+          "title": "Divisibilité et parité",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Un entier b divise a si a est le produit de b par un entier. Un entier pair s’écrit 2k ; un entier impair s’écrit 2k + 1.\"}, {\"type\": \"formula\", \"content\": \"2k+2j=2(k+j)\"}, {\"type\": \"example\", \"content\": \"La somme de deux entiers pairs est paire car k + j est encore entier.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Nombres premiers et décomposition",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Un nombre premier possède exactement deux diviseurs positifs. Pour décomposer un entier, divise successivement par des nombres premiers.\"}, {\"type\": \"formula\", \"content\": \"84=2^2\\\\times3\\\\times7\"}, {\"type\": \"example\", \"content\": \"Dans 84 et 30, les facteurs communs sont 2 et 3 : on peut donc simplifier 84/30 par 6.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Multiples communs",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Pour trouver le plus petit multiple commun de deux entiers non nuls, prends chaque facteur premier présent et garde son plus grand exposant.\"}, {\"type\": \"formula\", \"content\": \"12=2^2\\\\times3,\\\\quad 18=2\\\\times3^2\"}, {\"type\": \"example\", \"content\": \"Le plus petit multiple commun de 12 et 18 est 2² × 3² = 36.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Tester une divisibilité",
+          "statement": "237 est-il divisible par 3 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Non",
+            "Oui"
+          ],
+          "correct_answer": "Oui",
+          "steps": [
+            "Additionne les chiffres : 2 + 3 + 7 = 12.",
+            "12 est divisible par 3, donc 237 aussi : 237 = 3 × 79."
+          ],
+          "correction": "Additionne les chiffres : 2 + 3 + 7 = 12.\n12 est divisible par 3, donc 237 aussi : 237 = 3 × 79.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Décomposer un entier",
+          "statement": "Quelle est la décomposition de 90 en facteurs premiers ?",
+          "exercise_type": "mcq",
+          "options": [
+            "2² × 3 × 5",
+            "2 × 3² × 5",
+            "2 × 45"
+          ],
+          "correct_answer": "2 × 3² × 5",
+          "steps": [
+            "Divise 90 par 2 pour obtenir 45.",
+            "Puis 45 = 9 × 5 = 3² × 5 : 90 = 2 × 3² × 5."
+          ],
+          "correction": "Divise 90 par 2 pour obtenir 45.\nPuis 45 = 9 × 5 = 3² × 5 : 90 = 2 × 3² × 5.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Réduire une fraction",
+          "statement": "Quelle est la forme irréductible de 48/70 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "24/35",
+            "12/17",
+            "7/10"
+          ],
+          "correct_answer": "24/35",
+          "steps": [
+            "48 et 70 sont pairs : divise les deux termes par 2.",
+            "24 = 2³ × 3, tandis que 35 = 5 × 7. Aucun facteur premier ne reste commun."
+          ],
+          "correction": "48 et 70 sont pairs : divise les deux termes par 2.\n24 = 2³ × 3, tandis que 35 = 5 × 7. Aucun facteur premier ne reste commun.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Justifier une parité",
+          "statement": "Quelle écriture prouve que le produit de deux entiers impairs est impair ?",
+          "exercise_type": "mcq",
+          "options": [
+            "2(ab + a + b)",
+            "2ab + 2",
+            "2(2ab + a + b) + 1"
+          ],
+          "correct_answer": "2(2ab + a + b) + 1",
+          "steps": [
+            "Écris les deux entiers impairs 2a + 1 et 2b + 1.",
+            "Le développement donne 4ab + 2a + 2b + 1 = 2(2ab + a + b) + 1, de la forme 2k + 1."
+          ],
+          "correction": "Écris les deux entiers impairs 2a + 1 et 2b + 1.\nLe développement donne 4ab + 2a + 2b + 1 = 2(2ab + a + b) + 1, de la forme 2k + 1.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Deux navettes ensemble",
+          "statement": "Deux navettes partent ensemble. L’une revient toutes les 14 minutes, l’autre toutes les 20 minutes. Au bout de combien de minutes reviennent-elles ensemble pour la première fois ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "140",
+          "steps": [
+            "Décompose : 14 = 2 × 7 et 20 = 2² × 5.",
+            "Le plus petit multiple commun contient 2², 5 et 7 : 4 × 5 × 7 = 140."
+          ],
+          "correction": "Décompose : 14 = 2 × 7 et 20 = 2² × 5.\nLe plus petit multiple commun contient 2², 5 et 7 : 4 × 5 × 7 = 140.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Composer des lots identiques",
+          "statement": "On répartit 84 badges bleus et 60 badges rouges dans le maximum de lots identiques, sans reste. Combien de lots peut-on former ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "12",
+          "steps": [
+            "Le nombre de lots divise 84 et 60.",
+            "84 = 2² × 3 × 7 et 60 = 2² × 3 × 5 ; le plus grand diviseur commun vaut 2² × 3 = 12.",
+            "Chaque lot contient alors 7 bleus et 5 rouges."
+          ],
+          "correction": "Le nombre de lots divise 84 et 60.\n84 = 2² × 3 × 7 et 60 = 2² × 3 × 5 ; le plus grand diviseur commun vaut 2² × 3 = 12.\nChaque lot contient alors 7 bleus et 5 rouges.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 2,
+      "title": "Nombres réels, intervalles et valeur absolue",
+      "summary": "Identifier des ensembles de nombres et interpréter les distances sur la droite réelle.",
+      "lessons": [
+        {
+          "title": "Les ensembles de nombres",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Les entiers naturels sont 0, 1, 2… Les entiers relatifs incluent aussi leurs opposés. Les décimaux ont une écriture décimale finie ; les rationnels sont des quotients d’entiers, et les réels comprennent aussi les irrationnels.\"}, {\"type\": \"formula\", \"content\": \"\\\\mathbb{N}\\\\subset\\\\mathbb{Z}\\\\subset\\\\mathbb{D}\\\\subset\\\\mathbb{Q}\\\\subset\\\\mathbb{R}\"}, {\"type\": \"example\", \"content\": \"1/8 = 0,125 est décimal ; 1/3 est rationnel mais n’est pas décimal.\"}, {\"type\": \"example\", \"content\": \"Pourquoi 1/3 n’est-il pas décimal ? Si 1/3 = k/10ⁿ avec k entier, alors 10ⁿ = 3k. Mais 10 a pour reste 1 dans la division par 3, tout comme 10ⁿ : contradiction.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Intervalles et bornes",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Le crochet tourné vers l’intérieur signifie que la borne appartient à l’intervalle. Une borne infinie est toujours ouverte. L’intersection retient les valeurs communes ; la réunion retient celles de l’un ou de l’autre.\"}, {\"type\": \"formula\", \"content\": \"x\\\\in[-2;5[\\\\iff -2\\\\le x<5\"}, {\"type\": \"example\", \"content\": \"L’intersection de [−1 ; 4] et ]2 ; 6] est ]2 ; 4].\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Valeur absolue et distances",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"La distance de x à a vaut |x − a|. Si elle est au plus r, alors x est entre a − r et a + r, bornes comprises ; si elle est strictement inférieure, les bornes sont exclues.\"}, {\"type\": \"formula\", \"content\": \"|x-a|\\\\le r\\\\iff x\\\\in[a-r;a+r]\\\\quad(r\\\\ge 0)\"}, {\"type\": \"example\", \"content\": \"Une pièce de largeur 16 mm avec une tolérance de 0,3 mm doit mesurer entre 15,7 mm et 16,3 mm.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Classer un rationnel",
+          "statement": "Quel est le plus petit ensemble de la chaîne ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ qui contient −7/4 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "ℚ",
+            "ℝ",
+            "𝔻",
+            "ℤ"
+          ],
+          "correct_answer": "𝔻",
+          "steps": [
+            "−7/4 = −1,75.",
+            "Ce nombre n’est pas entier, mais son écriture décimale s’arrête : il appartient déjà à 𝔻."
+          ],
+          "correction": "−7/4 = −1,75.\nCe nombre n’est pas entier, mais son écriture décimale s’arrête : il appartient déjà à 𝔻.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Traduire un intervalle",
+          "statement": "Quelle écriture correspond à x strictement supérieur à −3 et inférieur ou égal à 2 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "]−3 ; 2]",
+            "[−3 ; 2[",
+            "[−3 ; 2]"
+          ],
+          "correct_answer": "]−3 ; 2]",
+          "steps": [
+            "−3 est exclu : le premier crochet pointe vers l’extérieur.",
+            "2 est inclus : le deuxième crochet pointe vers l’intérieur."
+          ],
+          "correction": "−3 est exclu : le premier crochet pointe vers l’extérieur.\n2 est inclus : le deuxième crochet pointe vers l’intérieur.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Chercher les valeurs communes",
+          "statement": "Calcule [−4 ; 1] ∩ ]−2 ; 3[.",
+          "exercise_type": "mcq",
+          "options": [
+            "[−4 ; 3[",
+            "[−2 ; 1[",
+            "]−2 ; 1]"
+          ],
+          "correct_answer": "]−2 ; 1]",
+          "steps": [
+            "Une valeur commune doit être strictement supérieure à −2 et inférieure ou égale à 1.",
+            "−2 ne convient pas, 1 convient : ]−2 ; 1]."
+          ],
+          "correction": "Une valeur commune doit être strictement supérieure à −2 et inférieure ou égale à 1.\n−2 ne convient pas, 1 convient : ]−2 ; 1].",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Encadrer une racine",
+          "statement": "Quel encadrement strict au centième est correct pour √7 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "2,60 < √7 < 2,61",
+            "2,64 < √7 < 2,65",
+            "2,65 < √7 < 2,66"
+          ],
+          "correct_answer": "2,64 < √7 < 2,65",
+          "steps": [
+            "2,64² = 6,9696 et 2,65² = 7,0225.",
+            "Le carré est croissant sur les positifs : 2,64 < √7 < 2,65."
+          ],
+          "correction": "2,64² = 6,9696 et 2,65² = 7,0225.\nLe carré est croissant sur les positifs : 2,64 < √7 < 2,65.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Respecter une tolérance",
+          "statement": "La masse d’un colis doit vérifier |m − 1,5| ≤ 0,08, avec m en kg. Quel intervalle convient ?",
+          "exercise_type": "mcq",
+          "options": [
+            "[1,42 ; 1,58]",
+            "[1,50 ; 1,58]",
+            "]1,42 ; 1,58["
+          ],
+          "correct_answer": "[1,42 ; 1,58]",
+          "steps": [
+            "Calcule 1,50 − 0,08 = 1,42 et 1,50 + 0,08 = 1,58.",
+            "L’inégalité est large : les deux masses limites sont acceptées."
+          ],
+          "correction": "Calcule 1,50 − 0,08 = 1,42 et 1,50 + 0,08 = 1,58.\nL’inégalité est large : les deux masses limites sont acceptées.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Résoudre une réunion",
+          "statement": "Quel intervalle représente ]−∞ ; −1] ∪ ]−1 ; 4[ ?",
+          "exercise_type": "mcq",
+          "options": [
+            "ℝ",
+            "]−∞ ; 4]",
+            "]−∞ ; 4["
+          ],
+          "correct_answer": "]−∞ ; 4[",
+          "steps": [
+            "Chaque réel au plus égal à −1 appartient au premier intervalle.",
+            "Tout réel strictement entre −1 et 4 appartient au second. Il n’y a pas de trou en −1 ; 4 est exclu."
+          ],
+          "correction": "Chaque réel au plus égal à −1 appartient au premier intervalle.\nTout réel strictement entre −1 et 4 appartient au second. Il n’y a pas de trou en −1 ; 4 est exclu.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        },
+        {
+          "title": "Identifier la contradiction pour √2",
+          "statement": "On suppose √2 = a/b, fraction irréductible d’entiers positifs. De a² = 2b² on déduit que a est pair. Écris a = 2k : quelle est l’étape qui crée une contradiction ?",
+          "exercise_type": "mcq",
+          "options": [
+            "b² = k², donc b est impair.",
+            "b² = 4k², donc a est impair.",
+            "b² = 2k², donc b est également pair."
+          ],
+          "correct_answer": "b² = 2k², donc b est également pair.",
+          "steps": [
+            "Remplace a par 2k : 4k² = 2b², donc b² = 2k².",
+            "Si le carré d’un entier est pair, l’entier est pair : le carré d’un impair est impair.",
+            "a et b seraient tous deux pairs, ce qui contredit l’irréductibilité de la fraction."
+          ],
+          "correction": "Remplace a par 2k : 4k² = 2b², donc b² = 2k².\nSi le carré d’un entier est pair, l’entier est pair : le carré d’un impair est impair.\na et b seraient tous deux pairs, ce qui contredit l’irréductibilité de la fraction.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 3,
+      "title": "Puissances, racines et calcul exact",
+      "summary": "Manipuler les exposants entiers, les racines carrées et les ordres de grandeur.",
+      "lessons": [
+        {
+          "title": "Règles des puissances",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Multiplier deux puissances de même base revient à additionner les exposants. Un exposant négatif indique un inverse quand la base est non nulle.\"}, {\"type\": \"formula\", \"content\": \"a^ma^n=a^{m+n},\\\\qquad a^{-n}=\\\\frac{1}{a^n}\\\\quad(a\\\\ne0)\"}, {\"type\": \"example\", \"content\": \"10⁵ × 10⁻⁷ = 10⁻² = 0,01.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Simplifier une racine",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Pour des nombres a et b positifs ou nuls, la racine du produit est le produit des racines. Cherche un facteur qui est un carré parfait.\"}, {\"type\": \"formula\", \"content\": \"\\\\sqrt{72}=\\\\sqrt{36\\\\times2}=6\\\\sqrt2\"}, {\"type\": \"example\", \"content\": \"Attention : √(9 + 16) = 5 mais √9 + √16 = 7. La règle n’est pas valable pour une addition.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Écriture scientifique",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"L’écriture scientifique d’un réel non nul a la forme a × 10ⁿ, avec n entier et 1 ≤ |a| < 10. Normalise le premier facteur après avoir calculé.\"}, {\"type\": \"formula\", \"content\": \"0{,}000084=8{,}4\\\\times10^{-5}\"}, {\"type\": \"example\", \"content\": \"5 × 10⁻⁴ ÷ (2 × 10²) = 2,5 × 10⁻⁶.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Calculer une puissance de dix",
+          "statement": "Donne l’écriture décimale de 10⁴ × 10⁻⁶.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,01",
+          "steps": [
+            "Additionne les exposants : 4 + (−6) = −2.",
+            "10⁻² = 1/10² = 0,01."
+          ],
+          "correction": "Additionne les exposants : 4 + (−6) = −2.\n10⁻² = 1/10² = 0,01.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Parenthèses et carré",
+          "statement": "Quelles sont les valeurs de (−5)² et de −5², dans cet ordre ?",
+          "exercise_type": "mcq",
+          "options": [
+            "−25 et 25",
+            "25 et 25",
+            "25 et −25"
+          ],
+          "correct_answer": "25 et −25",
+          "steps": [
+            "(−5)² = (−5) × (−5) = 25.",
+            "Dans −5², la puissance porte sur 5 avant d’appliquer le signe moins : −(25) = −25."
+          ],
+          "correction": "(−5)² = (−5) × (−5) = 25.\nDans −5², la puissance porte sur 5 avant d’appliquer le signe moins : −(25) = −25.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Simplifier un radical",
+          "statement": "Quelle écriture simplifiée est égale à √200 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "100√2",
+            "10√2",
+            "20√2"
+          ],
+          "correct_answer": "10√2",
+          "steps": [
+            "200 = 100 × 2.",
+            "√200 = √100 × √2 = 10√2."
+          ],
+          "correction": "200 = 100 × 2.\n√200 = √100 × √2 = 10√2.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Additionner des radicaux",
+          "statement": "Simplifie √27 + √12.",
+          "exercise_type": "mcq",
+          "options": [
+            "5√3",
+            "√39",
+            "7√3"
+          ],
+          "correct_answer": "5√3",
+          "steps": [
+            "√27 = 3√3 et √12 = 2√3.",
+            "Les radicaux sont maintenant semblables : (3 + 2)√3 = 5√3."
+          ],
+          "correction": "√27 = 3√3 et √12 = 2√3.\nLes radicaux sont maintenant semblables : (3 + 2)√3 = 5√3.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Évaluer une épaisseur",
+          "statement": "Une feuille a une épaisseur de 8 × 10⁻⁵ m. Quelle épaisseur ont 4 000 feuilles empilées ?",
+          "exercise_type": "mcq",
+          "options": [
+            "3,2 × 10⁻² m",
+            "3,2 × 10¹ m",
+            "3,2 × 10⁻¹ m"
+          ],
+          "correct_answer": "3,2 × 10⁻¹ m",
+          "steps": [
+            "Écris 4 000 = 4 × 10³.",
+            "Le produit vaut 32 × 10⁻² m, soit 3,2 × 10⁻¹ m."
+          ],
+          "correction": "Écris 4 000 = 4 × 10³.\nLe produit vaut 32 × 10⁻² m, soit 3,2 × 10⁻¹ m.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Racine d’un carré algébrique",
+          "statement": "Si x = −2, combien vaut √((x − 1)²) ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "steps": [
+            "Calcule x − 1 = −3.",
+            "La racine carrée est positive ou nulle : √((−3)²) = √9 = 3, soit |−3|."
+          ],
+          "correction": "Calcule x − 1 = −3.\nLa racine carrée est positive ou nulle : √((−3)²) = √9 = 3, soit |−3|.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        },
+        {
+          "title": "Arrondir à deux chiffres significatifs",
+          "statement": "Un capteur indique 0,003486 m. Quel résultat arrondi à deux chiffres significatifs convient ?",
+          "exercise_type": "mcq",
+          "options": [
+            "0,0034 m",
+            "0,00349 m",
+            "0,0035 m"
+          ],
+          "correct_answer": "0,0035 m",
+          "steps": [
+            "Les zéros initiaux ne sont pas significatifs : les deux premiers chiffres utiles sont 3 et 4.",
+            "Le chiffre suivant est 8 ; arrondis le 4 vers le haut : 0,0035 m."
+          ],
+          "correction": "Les zéros initiaux ne sont pas significatifs : les deux premiers chiffres utiles sont 3 et 4.\nLe chiffre suivant est 8 ; arrondis le 4 vers le haut : 0,0035 m.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 4,
+      "title": "Calcul littéral, identités et logique",
+      "summary": "Développer et factoriser, écrire des implications et déjouer les fausses généralisations.",
+      "lessons": [
+        {
+          "title": "Développer et factoriser",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Développer transforme un produit en somme. Factoriser fait l’inverse. Pour reconnaître un facteur commun, compare tous les termes.\"}, {\"type\": \"formula\", \"content\": \"ab+ac=a(b+c)\"}, {\"type\": \"example\", \"content\": \"6x² − 9x = 3x(2x − 3). Le facteur commun dépend ici de x.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Trois identités remarquables",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Ces égalités valent pour toutes les valeurs réelles de a et b. Les deux carrés contiennent un terme croisé ; le produit de deux expressions conjuguées n’en contient pas.\"}, {\"type\": \"formula\", \"content\": \"(a+b)^2=a^2+2ab+b^2\\\\quad;\\\\quad(a-b)^2=a^2-2ab+b^2\\\\quad;\\\\quad(a-b)(a+b)=a^2-b^2\"}, {\"type\": \"example\", \"content\": \"(3x − 2)² = 9x² − 12x + 4.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Implication et contre-exemple",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"La réciproque échange l’hypothèse et la conclusion. Une équivalence demande les deux sens. Un exemple ne prouve pas une propriété universelle ; un contre-exemple suffit à l’invalider.\"}, {\"type\": \"formula\", \"content\": \"x=2\\\\ \\\\Longrightarrow\\\\ x^2=4\"}, {\"type\": \"example\", \"content\": \"La réciproque est fausse : x = −2 vérifie x² = 4 sans vérifier x = 2.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Développer un produit",
+          "statement": "Développe (x + 4)(x − 3).",
+          "exercise_type": "mcq",
+          "options": [
+            "x² + 7x − 12",
+            "x² + x + 12",
+            "x² + x − 12"
+          ],
+          "correct_answer": "x² + x − 12",
+          "steps": [
+            "Distribue : x² − 3x + 4x − 12.",
+            "Réunis les termes en x : x² + x − 12."
+          ],
+          "correction": "Distribue : x² − 3x + 4x − 12.\nRéunis les termes en x : x² + x − 12.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Factoriser un trinôme",
+          "statement": "Écris x² − 10x + 25 comme un carré.",
+          "exercise_type": "mcq",
+          "options": [
+            "(x − 25)²",
+            "(x − 5)²",
+            "(x + 5)²"
+          ],
+          "correct_answer": "(x − 5)²",
+          "steps": [
+            "25 = 5² et −10x = −2 × x × 5.",
+            "Reconnais l’identité (x − 5)²."
+          ],
+          "correction": "25 = 5² et −10x = −2 × x × 5.\nReconnais l’identité (x − 5)².",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Retrouver un facteur commun",
+          "statement": "Quelle factorisation de 4x(x + 2) − 3(x + 2) est correcte ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(x + 2)(4x − 3)",
+            "(x + 2)(4x + 3)",
+            "(4x − 3)(x − 2)"
+          ],
+          "correct_answer": "(x + 2)(4x − 3)",
+          "steps": [
+            "Repère x + 2 dans les deux termes.",
+            "Sors ce facteur et garde 4x − 3 à l’intérieur de la seconde parenthèse."
+          ],
+          "correction": "Repère x + 2 dans les deux termes.\nSors ce facteur et garde 4x − 3 à l’intérieur de la seconde parenthèse.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Calcul réfléchi",
+          "statement": "Calcule 103 × 97 sans poser la multiplication.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "9991",
+          "steps": [
+            "Réécris le produit (100 + 3)(100 − 3).",
+            "Il vaut 100² − 3² = 10 000 − 9 = 9 991."
+          ],
+          "correction": "Réécris le produit (100 + 3)(100 − 3).\nIl vaut 100² − 3² = 10 000 − 9 = 9 991.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Vérifier une réciproque",
+          "statement": "Quel couple (a ; b) réfute : « Si ab est pair, alors a et b sont tous les deux pairs » ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(3 ; 5)",
+            "(2 ; 3)",
+            "(2 ; 4)"
+          ],
+          "correct_answer": "(2 ; 3)",
+          "steps": [
+            "Pour a = 2 et b = 3, le produit est 6, donc pair.",
+            "Pourtant 3 est impair : l’hypothèse est vraie et la conclusion est fausse."
+          ],
+          "correction": "Pour a = 2 et b = 3, le produit est 6, donc pair.\nPourtant 3 est impair : l’hypothèse est vraie et la conclusion est fausse.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Nier une affirmation générale",
+          "statement": "Quelle est la négation de « Pour tout réel x, x² > x » ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Il existe un réel x tel que x² ≤ x.",
+            "Pour tout réel x, x² ≤ x.",
+            "Il existe un réel x tel que x² > x."
+          ],
+          "correct_answer": "Il existe un réel x tel que x² ≤ x.",
+          "steps": [
+            "Remplace « pour tout » par « il existe ».",
+            "Le contraire de « strictement supérieur » est « inférieur ou égal » ; par exemple x = 1 vérifie l’égalité."
+          ],
+          "correction": "Remplace « pour tout » par « il existe ».\nLe contraire de « strictement supérieur » est « inférieur ou égal » ; par exemple x = 1 vérifie l’égalité.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        },
+        {
+          "title": "Additionner des expressions fractionnaires",
+          "statement": "Pour x ≠ 0 et x ≠ 2, quelle écriture est égale à 1/x + 1/(x − 2) ?",
+          "exercise_type": "mcq",
+          "options": [
+            "2/(2x − 2)",
+            "(2x − 2)/(2x − 2)",
+            "(2x − 2)/(x(x − 2))"
+          ],
+          "correct_answer": "(2x − 2)/(x(x − 2))",
+          "steps": [
+            "Le dénominateur commun est x(x − 2), non nul avec les conditions données.",
+            "Les deux numérateurs après mise au même dénominateur sont x − 2 et x ; leur somme est 2x − 2."
+          ],
+          "correction": "Le dénominateur commun est x(x − 2), non nul avec les conditions données.\nLes deux numérateurs après mise au même dénominateur sont x − 2 et x ; leur somme est 2x − 2.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 5,
+      "title": "Équations, inéquations et formules",
+      "summary": "Choisir une transformation adaptée pour résoudre un problème ou isoler une grandeur.",
+      "lessons": [
+        {
+          "title": "Isoler l’inconnue",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"On peut ajouter le même nombre aux deux membres d’une égalité ou les multiplier par un même nombre non nul. Fais apparaître l’inconnue seule, puis vérifie.\"}, {\"type\": \"formula\", \"content\": \"4x-7=13\\\\iff4x=20\\\\iff x=5\"}, {\"type\": \"example\", \"content\": \"Pour rendre t explicite dans d = vt, on divise par v à condition que v ne soit pas nul.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Ordre et inégalités",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Additionner membre à membre conserve le sens des inégalités de même sens. Multiplier ou diviser les deux membres par un nombre négatif renverse le sens.\"}, {\"type\": \"formula\", \"content\": \"-3x+1\\\\le 7\\\\iff -3x\\\\le 6\\\\iff x\\\\ge -2\"}, {\"type\": \"example\", \"content\": \"La solution est [−2 ; +∞[. Vérifie avec 0, qui donne 1 ≤ 7.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Équation produit nul",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Un produit réel est nul si au moins un facteur est nul. Si l’expression est développée, cherche d’abord une factorisation.\"}, {\"type\": \"formula\", \"content\": \"(x-4)(2x+6)=0\\\\iff x=4\\\\ \\\\text{ou}\\\\ x=-3\"}, {\"type\": \"example\", \"content\": \"Pour x² = 25, écris x² − 25 = (x − 5)(x + 5), ce qui donne deux solutions.\"}, {\"type\": \"example\", \"content\": \"Pour l’équation quotient (x + 3)/(x − 2) = 2, impose x ≠ 2 avant de multiplier par x − 2. On obtient x + 3 = 2x − 4, donc x = 7, qui est autorisé.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Résoudre une équation linéaire",
+          "statement": "Résous 5x + 4 = 19.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "steps": [
+            "Soustrais 4 aux deux membres : 5x = 15.",
+            "Divise par 5 : x = 3."
+          ],
+          "correction": "Soustrais 4 aux deux membres : 5x = 15.\nDivise par 5 : x = 3.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Changer le sens d’une inégalité",
+          "statement": "Résous −2x + 7 > 11.",
+          "exercise_type": "mcq",
+          "options": [
+            "x < −2",
+            "x > −2",
+            "x ≤ −2"
+          ],
+          "correct_answer": "x < −2",
+          "steps": [
+            "Soustrais 7 : −2x > 4.",
+            "Divise par −2 et inverse le signe : x < −2."
+          ],
+          "correction": "Soustrais 7 : −2x > 4.\nDivise par −2 et inverse le signe : x < −2.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Résoudre un produit nul",
+          "statement": "Quelles sont toutes les solutions de (3x − 6)(x + 5) = 0 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "−2 et 5",
+            "−5 uniquement",
+            "−5 et 2"
+          ],
+          "correct_answer": "−5 et 2",
+          "steps": [
+            "Premier facteur : 3x − 6 = 0 pour x = 2.",
+            "Deuxième facteur : x + 5 = 0 pour x = −5.",
+            "Il suffit qu’un seul facteur soit nul, donc on retient les deux solutions."
+          ],
+          "correction": "Premier facteur : 3x − 6 = 0 pour x = 2.\nDeuxième facteur : x + 5 = 0 pour x = −5.\nIl suffit qu’un seul facteur soit nul, donc on retient les deux solutions.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Isoler la bonne variable",
+          "statement": "Pour 3x + 2y = 12, quelle expression donne y en fonction de x ?",
+          "exercise_type": "mcq",
+          "options": [
+            "y = 6 − 3x",
+            "y = 6 − 1,5x",
+            "y = 12 − 3x"
+          ],
+          "correct_answer": "y = 6 − 1,5x",
+          "steps": [
+            "Soustrais 3x pour obtenir 2y = 12 − 3x.",
+            "Divise chaque terme du membre de droite par 2 : y = 6 − 1,5x."
+          ],
+          "correction": "Soustrais 3x pour obtenir 2y = 12 − 3x.\nDivise chaque terme du membre de droite par 2 : y = 6 − 1,5x.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Comparer deux abonnements",
+          "statement": "L’offre A coûte 8 € puis 3 € par séance ; l’offre B coûte 20 € puis 1 € par séance. À partir de combien de séances B est-elle strictement moins chère ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "7",
+          "steps": [
+            "Pour n séances, l’offre B est moins chère si 20 + n < 8 + 3n.",
+            "On obtient 12 < 2n, soit n > 6.",
+            "Le nombre de séances est un entier : il faut au moins 7 séances."
+          ],
+          "correction": "Pour n séances, l’offre B est moins chère si 20 + n < 8 + 3n.\nOn obtient 12 < 2n, soit n > 6.\nLe nombre de séances est un entier : il faut au moins 7 séances.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Choisir une méthode exacte",
+          "statement": "Quelles sont les solutions de 4x² = 49 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "7/2 uniquement",
+            "−49/4 et 49/4",
+            "−7/2 et 7/2"
+          ],
+          "correct_answer": "−7/2 et 7/2",
+          "steps": [
+            "Réécris 4x² − 49 = (2x − 7)(2x + 7).",
+            "Annule chaque facteur : x = 7/2 ou x = −7/2.",
+            "Les deux nombres ont le même carré : ne pas oublier le négatif."
+          ],
+          "correction": "Réécris 4x² − 49 = (2x − 7)(2x + 7).\nAnnule chaque facteur : x = 7/2 ou x = −7/2.\nLes deux nombres ont le même carré : ne pas oublier le négatif.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        },
+        {
+          "title": "Éviter une fausse solution de quotient",
+          "statement": "Résous (x + 3)/(x − 4) = 1.",
+          "exercise_type": "mcq",
+          "options": [
+            "x = 4",
+            "x = −3",
+            "Aucune solution réelle"
+          ],
+          "correct_answer": "Aucune solution réelle",
+          "steps": [
+            "Le quotient est défini uniquement pour x ≠ 4.",
+            "Multiplie par x − 4 : x + 3 = x − 4.",
+            "Cela donne 3 = −4, impossible. L’équation n’a pas de solution."
+          ],
+          "correction": "Le quotient est défini uniquement pour x ≠ 4.\nMultiplie par x − 4 : x + 3 = x − 4.\nCela donne 3 = −4, impossible. L’équation n’a pas de solution.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 6,
+      "title": "Fonctions : graphiques, tableaux et modèles",
+      "summary": "Lire des images et des antécédents, déterminer un domaine et modéliser.",
+      "lessons": [
+        {
+          "title": "Images, antécédents et domaine",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Le domaine est l’ensemble des entrées autorisées. À chaque entrée x du domaine, la fonction donne exactement une image f(x). Une même image peut correspondre à plusieurs antécédents.\"}, {\"type\": \"formula\", \"content\": \"f(x)=x^2-1\\\\ :\\\\ f(2)=f(-2)=3\"}, {\"type\": \"example\", \"content\": \"2 et −2 sont deux antécédents de 3. En revanche l’image de 2 est uniquement 3.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Lire une équation ou une inéquation",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Pour lire f(a), pars de l’abscisse a. Pour chercher les solutions de f(x) = k, prends les abscisses des intersections avec l’horizontale d’ordonnée k. Pour f(x) < k, cherche où la courbe est dessous.\"}, {\"type\": \"formula\", \"content\": \"f(a)=k\\\\iff (a;k)\\\\ \\\\text{est sur la courbe}\"}, {\"type\": \"example\", \"content\": \"Si une courbe coupe l’horizontale de hauteur 2 aux abscisses −1 et 3, alors f(x) = 2 a deux solutions : −1 et 3.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Modéliser une situation",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Nomme la variable et son unité. Écris la règle qui donne la sortie à partir de cette variable. Choisis ensuite un domaine réaliste.\"}, {\"type\": \"formula\", \"content\": \"C(n)=4n+7\"}, {\"type\": \"example\", \"content\": \"Pour un atelier facturé 7 € plus 4 € par objet, n est un nombre entier positif ou nul. Le modèle donne C(3) = 19 €.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Lire l’image de −2",
+          "statement": "Quelle est l’image de −2 par f sur ce graphique ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1",
+          "steps": [
+            "Pars de −2 sur l’axe des abscisses, puis rejoins verticalement la courbe.",
+            "L’ordonnée du point trouvé est 1. Donc f(−2) = 1."
+          ],
+          "correction": "Pars de −2 sur l’axe des abscisses, puis rejoins verticalement la courbe.\nL’ordonnée du point trouvé est 1. Donc f(−2) = 1.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "points": [
+              [
+                -4,
+                -1
+              ],
+              [
+                -2,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                -2
+              ]
+            ],
+            "caption": "Courbe de f, de x = −4 à x = 4.",
+            "xMin": -4,
+            "xMax": 4,
+            "yMin": -4,
+            "yMax": 4,
+            "xLabel": "x",
+            "yLabel": "y"
+          }
+        },
+        {
+          "title": "Lire deux antécédents",
+          "statement": "Quels sont tous les antécédents de 2 par f sur ce graphique ?",
+          "exercise_type": "mcq",
+          "options": [
+            "−1 et 1",
+            "2 seulement",
+            "−2 et 2"
+          ],
+          "correct_answer": "−2 et 2",
+          "steps": [
+            "Pars de l’ordonnée 2 et suis une horizontale.",
+            "Les deux points rencontrés ont pour abscisses −2 et 2."
+          ],
+          "correction": "Pars de l’ordonnée 2 et suis une horizontale.\nLes deux points rencontrés ont pour abscisses −2 et 2.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "points": [
+              [
+                -4,
+                4
+              ],
+              [
+                -2,
+                2
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "caption": "Les deux branches de la courbe de f.",
+            "xMin": -4,
+            "xMax": 4,
+            "yMin": -4,
+            "yMax": 4,
+            "xLabel": "x",
+            "yLabel": "y"
+          }
+        },
+        {
+          "title": "Comparer les valeurs d’un tableau",
+          "statement": "Parmi les valeurs de x affichées, lesquelles vérifient f(x) < 1 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "−1, 2 et 4",
+            "−1 et 4",
+            "−3 et 2"
+          ],
+          "correct_answer": "−1 et 4",
+          "steps": [
+            "Les images strictement inférieures à 1 sont −2 et 0.",
+            "Les colonnes correspondantes ont pour abscisses −1 et 4."
+          ],
+          "correction": "Les images strictement inférieures à 1 sont −2 et 0.\nLes colonnes correspondantes ont pour abscisses −1 et 4.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "x",
+              "−3",
+              "−1",
+              "2",
+              "4"
+            ],
+            "rows": [
+              [
+                "f(x)",
+                "5",
+                "−2",
+                "1",
+                "0"
+              ]
+            ],
+            "caption": "Valeurs connues de f."
+          }
+        },
+        {
+          "title": "Exclure les valeurs interdites",
+          "statement": "Quel est le domaine réel de f(x) = 1/(x − 3) ?",
+          "exercise_type": "mcq",
+          "options": [
+            "]−∞ ; 3[ ∪ ]3 ; +∞[",
+            "[3 ; +∞[",
+            "ℝ"
+          ],
+          "correct_answer": "]−∞ ; 3[ ∪ ]3 ; +∞[",
+          "steps": [
+            "Le dénominateur doit être non nul : x − 3 ≠ 0.",
+            "On garde tous les réels sauf 3."
+          ],
+          "correction": "Le dénominateur doit être non nul : x − 3 ≠ 0.\nOn garde tous les réels sauf 3.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Lire une inéquation large",
+          "statement": "Pour quelles valeurs de x sur ce graphique a-t-on f(x) ≥ 2 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "]−2 ; 2[",
+            "[−4 ; −2] ∪ [2 ; 4]",
+            "[−2 ; 2]"
+          ],
+          "correct_answer": "[−2 ; 2]",
+          "steps": [
+            "L’horizontale d’ordonnée 2 coupe la courbe en x = −2 et x = 2.",
+            "La courbe est au-dessus de cette horizontale entre les deux points. Les bornes sont incluses."
+          ],
+          "correction": "L’horizontale d’ordonnée 2 coupe la courbe en x = −2 et x = 2.\nLa courbe est au-dessus de cette horizontale entre les deux points. Les bornes sont incluses.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "points": [
+              [
+                -4,
+                0
+              ],
+              [
+                -2,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "caption": "Courbe de f sur [−4 ; 4].",
+            "xMin": -4,
+            "xMax": 4,
+            "yMin": -4,
+            "yMax": 4,
+            "xLabel": "x",
+            "yLabel": "y"
+          }
+        },
+        {
+          "title": "Modéliser un tarif",
+          "statement": "Un service facture 6 € d’ouverture puis 2,50 € par heure entière. Combien d’heures correspondent à une facture de 21 € ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "6",
+          "steps": [
+            "Si h est la durée entière, le prix est 6 + 2,50h.",
+            "L’équation 6 + 2,50h = 21 donne h = 15/2,50 = 6.",
+            "Ce nombre est entier et positif : il convient au modèle."
+          ],
+          "correction": "Si h est la durée entière, le prix est 6 + 2,50h.\nL’équation 6 + 2,50h = 21 donne h = 15/2,50 = 6.\nCe nombre est entier et positif : il convient au modèle.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 7,
+      "title": "Fonctions de référence et tableaux de signes",
+      "summary": "Comparer carré, cube, inverse, racine et valeur absolue ; étudier le signe d’un produit ou d’un quotient.",
+      "lessons": [
+        {
+          "title": "Les domaines et les signes",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Carré, cube et valeur absolue sont définis sur ℝ. La racine carrée est définie pour x ≥ 0, l’inverse pour x ≠ 0. Le carré, la racine et la valeur absolue sont positifs ou nuls ; le cube et l’inverse ont le signe de x lorsqu’ils sont définis.\"}, {\"type\": \"formula\", \"content\": \"x\\\\mapsto x^2,\\\\quad x\\\\mapsto x^3,\\\\quad x\\\\mapsto \\\\frac1x,\\\\quad x\\\\mapsto \\\\sqrt{x},\\\\quad x\\\\mapsto |x|\"}, {\"type\": \"example\", \"content\": \"Pour x = −2 : x² = 4 ; x³ = −8 ; 1/x = −0,5 ; |x| = 2 et √x n’est pas défini dans ℝ.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Signe d’une fonction affine",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Pour ax + b avec a non nul, commence par le zéro x₀ = −b/a. À droite de ce zéro, le signe est celui de a ; à gauche, il est opposé.\"}, {\"type\": \"formula\", \"content\": \"ax+b=a(x-x_0),\\\\qquad x_0=-\\\\frac ba\"}, {\"type\": \"example\", \"content\": \"−2x + 6 s’annule en 3 ; son signe est positif avant 3, négatif après 3.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Produit et quotient",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Place sur la première ligne les zéros des facteurs et les valeurs interdites. Remplis séparément les signes de chaque facteur, puis combine-les. Un quotient est nul seulement si le numérateur est nul et le dénominateur non nul.\"}, {\"type\": \"formula\", \"content\": \"\\\\frac{x-1}{x+2}=0\\\\iff x=1\\\\quad(x\\\\ne-2)\"}, {\"type\": \"example\", \"content\": \"Le quotient est négatif sur ]−2 ; 1[, où les facteurs ont des signes opposés. −2 est interdit.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Comparer deux carrés",
+          "statement": "Quel résultat est correct ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(−4)² < (−3)²",
+            "(−4)² = (−3)²",
+            "(−4)² > (−3)²"
+          ],
+          "correct_answer": "(−4)² > (−3)²",
+          "steps": [
+            "Calcule (−4)² = 16 et (−3)² = 9.",
+            "16 > 9. Sur les réels négatifs, la fonction carré décroît."
+          ],
+          "correction": "Calcule (−4)² = 16 et (−3)² = 9.\n16 > 9. Sur les réels négatifs, la fonction carré décroît.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Comparer deux inverses",
+          "statement": "Lequel est le plus grand : 1/5 ou 1/8 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Ils sont égaux",
+            "1/5",
+            "1/8"
+          ],
+          "correct_answer": "1/5",
+          "steps": [
+            "Les dénominateurs sont positifs. Le plus petit dénominateur donne la plus grande fraction de numérateur 1.",
+            "1/5 = 0,2 et 1/8 = 0,125 : la comparaison est confirmée."
+          ],
+          "correction": "Les dénominateurs sont positifs. Le plus petit dénominateur donne la plus grande fraction de numérateur 1.\n1/5 = 0,2 et 1/8 = 0,125 : la comparaison est confirmée.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Résoudre une équation avec une racine",
+          "statement": "Parmi x = −3, 3 et 9, lequel satisfait √x = 3 ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "9",
+          "steps": [
+            "x doit être positif ou nul, donc −3 est exclu.",
+            "Élève les deux membres au carré : x = 9.",
+            "Vérifie √9 = 3."
+          ],
+          "correction": "x doit être positif ou nul, donc −3 est exclu.\nÉlève les deux membres au carré : x = 9.\nVérifie √9 = 3.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Interpréter une image négative",
+          "statement": "Résous x³ = −27.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "-3",
+          "steps": [
+            "3³ = 27. Le cube change de signe quand on prend l’opposé.",
+            "Donc (−3)³ = −27. La fonction cube est strictement croissante : la solution est unique."
+          ],
+          "correction": "3³ = 27. Le cube change de signe quand on prend l’opposé.\nDonc (−3)³ = −27. La fonction cube est strictement croissante : la solution est unique.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Étudier le signe d’un produit",
+          "statement": "Résous (x − 4)(x + 1) ≤ 0.",
+          "exercise_type": "mcq",
+          "options": [
+            "]−1 ; 4[",
+            "[−1 ; 4]",
+            "]−∞ ; −1] ∪ [4 ; +∞["
+          ],
+          "correct_answer": "[−1 ; 4]",
+          "steps": [
+            "Les zéros sont −1 et 4.",
+            "Avant −1 et après 4, les deux facteurs sont de même signe ; entre les deux, ils sont de signes contraires.",
+            "Le produit est non positif entre les zéros, bornes comprises."
+          ],
+          "correction": "Les zéros sont −1 et 4.\nAvant −1 et après 4, les deux facteurs sont de même signe ; entre les deux, ils sont de signes contraires.\nLe produit est non positif entre les zéros, bornes comprises.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Distinguer zéro et valeur interdite",
+          "statement": "Résous (2 − x)/(x + 3) ≥ 0.",
+          "exercise_type": "mcq",
+          "options": [
+            "]−3 ; 2]",
+            "[−3 ; 2]",
+            "]−∞ ; −3[ ∪ [2 ; +∞["
+          ],
+          "correct_answer": "]−3 ; 2]",
+          "steps": [
+            "Exclus −3, qui annule le dénominateur. Le numérateur s’annule en 2.",
+            "Pour x < −3 les signes sont + et − ; entre −3 et 2 ils sont + et + ; après 2 ils sont − et +.",
+            "Garde ]−3 ; 2] : 2 est inclus, −3 est exclu."
+          ],
+          "correction": "Exclus −3, qui annule le dénominateur. Le numérateur s’annule en 2.\nPour x < −3 les signes sont + et − ; entre −3 et 2 ils sont + et + ; après 2 ils sont − et +.\nGarde ]−3 ; 2] : 2 est inclus, −3 est exclu.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 8,
+      "title": "Variations, maximum et minimum",
+      "summary": "Lire un tableau de variations, comparer sans calculer et optimiser avec un modèle.",
+      "lessons": [
+        {
+          "title": "Croissance et décroissance",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Une fonction croît sur un intervalle si ses images gardent l’ordre des abscisses. Elle décroît si elles suivent l’ordre contraire. Un tableau de variations résume plusieurs intervalles.\"}, {\"type\": \"formula\", \"content\": \"a<b\\\\ \\\\Longrightarrow\\\\ f(a)\\\\le f(b)\\\\quad\\\\text{si } f \\\\text{ croît}\"}, {\"type\": \"example\", \"content\": \"Si f décroît sur [0 ; 5], alors f(1) ≥ f(4). Sans information, on ne compare pas des images prises sur des intervalles différents.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Extrémums",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Le maximum est la plus grande valeur atteinte par f, et le minimum la plus petite. Ne confonds pas l’image maximale avec l’abscisse où elle est atteinte.\"}, {\"type\": \"formula\", \"content\": \"f(x)\\\\le f(a)\\\\ \\\\text{pour tout } x\\\\in I\\\\quad\\\\Longrightarrow\\\\quad f(a)\\\\ \\\\text{est un maximum sur } I\"}, {\"type\": \"example\", \"content\": \"Sur un graphique de hauteur en fonction du temps, le maximum est une hauteur, pas l’heure du maximum.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Variation des fonctions usuelles",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Une fonction affine est croissante si sa pente est positive, décroissante si elle est négative. Le carré et la valeur absolue décroissent puis croissent de part et d’autre de 0 ; cube et racine sont croissants sur leur domaine. L’inverse décroît sur chacun des deux intervalles séparés par 0.\"}, {\"type\": \"formula\", \"content\": \"f(x)=mx+p\\\\quad\\\\Longrightarrow\\\\quad f(b)-f(a)=m(b-a)\"}, {\"type\": \"example\", \"content\": \"La fonction 2 − 3x décroît : augmenter x de 2 fait diminuer son image de 6.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Reconnaître le sens de variation",
+          "statement": "Quel est le sens de variation de f(x) = −7x + 2 sur ℝ ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Constante",
+            "Strictement décroissante",
+            "Strictement croissante"
+          ],
+          "correct_answer": "Strictement décroissante",
+          "steps": [
+            "Le coefficient de x est −7.",
+            "Il est négatif : une hausse de x entraîne une baisse de f(x)."
+          ],
+          "correction": "Le coefficient de x est −7.\nIl est négatif : une hausse de x entraîne une baisse de f(x).",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Comparer des images",
+          "statement": "f est strictement décroissante sur [1 ; 9]. Quelle relation est certaine ?",
+          "exercise_type": "mcq",
+          "options": [
+            "f(3) > f(8)",
+            "f(3) < f(8)",
+            "f(3) = f(8)"
+          ],
+          "correct_answer": "f(3) > f(8)",
+          "steps": [
+            "3 et 8 sont dans [1 ; 9] et 3 < 8.",
+            "Une décroissance stricte inverse l’ordre : f(3) > f(8)."
+          ],
+          "correction": "3 et 8 sont dans [1 ; 9] et 3 < 8.\nUne décroissance stricte inverse l’ordre : f(3) > f(8).",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Lire le maximum",
+          "statement": "Quelle est la valeur maximale de f sur [−4 ; 4] ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "steps": [
+            "Cherche le sommet le plus haut du tracé : il est à l’abscisse 1.",
+            "Son ordonnée vaut 3 : c’est la valeur maximale de f."
+          ],
+          "correction": "Cherche le sommet le plus haut du tracé : il est à l’abscisse 1.\nSon ordonnée vaut 3 : c’est la valeur maximale de f.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "points": [
+              [
+                -4,
+                -3
+              ],
+              [
+                -2,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                4,
+                -1
+              ]
+            ],
+            "caption": "Courbe de f sur l’intervalle [−4 ; 4].",
+            "xMin": -4,
+            "xMax": 4,
+            "yMin": -4,
+            "yMax": 4,
+            "xLabel": "x",
+            "yLabel": "y"
+          }
+        },
+        {
+          "title": "Lire un tableau de variations",
+          "statement": "g croît de −3 à 0, décroît de 0 à 2, puis croît de 2 à 5. Quel est son minimum sur [−3 ; 5] ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "-4",
+          "steps": [
+            "Sur chaque intervalle monotone, le minimum est à l’une des bornes.",
+            "Compare 1, 6, −4 et 3 : la plus petite valeur est −4, atteinte en x = 2."
+          ],
+          "correction": "Sur chaque intervalle monotone, le minimum est à l’une des bornes.\nCompare 1, 6, −4 et 3 : la plus petite valeur est −4, atteinte en x = 2.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "x",
+              "−3",
+              "0",
+              "2",
+              "5"
+            ],
+            "rows": [
+              [
+                "g(x)",
+                "1",
+                "6",
+                "−4",
+                "3"
+              ]
+            ],
+            "caption": "Valeurs de g aux changements de variation."
+          }
+        },
+        {
+          "title": "Justifier un optimum",
+          "statement": "Pour x entre 0 et 6, l’aire d’un rectangle vaut A(x) = 9 − (x − 3)², en m². Quel est son maximum ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "9",
+          "steps": [
+            "Un carré est toujours positif ou nul, donc A(x) ≤ 9.",
+            "Pour x = 3, le carré vaut 0 et A(3) = 9.",
+            "Le maximum 9 m² est donc atteint."
+          ],
+          "correction": "Un carré est toujours positif ou nul, donc A(x) ≤ 9.\nPour x = 3, le carré vaut 0 et A(3) = 9.\nLe maximum 9 m² est donc atteint.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Choisir sur une plage réaliste",
+          "statement": "Sur [1 ; 3], en quelle valeur de x la fonction f(x) = (x − 4)² atteint-elle son minimum ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "steps": [
+            "Quand x passe de 1 à 3, x − 4 passe de −3 à −1.",
+            "Le carré décroît sur les négatifs, donc f décroît sur [1 ; 3].",
+            "Le plus petit résultat est à l’extrémité droite, x = 3 ; f(3) = 1."
+          ],
+          "correction": "Quand x passe de 1 à 3, x − 4 passe de −3 à −1.\nLe carré décroît sur les négatifs, donc f décroît sur [1 ; 3].\nLe plus petit résultat est à l’extrémité droite, x = 3 ; f(3) = 1.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        },
+        {
+          "title": "Comparer les accroissements",
+          "statement": "Pour f(x) = 2x − 3, de combien augmente f(x) quand x augmente de 4 ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "8",
+          "steps": [
+            "Pour un accroissement de 4, écris f(x + 4) = 2x + 8 − 3.",
+            "La différence f(x + 4) − f(x) vaut 8 : le taux d’accroissement reste 2."
+          ],
+          "correction": "Pour un accroissement de 4, écris f(x + 4) = 2x + 8 − 3.\nLa différence f(x + 4) − f(x) vaut 8 : le taux d’accroissement reste 2.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 9,
+      "title": "Vecteurs et géométrie repérée",
+      "summary": "Calculer coordonnées, norme et déterminant ; démontrer alignement et parallélisme.",
+      "lessons": [
+        {
+          "title": "Déplacements et opérations",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Un vecteur a une direction, un sens et une norme. Pour obtenir les coordonnées du déplacement de A vers B, soustrais les coordonnées de départ à celles d’arrivée. La relation de Chasles additionne les déplacements successifs.\"}, {\"type\": \"formula\", \"content\": \"\\\\overrightarrow{AB}=(x_B-x_A\\\\,;\\\\,y_B-y_A),\\\\quad\\\\overrightarrow{AB}+\\\\overrightarrow{BC}=\\\\overrightarrow{AC}\"}, {\"type\": \"example\", \"content\": \"De A(−1 ; 2) à B(3 ; −1), on avance de 4 et descend de 3 : le vecteur est (4 ; −3).\"}, {\"type\": \"example\", \"content\": \"Dans un repère de base i, j, le vecteur (2 ; −3) est 2i − 3j. Multiplier un vecteur par −2 change son sens et double sa norme.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Norme et milieu dans un repère",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Dans un repère orthonormé, le théorème de Pythagore donne la norme d’un vecteur. Les coordonnées du milieu sont les moyennes des coordonnées des extrémités.\"}, {\"type\": \"formula\", \"content\": \"\\\\|u\\\\|=\\\\sqrt{x_u^2+y_u^2},\\\\qquad M=\\\\left(\\\\frac{x_A+x_B}{2};\\\\frac{y_A+y_B}{2}\\\\right)\"}, {\"type\": \"example\", \"content\": \"Pour A(−1 ; 2) et B(3 ; −1), la distance vaut √(4² + 3²) = 5.\"}, {\"type\": \"example\", \"content\": \"M est le milieu de [AB] si les déplacements de A vers M et de M vers B sont égaux. Par Chasles, ces deux vecteurs valent alors chacun la moitié du vecteur AB.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Colinéarité et déterminant",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Pour deux vecteurs u et v, le déterminant vaut xᵤ yᵥ − yᵤ xᵥ. Il est nul exactement quand ils sont colinéaires. Pour prouver un alignement, compare deux vecteurs portés par les points.\"}, {\"type\": \"formula\", \"content\": \"\\\\det(u,v)=x_u y_v-y_u x_v\"}, {\"type\": \"example\", \"content\": \"Avec u = (2 ; 3) et v = (−4 ; −6), v = −2u et le déterminant est nul.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Lire un déplacement",
+          "statement": "On se déplace de A(−2 ; −1) à B(2 ; 2). Quelles sont les coordonnées de AB ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(4 ; 3)",
+            "(−4 ; −3)",
+            "(0 ; 1)"
+          ],
+          "correct_answer": "(4 ; 3)",
+          "steps": [
+            "Soustrais l’abscisse de départ à celle d’arrivée : 2 − (−2) = 4.",
+            "Fais de même pour l’ordonnée : 2 − (−1) = 3."
+          ],
+          "correction": "Soustrais l’abscisse de départ à celle d’arrivée : 2 − (−2) = 4.\nFais de même pour l’ordonnée : 2 − (−1) = 3.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "points": [
+              [
+                -2,
+                -1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "caption": "A(−2 ; −1) et B(2 ; 2), reliés par un segment.",
+            "xMin": -4,
+            "xMax": 4,
+            "yMin": -4,
+            "yMax": 4,
+            "xLabel": "x",
+            "yLabel": "y"
+          }
+        },
+        {
+          "title": "Additionner deux vecteurs",
+          "statement": "u = (3 ; −1) et v = (−2 ; 4). Quelles sont les coordonnées de u + v ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(5 ; −5)",
+            "(−6 ; −4)",
+            "(1 ; 3)"
+          ],
+          "correct_answer": "(1 ; 3)",
+          "steps": [
+            "Additionne les abscisses : 3 + (−2) = 1.",
+            "Additionne les ordonnées : −1 + 4 = 3."
+          ],
+          "correction": "Additionne les abscisses : 3 + (−2) = 1.\nAdditionne les ordonnées : −1 + 4 = 3.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Calculer une distance",
+          "statement": "Dans un repère orthonormé, quelle est la distance entre A(1 ; 2) et B(7 ; 10) ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "10",
+          "steps": [
+            "Le vecteur AB vaut (6 ; 8).",
+            "Sa norme vaut √(6² + 8²) = √100 = 10."
+          ],
+          "correction": "Le vecteur AB vaut (6 ; 8).\nSa norme vaut √(6² + 8²) = √100 = 10.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Repérer un milieu",
+          "statement": "Quel est le milieu du segment joignant A(−3 ; 5) à B(7 ; −1) ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(2 ; 2)",
+            "(4 ; 4)",
+            "(5 ; −3)"
+          ],
+          "correct_answer": "(2 ; 2)",
+          "steps": [
+            "Moyenne des abscisses : (−3 + 7)/2 = 2.",
+            "Moyenne des ordonnées : (5 + (−1))/2 = 2."
+          ],
+          "correction": "Moyenne des abscisses : (−3 + 7)/2 = 2.\nMoyenne des ordonnées : (5 + (−1))/2 = 2.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Démontrer un alignement",
+          "statement": "Les points A(1 ; −1), B(3 ; 2) et C(7 ; 8) sont-ils alignés ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Non",
+            "Oui"
+          ],
+          "correct_answer": "Oui",
+          "steps": [
+            "AB = (2 ; 3) et AC = (6 ; 9).",
+            "AC = 3AB, donc les vecteurs sont colinéaires et les trois points sont alignés."
+          ],
+          "correction": "AB = (2 ; 3) et AC = (6 ; 9).\nAC = 3AB, donc les vecteurs sont colinéaires et les trois points sont alignés.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Compléter un parallélogramme",
+          "statement": "A(−1 ; 2), B(3 ; 1), C(5 ; 4) sont les trois premiers sommets consécutifs du parallélogramme ABCD. Quel est D ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(7 ; 7)",
+            "(1 ; 5)",
+            "(9 ; 3)"
+          ],
+          "correct_answer": "(1 ; 5)",
+          "steps": [
+            "Pour ce parallélogramme, AD = BC.",
+            "BC = (5 − 3 ; 4 − 1) = (2 ; 3).",
+            "Ajoute ce déplacement à A : D = (−1 + 2 ; 2 + 3) = (1 ; 5)."
+          ],
+          "correction": "Pour ce parallélogramme, AD = BC.\nBC = (5 − 3 ; 4 − 1) = (2 ; 3).\nAjoute ce déplacement à A : D = (−1 + 2 ; 2 + 3) = (1 ; 5).",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        },
+        {
+          "title": "Multiplier un vecteur par un scalaire",
+          "statement": "Si u = (3 ; −4), quelles sont les coordonnées de −2u ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(−6 ; −8)",
+            "(6 ; 8)",
+            "(−6 ; 8)"
+          ],
+          "correct_answer": "(−6 ; 8)",
+          "steps": [
+            "Multiplie chaque coordonnée par −2.",
+            "(−2 × 3 ; −2 × (−4)) = (−6 ; 8)."
+          ],
+          "correction": "Multiplie chaque coordonnée par −2.\n(−2 × 3 ; −2 × (−4)) = (−6 ; 8).",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 10,
+      "title": "Droites du plan et intersections",
+      "summary": "Équations réduites et cartésiennes, vecteurs directeurs et points d’intersection.",
+      "lessons": [
+        {
+          "title": "Pente et équation réduite",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Une droite non verticale s’écrit y = mx + p. m est la variation verticale par unité horizontale ; p est l’ordonnée à l’origine. À partir de deux points d’abscisses distinctes, calcule m puis utilise l’un des points pour calculer p.\"}, {\"type\": \"formula\", \"content\": \"m=\\\\frac{y_B-y_A}{x_B-x_A},\\\\qquad p=y_A-mx_A\"}, {\"type\": \"example\", \"content\": \"Avec A(1 ; 3) et B(3 ; 7), m = 2, puis p = 1 : y = 2x + 1.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Forme cartésienne et directeur",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Toute droite admet une équation ax + by + c = 0 avec a et b non tous deux nuls. Un vecteur directeur est (−b ; a). Une droite verticale s’écrit x = k.\"}, {\"type\": \"formula\", \"content\": \"2x+3y-6=0\\\\quad\\\\Longrightarrow\\\\quad u=(-3;2)\"}, {\"type\": \"example\", \"content\": \"La droite x = 4 passe par (4 ; 0) et (4 ; 1) : (0 ; 1) est un vecteur directeur.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Positions relatives",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Des directions colinéaires donnent des droites parallèles, éventuellement confondues. Pour deux droites sécantes, le point cherché satisfait les deux équations à la fois.\"}, {\"type\": \"formula\", \"content\": \"y=2x+3,\\\\ y=-x+6\\\\quad\\\\Longrightarrow\\\\quad 2x+3=-x+6\"}, {\"type\": \"example\", \"content\": \"On trouve x = 1 puis y = 5 ; le point (1 ; 5) vérifie bien les deux équations.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Lire la pente sur un tracé",
+          "statement": "Quelle est la pente de la droite représentée ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "-1",
+          "steps": [
+            "Choisis les points (0 ; 2) et (2 ; 0).",
+            "La pente vaut (0 − 2)/(2 − 0) = −1."
+          ],
+          "correction": "Choisis les points (0 ; 2) et (2 ; 0).\nLa pente vaut (0 − 2)/(2 − 0) = −1.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "points": [
+              [
+                -2,
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                -2
+              ]
+            ],
+            "caption": "Droite passant par (0 ; 2) et (2 ; 0).",
+            "xMin": -4,
+            "xMax": 4,
+            "yMin": -4,
+            "yMax": 4,
+            "xLabel": "x",
+            "yLabel": "y"
+          }
+        },
+        {
+          "title": "Tester l’appartenance à une droite",
+          "statement": "Le point (2 ; −1) appartient-il à la droite 3x + 2y − 4 = 0 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Non",
+            "Oui"
+          ],
+          "correct_answer": "Oui",
+          "steps": [
+            "Substitue x = 2 et y = −1.",
+            "3 × 2 + 2 × (−1) − 4 = 0. Le point appartient à la droite."
+          ],
+          "correction": "Substitue x = 2 et y = −1.\n3 × 2 + 2 × (−1) − 4 = 0. Le point appartient à la droite.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Reconnaître un directeur",
+          "statement": "Quel vecteur dirige la droite 4x − 2y + 3 = 0 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(1 ; 2)",
+            "(2 ; 1)",
+            "(4 ; −2)"
+          ],
+          "correct_answer": "(1 ; 2)",
+          "steps": [
+            "Deux points d’une même droite ont des écarts vérifiant 4Δx − 2Δy = 0.",
+            "Avec Δx = 1 et Δy = 2, on a 4 − 4 = 0."
+          ],
+          "correction": "Deux points d’une même droite ont des écarts vérifiant 4Δx − 2Δy = 0.\nAvec Δx = 1 et Δy = 2, on a 4 − 4 = 0.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Trouver l’équation d’une verticale",
+          "statement": "Quelle est l’équation de la droite passant par A(3 ; −2) et B(3 ; 6) ?",
+          "exercise_type": "mcq",
+          "options": [
+            "y = 3",
+            "y = 3x",
+            "x = 3"
+          ],
+          "correct_answer": "x = 3",
+          "steps": [
+            "A et B ont la même abscisse et des ordonnées différentes.",
+            "Tous les points de la droite verticale ont l’abscisse 3 : x = 3."
+          ],
+          "correction": "A et B ont la même abscisse et des ordonnées différentes.\nTous les points de la droite verticale ont l’abscisse 3 : x = 3.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Déterminer une intersection",
+          "statement": "Où se coupent y = −2x + 5 et y = x − 1 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "(3 ; 2)",
+            "(2 ; 1)",
+            "(1 ; 2)"
+          ],
+          "correct_answer": "(2 ; 1)",
+          "steps": [
+            "Égalise les ordonnées : −2x + 5 = x − 1.",
+            "Calcule 6 = 3x, donc x = 2.",
+            "Remplace dans y = x − 1 pour obtenir y = 1."
+          ],
+          "correction": "Égalise les ordonnées : −2x + 5 = x − 1.\nCalcule 6 = 3x, donc x = 2.\nRemplace dans y = x − 1 pour obtenir y = 1.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Équation à partir d’un directeur",
+          "statement": "La droite passe par P(1 ; 4) et admet le directeur (2 ; −3). Trouve son équation.",
+          "exercise_type": "mcq",
+          "options": [
+            "3x + 2y − 11 = 0",
+            "2x − 3y + 10 = 0",
+            "3x + 2y + 11 = 0"
+          ],
+          "correct_answer": "3x + 2y − 11 = 0",
+          "steps": [
+            "Un directeur (2 ; −3) correspond à l’équation 3x + 2y + c = 0, car 3 × 2 + 2 × (−3) = 0.",
+            "Comme P appartient à la droite, 3 × 1 + 2 × 4 + c = 0.",
+            "Ainsi c = −11, et l’équation est 3x + 2y − 11 = 0."
+          ],
+          "correction": "Un directeur (2 ; −3) correspond à l’équation 3x + 2y + c = 0, car 3 × 2 + 2 × (−3) = 0.\nComme P appartient à la droite, 3 × 1 + 2 × 4 + c = 0.\nAinsi c = −11, et l’équation est 3x + 2y − 11 = 0.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 11,
+      "title": "Proportions et taux d’évolution",
+      "summary": "Lire un pourcentage, comparer des évolutions et retrouver une valeur initiale.",
+      "lessons": [
+        {
+          "title": "Proportion et pourcentage",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Une proportion est le quotient d’un effectif par l’effectif total. Multiplie-la par 100 pour l’écrire en pourcentage. Une différence de deux pourcentages se mesure en points de pourcentage.\"}, {\"type\": \"formula\", \"content\": \"p=\\\\frac{\\\\text{effectif de la partie}}{\\\\text{effectif total}}\"}, {\"type\": \"example\", \"content\": \"45 objets conformes sur 60 donnent 75 %. Passer de 75 % à 80 % représente une hausse de 5 points.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Taux et coefficient multiplicateur",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Le taux est l’écart entre l’arrivée et le départ, rapporté au départ. Le coefficient multiplie la valeur initiale et vaut 1 + t, où t est écrit sous forme décimale.\"}, {\"type\": \"formula\", \"content\": \"t=\\\\frac{V_f-V_i}{V_i},\\\\qquad V_f=V_i(1+t)\"}, {\"type\": \"example\", \"content\": \"Une baisse de 12 % correspond au coefficient 0,88. 50 € deviennent 44 €.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Évolutions successives et retour",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Les coefficients de plusieurs évolutions se multiplient. Pour repartir de la valeur finale et retrouver la valeur initiale, divise par le coefficient.\"}, {\"type\": \"formula\", \"content\": \"C_{\\\\text{global}}=C_1C_2,\\\\qquad C_{\\\\text{réciproque}}=\\\\frac1C\"}, {\"type\": \"example\", \"content\": \"Une hausse de 25 % puis une baisse de 20 % donnent 1,25 × 0,80 = 1 : retour à la valeur de départ.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Trouver un pourcentage",
+          "statement": "Un atelier compte 18 inscrits à l’option dessin sur 45 personnes. Quel pourcentage est inscrit ? Réponds sans le signe %.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "40",
+          "steps": [
+            "Divise 18 par 45 : 0,4.",
+            "Multiplie par 100 : 40 %."
+          ],
+          "correction": "Divise 18 par 45 : 0,4.\nMultiplie par 100 : 40 %.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Calculer une remise",
+          "statement": "Une veste à 80 € est soldée de 15 %. Quel est le prix soldé en euros ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "68",
+          "steps": [
+            "Une baisse de 15 % correspond au coefficient 0,85.",
+            "Multiplie : 80 × 0,85 = 68 €."
+          ],
+          "correction": "Une baisse de 15 % correspond au coefficient 0,85.\nMultiplie : 80 × 0,85 = 68 €.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Lire une évolution relative",
+          "statement": "Un score moyen passe de 60 % à 72 %. De combien de points de pourcentage augmente-t-il ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "12",
+          "steps": [
+            "Une différence en points se calcule par soustraction directe.",
+            "72 − 60 = 12 points. La hausse relative est différente : 12/60 = 20 %."
+          ],
+          "correction": "Une différence en points se calcule par soustraction directe.\n72 − 60 = 12 points. La hausse relative est différente : 12/60 = 20 %.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Comparer des variations successives",
+          "statement": "Un prix augmente de 10 %, puis baisse de 10 %. Quel est le bilan ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Une hausse de 1 %",
+            "Une baisse de 1 %",
+            "Aucun changement"
+          ],
+          "correct_answer": "Une baisse de 1 %",
+          "steps": [
+            "Calcule 1,10 × 0,90 = 0,99.",
+            "La valeur finale est 99 % de celle du début : le prix baisse de 1 %."
+          ],
+          "correction": "Calcule 1,10 × 0,90 = 0,99.\nLa valeur finale est 99 % de celle du début : le prix baisse de 1 %.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Retrouver un prix initial",
+          "statement": "Le prix remisé de 20 % est 56 €. Quel était le prix de départ en euros ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "70",
+          "steps": [
+            "La valeur finale est la valeur initiale multipliée par 0,8.",
+            "Divise : 56/0,8 = 70 €."
+          ],
+          "correction": "La valeur finale est la valeur initiale multipliée par 0,8.\nDivise : 56/0,8 = 70 €.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Calculer un taux réciproque",
+          "statement": "Quel taux de hausse permet de revenir à la valeur initiale après une baisse de 20 % ?",
+          "exercise_type": "mcq",
+          "options": [
+            "20 %",
+            "80 %",
+            "25 %"
+          ],
+          "correct_answer": "25 %",
+          "steps": [
+            "Le coefficient de baisse est 0,80.",
+            "Le coefficient réciproque est 1/0,80 = 1,25.",
+            "La hausse réciproque est donc de 25 %."
+          ],
+          "correction": "Le coefficient de baisse est 0,80.\nLe coefficient réciproque est 1/0,80 = 1,25.\nLa hausse réciproque est donc de 25 %.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 12,
+      "title": "Statistique : centre, dispersion et séries continues",
+      "summary": "Comparer des séries avec moyenne, médiane et écart type ; lire des données regroupées en classes.",
+      "lessons": [
+        {
+          "title": "Centre d’une série",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"La moyenne pondérée tient compte des effectifs. Ajouter la même constante à toutes les valeurs translate la moyenne et la médiane de cette constante. Ajouter une seule valeur peut modifier la moyenne sans déplacer la médiane.\"}, {\"type\": \"formula\", \"content\": \"\\\\bar x=\\\\frac{\\\\sum n_i x_i}{\\\\sum n_i}\"}, {\"type\": \"example\", \"content\": \"Pour 5, 6, 6, la médiane est 6. Si on ajoute 19, la médiane reste 6, mais la moyenne devient 9.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Mesurer la dispersion",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"L’écart type est la racine carrée de la moyenne des carrés des écarts à la moyenne. Plus il est petit, plus les données sont concentrées au voisinage de la moyenne. L’écart interquartile mesure la largeur Q₃ − Q₁.\"}, {\"type\": \"formula\", \"content\": \"\\\\sigma=\\\\sqrt{\\\\frac{\\\\sum n_i(x_i-\\\\bar x)^2}{\\\\sum n_i}}\"}, {\"type\": \"example\", \"content\": \"Les valeurs 2 et 8 ont pour moyenne 5 et écart type 3. Les valeurs 4 et 6 ont la même moyenne mais un écart type de 1.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Classes de même largeur",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Pour des classes de même largeur, les hauteurs d’un histogramme peuvent représenter les effectifs. Pour trouver la classe médiane, repère où le cumul atteint ou dépasse la moitié. Sur le polygone des fréquences cumulées, l’abscisse de 50 % donne une estimation de la médiane.\"}, {\"type\": \"formula\", \"content\": \"\\\\bar x=\\\\frac{\\\\sum n_i\\\\bar x_i}{\\\\sum n_i}\"}, {\"type\": \"example\", \"content\": \"Si les données sont uniformes dans [10 ; 20[, sa moyenne est le centre 15. Sans information sur leur répartition, cette valeur n’est qu’une approximation.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Calculer une moyenne pondérée",
+          "statement": "Deux valeurs valent 3 et six valeurs valent 7. Quelle est la moyenne ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "6",
+          "steps": [
+            "La somme des valeurs vaut 2 × 3 + 6 × 7 = 48.",
+            "Il y a 2 + 6 = 8 valeurs : la moyenne vaut 48/8 = 6."
+          ],
+          "correction": "La somme des valeurs vaut 2 × 3 + 6 × 7 = 48.\nIl y a 2 + 6 = 8 valeurs : la moyenne vaut 48/8 = 6.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Étudier l’effet d’une translation",
+          "statement": "Toutes les mesures sont rehaussées de 5. Quel changement touche l’écart type ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Il augmente de 5",
+            "Il est multiplié par 5",
+            "L’écart type ne change pas"
+          ],
+          "correct_answer": "L’écart type ne change pas",
+          "steps": [
+            "Chaque mesure et la moyenne augmentent toutes deux de 5.",
+            "Les écarts à la moyenne ne changent donc pas, et l’écart type non plus."
+          ],
+          "correction": "Chaque mesure et la moyenne augmentent toutes deux de 5.\nLes écarts à la moyenne ne changent donc pas, et l’écart type non plus.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Comparer deux dispersions",
+          "statement": "Les séries A : 2, 6 et B : 3, 5 ont la même moyenne. Laquelle a le plus grand écart type ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Elles ont le même écart type",
+            "A",
+            "B"
+          ],
+          "correct_answer": "A",
+          "steps": [
+            "La moyenne vaut 4 dans les deux séries.",
+            "Les valeurs de A s’écartent de 2 de la moyenne et celles de B de 1.",
+            "Les écarts types sont donc 2 et 1, respectivement."
+          ],
+          "correction": "La moyenne vaut 4 dans les deux séries.\nLes valeurs de A s’écartent de 2 de la moyenne et celles de B de 1.\nLes écarts types sont donc 2 et 1, respectivement.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Repérer la classe médiane",
+          "statement": "À partir du tableau, dans quelle classe est située la médiane ?",
+          "exercise_type": "mcq",
+          "options": [
+            "[10 ; 20[",
+            "[0 ; 10[",
+            "[20 ; 30["
+          ],
+          "correct_answer": "[10 ; 20[",
+          "steps": [
+            "Le total vaut 4 + 8 + 4 = 16 : regarde les observations de rangs 8 et 9.",
+            "Après la première classe on en a 4 ; après la deuxième on en a 12.",
+            "Les deux observations centrales sont dans [10 ; 20[."
+          ],
+          "correction": "Le total vaut 4 + 8 + 4 = 16 : regarde les observations de rangs 8 et 9.\nAprès la première classe on en a 4 ; après la deuxième on en a 12.\nLes deux observations centrales sont dans [10 ; 20[.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Classe",
+              "[0 ; 10[",
+              "[10 ; 20[",
+              "[20 ; 30["
+            ],
+            "rows": [
+              [
+                "Effectif",
+                "4",
+                "8",
+                "4"
+              ]
+            ],
+            "caption": "Distribution d’une durée en minutes."
+          }
+        },
+        {
+          "title": "Calculer avec des moyennes de classe",
+          "statement": "Quatre mesures d’une première classe ont une moyenne de 6. Six mesures d’une seconde ont une moyenne de 16. Quelle est la moyenne globale ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "12",
+          "steps": [
+            "Les sommes par classe sont 4 × 6 = 24 et 6 × 16 = 96.",
+            "La somme totale vaut 120 pour 10 mesures.",
+            "La moyenne globale vaut 12, et non la moyenne simple de 6 et 16."
+          ],
+          "correction": "Les sommes par classe sont 4 × 6 = 24 et 6 × 16 = 96.\nLa somme totale vaut 120 pour 10 mesures.\nLa moyenne globale vaut 12, et non la moyenne simple de 6 et 16.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Estimer une médiane avec le cumul",
+          "statement": "Une série continue compte 20 observations : 4 avant 10 minutes, 12 dans [10 ; 20[, 4 à partir de 20. Si la répartition dans [10 ; 20[ est uniforme, quelle médiane estime-t-on en minutes ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "15",
+          "steps": [
+            "Il faut atteindre 10 observations cumulées, soit 6 supplémentaires après la première classe.",
+            "Six sur les douze observations de la classe médiane représentent la moitié de sa largeur.",
+            "On estime donc la médiane à 10 + 0,5 × 10 = 15 minutes."
+          ],
+          "correction": "Il faut atteindre 10 observations cumulées, soit 6 supplémentaires après la première classe.\nSix sur les douze observations de la classe médiane représentent la moitié de sa largeur.\nOn estime donc la médiane à 10 + 0,5 × 10 = 15 minutes.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        },
+        {
+          "title": "Lire un polygone des fréquences cumulées",
+          "statement": "Les fréquences cumulées sont reliées linéairement dans ce modèle. À quelle durée correspond le niveau 50 % ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "15",
+          "steps": [
+            "Repère le niveau 50 % sur l’axe vertical.",
+            "L’intersection avec le segment se trouve à mi-chemin entre 10 min (20 %) et 20 min (80 %).",
+            "On lit 15 min, estimation de la médiane."
+          ],
+          "correction": "Repère le niveau 50 % sur l’axe vertical.\nL’intersection avec le segment se trouve à mi-chemin entre 10 min (20 %) et 20 min (80 %).\nOn lit 15 min, estimation de la médiane.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                20
+              ],
+              [
+                20,
+                80
+              ],
+              [
+                30,
+                100
+              ]
+            ],
+            "caption": "Polygone des fréquences cumulées.",
+            "xMin": 0,
+            "xMax": 30,
+            "yMin": 0,
+            "yMax": 100,
+            "xLabel": "Durée (min)",
+            "yLabel": "Fréquence (%)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 13,
+      "title": "Tableaux croisés et fréquences",
+      "summary": "Ne pas confondre fréquence dans l’ensemble et fréquence dans un sous-groupe.",
+      "lessons": [
+        {
+          "title": "Construire un tableau à double entrée",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Une ligne représente une modalité d’une première variable et une colonne une modalité de l’autre. Une case de l’intérieur compte les individus qui vérifient les deux critères. Les marges regroupent les totaux.\"}, {\"type\": \"example\", \"content\": \"Si 8 personnes de l’atelier B se déplacent à vélo et 12 à pied, alors la ligne B totalise 20 participants.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Fréquence marginale ou conditionnelle",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Une fréquence marginale divise un total de ligne ou de colonne par l’effectif global. Une fréquence conditionnelle divise un effectif de la case par le total du sous-groupe imposé.\"}, {\"type\": \"formula\", \"content\": \"f_{\\\\text{parmi }B}(V)=\\\\frac{n(B\\\\cap V)}{n(B)}\"}, {\"type\": \"example\", \"content\": \"Dans un groupe de 30 inscrits, 6 viennent en bus : la fréquence du bus parmi les inscrits est 20 %, quel que soit l’effectif total de l’établissement.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Pourcentage d’un pourcentage",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Quand on passe d’une population à un sous-groupe puis à une partie de ce dernier, on multiplie les proportions. Vérifie le sens de « parmi » pour choisir la bonne population de référence.\"}, {\"type\": \"formula\", \"content\": \"0{,}40\\\\times0{,}25=0{,}10\"}, {\"type\": \"example\", \"content\": \"40 % des élèves sont externes, dont 25 % déjeunent au club : cela concerne 10 % de tous les élèves.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Lire une case croisée",
+          "statement": "Combien de participants de l’atelier A viennent à pied ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "18",
+          "steps": [
+            "Repère la ligne Atelier A.",
+            "À l’intersection avec la colonne À pied, on lit 18."
+          ],
+          "correction": "Repère la ligne Atelier A.\nÀ l’intersection avec la colonne À pied, on lit 18.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Activité",
+              "Vélo",
+              "À pied",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Atelier A",
+                "12",
+                "18",
+                "30"
+              ],
+              [
+                "Atelier B",
+                "8",
+                "12",
+                "20"
+              ],
+              [
+                "Total",
+                "20",
+                "30",
+                "50"
+              ]
+            ],
+            "caption": "Mode de déplacement de 50 participants."
+          }
+        },
+        {
+          "title": "Calculer une fréquence marginale",
+          "statement": "Quel pourcentage de tous les participants viennent à vélo ? Réponds sans le signe %.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "40",
+          "steps": [
+            "Le total de la colonne Vélo est 20 et le total général est 50.",
+            "20/50 = 0,4, soit 40 %."
+          ],
+          "correction": "Le total de la colonne Vélo est 20 et le total général est 50.\n20/50 = 0,4, soit 40 %.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Activité",
+              "Vélo",
+              "À pied",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Atelier A",
+                "12",
+                "18",
+                "30"
+              ],
+              [
+                "Atelier B",
+                "8",
+                "12",
+                "20"
+              ],
+              [
+                "Total",
+                "20",
+                "30",
+                "50"
+              ]
+            ],
+            "caption": "Mode de déplacement de 50 participants."
+          }
+        },
+        {
+          "title": "Choisir le bon dénominateur",
+          "statement": "Quel est le pourcentage de cyclistes parmi les participants de l’atelier B ? Réponds sans le signe %.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "40",
+          "steps": [
+            "« Parmi l’atelier B » fixe le dénominateur : le total de la ligne est 20.",
+            "La case Vélo de cette ligne contient 8. La fréquence vaut 8/20 = 40 %."
+          ],
+          "correction": "« Parmi l’atelier B » fixe le dénominateur : le total de la ligne est 20.\nLa case Vélo de cette ligne contient 8. La fréquence vaut 8/20 = 40 %.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Activité",
+              "Vélo",
+              "À pied",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Atelier A",
+                "12",
+                "18",
+                "30"
+              ],
+              [
+                "Atelier B",
+                "8",
+                "12",
+                "20"
+              ],
+              [
+                "Total",
+                "20",
+                "30",
+                "50"
+              ]
+            ],
+            "caption": "Mode de déplacement de 50 participants."
+          }
+        },
+        {
+          "title": "Inverser le conditionnement",
+          "statement": "Quel pourcentage des cyclistes participe à l’atelier A ? Réponds sans le signe %.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "60",
+          "steps": [
+            "« Parmi les cyclistes » fixe le dénominateur : le total de la colonne Vélo est 20.",
+            "Parmi eux, 12 sont à l’atelier A, soit 12/20 = 60 %."
+          ],
+          "correction": "« Parmi les cyclistes » fixe le dénominateur : le total de la colonne Vélo est 20.\nParmi eux, 12 sont à l’atelier A, soit 12/20 = 60 %.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Activité",
+              "Vélo",
+              "À pied",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Atelier A",
+                "12",
+                "18",
+                "30"
+              ],
+              [
+                "Atelier B",
+                "8",
+                "12",
+                "20"
+              ],
+              [
+                "Total",
+                "20",
+                "30",
+                "50"
+              ]
+            ],
+            "caption": "Mode de déplacement de 50 participants."
+          }
+        },
+        {
+          "title": "Retrouver un nombre manquant",
+          "statement": "Dans un club de 80 personnes, 35 sont dans le groupe junior. Parmi ces 35, 14 portent des lunettes. Combien de membres du groupe junior n’en portent pas ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "21",
+          "steps": [
+            "Travaille seulement sur la ligne Junior, de total 35.",
+            "Soustrais ceux qui en portent : 35 − 14 = 21."
+          ],
+          "correction": "Travaille seulement sur la ligne Junior, de total 35.\nSoustrais ceux qui en portent : 35 − 14 = 21.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Combiner deux pourcentages",
+          "statement": "60 % des inscrits ont terminé la première étape. Parmi eux, 35 % ont terminé la deuxième. Quel pourcentage des inscrits a terminé les deux étapes ? Réponds sans le signe %.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "21",
+          "steps": [
+            "Sur 100 inscrits, environ 60 ont terminé la première étape.",
+            "35 % de ces 60 personnes représentent 0,35 × 60 = 21 personnes sur 100.",
+            "La fréquence des deux étapes terminées vaut donc 21 %."
+          ],
+          "correction": "Sur 100 inscrits, environ 60 ont terminé la première étape.\n35 % de ces 60 personnes représentent 0,35 × 60 = 21 personnes sur 100.\nLa fréquence des deux étapes terminées vaut donc 21 %.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 14,
+      "title": "Probabilités, conditionnement et arbres",
+      "summary": "Distinguer événements, conditionnelles et intersections ; calculer à partir d’un arbre.",
+      "lessons": [
+        {
+          "title": "Univers, unions et intersections",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Une loi sur un univers fini attribue à chaque issue une probabilité, et leur somme vaut 1. L’équiprobabilité relève du modèle. La réunion A ∪ B contient les issues de A ou B ; l’intersection contient les issues des deux.\"}, {\"type\": \"formula\", \"content\": \"P(A\\\\cup B)=P(A)+P(B)-P(A\\\\cap B)\"}, {\"type\": \"example\", \"content\": \"Pour un dé équilibré, les événements « pair » et « au moins 5 » ont pour intersection {6}.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Calculer sachant que…",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Pₐ(B) est la probabilité de B calculée parmi les issues où A est réalisé. On divise la probabilité de l’intersection par celle de A, si elle n’est pas nulle. L’ordre du conditionnement peut changer le résultat.\"}, {\"type\": \"formula\", \"content\": \"P_A(B)=\\\\frac{P(A\\\\cap B)}{P(A)}\\\\quad (P(A)>0)\"}, {\"type\": \"example\", \"content\": \"Sur un dé équilibré, sachant que le résultat est pair, la probabilité d’obtenir au moins 5 vaut 1/3 ; sachant que le résultat est au moins 5, la probabilité qu’il soit pair vaut 1/2.\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Arbres pondérés",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Chaque embranchement conditionne le suivant. On multiplie les probabilités le long d’un chemin. On additionne les probabilités des chemins disjoints qui réalisent l’événement demandé.\"}, {\"type\": \"formula\", \"content\": \"P(B)=P(A)P_A(B)+P(\\\\overline A)P_{\\\\overline A}(B)\"}, {\"type\": \"example\", \"content\": \"Si deux chemins menant à un contrôle positif ont pour probabilités 0,08 et 0,03, la probabilité d’un contrôle positif est 0,11.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Modéliser une issue équiprobable",
+          "statement": "Un dé équilibré à six faces est lancé. Quelle est la probabilité d’obtenir un multiple de 3 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "1/6",
+            "1/3",
+            "1/2"
+          ],
+          "correct_answer": "1/3",
+          "steps": [
+            "Les multiples de 3 parmi les faces sont 3 et 6.",
+            "Les six issues sont équiprobables, donc la probabilité vaut 2/6 = 1/3."
+          ],
+          "correction": "Les multiples de 3 parmi les faces sont 3 et 6.\nLes six issues sont équiprobables, donc la probabilité vaut 2/6 = 1/3.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Ne pas compter deux fois une issue",
+          "statement": "P(A) = 0,5, P(B) = 0,4 et P(A ∩ B) = 0,2. Calcule P(A ∪ B).",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,7",
+          "steps": [
+            "Additionne 0,5 et 0,4, puis repère que l’intersection est comptée deux fois.",
+            "Soustrais 0,2 : 0,5 + 0,4 − 0,2 = 0,7."
+          ],
+          "correction": "Additionne 0,5 et 0,4, puis repère que l’intersection est comptée deux fois.\nSoustrais 0,2 : 0,5 + 0,4 − 0,2 = 0,7.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Calculer une conditionnelle",
+          "statement": "On sait que P(A ∩ B) = 0,15 et P(A) = 0,60. Calcule Pₐ(B).",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,25",
+          "steps": [
+            "Sachant A, la probabilité se rapporte aux seules issues de A.",
+            "Divise P(A ∩ B) par P(A) : 0,15/0,60 = 0,25."
+          ],
+          "correction": "Sachant A, la probabilité se rapporte aux seules issues de A.\nDivise P(A ∩ B) par P(A) : 0,15/0,60 = 0,25.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Tirer sans remise",
+          "statement": "Un sac contient trois jetons bleus et deux rouges. On tire deux jetons sans remise. Quelle est la probabilité que les deux soient bleus ?",
+          "exercise_type": "mcq",
+          "options": [
+            "6/25",
+            "3/10",
+            "9/25"
+          ],
+          "correct_answer": "3/10",
+          "steps": [
+            "Le premier est bleu avec probabilité 3/5.",
+            "Après un premier bleu, il reste deux bleus sur quatre jetons.",
+            "Multiplie le long du chemin : 3/5 × 2/4 = 3/10."
+          ],
+          "correction": "Le premier est bleu avec probabilité 3/5.\nAprès un premier bleu, il reste deux bleus sur quatre jetons.\nMultiplie le long du chemin : 3/5 × 2/4 = 3/10.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Additionner deux chemins",
+          "statement": "Un objet vient de l’atelier A avec probabilité 0,60, sinon de B. Son contrôle est positif dans 5 % des cas chez A et 10 % chez B. Quelle est la probabilité d’un contrôle positif ?",
+          "exercise_type": "mcq",
+          "options": [
+            "0,07",
+            "0,15",
+            "0,075"
+          ],
+          "correct_answer": "0,07",
+          "steps": [
+            "Chemin A puis positif : 0,60 × 0,05 = 0,03.",
+            "Chemin B puis positif : 0,40 × 0,10 = 0,04.",
+            "Additionne les chemins disjoints : 0,03 + 0,04 = 0,07."
+          ],
+          "correction": "Chemin A puis positif : 0,60 × 0,05 = 0,03.\nChemin B puis positif : 0,40 × 0,10 = 0,04.\nAdditionne les chemins disjoints : 0,03 + 0,04 = 0,07.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5,
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Atelier",
+              "Probabilité d’origine",
+              "P(positif sachant l’origine)"
+            ],
+            "rows": [
+              [
+                "A",
+                "0,60",
+                "0,05"
+              ],
+              [
+                "B",
+                "0,40",
+                "0,10"
+              ]
+            ],
+            "caption": "Données d’un arbre à deux origines."
+          }
+        },
+        {
+          "title": "Inverser une probabilité conditionnelle",
+          "statement": "Sur 100 objets, 20 viennent de A et 80 de B. Il y a 4 contrôles positifs chez A, 8 chez B. Un objet tiré au hasard a un contrôle positif : quelle est la probabilité qu’il vienne de A ?",
+          "exercise_type": "mcq",
+          "options": [
+            "1/5",
+            "2/3",
+            "1/3"
+          ],
+          "correct_answer": "1/3",
+          "steps": [
+            "Il y a 4 + 8 = 12 contrôles positifs au total.",
+            "Parmi ces 12, 4 objets viennent de A : la probabilité vaut 4/12 = 1/3.",
+            "Ne confonds pas avec la probabilité d’un résultat positif sachant A : 4/20 = 1/5."
+          ],
+          "correction": "Il y a 4 + 8 = 12 contrôles positifs au total.\nParmi ces 12, 4 objets viennent de A : la probabilité vaut 4/12 = 1/3.\nNe confonds pas avec la probabilité d’un résultat positif sachant A : 4/20 = 1/5.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        },
+        {
+          "title": "Interpréter une simulation",
+          "statement": "Un dé équilibré donne 178 fois un 6 en 1 200 lancers. Quelle affirmation est correcte ?",
+          "exercise_type": "mcq",
+          "options": [
+            "La probabilité théorique du 6 devient 0,148.",
+            "Au bout de 1 200 lancers la fréquence doit être exactement 1/6.",
+            "La fréquence est environ 0,148 et elle peut différer de 1/6."
+          ],
+          "correct_answer": "La fréquence est environ 0,148 et elle peut différer de 1/6.",
+          "steps": [
+            "Calcule la fréquence observée : 178/1 200 ≈ 0,148.",
+            "La probabilité du modèle est toujours 1/6 ≈ 0,167.",
+            "Une fluctuation de fréquence n’invalide pas à elle seule le modèle."
+          ],
+          "correction": "Calcule la fréquence observée : 178/1 200 ≈ 0,148.\nLa probabilité du modèle est toujours 1/6 ≈ 0,167.\nUne fluctuation de fréquence n’invalide pas à elle seule le modèle.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "subject": "mathematiques",
+      "level": "2nde",
+      "order_index": 15,
+      "title": "Algorithmique et Python",
+      "summary": "Suivre des variables et des boucles, comprendre les fonctions et une simulation aléatoire.",
+      "lessons": [
+        {
+          "title": "Variables et conditions",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Une affectation calcule d’abord l’expression à droite, puis place le résultat dans la variable à gauche. En Python, = affecte, == teste l’égalité, et l’indentation indique les instructions d’un même bloc.\"}, {\"type\": \"example\", \"content\": \"Après x = 4 puis x = x + 3, x contient 7. Le test x == 7 donne alors True.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Boucles et fonctions",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"for répète des instructions sur une suite de valeurs. range(1, 4) parcourt 1, 2, 3. while répète tant que la condition est vraie. Dans une fonction, return renvoie le résultat à l’appelant.\"}, {\"type\": \"example\", \"content\": \"La fonction définie avec « def f(x): » puis « return 2*x + 1 » renvoie 9 pour f(4).\"}]",
+          "order_index": 2
+        },
+        {
+          "title": "Simuler et lire une fréquence",
+          "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"randint(a, b) du module random renvoie un entier uniforme entre a et b, bornes incluses. Répète une expérience, compte les succès, puis divise par le nombre d’essais. La fréquence tend à être proche de la probabilité quand le nombre d’essais est grand, sans être garantie égale.\"}, {\"type\": \"formula\", \"content\": \"f_{\\\\text{obs}}=\\\\frac{\\\\text{succès}}{\\\\text{essais}}\"}, {\"type\": \"example\", \"content\": \"Si un dé simulé donne 176 fois la face 6 en 1 000 lancers, la fréquence 0,176 est proche de 1/6, mais distincte.\"}]",
+          "order_index": 3
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Suivre une affectation",
+          "statement": "Après « x = 3 », puis « x = 2*x + 1 », que vaut x ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "7",
+          "steps": [
+            "Calcule 2*x + 1 avec l’ancienne valeur x = 3.",
+            "Le résultat 7 est affecté à la variable x."
+          ],
+          "correction": "Calcule 2*x + 1 avec l’ancienne valeur x = 3.\nLe résultat 7 est affecté à la variable x.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Tester une condition",
+          "statement": "x vaut 8. Le programme utilise « if x % 3 == 2 ». La condition est-elle vraie ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Oui",
+            "Non"
+          ],
+          "correct_answer": "Oui",
+          "steps": [
+            "En Python, % donne le reste de la division entière.",
+            "8 = 3 × 2 + 2. Le reste vaut 2 et le test est vrai."
+          ],
+          "correction": "En Python, % donne le reste de la division entière.\n8 = 3 × 2 + 2. Le reste vaut 2 et le test est vrai.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2
+        },
+        {
+          "title": "Suivre une accumulation",
+          "statement": "On initialise s à 0. Pour chaque k dans range(1, 5), on affecte s = s + k. Quelle est la valeur finale de s ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "10",
+          "steps": [
+            "range(1, 5) parcourt 1, 2, 3 et 4, sans inclure 5.",
+            "Les valeurs successives de s sont 1, 3, 6, puis 10."
+          ],
+          "correction": "range(1, 5) parcourt 1, 2, 3 et 4, sans inclure 5.\nLes valeurs successives de s sont 1, 3, 6, puis 10.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3
+        },
+        {
+          "title": "Appeler une fonction",
+          "statement": "Une fonction Python g(x) renvoie x*x − 2*x. Quelle valeur renvoie g(−3) ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "15",
+          "steps": [
+            "Le paramètre x prend la valeur −3.",
+            "x*x vaut 9 et −2*x vaut 6, donc la fonction renvoie 15."
+          ],
+          "correction": "Le paramètre x prend la valeur −3.\nx*x vaut 9 et −2*x vaut 6, donc la fonction renvoie 15.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4
+        },
+        {
+          "title": "Choisir une simulation",
+          "statement": "Si randint est importé depuis random, quelle instruction simule le numéro d’une carte numérotée de 1 à 8, avec équiprobabilité ?",
+          "exercise_type": "mcq",
+          "options": [
+            "randint(0, 8)",
+            "randint(1, 7)",
+            "randint(1, 8)"
+          ],
+          "correct_answer": "randint(1, 8)",
+          "steps": [
+            "randint prend les deux bornes dans l’ensemble des résultats possibles.",
+            "Avec 1 et 8, les huit numéros 1 à 8 sont possibles et équiprobables."
+          ],
+          "correction": "randint prend les deux bornes dans l’ensemble des résultats possibles.\nAvec 1 et 8, les huit numéros 1 à 8 sont possibles et équiprobables.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5
+        },
+        {
+          "title": "Estimer un seuil avec while",
+          "statement": "On part de u = 20 et de n = 0. Tant que u < 100, on ajoute 30 à u et 1 à n. Quel n est obtenu à la fin ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "steps": [
+            "Après le premier tour, u = 50 ; après le deuxième, u = 80.",
+            "Après le troisième tour, u = 110 : le prochain test u < 100 est faux.",
+            "Il y a eu trois tours, donc n = 3."
+          ],
+          "correction": "Après le premier tour, u = 50 ; après le deuxième, u = 80.\nAprès le troisième tour, u = 110 : le prochain test u < 100 est faux.\nIl y a eu trois tours, donc n = 3.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6
+        },
+        {
+          "title": "Choisir la fonction qui renvoie une fréquence",
+          "statement": "On a obtenu s succès sur n essais, avec n > 0. Quelle ligne doit terminer une fonction qui renvoie la fréquence des succès ?",
+          "exercise_type": "mcq",
+          "options": [
+            "return n / s",
+            "print(s / n)",
+            "return s / n"
+          ],
+          "correct_answer": "return s / n",
+          "steps": [
+            "La fréquence est le nombre de succès rapporté au nombre total d’essais.",
+            "return s / n renvoie ce nombre à l’appelant ; print l’afficherait sans le renvoyer."
+          ],
+          "correction": "La fréquence est le nombre de succès rapporté au nombre total d’essais.\nreturn s / n renvoie ce nombre à l’appelant ; print l’afficherait sans le renvoyer.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 7
+        }
+      ]
+    }
+  ]
+}

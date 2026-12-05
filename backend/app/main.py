@@ -12,7 +12,7 @@ from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
-from sqlalchemy import inspect, text
+from sqlalchemy import func, inspect, text
 from sqlalchemy.orm import Session
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
@@ -33,7 +33,7 @@ from .schemas import (
 )
 from .security import create_session, delete_current_session, get_current_user, hash_password, verify_password
 from .seed import seed
-from .public_seo import COLLEGE_LEVELS, document_context, public_exercise_hint, render_index
+from .public_seo import COLLEGE_LEVELS, SECONDE_PATH, document_context, public_exercise_hint, render_index
 
 ALLOWED_SUBJECT_SLUGS = ("mathematiques", "physique-chimie")
 
@@ -248,32 +248,36 @@ def health():
 @app.get("/api/public/catalog")
 def public_catalog(db: Session = Depends(get_db)):
     subjects = allowed_subjects(db)
-    result = []
-    for subject in subjects:
-        chapters = (
-            db.query(Chapter)
-            .filter(Chapter.subject_id == subject.id)
-            .order_by(Chapter.level, Chapter.order_index, Chapter.id)
-            .all()
-        )
-        result.append({
-            "id": subject.id,
-            "slug": subject.slug,
-            "name": subject.name,
-            "emoji": subject.emoji,
-            "description": subject.description,
-            "chapters": [
-                {
-                    "id": chapter.id,
-                    "title": chapter.title,
-                    "summary": chapter.summary,
-                    "level": chapter.level,
-                    "lesson_count": db.query(Lesson).filter(Lesson.chapter_id == chapter.id).count(),
-                    "exercise_count": db.query(Exercise).filter(Exercise.chapter_id == chapter.id).count(),
-                }
-                for chapter in chapters
-            ],
+    subject_ids = [subject.id for subject in subjects]
+    chapters = (
+        db.query(Chapter).filter(Chapter.subject_id.in_(subject_ids))
+        .order_by(Chapter.level, Chapter.order_index, Chapter.id).all()
+    )
+    counts = {
+        Model: dict(db.query(Model.chapter_id, func.count(Model.id))
+                    .join(Chapter, Model.chapter_id == Chapter.id)
+                    .filter(Chapter.subject_id.in_(subject_ids))
+                    .group_by(Model.chapter_id).all())
+        for Model in (Lesson, Exercise)
+    }
+    by_subject = {subject.id: [] for subject in subjects}
+    for chapter in chapters:
+        by_subject[chapter.subject_id].append({
+            "id": chapter.id,
+            "title": chapter.title,
+            "summary": chapter.summary,
+            "level": chapter.level,
+            "lesson_count": counts[Lesson].get(chapter.id, 0),
+            "exercise_count": counts[Exercise].get(chapter.id, 0),
         })
+    result = [{
+        "id": subject.id,
+        "slug": subject.slug,
+        "name": subject.name,
+        "emoji": subject.emoji,
+        "description": subject.description,
+        "chapters": by_subject[subject.id],
+    } for subject in subjects]
     return result
 
 
@@ -317,10 +321,16 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
     def public_context(exercise):
         guide = guides.get(exercise.id)
         diagram = json.loads(guide.diagram_json or "null") if guide else None
-        if not isinstance(diagram, dict) or diagram.get("type") != "function_graph":
-            return {"hint": public_exercise_hint(exercise)}
-        hints = json.loads(guide.hints_json or "[]")
-        return {"diagram": diagram, "hint": hints[0] if hints else public_exercise_hint(exercise)}
+        context = {"hint": public_exercise_hint(exercise)}
+        if isinstance(diagram, dict) and diagram.get("type") in ("function_graph", "seconde_visual"):
+            hints = json.loads(guide.hints_json or "[]")
+            context.update(diagram=diagram, hint=hints[0] if hints else context["hint"])
+        if chapter.level == "2nde":
+            if guide:
+                context["steps"] = json.loads(guide.steps_json or "[]")
+            if exercise.exercise_type == "mcq":
+                context["options"] = json.loads(exercise.options_json or "[]")
+        return context
 
     return {
         "id": chapter.id, "title": chapter.title, "summary": chapter.summary, "level": chapter.level,
@@ -352,9 +362,10 @@ def sitemap_xml(db: Session = Depends(get_db)):
         if subject_ids else []
     )
     urls = [f"{base}/", f"{base}/decouvrir/cours", f"{base}/decouvrir/exercices", f"{base}/confidentialite"]
-    urls += [f"{base}/college/{level}" for level in COLLEGE_LEVELS]
+    urls += [f"{base}/college/{level}" for level in COLLEGE_LEVELS] + [f"{base}{SECONDE_PATH}"]
     urls += [f"{base}/decouvrir/cours/{chapter.id}" for chapter in chapters]
-    urls += [f"{base}/decouvrir/exercices/{chapter.id}" for chapter in chapters if db.query(Exercise).filter(Exercise.chapter_id == chapter.id).count()]
+    exercise_chapters = {row[0] for row in db.query(Exercise.chapter_id).distinct()}
+    urls += [f"{base}/decouvrir/exercices/{chapter.id}" for chapter in chapters if chapter.id in exercise_chapters]
     rows = "".join(f"<url><loc>{url}</loc></url>" for url in urls)
     xml = f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{rows}</urlset>'
     return Response(content=xml, media_type="application/xml")
@@ -1253,7 +1264,7 @@ if _static_dir and _static_dir.exists():
         normalized_path = "/" + full_path.strip("/") if full_path.strip("/") else "/"
         with SessionLocal() as db:
             context = document_context(normalized_path, db)
-        if normalized_path.startswith(("/decouvrir/cours/", "/decouvrir/exercices/", "/college/")) and context is None:
+        if normalized_path.startswith(("/decouvrir/cours/", "/decouvrir/exercices/", "/college/", "/lycee/")) and context is None:
             raise HTTPException(404, "Page introuvable")
         base = settings.site_url.rstrip("/")
         html_page = render_index((_static_dir / "index.html").read_text(encoding="utf-8"), context,

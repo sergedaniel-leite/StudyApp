@@ -6,7 +6,7 @@ class RegisterIn(BaseModel):
     email: EmailStr
     first_name: str = Field(min_length=2, max_length=80)
     password: str = Field(min_length=8, max_length=128)
-    level: Literal['6e', '5e', '4e', '3e']
+    level: Literal['6e', '5e', '4e', '3e', '2nde']
 
 
 class LoginIn(BaseModel):
@@ -28,7 +28,7 @@ class AnswerIn(BaseModel):
 
 class ProfileIn(BaseModel):
     first_name: str = Field(min_length=2, max_length=80)
-    level: Literal['6e', '5e', '4e', '3e']
+    level: Literal['6e', '5e', '4e', '3e', '2nde']
 
 
 class WeeklyGoalIn(BaseModel):

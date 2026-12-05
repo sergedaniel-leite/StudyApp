@@ -1,6 +1,7 @@
 import React from 'react';
 import { exerciseVisual } from '../exerciseVisuals';
 import GeometryDiagram from './GeometryDiagram';
+import SecondeVisual from './SecondeVisual';
 
 function Mark({ x, y, label, className = '' }) {
   return label && <text x={x} y={y} className={className} textAnchor="middle">{label}</text>;
@@ -92,6 +93,7 @@ function describe(data, correction) {
 }
 
 export default function ExerciseVisual({ statement, diagram, correction = false }) {
+  if (diagram?.type === 'seconde_visual') return correction ? null : <SecondeVisual diagram={diagram} />;
   const data = exerciseVisual(statement);
   if (!data) return correction ? null : <GeometryDiagram diagram={diagram} />;
   if (correction && data.type !== 'thales' && !data.rightInSolution) return null;

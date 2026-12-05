@@ -10,6 +10,7 @@ import html
 import json
 import re
 
+from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from .models import Chapter, Exercise, Lesson, Subject
@@ -22,8 +23,16 @@ PUBLIC_EXERCISES_PREFIX = "/decouvrir/exercices/"
 COLLEGE_LEVELS = ("6e", "5e", "4e", "3e")
 
 
+SECONDE_PATH = "/lycee/seconde"
+
+
+def level_url(level: str) -> str:
+    return SECONDE_PATH if level == "2nde" else f"/college/{level}"
+
+
 def college_links() -> str:
     links = " · ".join(f'<a href="/college/{level}">{level}</a>' for level in COLLEGE_LEVELS)
+    links += f' · <a href="{SECONDE_PATH}">Seconde</a>'
     return f'<nav aria-label="Choisir une classe">{links}</nav>'
 
 
@@ -74,22 +83,26 @@ def document_context(path: str, db: Session) -> dict | None:
     """Returns search metadata and a readable initial snapshot for public pages."""
     if path == "/":
         return {
-            "title": "ExoDéclic — Cours et exercices corrigés du collège",
-            "description": "Cours gratuits et exercices corrigés de maths et de physique-chimie pour la 6e, 5e, 4e et 3e. Révise à ton rythme avec ExoDéclic.",
+            "title": "ExoDéclic — Cours et exercices corrigés du collège à la seconde",
+            "description": "Cours gratuits et exercices corrigés de maths et de physique-chimie de la 6e à la seconde. Révise à ton rythme avec ExoDéclic.",
             "content": (
-                "<h1>ExoDéclic : cours et exercices corrigés du collège</h1>"
-                "<p>Progresse en mathématiques et en physique-chimie, de la 6e à la 3e. "
+                "<h1>ExoDéclic : cours et exercices corrigés du collège à la seconde</h1>"
+                "<p>Progresse en mathématiques et en physique-chimie, de la 6e à la seconde. "
                 "Retrouve des fiches de cours gratuites et entraîne-toi avec des exercices corrigés.</p>"
                 '<p><a href="/decouvrir/cours">Découvrir les cours gratuits</a> · '
                 '<a href="/decouvrir/exercices">Faire les exercices corrigés</a></p>'
                 + college_links()
             ),
         }
-    if path.startswith("/college/") and path.removeprefix("/college/") in COLLEGE_LEVELS:
-        level = path.removeprefix("/college/")
-        title = f"Maths {level} : cours et exercices corrigés"
+    if path == SECONDE_PATH or (path.startswith("/college/") and path.removeprefix("/college/") in COLLEGE_LEVELS):
+        seconde = path == SECONDE_PATH
+        level = "2nde" if seconde else path.removeprefix("/college/")
+        label = "seconde" if seconde else level
+        title = "Seconde : cours et exercices corrigés" if seconde else f"Maths {level} : cours et exercices corrigés"
         description = (f"Révise les maths en {level} : retrouve les cours et les exercices "
                        "corrigés disponibles par chapitre, sans compte. Découvre aussi la physique-chimie.")
+        if seconde:
+            description = "Cours et exercices corrigés de maths et de physique-chimie en seconde générale et technologique. Essaie les exercices sans compte."
         chapters = (
             db.query(Chapter, Subject)
             .join(Subject, Chapter.subject_id == Subject.id)
@@ -102,7 +115,7 @@ def document_context(path: str, db: Session) -> dict | None:
         }
         parts = [f"<h1>{esc(title)}</h1><p>{esc(description)}</p>", college_links()]
         for subject in dict.fromkeys(subject for _, subject in chapters):
-            parts.append(f"<section><h2>{esc(subject.name)} · {level}</h2><ol>")
+            parts.append(f"<section><h2>{esc(subject.name)} · {label}</h2><ol>")
             for chapter, owner in chapters:
                 if owner.id != subject.id:
                     continue
@@ -114,8 +127,8 @@ def document_context(path: str, db: Session) -> dict | None:
         return {"title": f"{title} | ExoDéclic", "description": description, "content": "".join(parts)}
     if path == "/decouvrir/cours":
         subjects = db.query(Subject).filter(Subject.slug.in_(("mathematiques", "physique-chimie"))).order_by(Subject.id).all()
-        parts = ["<h1>Cours gratuits de maths et de physique-chimie du collège</h1>",
-                 "<p>Choisis une matière puis un chapitre de la 6e à la 3e.</p>", college_links()]
+        parts = ["<h1>Cours gratuits de maths et de physique-chimie du collège à la seconde</h1>",
+                 "<p>Choisis une matière puis un chapitre de la 6e à la seconde.</p>", college_links()]
         for subject in subjects:
             parts.append(f"<section><h2>{esc(subject.name)}</h2><ul>")
             chapters = db.query(Chapter).filter(Chapter.subject_id == subject.id).order_by(Chapter.level, Chapter.order_index).all()
@@ -123,24 +136,25 @@ def document_context(path: str, db: Session) -> dict | None:
                 parts.append(f'<li><a href="/decouvrir/cours/{chapter.id}">{esc(chapter.title)} — {esc(chapter.level)}</a> : {esc(chapter.summary)}</li>')
             parts.append("</ul></section>")
         return {
-            "title": "Cours gratuits de maths et physique-chimie (6e à 3e) | ExoDéclic",
-            "description": "Découvre les cours gratuits de maths et physique-chimie du collège : 6e, 5e, 4e et 3e. Fiches de révision et exercices corrigés sur ExoDéclic.",
+            "title": "Cours gratuits de maths et physique-chimie (6e à seconde) | ExoDéclic",
+            "description": "Découvre les cours gratuits de maths et physique-chimie de la 6e à la seconde. Fiches de révision et exercices corrigés sur ExoDéclic.",
             "content": "".join(parts),
         }
     if path == "/decouvrir/exercices":
         subjects = db.query(Subject).filter(Subject.slug.in_(("mathematiques", "physique-chimie"))).order_by(Subject.id).all()
-        parts = ["<h1>Exercices corrigés gratuits de maths et physique-chimie au collège</h1>",
-                 "<p>Entraîne-toi gratuitement de la 6e à la 3e avec des exercices classés par chapitre et leur correction.</p>", college_links()]
+        parts = ["<h1>Exercices corrigés gratuits de maths et physique-chimie du collège à la seconde</h1>",
+                 "<p>Entraîne-toi gratuitement de la 6e à la seconde avec des exercices classés par chapitre et leur correction.</p>", college_links()]
+        counts = dict(db.query(Exercise.chapter_id, func.count(Exercise.id)).group_by(Exercise.chapter_id).all())
         for subject in subjects:
             parts.append(f"<section><h2>Exercices de {esc(subject.name)}</h2><ul>")
             chapters = db.query(Chapter).filter(Chapter.subject_id == subject.id).order_by(Chapter.level, Chapter.order_index).all()
             for chapter in chapters:
-                count = db.query(Exercise).filter(Exercise.chapter_id == chapter.id).count()
+                count = counts.get(chapter.id, 0)
                 if count:
                     parts.append(f'<li><a href="/decouvrir/exercices/{chapter.id}">{esc(chapter.title)} — {esc(chapter.level)}</a> : {count} exercices corrigés</li>')
             parts.append("</ul></section>")
-        return {"title": "Exercices maths collège corrigés gratuits (6e à 3e) | ExoDéclic",
-                "description": "Exercices corrigés gratuits de maths et physique-chimie pour le collège, de la 6e à la 3e. Entraîne-toi par chapitre avec ExoDéclic.",
+        return {"title": "Exercices corrigés de maths et physique-chimie (6e à seconde) | ExoDéclic",
+                "description": "Exercices corrigés gratuits de maths et physique-chimie pour le collège, de la 6e à la seconde. Entraîne-toi par chapitre avec ExoDéclic.",
                 "content": "".join(parts)}
     if path.startswith(PUBLIC_EXERCISES_PREFIX) and path[len(PUBLIC_EXERCISES_PREFIX):].isdigit():
         chapter = db.get(Chapter, int(path[len(PUBLIC_EXERCISES_PREFIX):]))
@@ -152,14 +166,18 @@ def document_context(path: str, db: Session) -> dict | None:
         exercises = db.query(Exercise).filter(Exercise.chapter_id == chapter.id).order_by(Exercise.order_index, Exercise.id).all()
         if not exercises:
             return None
-        parts = [f'<p><a href="/decouvrir/exercices">Exercices corrigés</a> / {esc(subject.name)} / <a href="/college/{esc(chapter.level)}">{esc(chapter.level)}</a></p>',
+        parts = [f'<p><a href="/decouvrir/exercices">Exercices corrigés</a> / {esc(subject.name)} / <a href="{esc(level_url(chapter.level))}">{esc(chapter.level)}</a></p>',
                  f'<h1>Exercices corrigés : {esc(chapter.title)} — {esc(chapter.level)}</h1>',
                  f'<p>{esc(chapter.summary)}</p>']
         for i, exercise in enumerate(exercises[:5], 1):
             hint = public_exercise_hint(exercise)
-            hint_html = f'<details><summary>Voir un indice</summary>{lesson_fragment(hint)}</details>' if hint else ''
+            hint_html = f'<details><summary>Voir un indice</summary>{lesson_fragment(hint)}</details>' if hint and chapter.level != "2nde" else ''
+            options_html = ""
+            if chapter.level == "2nde" and exercise.exercise_type == "mcq":
+                options = json.loads(exercise.options_json or "[]")
+                options_html = "<ul>" + "".join(f"<li>{esc(option)}</li>" for option in options) + "</ul>"
             parts.append(f'<article><h2>Exercice {i}</h2>{lesson_fragment(exercise.statement)}'
-                         f'{hint_html}<details><summary>Voir la correction</summary>'
+                         f'{options_html}{hint_html}<details><summary>Voir la correction</summary>'
                          f'{lesson_fragment(exercise.correction)}</details></article>')
         parts.append(f'<p><a href="/decouvrir/cours/{chapter.id}">Revoir le cours : {esc(chapter.title)}</a></p>')
         parts.append('<p><a href="/inscription">Créer un compte gratuit pour faire tous les exercices et suivre sa progression</a></p>')
@@ -174,7 +192,7 @@ def document_context(path: str, db: Session) -> dict | None:
         if subject is None or subject.slug not in ("mathematiques", "physique-chimie"):
             return None
         lesson_rows = db.query(Lesson).filter(Lesson.chapter_id == chapter.id).order_by(Lesson.order_index, Lesson.id).all()
-        parts = [f'<p><a href="/decouvrir/cours">Cours gratuits</a> / {esc(subject.name)} / <a href="/college/{esc(chapter.level)}">{esc(chapter.level)}</a></p>',
+        parts = [f'<p><a href="/decouvrir/cours">Cours gratuits</a> / {esc(subject.name)} / <a href="{esc(level_url(chapter.level))}">{esc(chapter.level)}</a></p>',
                  f'<h1>{esc(chapter.title)} — {esc(chapter.level)}</h1>',
                  f'<p>{esc(chapter.summary)}</p>']
         for lesson in lesson_rows:

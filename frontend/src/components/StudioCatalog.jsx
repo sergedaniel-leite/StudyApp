@@ -3,7 +3,7 @@ import { ChevronRight, Search } from 'lucide-react';
 import ChapterLoading from './ChapterLoading';
 import { Link } from 'react-router-dom';
 
-const levels = ['6e', '5e', '4e', '3e'];
+import { levels, levelLabel } from '../schoolLevels';
 const simplify = (value) => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 export default function StudioCatalog({
@@ -32,7 +32,7 @@ export default function StudioCatalog({
         </div>
         {publicView && <label className="studio-level">Classe
           <select aria-label="Classe" value={level} onChange={(event) => setLevel(event.target.value)}>
-            {levels.map((item) => <option key={item}>{item}</option>)}
+            {levels.map((item) => <option key={item} value={item}>{levelLabel(item)}</option>)}
             <option value="all">Toutes</option>
           </select>
         </label>}
