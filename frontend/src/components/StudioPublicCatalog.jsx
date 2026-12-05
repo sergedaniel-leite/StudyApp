@@ -18,12 +18,12 @@ export default function StudioPublicCatalog({ practice = false }) {
 
   useEffect(() => {
     setPageSeo(practice ? {
-      title: 'Exercices corrigés de maths et physique-chimie (6e à seconde) | ExoDéclic',
-      description: 'Exercices corrigés gratuits de maths et physique-chimie de la 6e à la seconde.',
+      title: 'Exercices corrigés de maths et physique-chimie (6e à terminale) | ExoDéclic',
+      description: 'Exercices corrigés gratuits de maths et physique-chimie de la 6e à la terminale.',
       pathname: '/decouvrir/exercices',
     } : {
-      title: 'Cours gratuits de maths et physique-chimie (6e à seconde) | ExoDéclic',
-      description: 'Découvre les cours gratuits de maths et physique-chimie du collège.',
+      title: 'Cours gratuits de maths et physique-chimie (6e à terminale) | ExoDéclic',
+      description: 'Découvre les cours gratuits de maths et physique-chimie du collège à la terminale.',
       pathname: '/decouvrir/cours',
     });
   }, [practice]);
@@ -39,7 +39,7 @@ export default function StudioPublicCatalog({ practice = false }) {
     <CahierHeader />
     <main className="public-content studio-content">
       <header className="studio-page-intro">
-        <p className="eyebrow">MATHS ET PHYSIQUE-CHIMIE · COLLÈGE</p>
+        <p className="eyebrow">MATHS ET PHYSIQUE-CHIMIE · COLLÈGE ET LYCÉE</p>
         <h1>{practice ? 'Exercices' : 'Cours'}</h1>
         <p>{practice ? 'Choisis un chapitre, entraîne-toi et ouvre le corrigé quand tu es prêt.' : 'Retrouve les notions essentielles par classe et par matière.'}</p>
       </header>

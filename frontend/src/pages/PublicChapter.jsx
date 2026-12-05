@@ -1,4 +1,4 @@
-import { levelPath, levelLabel } from '../schoolLevels';
+import { levelPath, levelLabel, trackLabel } from '../schoolLevels';
 import { setPageSeo } from '../seo';
 import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
@@ -18,8 +18,8 @@ export default function PublicChapter() {
     api(`/public/chapters/${id}`).then((chapter) => {
       setData(chapter);
       setPageSeo({
-        title: `${chapter.title} — ${chapter.subject.name} ${chapter.level} | ExoDéclic`,
-        description: `${chapter.title} en ${chapter.level} : ${chapter.summary} Cours gratuit de ${chapter.subject.name} sur ExoDéclic.`.slice(0, 225),
+        title: `${chapter.title} — ${chapter.subject.name} ${levelLabel(chapter.level)} | ExoDéclic`,
+        description: `${chapter.title} en ${levelLabel(chapter.level)} : ${chapter.summary} Cours gratuit de ${chapter.subject.name} sur ExoDéclic.`.slice(0, 225),
         pathname: `/decouvrir/cours/${id}`,
       });
     });
@@ -37,7 +37,7 @@ export default function PublicChapter() {
         <header className="chapter-hero parcours-hero">
           <div className={`chapter-hero-split ${illustration ? 'with-visual' : ''}`}>
             <div>
-              <span className="subject-pill">{data.subject.emoji} {data.subject.name} • {data.level}</span>
+              <span className="subject-pill">{data.subject.emoji} {data.subject.name} • {levelLabel(data.level)}{data.track ? ` · ${trackLabel(data.track)}` : ''}</span>
               <h1>{data.title}</h1>
               <p>{data.summary}</p>
             </div>

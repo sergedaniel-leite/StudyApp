@@ -93,6 +93,8 @@ export default function App() {
           <Route path="/" element={<PublicHome />} />
           <Route path="/college/:level" element={<PublicLevel />} />
           <Route path="/lycee/seconde" element={<PublicLevel fixedLevel="2nde" />} />
+          <Route path="/lycee/premiere" element={<PublicLevel fixedLevel="1re" />} />
+          <Route path="/lycee/terminale" element={<PublicLevel fixedLevel="tle" />} />
           <Route path="/decouvrir/cours" element={<PublicCourses />} />
           <Route path="/decouvrir/cours/:id" element={<PublicChapter />} />
           <Route path="/decouvrir/exercices" element={<PublicExercises />} />

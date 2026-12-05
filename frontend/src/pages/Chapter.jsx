@@ -1,3 +1,4 @@
+import { levelLabel, trackLabel } from '../schoolLevels';
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
@@ -94,7 +95,7 @@ export default function Chapter() {
       <Link className="back" to="/cours"><ArrowLeft size={17} /> Tous les cours</Link>
 
       <header className="chapter-hero">
-        <span className="subject-pill">{data.subject.emoji} {data.subject.name} • {data.level}</span>
+        <span className="subject-pill">{data.subject.emoji} {data.subject.name} • {levelLabel(data.level)}{data.track ? ` · ${trackLabel(data.track)}` : ''}</span>
         <div className={`chapter-hero-split ${illustration ? 'with-visual' : ''}`}>
           <div>
             <div className="chapter-hero-row">

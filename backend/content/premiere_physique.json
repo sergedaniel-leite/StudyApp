@@ -1,0 +1,1303 @@
+{
+  "pack_id": "exodeclic-1re-physique-chimie-v1",
+  "title": "ExoDéclic : spécialité physique-chimie en Première générale",
+  "level": "1re",
+  "sources": [
+    "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm"
+  ],
+  "subjects": {
+    "physique-chimie": {
+      "name": "Physique-Chimie",
+      "emoji": "⚛️",
+      "description": "Cours et exercices corrigés de physique-chimie."
+    }
+  },
+  "chapters": [
+    {
+      "subject": "physique-chimie",
+      "level": "1re",
+      "title": "Quantité de matière et étalonnage",
+      "summary": "Passer de la masse à la quantité de matière et doser une solution par sa couleur.",
+      "lessons": [
+        {
+          "title": "Compter avec la mole",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"La masse molaire M s’exprime en g/mol. Pour une masse m en grammes, n = m/M. Dans une solution, la concentration en quantité de matière vaut c = n/V, avec V en litres. La concentration massique vaut cₘ = c × M.\"},{\"type\":\"note\",\"content\":\"Pour un soluté de M = 50 g/mol à 0,10 mol/L, cₘ = 5,0 g/L.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Beer-Lambert et dosage",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"À longueur d’onde et épaisseur de cuve fixées, dans le domaine où la loi est vérifiée, A = k × c. L’absorbance A est sans unité. La droite d’étalonnage convertit une absorbance inconnue en concentration.\"},{\"type\":\"note\",\"content\":\"Choisir une longueur d’onde où l’espèce absorbe fortement. Si l’échantillon a été dilué, remonter ensuite à la concentration de la solution initiale.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Pesée de carbonate",
+          "statement": "Une poudre de masse molaire 100 g/mol est pesée : m = 5,0 g. Calculer n en mol.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,05",
+          "correction": "Employer n = m/M. n = 5,0/100 = 0,050 mol.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Employer n = m/M.",
+            "n = 5,0/100 = 0,050 mol."
+          ]
+        },
+        {
+          "title": "Remplir une fiole",
+          "statement": "Une solution contient 0,030 mol de soluté dans un volume final de 150 mL. Calculer c en mol/L.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,2",
+          "correction": "Convertir V = 0,150 L. c = 0,030/0,150 = 0,20 mol/L.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "Convertir V = 0,150 L.",
+            "c = 0,030/0,150 = 0,20 mol/L."
+          ]
+        },
+        {
+          "title": "Lire une droite d’étalonnage",
+          "statement": "La droite relie l’absorbance A à la concentration en mmol/L. Quelle concentration correspond à A = 0,45 ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "Repérer A = 0,45 sur l’axe vertical. Revenir vers l’axe horizontal depuis la droite : la concentration vaut 3 mmol/L.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Repérer A = 0,45 sur l’axe vertical.",
+            "Revenir vers l’axe horizontal depuis la droite : la concentration vaut 3 mmol/L."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "xMin": 0,
+            "xMax": 6,
+            "yMin": 0,
+            "yMax": 0.9,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0.15
+              ],
+              [
+                2,
+                0.3
+              ],
+              [
+                3,
+                0.45
+              ],
+              [
+                4,
+                0.6
+              ],
+              [
+                5,
+                0.75
+              ],
+              [
+                6,
+                0.9
+              ]
+            ],
+            "caption": "Droite d’étalonnage obtenue avec les solutions de référence.",
+            "xLabel": "c (mmol/L)",
+            "yLabel": "Absorbance A"
+          }
+        },
+        {
+          "title": "Remonter à la solution mère",
+          "statement": "Après dilution au dixième, une solution a une concentration massique de 0,12 g/L. Quelle était la concentration initiale en g/L ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1,2",
+          "correction": "La dilution divise la concentration par 10. Avant dilution, cₘ = 0,12 × 10 = 1,2 g/L.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "La dilution divise la concentration par 10.",
+            "Avant dilution, cₘ = 0,12 × 10 = 1,2 g/L."
+          ]
+        },
+        {
+          "title": "Régler le spectrophotomètre",
+          "statement": "Pourquoi choisir en général une longueur d’onde proche d’un maximum d’absorption de l’espèce à doser ?",
+          "exercise_type": "mcq",
+          "options": [
+            "L’appareil ne mesure A qu’à cette longueur d’onde",
+            "L’absorbance y varie plus fortement quand la concentration change",
+            "L’absorbance devient forcément nulle"
+          ],
+          "correct_answer": "L’absorbance y varie plus fortement quand la concentration change",
+          "correction": "À épaisseur fixée, la pente de A en fonction de c est liée à l’absorption de l’espèce. Une pente élevée améliore la sensibilité dans la plage où Beer-Lambert reste valable.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "À épaisseur fixée, la pente de A en fonction de c est liée à l’absorption de l’espèce.",
+            "Une pente élevée améliore la sensibilité dans la plage où Beer-Lambert reste valable."
+          ]
+        },
+        {
+          "title": "Passer d’une concentration à une masse",
+          "statement": "Pour préparer 250 mL de solution à 0,20 mol/L, on utilise un soluté de masse molaire 58 g/mol. Quelle masse peser en grammes ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2,9",
+          "correction": "n = c V = 0,20 × 0,250 = 0,050 mol. m = n M = 0,050 × 58 = 2,9 g.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "n = c V = 0,20 × 0,250 = 0,050 mol.",
+            "m = n M = 0,050 × 58 = 2,9 g."
+          ]
+        }
+      ],
+      "order_index": 1
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "1re",
+      "title": "Oxydoréduction, avancement et titrages",
+      "summary": "Écrire un bilan électronique, prévoir l’état final et exploiter une équivalence.",
+      "lessons": [
+        {
+          "title": "Couples et conservation des électrons",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"L’oxydant capte des électrons et le réducteur en cède. Pour un couple Ox/Red, la demi-équation de réduction s’écrit Ox + n e⁻ → Red, en ajustant si besoin H₂O et H⁺. Dans l’équation-bilan, tous les électrons se compensent.\"},{\"type\":\"note\",\"content\":\"Exemple : Cu²⁺ + 2 e⁻ → Cu. Le cuivre métallique est le réducteur du couple.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Tableau d’avancement et équivalence",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Pour le réactif A de coefficient a, n(A) = n₀(A) − a x. En transformation totale, x_f = x_max : c’est le plus petit rapport n₀/coefficient parmi les réactifs. À l’équivalence d’un titrage, les quantités introduites sont en proportion stœchiométrique.\"},{\"type\":\"note\",\"content\":\"Pour a A + b B → produits, n₀(A)/a = n_E(B)/b ; le changement de couleur peut repérer l’équivalence.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Qui capte des électrons ?",
+          "statement": "Dans Cu²⁺ + 2 e⁻ → Cu, quelle espèce est réduite ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Cu",
+            "Cu²⁺",
+            "e⁻"
+          ],
+          "correct_answer": "Cu²⁺",
+          "correction": "L’espèce réduite reçoit des électrons. Cu²⁺ les capte pour former Cu.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "L’espèce réduite reçoit des électrons.",
+            "Cu²⁺ les capte pour former Cu."
+          ]
+        },
+        {
+          "title": "Coefficient de l’échange",
+          "statement": "Fe²⁺ s’oxyde en Fe³⁺ et Ag⁺ se réduit en Ag. Combien d’ions Ag⁺ sont nécessaires pour oxyder 2 ions Fe²⁺ ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "Chaque Fe²⁺ libère un électron et chaque Ag⁺ en reçoit un. Deux ions Fe²⁺ fournissent deux électrons : deux Ag⁺ les captent.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Chaque Fe²⁺ libère un électron et chaque Ag⁺ en reçoit un.",
+            "Deux ions Fe²⁺ fournissent deux électrons : deux Ag⁺ les captent."
+          ]
+        },
+        {
+          "title": "Lire l’état final",
+          "statement": "Pour 2 A + B → C, on dispose de 0,080 mol de A et 0,060 mol de B. Déterminer x_max en mol.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,04",
+          "correction": "Comparer 0,080/2 = 0,040 mol et 0,060/1 = 0,060 mol. A est limitant et x_max = 0,040 mol.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Comparer 0,080/2 = 0,040 mol et 0,060/1 = 0,060 mol.",
+            "A est limitant et x_max = 0,040 mol."
+          ]
+        },
+        {
+          "title": "Équivalence non 1:1",
+          "statement": "On titre 20,0 mL de A par B à 0,100 mol/L selon A + 2 B → produits. L’équivalence survient pour V_E = 16,0 mL. Calculer c(A) en mol/L.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,04",
+          "correction": "n_E(B) = 0,100 × 0,0160 = 0,00160 mol. n₀(A) = n_E(B)/2 = 0,000800 mol. c(A) = 0,000800/0,0200 = 0,0400 mol/L.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "n_E(B) = 0,100 × 0,0160 = 0,00160 mol.",
+            "n₀(A) = n_E(B)/2 = 0,000800 mol.",
+            "c(A) = 0,000800/0,0200 = 0,0400 mol/L."
+          ]
+        },
+        {
+          "title": "Réactif restant après la transformation",
+          "statement": "Pour A + 3 B → C, on dispose de 0,10 mol de A et 0,21 mol de B. La transformation est totale. Combien de moles de A restent ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,03",
+          "correction": "B limite la transformation : 0,21/3 = 0,070 mol, inférieur à 0,10 mol. On consomme 0,070 mol de A ; il en reste 0,030 mol.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "B limite la transformation : 0,21/3 = 0,070 mol, inférieur à 0,10 mol.",
+            "On consomme 0,070 mol de A ; il en reste 0,030 mol."
+          ]
+        },
+        {
+          "title": "Lire un tableau de suivi",
+          "statement": "Le tableau présente l’avancement expérimental x au cours du temps. De combien x augmente-t-il entre 2 s et 6 s, en mmol ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "Relever x(2 s) = 2 mmol et x(6 s) = 5 mmol. La variation vaut 5 − 2 = 3 mmol.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "Relever x(2 s) = 2 mmol et x(6 s) = 5 mmol.",
+            "La variation vaut 5 − 2 = 3 mmol."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Temps t (s)",
+              "0",
+              "2",
+              "4",
+              "6",
+              "8"
+            ],
+            "rows": [
+              [
+                "Avancement x (mmol)",
+                "0",
+                "2",
+                "4",
+                "5",
+                "5,5"
+              ]
+            ],
+            "caption": "Mesures obtenues au cours de la réaction."
+          }
+        }
+      ],
+      "order_index": 2
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "1re",
+      "title": "Structure, polarité et solubilité",
+      "summary": "Relier l’organisation des entités aux propriétés de la matière.",
+      "lessons": [
+        {
+          "title": "Lewis, géométrie et polarité",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Les doublets autour d’un atome tendent à s’écarter ; ils aident à prévoir la géométrie de la molécule. Une liaison est polarisée si les atomes attirent inégalement les électrons. La polarité globale dépend aussi de la symétrie.\"},{\"type\":\"note\",\"content\":\"Le CO₂ possède deux liaisons polarisées mais est linéaire et symétrique : leurs effets se compensent. L’eau est coudée ; ses effets ne se compensent pas.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Interactions et dissolution",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Les solides ioniques sont cohésifs grâce aux attractions entre ions opposés. Les interactions de Van der Waals et les liaisons hydrogène interviennent entre molécules. L’eau, polaire, peut solvater des ions. Une extraction liquide-liquide utilise un solvant non miscible à l’autre phase et où l’espèce recherchée se dissout mieux.\"},{\"type\":\"note\",\"content\":\"La masse volumique aide à reconnaître quelle phase est au-dessus ; elle ne permet pas de déduire la solubilité.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Polarité du dioxyde de carbone",
+          "statement": "Pourquoi le CO₂ est-il non polaire bien que ses liaisons C=O soient polarisées ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Les liaisons C=O ne partagent pas d’électrons",
+            "Le carbone efface toute polarité",
+            "Les effets des deux liaisons se compensent"
+          ],
+          "correct_answer": "Les effets des deux liaisons se compensent",
+          "correction": "La molécule est linéaire et symétrique. Les polarisations opposées se compensent.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "La molécule est linéaire et symétrique.",
+            "Les polarisations opposées se compensent."
+          ]
+        },
+        {
+          "title": "Un ion dissous",
+          "statement": "Une mole de CaCl₂ entièrement dissoute fournit combien de moles d’ions chlorure ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "Une entité formule CaCl₂ comporte deux chlorures pour un calcium. Une mole de solide donne deux moles d’ions Cl⁻ en solution.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Une entité formule CaCl₂ comporte deux chlorures pour un calcium.",
+            "Une mole de solide donne deux moles d’ions Cl⁻ en solution."
+          ]
+        },
+        {
+          "title": "Cohésion de l’eau",
+          "statement": "Quelle interaction entre molécules explique notamment la température d’ébullition élevée de l’eau, comparée à celle de molécules de masse proche dépourvues de cette interaction ?",
+          "exercise_type": "mcq",
+          "options": [
+            "liaison ionique entre molécules",
+            "liaison hydrogène",
+            "gravitation entre molécules"
+          ],
+          "correct_answer": "liaison hydrogène",
+          "correction": "Les liaisons O–H sont polarisées et l’oxygène possède des doublets non liants. Les molécules d’eau peuvent former des liaisons hydrogène entre elles.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Les liaisons O–H sont polarisées et l’oxygène possède des doublets non liants.",
+            "Les molécules d’eau peuvent former des liaisons hydrogène entre elles."
+          ]
+        },
+        {
+          "title": "Choisir une phase d’extraction",
+          "statement": "Un colorant se dissout surtout dans un solvant organique non miscible à l’eau, de masse volumique 0,80 g/mL. Où se situe la phase contenant le plus de colorant après décantation ?",
+          "exercise_type": "mcq",
+          "options": [
+            "En bas, dans la phase organique",
+            "En bas, dans la phase aqueuse",
+            "En haut, dans la phase organique"
+          ],
+          "correct_answer": "En haut, dans la phase organique",
+          "correction": "L’espèce se répartit préférentiellement dans le solvant qui la solubilise mieux. La phase organique, moins dense que l’eau, se trouve au-dessus.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "L’espèce se répartit préférentiellement dans le solvant qui la solubilise mieux.",
+            "La phase organique, moins dense que l’eau, se trouve au-dessus."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Phase",
+              "Masse volumique (g/mL)"
+            ],
+            "rows": [
+              [
+                "Eau",
+                "1,0"
+              ],
+              [
+                "Solvant organique",
+                "0,80"
+              ]
+            ],
+            "caption": "Données à la température de l’expérience."
+          }
+        },
+        {
+          "title": "Géométrie de l’ammoniac",
+          "statement": "Le schéma de Lewis de NH₃ montre trois liaisons N–H et un doublet non liant sur N. Quelle est la géométrie des atomes autour de N ?",
+          "exercise_type": "mcq",
+          "options": [
+            "pyramidale à base triangulaire",
+            "linéaire",
+            "plane triangulaire"
+          ],
+          "correct_answer": "pyramidale à base triangulaire",
+          "correction": "Quatre domaines électroniques s’écartent vers les sommets d’un tétraèdre. Si on ne regarde que les trois H, leur arrangement autour de N forme une pyramide.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Quatre domaines électroniques s’écartent vers les sommets d’un tétraèdre.",
+            "Si on ne regarde que les trois H, leur arrangement autour de N forme une pyramide."
+          ]
+        },
+        {
+          "title": "Mélange de deux phases",
+          "statement": "L’eau et le cyclohexane sont non miscibles. Après mélange et décantation, combien de phases liquides observe-t-on ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "La non-miscibilité signifie que les deux liquides ne s’unissent pas en une seule phase homogène. Ils se séparent donc en deux phases.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 6,
+          "steps": [
+            "La non-miscibilité signifie que les deux liquides ne s’unissent pas en une seule phase homogène.",
+            "Ils se séparent donc en deux phases."
+          ]
+        }
+      ],
+      "order_index": 3
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "1re",
+      "title": "Chimie organique, synthèses et combustions",
+      "summary": "Identifier les familles, suivre un rendement et interpréter un bilan de combustion.",
+      "lessons": [
+        {
+          "title": "Groupes caractéristiques et identification",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une chaîne carbonée peut porter un groupe hydroxyle (alcool), carbonyle (aldéhyde ou cétone selon sa position) ou carboxyle (acide carboxylique). Un spectre infrarouge aide à reconnaître une liaison grâce à ses bandes d’absorption.\"},{\"type\":\"note\",\"content\":\"Une large bande O–H n’identifie pas à elle seule une molécule : croiser les indices avec la structure et les autres bandes.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "De la synthèse au bilan d’énergie",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une synthèse comprend la transformation, l’isolement puis éventuellement la purification et l’identification. Le rendement vaut la quantité de produit isolée divisée par la quantité maximale théorique. Une combustion complète d’un hydrocarbure produit CO₂ et H₂O et libère de l’énergie.\"},{\"type\":\"note\",\"content\":\"Si une énergie massique positive de combustion est fournie comme valeur absolue, l’énergie dégagée vaut m × cette valeur. Le système chimique cède cette énergie.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Famille fonctionnelle",
+          "statement": "CH₃–CO–CH₃ comporte un carbonyle au milieu de la chaîne. Quelle est sa famille ?",
+          "exercise_type": "mcq",
+          "options": [
+            "cétone",
+            "aldéhyde",
+            "alcool"
+          ],
+          "correct_answer": "cétone",
+          "correction": "Le carbone du carbonyle est lié à deux autres carbones. On identifie une cétone, pas un aldéhyde.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Le carbone du carbonyle est lié à deux autres carbones.",
+            "On identifie une cétone, pas un aldéhyde."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Famille",
+              "Organisation autour du carbonyle"
+            ],
+            "rows": [
+              [
+                "Aldéhyde",
+                "Carbonyle lié à au moins un hydrogène"
+              ],
+              [
+                "Cétone",
+                "Carbonyle lié à deux carbones"
+              ]
+            ],
+            "caption": "Deux familles à distinguer."
+          }
+        },
+        {
+          "title": "Rendement après purification",
+          "statement": "La synthèse pouvait produire 12,0 g au maximum. Après purification, 9,0 g sont isolés. Calculer le rendement en pour cent.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "75",
+          "correction": "Les masses concernent le même produit, donc leur rapport donne aussi celui des quantités de matière. 100 × 9,0/12,0 = 75 %.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Les masses concernent le même produit, donc leur rapport donne aussi celui des quantités de matière.",
+            "100 × 9,0/12,0 = 75 %."
+          ]
+        },
+        {
+          "title": "Combustion de l’éthanol",
+          "statement": "Ajuster C₂H₆O + x O₂ → 2 CO₂ + 3 H₂O. Que vaut x ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "À droite, on compte sept atomes d’oxygène. L’éthanol en fournit un ; les six restants viennent de 3 O₂.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "À droite, on compte sept atomes d’oxygène.",
+            "L’éthanol en fournit un ; les six restants viennent de 3 O₂."
+          ]
+        },
+        {
+          "title": "Énergie libérée par un échantillon",
+          "statement": "Un combustible dégage 28 kJ par gramme. Quelle énergie totale est libérée par 14 g, en kJ ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "392",
+          "correction": "Multiplier l’énergie massique par la masse dans la même unité de référence. E = 28 × 14 = 392 kJ, soit environ 3,9 × 10² kJ.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "Multiplier l’énergie massique par la masse dans la même unité de référence.",
+            "E = 28 × 14 = 392 kJ, soit environ 3,9 × 10² kJ."
+          ]
+        },
+        {
+          "title": "Indice infrarouge",
+          "statement": "Un spectre IR présente une bande intense près de 1 715 cm⁻¹ et aucune large bande O–H. Quel groupe est compatible avec ce seul signal intense ?",
+          "exercise_type": "mcq",
+          "options": [
+            "uniquement un groupe hydroxyle",
+            "un groupe carbonyle",
+            "uniquement une liaison C–C"
+          ],
+          "correct_answer": "un groupe carbonyle",
+          "correction": "Dans la région indiquée, une bande intense est caractéristique d’une liaison C=O. Le résultat indique un carbonyle sans donner à lui seul la famille précise.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Dans la région indiquée, une bande intense est caractéristique d’une liaison C=O.",
+            "Le résultat indique un carbonyle sans donner à lui seul la famille précise."
+          ]
+        },
+        {
+          "title": "Combustion et environnement",
+          "statement": "La combustion complète d’une mole de CH₄ forme combien de moles de CO₂ ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1",
+          "correction": "Chaque molécule de méthane contient un atome de carbone. La combustion complète conduit à une molécule de CO₂ par CH₄, soit une mole par mole.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "Chaque molécule de méthane contient un atome de carbone.",
+            "La combustion complète conduit à une molécule de CO₂ par CH₄, soit une mole par mole."
+          ]
+        }
+      ],
+      "order_index": 4
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "1re",
+      "title": "Interactions, champs et fluides au repos",
+      "summary": "Distinguer champ et force puis prévoir les différences de pression.",
+      "lessons": [
+        {
+          "title": "Gravitation et électrostatique",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Les forces de gravitation sont attractives. Les forces électrostatiques sont attractives entre charges opposées et répulsives entre charges de même signe. L’intensité de ces deux types de force varie comme 1/d² pour deux objets ponctuels.\"},{\"type\":\"note\",\"content\":\"Un champ est défini en chaque point : la force électrique est q fois le champ électrique, de sens inverse si q est négative.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Pression et équilibre d’un fluide",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"La pression est la force normale par unité de surface : p = F/S. Dans un liquide homogène au repos, la pression croît de ρ g h entre deux points séparés verticalement d’une profondeur h.\"},{\"type\":\"note\",\"content\":\"À la même profondeur dans un liquide connecté au repos, la pression est identique. Convertir les aires en m² et utiliser les pascals.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Sens d’une force électrique",
+          "statement": "Deux particules de même signe s’attirent-elles ou se repoussent-elles ?",
+          "exercise_type": "mcq",
+          "options": [
+            "s’attirent",
+            "se repoussent",
+            "n’exercent aucune force"
+          ],
+          "correct_answer": "se repoussent",
+          "correction": "Les charges ont le même signe. L’interaction électrique est donc répulsive.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Les charges ont le même signe.",
+            "L’interaction électrique est donc répulsive."
+          ]
+        },
+        {
+          "title": "Effet d’une distance doublée",
+          "statement": "À charges constantes, par quel facteur la force électrique est-elle divisée quand la distance est doublée ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "4",
+          "correction": "La force varie comme 1/d². Remplacer d par 2d multiplie le dénominateur par 4.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "La force varie comme 1/d².",
+            "Remplacer d par 2d multiplie le dénominateur par 4."
+          ]
+        },
+        {
+          "title": "Mesurer une pression",
+          "statement": "Une force de 120 N est répartie uniformément sur 0,040 m². Calculer la pression en Pa.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3000",
+          "correction": "p = F/S. p = 120/0,040 = 3 000 Pa.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "p = F/S.",
+            "p = 120/0,040 = 3 000 Pa."
+          ]
+        },
+        {
+          "title": "Pression d’une piscine",
+          "statement": "Dans l’eau de masse volumique 1 000 kg/m³, à 2,0 m sous la surface, quelle est la surpression en Pa si g = 10 N/kg ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "20000",
+          "correction": "La surpression par rapport à la surface vaut ρ g h. 1 000 × 10 × 2,0 = 20 000 Pa.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "La surpression par rapport à la surface vaut ρ g h.",
+            "1 000 × 10 × 2,0 = 20 000 Pa."
+          ]
+        },
+        {
+          "title": "Reconnaître les lignes d’un champ électrique uniforme",
+          "statement": "Comment représenter les lignes d’un champ électrique uniforme dans une zone limitée ?",
+          "exercise_type": "mcq",
+          "options": [
+            "cercles concentriques",
+            "rayons convergeant tous vers un point",
+            "droites parallèles orientées dans le même sens"
+          ],
+          "correct_answer": "droites parallèles orientées dans le même sens",
+          "correction": "Un champ uniforme a le même vecteur en chaque point. Les lignes ont donc une direction et un sens constants.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Un champ uniforme a le même vecteur en chaque point.",
+            "Les lignes ont donc une direction et un sens constants."
+          ]
+        },
+        {
+          "title": "Trouver une profondeur",
+          "statement": "Entre la surface et un capteur immergé, la pression augmente de 35 000 Pa. Pour ρ = 1 000 kg/m³ et g = 10 N/kg, quelle est la profondeur en mètres ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3,5",
+          "correction": "On utilise Δp = ρ g h. h = 35 000/(1 000 × 10) = 3,5 m.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "On utilise Δp = ρ g h.",
+            "h = 35 000/(1 000 × 10) = 3,5 m."
+          ]
+        }
+      ],
+      "order_index": 5
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "1re",
+      "title": "Mouvement et énergie mécanique",
+      "summary": "Relier la variation de vitesse, le travail des forces et l’énergie mécanique.",
+      "lessons": [
+        {
+          "title": "Forces et variation de vitesse",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Dans le référentiel galiléen, pour un système de masse constante, la somme des forces est reliée au vecteur variation de vitesse par ΣF ≈ m Δv/Δt sur un court intervalle. Si une force est opposée à la vitesse, elle peut ralentir le système.\"},{\"type\":\"note\",\"content\":\"Une force perpendiculaire à la vitesse peut changer la direction du mouvement sans changer la valeur de la vitesse.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Travail et bilans d’énergie",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Pour une force constante, le travail vaut W = F × AB × cos θ, où θ sépare force et déplacement. La variation d’énergie cinétique est égale à la somme des travaux. L’énergie mécanique est E_m = ½ m v² + m g z pour la pesanteur uniforme.\"},{\"type\":\"note\",\"content\":\"Si seuls travaillent le poids ou d’autres forces déjà comptées par une énergie potentielle, l’énergie mécanique se conserve. Un frottement qui travaille fait souvent diminuer cette énergie.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Force et Δv",
+          "statement": "Un chariot de 2,0 kg change de vitesse de 3,0 m/s vers la droite en 1,0 s. Calculer la norme de la résultante des forces en newtons, supposée constante.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "6",
+          "correction": "Δv/Δt = 3,0 m/s² vers la droite. La résultante a une norme de 2,0 × 3,0 = 6,0 N.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Δv/Δt = 3,0 m/s² vers la droite.",
+            "La résultante a une norme de 2,0 × 3,0 = 6,0 N."
+          ]
+        },
+        {
+          "title": "Travail d’un frottement",
+          "statement": "Une force de frottement constante de 12 N agit en sens opposé au déplacement de 5,0 m. Calculer son travail en J.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "-60",
+          "correction": "L’angle avec le déplacement vaut 180°, et cos 180° = −1. W = 12 × 5,0 × (−1) = −60 J.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "L’angle avec le déplacement vaut 180°, et cos 180° = −1.",
+            "W = 12 × 5,0 × (−1) = −60 J."
+          ]
+        },
+        {
+          "title": "Lire une courbe d’énergie",
+          "statement": "Sur le graphique, quelle est l’énergie mécanique à t = 4 s si sa courbe est celle représentée ? Donner le résultat en J.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "12",
+          "correction": "Repérer 4 s sur l’axe horizontal. Lire l’ordonnée : 12 J.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Repérer 4 s sur l’axe horizontal.",
+            "Lire l’ordonnée : 12 J."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "xMin": 0,
+            "xMax": 6,
+            "yMin": 0,
+            "yMax": 20,
+            "points": [
+              [
+                0,
+                20
+              ],
+              [
+                1,
+                18
+              ],
+              [
+                2,
+                16
+              ],
+              [
+                3,
+                14
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            "caption": "Énergie mécanique d’un chariot pendant son parcours.",
+            "xLabel": "t (s)",
+            "yLabel": "Eₘ (J)"
+          }
+        },
+        {
+          "title": "Descente sans frottement",
+          "statement": "Un corps initialement au repos descend de 5,0 m sans frottement (g = 10 m/s²). Quelle est sa vitesse en m/s à l’arrivée ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "10",
+          "correction": "La perte d’énergie potentielle égale le gain d’énergie cinétique : m g h = ½ m v². v = √(2 × 10 × 5,0) = 10 m/s.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "La perte d’énergie potentielle égale le gain d’énergie cinétique : m g h = ½ m v².",
+            "v = √(2 × 10 × 5,0) = 10 m/s."
+          ]
+        },
+        {
+          "title": "Force perpendiculaire au déplacement",
+          "statement": "Une force constante est perpendiculaire à un déplacement rectiligne. Quel travail réalise-t-elle en joules ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0",
+          "correction": "L’angle égal à 90° donne cos 90° = 0. Le produit F × d × cos 90° est nul.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 5,
+          "steps": [
+            "L’angle égal à 90° donne cos 90° = 0.",
+            "Le produit F × d × cos 90° est nul."
+          ]
+        },
+        {
+          "title": "Bilan d’énergie sur sol horizontal",
+          "statement": "Un patin perd 18 J d’énergie cinétique sur un déplacement horizontal de 6,0 m. Le frottement est la seule force qui travaille. Donner sa norme en N, supposée constante.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "Le poids et le support ne travaillent pas sur ce déplacement horizontal ; W_frottement = ΔE_c = −18 J. Avec un frottement opposé au mouvement, −F × 6,0 = −18, donc F = 3,0 N.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "Le poids et le support ne travaillent pas sur ce déplacement horizontal ; W_frottement = ΔE_c = −18 J.",
+            "Avec un frottement opposé au mouvement, −F × 6,0 = −18, donc F = 3,0 N."
+          ]
+        }
+      ],
+      "order_index": 6
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "1re",
+      "title": "Énergie électrique et sources réelles",
+      "summary": "Évaluer une consommation, identifier l’effet Joule et modéliser une pile réelle.",
+      "lessons": [
+        {
+          "title": "Puissance, énergie et effet Joule",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"En régime continu, P = U I et E = P Δt si P est constante. Pour une résistance, P_Joule = R I². Utiliser watts et secondes pour une énergie en joules.\"},{\"type\":\"note\",\"content\":\"1 kWh = 3,6 × 10⁶ J. Le rendement vaut l’énergie utile divisée par l’énergie reçue, dans les mêmes unités.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Source réelle de tension",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une source se modélise par la relation U = E − r I, où E est la tension à vide et r la résistance interne. La chute de tension augmente avec l’intensité débitée.\"},{\"type\":\"note\",\"content\":\"Sur le graphique de U en fonction de I, r est l’opposé de la pente. La source perd de la puissance par effet Joule dans sa résistance interne.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Puissance d’une lampe",
+          "statement": "Dans le circuit représenté, une des deux lampes reçoit 6,0 V et est traversée par 0,20 A. Calculer sa puissance en W.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1,2",
+          "correction": "Utiliser P = U I en courant continu. P = 6,0 × 0,20 = 1,2 W.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Utiliser P = U I en courant continu.",
+            "P = 6,0 × 0,20 = 1,2 W."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "circuit",
+            "variant": "series",
+            "caption": "Les deux lampes sont alimentées en série."
+          }
+        },
+        {
+          "title": "Énergie en cinq minutes",
+          "statement": "Un capteur consomme une puissance constante de 2,0 W pendant 5,0 min. Calculer son énergie consommée en J.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "600",
+          "correction": "Convertir 5,0 min = 300 s. E = 2,0 × 300 = 600 J.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Convertir 5,0 min = 300 s.",
+            "E = 2,0 × 300 = 600 J."
+          ]
+        },
+        {
+          "title": "Donner la résistance interne",
+          "statement": "Une source fournit U = 6,0 V à vide et U = 5,0 V à I = 0,50 A. Calculer r en ohms.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "La chute de tension vaut E − U = 1,0 V. r = (E − U)/I = 1,0/0,50 = 2,0 Ω.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "La chute de tension vaut E − U = 1,0 V.",
+            "r = (E − U)/I = 1,0/0,50 = 2,0 Ω."
+          ]
+        },
+        {
+          "title": "Rendement d’un moteur",
+          "statement": "Un moteur reçoit 500 J et fournit 350 J de travail utile. Calculer le rendement en pour cent.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "70",
+          "correction": "Choisir E_utile/E_reçue, et non l’inverse. 100 × 350/500 = 70 %.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "Choisir E_utile/E_reçue, et non l’inverse.",
+            "100 × 350/500 = 70 %."
+          ]
+        },
+        {
+          "title": "Effet Joule dans un conducteur",
+          "statement": "Une résistance de 10 Ω est parcourue par un courant de 0,30 A. Calculer la puissance dissipée en W.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,9",
+          "correction": "P_Joule = R I². P_Joule = 10 × 0,30² = 0,90 W.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "P_Joule = R I².",
+            "P_Joule = 10 × 0,30² = 0,90 W."
+          ]
+        },
+        {
+          "title": "Bilan de puissance d’une source",
+          "statement": "Une pile de force électromotrice 6,0 V et résistance interne 1,0 Ω débite 0,50 A. Calculer la puissance électrique fournie aux bornes, en W.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2,75",
+          "correction": "La tension fournie vaut U = 6,0 − 1,0 × 0,50 = 5,5 V. La puissance délivrée est U I = 5,5 × 0,50 = 2,75 W.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "La tension fournie vaut U = 6,0 − 1,0 × 0,50 = 5,5 V.",
+            "La puissance délivrée est U I = 5,5 × 0,50 = 2,75 W."
+          ]
+        }
+      ],
+      "order_index": 7
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "1re",
+      "title": "Ondes mécaniques progressives",
+      "summary": "Décrire une propagation, calculer une célérité et reconnaître les deux périodicités.",
+      "lessons": [
+        {
+          "title": "Célérité et retard",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une onde mécanique transmet une perturbation dans un milieu matériel sans transporter globalement la matière. Sur une distance d dans un milieu où la célérité v est constante, le retard vaut τ = d/v.\"},{\"type\":\"note\",\"content\":\"Le point atteint plus tard reproduit le motif avec retard lorsque l’on néglige l’atténuation et la déformation de l’onde.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Période et longueur d’onde",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"La période T se lit sur un enregistrement temporel en un point. La longueur d’onde λ se lit sur une photographie spatiale au même instant. Elles sont reliées par λ = v T = v/f.\"},{\"type\":\"note\",\"content\":\"Ne pas confondre une distance entre deux points successifs en phase avec la distance parcourue pendant une durée quelconque.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Décalage entre capteurs",
+          "statement": "Deux capteurs distants de 6,8 m détectent la même impulsion sonore. À 340 m/s, quel est le retard en secondes ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,02",
+          "correction": "τ = d/v. τ = 6,8/340 = 0,020 s.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "τ = d/v.",
+            "τ = 6,8/340 = 0,020 s."
+          ]
+        },
+        {
+          "title": "Lire la période du signal",
+          "statement": "Sur le graphique temporel, quel est l’intervalle entre deux maxima successifs, en millisecondes ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "4",
+          "correction": "Repérer deux sommets qui se suivent, à 1 ms et 5 ms. La période vaut 5 − 1 = 4 ms.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Repérer deux sommets qui se suivent, à 1 ms et 5 ms.",
+            "La période vaut 5 − 1 = 4 ms."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "xMin": 0,
+            "xMax": 8,
+            "yMin": -2,
+            "yMax": 2,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                0.7
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1.5,
+                0.7
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2.5,
+                -0.7
+              ],
+              [
+                3,
+                -1
+              ],
+              [
+                3.5,
+                -0.7
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4.5,
+                0.7
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5.5,
+                0.7
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6.5,
+                -0.7
+              ],
+              [
+                7,
+                -1
+              ],
+              [
+                7.5,
+                -0.7
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            "caption": "Enregistrement schématisé réalisé avec un capteur à position fixe.",
+            "xLabel": "t (ms)",
+            "yLabel": "u (V)"
+          }
+        },
+        {
+          "title": "Longueur d’onde sonore",
+          "statement": "Un son de 680 Hz se propage à 340 m/s. Calculer λ en m.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,5",
+          "correction": "λ = v/f. λ = 340/680 = 0,50 m.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "λ = v/f.",
+            "λ = 340/680 = 0,50 m."
+          ]
+        },
+        {
+          "title": "Distinguer onde et transport de matière",
+          "statement": "Une bouée oscille sur l’eau lorsqu’une vague passe. La matière se déplace-t-elle globalement avec la vague dans ce modèle ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Oui : toute l’eau se déplace à la célérité de l’onde",
+            "Non : la perturbation se propage",
+            "Non : ni l’énergie ni la perturbation ne se propagent"
+          ],
+          "correct_answer": "Non : la perturbation se propage",
+          "correction": "La bouée vibre autour de sa position moyenne dans ce modèle. C’est la perturbation qui se propage, pas l’ensemble de la matière au même rythme.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "La bouée vibre autour de sa position moyenne dans ce modèle.",
+            "C’est la perturbation qui se propage, pas l’ensemble de la matière au même rythme."
+          ]
+        },
+        {
+          "title": "Photo d’une cuve à ondes",
+          "statement": "Sur une photographie, deux crêtes successives sont espacées de 3,0 cm. La période vaut 0,20 s. Calculer la célérité en m/s.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,15",
+          "correction": "Deux crêtes successives sont séparées d’une longueur d’onde λ = 0,030 m. v = λ/T = 0,030/0,20 = 0,15 m/s.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Deux crêtes successives sont séparées d’une longueur d’onde λ = 0,030 m.",
+            "v = λ/T = 0,030/0,20 = 0,15 m/s."
+          ]
+        },
+        {
+          "title": "Changer la fréquence",
+          "statement": "Dans un milieu non dispersif de célérité fixée, que devient λ si la fréquence est multipliée par trois ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Elle est divisée par trois",
+            "Elle est multipliée par trois",
+            "Elle reste constante"
+          ],
+          "correct_answer": "Elle est divisée par trois",
+          "correction": "Dans le modèle, v ne change pas. Comme λ = v/f, multiplier f par trois divise λ par trois.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "Dans le modèle, v ne change pas.",
+            "Comme λ = v/f, multiplier f par trois divise λ par trois."
+          ]
+        }
+      ],
+      "order_index": 8
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "1re",
+      "title": "Images, couleurs et photons",
+      "summary": "Calculer la position d’une image, interpréter les couleurs et relier fréquence et énergie.",
+      "lessons": [
+        {
+          "title": "Lentille mince convergente et grandissement",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Avec un axe orienté dans le sens de propagation, les distances sont algébriques : 1/OA′ − 1/OA = 1/f′. Le grandissement est γ = OA′/OA. Une image réelle d’un objet réel et renversée a γ négatif.\"},{\"type\":\"note\",\"content\":\"Pour OA = −30 cm et f′ = +10 cm, 1/OA′ = 1/10 − 1/30, donc OA′ = +15 cm.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Couleurs et modèle du photon",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"L’addition de lumières rouge, verte et bleue de niveaux adaptés produit du blanc. Un filtre réduit certaines composantes. Un photon transporte E = h ν = hc/λ. Dans un atome, un photon peut être absorbé ou émis quand son énergie correspond à un écart entre niveaux.\"},{\"type\":\"note\",\"content\":\"Une courte longueur d’onde correspond à une fréquence et une énergie plus grandes.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Superposer deux lumières",
+          "statement": "Que donne l’addition d’une lumière rouge et d’une lumière verte de niveaux adaptés sur un écran blanc ?",
+          "exercise_type": "mcq",
+          "options": [
+            "cyan",
+            "magenta",
+            "jaune"
+          ],
+          "correct_answer": "jaune",
+          "correction": "Les lumières s’additionnent : le mélange est additif. Rouge et vert de niveaux adaptés donnent du jaune.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Les lumières s’additionnent : le mélange est additif.",
+            "Rouge et vert de niveaux adaptés donnent du jaune."
+          ]
+        },
+        {
+          "title": "Filtrer une lumière",
+          "statement": "Un filtre idéal laisse passer seulement le rouge. On l’éclaire avec une lumière cyan (vert et bleu). Que voit-on après le filtre ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Pas de lumière transmise dans ce modèle",
+            "Lumière blanche",
+            "Lumière rouge"
+          ],
+          "correct_answer": "Pas de lumière transmise dans ce modèle",
+          "correction": "Le filtre ne transmet que la composante rouge. La lumière incidente n’en contient pas : aucune composante ne passe.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Le filtre ne transmet que la composante rouge.",
+            "La lumière incidente n’en contient pas : aucune composante ne passe."
+          ]
+        },
+        {
+          "title": "Position d’une image réelle",
+          "statement": "Une lentille convergente a f′ = +12 cm et l’objet est à OA = −24 cm. Calculer OA′ en cm.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "24",
+          "correction": "1/OA′ = 1/f′ + 1/OA = 1/12 − 1/24. OA′ = +24 cm.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "1/OA′ = 1/f′ + 1/OA = 1/12 − 1/24.",
+            "OA′ = +24 cm."
+          ]
+        },
+        {
+          "title": "Comparer deux photons",
+          "statement": "Deux photons ont des longueurs d’onde dans le vide de 400 nm et 600 nm. Donner le rapport E(400 nm)/E(600 nm).",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1,5",
+          "correction": "E = hc/λ, donc le rapport est inversé par rapport aux longueurs d’onde. E₄₀₀/E₆₀₀ = 600/400 = 1,5.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "E = hc/λ, donc le rapport est inversé par rapport aux longueurs d’onde.",
+            "E₄₀₀/E₆₀₀ = 600/400 = 1,5."
+          ]
+        },
+        {
+          "title": "Passer d’un niveau d’énergie à un autre",
+          "statement": "Un atome descend d’un niveau d’énergie de −2,0 eV vers un niveau à −5,0 eV. Quelle est l’énergie du photon émis en eV ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "L’atome perd une énergie E_haut − E_bas = −2,0 − (−5,0). Le photon emporte 3,0 eV.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "L’atome perd une énergie E_haut − E_bas = −2,0 − (−5,0).",
+            "Le photon emporte 3,0 eV."
+          ]
+        },
+        {
+          "title": "Grandissement et orientation",
+          "statement": "Une lentille donne OA = −30 cm et OA′ = +15 cm. Calculer le grandissement signé.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "-0,5",
+          "correction": "Le grandissement algébrique est γ = OA′/OA. 15/(−30) = −0,50 : l’image est renversée.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "Le grandissement algébrique est γ = OA′/OA.",
+            "15/(−30) = −0,50 : l’image est renversée."
+          ]
+        }
+      ],
+      "order_index": 9
+    }
+  ]
+}

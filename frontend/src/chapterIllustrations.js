@@ -61,8 +61,36 @@ const SECONDE_ILLUSTRATIONS = {
   "Circuits électriques et capteurs": '/illustrations/physics/seconde/circuits.webp',
 };
 
+const LYCEE_ILLUSTRATIONS = {
+  "1re": {
+    "Quantité de matière et étalonnage": "/illustrations/physics/lycee/1re-01.webp",
+    "Oxydoréduction, avancement et titrages": "/illustrations/physics/lycee/1re-02.webp",
+    "Structure, polarité et solubilité": "/illustrations/physics/lycee/1re-03.webp",
+    "Chimie organique, synthèses et combustions": "/illustrations/physics/lycee/1re-04.webp",
+    "Interactions, champs et fluides au repos": "/illustrations/physics/lycee/1re-05.webp",
+    "Mouvement et énergie mécanique": "/illustrations/physics/lycee/1re-06.webp",
+    "Énergie électrique et sources réelles": "/illustrations/physics/lycee/1re-07.webp",
+    "Ondes mécaniques progressives": "/illustrations/physics/lycee/1re-08.webp",
+    "Images, couleurs et photons": "/illustrations/physics/lycee/1re-09.webp"
+  },
+  "tle": {
+    "Acides, bases et analyses": "/illustrations/physics/lycee/tle-01.webp",
+    "Cinétique chimique et radioactivité": "/illustrations/physics/lycee/tle-02.webp",
+    "Équilibres, piles et électrolyse": "/illustrations/physics/lycee/tle-03.webp",
+    "Stratégies de synthèse organique": "/illustrations/physics/lycee/tle-04.webp",
+    "Mouvement dans un champ uniforme": "/illustrations/physics/lycee/tle-05.webp",
+    "Orbites et gravitation": "/illustrations/physics/lycee/tle-06.webp",
+    "Fluides en mouvement": "/illustrations/physics/lycee/tle-07.webp",
+    "Thermodynamique et transferts thermiques": "/illustrations/physics/lycee/tle-08.webp",
+    "Diffraction, interférences et effet Doppler": "/illustrations/physics/lycee/tle-09.webp",
+    "Lunette astronomique et photons": "/illustrations/physics/lycee/tle-10.webp",
+    "Condensateurs et circuits RC": "/illustrations/physics/lycee/tle-11.webp"
+  }
+};
+
 export function getChapterIllustration({ subjectSlug, title, level }) {
   if (subjectSlug !== 'physique-chimie') return null;
+  if (level === '1re' || level === 'tle') return LYCEE_ILLUSTRATIONS[level][title] || null;
   if (level === '2nde') return SECONDE_ILLUSTRATIONS[title] || null;
   return V10_ILLUSTRATIONS[level]?.[title] || PHYSICS_ILLUSTRATIONS[title] || null;
 }

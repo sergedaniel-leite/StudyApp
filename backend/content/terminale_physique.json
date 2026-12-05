@@ -1,0 +1,1594 @@
+{
+  "pack_id": "exodeclic-tle-physique-chimie-v1",
+  "title": "ExoDéclic : spécialité physique-chimie en Terminale générale",
+  "level": "tle",
+  "sources": [
+    "https://www.education.gouv.fr/bo/19/Special8/MENE1921249A.htm"
+  ],
+  "subjects": {
+    "physique-chimie": {
+      "name": "Physique-Chimie",
+      "emoji": "⚛️",
+      "description": "Cours et exercices corrigés de physique-chimie."
+    }
+  },
+  "chapters": [
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Acides, bases et analyses",
+      "summary": "Relier un échange de proton ou une mesure à la composition d’une solution.",
+      "lessons": [
+        {
+          "title": "Couples acide-base et pH",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Un acide de Brønsted cède un proton et sa base conjuguée peut le capter. À l’échelle des solutions diluées, pH = −log₁₀([H₃O⁺]/c°), avec c° = 1 mol/L. Un gain de 1 unité de pH divise [H₃O⁺] par 10.\"},{\"type\":\"note\",\"content\":\"Dans HA + H₂O ⇌ A⁻ + H₃O⁺, les couples sont HA/A⁻ et H₃O⁺/H₂O. Le pH ne mesure pas directement la concentration initiale d’un acide faible.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Analyser par spectre, conductivité ou titrage",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une mesure d’absorbance ou de conductivité peut être comparée à des étalons. La conductivité diluée additionne les contributions ioniques : σ = Σ λᵢ [Xᵢ]. À l’équivalence d’un titrage, les quantités sont dans les proportions de l’équation.\"},{\"type\":\"note\",\"content\":\"Un titrage pH-métrique se lit près du saut de pH ; en conductimétrie, on exploite en général le croisement de deux segments ajustés. Ne pas confondre conductance et conductivité.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Couple acide-base",
+          "statement": "Quel ion est la base conjuguée de NH₄⁺ ?",
+          "exercise_type": "mcq",
+          "options": [
+            "NH₃",
+            "NH₂⁻",
+            "NH₄⁺"
+          ],
+          "correct_answer": "NH₃",
+          "correction": "Une base conjuguée s’obtient en retirant H⁺ à l’acide. NH₄⁺ perd H⁺ et devient NH₃.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Une base conjuguée s’obtient en retirant H⁺ à l’acide.",
+            "NH₄⁺ perd H⁺ et devient NH₃."
+          ]
+        },
+        {
+          "title": "Déduire le pH",
+          "statement": "À 25 °C, une solution diluée a [H₃O⁺] ≈ 1,0 × 10⁻³ mol/L. Calculer le pH.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "Utiliser pH = −log₁₀([H₃O⁺]/c°). −log₁₀(10⁻³) = 3,00.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 2,
+          "steps": [
+            "Utiliser pH = −log₁₀([H₃O⁺]/c°).",
+            "−log₁₀(10⁻³) = 3,00."
+          ]
+        },
+        {
+          "title": "Repérer un saut",
+          "statement": "Sur la courbe pH-métrique, vers quel volume ajouté l’augmentation du pH est-elle la plus rapide ? Répondre en mL.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "10",
+          "correction": "Repérer le milieu du saut de pH, où la courbe est la plus raide. Il correspond à environ 10 mL.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Repérer le milieu du saut de pH, où la courbe est la plus raide.",
+            "Il correspond à environ 10 mL."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "xMin": 0,
+            "xMax": 20,
+            "yMin": 0,
+            "yMax": 14,
+            "points": [
+              [
+                0,
+                2.7
+              ],
+              [
+                2,
+                2.9
+              ],
+              [
+                4,
+                3.2
+              ],
+              [
+                6,
+                3.6
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                9,
+                4.5
+              ],
+              [
+                9.5,
+                5
+              ],
+              [
+                9.8,
+                5.4
+              ],
+              [
+                9.95,
+                6.1
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                10.05,
+                7.9
+              ],
+              [
+                10.2,
+                8.6
+              ],
+              [
+                10.5,
+                9
+              ],
+              [
+                11,
+                9.5
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                14,
+                10.4
+              ],
+              [
+                16,
+                10.8
+              ],
+              [
+                18,
+                11
+              ],
+              [
+                20,
+                11.3
+              ]
+            ],
+            "caption": "Courbe schématique d’un titrage pH-métrique.",
+            "xLabel": "V ajouté (mL)",
+            "yLabel": "pH"
+          }
+        },
+        {
+          "title": "Titrer une solution étalon",
+          "statement": "On titre 25,0 mL d’une solution d’acide éthanoïque par HO⁻ à 0,100 mol/L. L’équivalence survient à 12,5 mL et la stœchiométrie est 1:1. Calculer la concentration initiale en mol/L.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,05",
+          "correction": "À l’équivalence, n(acide) = 0,100 × 0,0125 = 0,00125 mol. c = 0,00125/0,0250 = 0,0500 mol/L.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "À l’équivalence, n(acide) = 0,100 × 0,0125 = 0,00125 mol.",
+            "c = 0,00125/0,0250 = 0,0500 mol/L."
+          ]
+        },
+        {
+          "title": "Loi de Kohlrausch",
+          "statement": "Une solution diluée ne contient que Na⁺ et Cl⁻ comme ions significatifs. Chaque ion a une concentration de 10 mol/m³. Données : λ_Na⁺ = 0,0050 et λ_Cl⁻ = 0,0076 S·m²/mol. Calculer σ en S/m.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,126",
+          "correction": "Additionner les contributions des deux ions : σ = (0,0050 + 0,0076) × 10. On obtient 0,126 S/m.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5,
+          "steps": [
+            "Additionner les contributions des deux ions : σ = (0,0050 + 0,0076) × 10.",
+            "On obtient 0,126 S/m."
+          ]
+        },
+        {
+          "title": "Comparer deux pH",
+          "statement": "Une solution passe de pH 3 à pH 5. Par combien la concentration en ions oxonium a-t-elle été divisée ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "100",
+          "correction": "La différence de pH est de +2. À chaque augmentation d’une unité la concentration est divisée par 10 ; au total, par 10².",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "La différence de pH est de +2.",
+            "À chaque augmentation d’une unité la concentration est divisée par 10 ; au total, par 10²."
+          ]
+        }
+      ],
+      "order_index": 1
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Cinétique chimique et radioactivité",
+      "summary": "Analyser une évolution temporelle et exploiter un temps de demi-réaction ou une demi-vie.",
+      "lessons": [
+        {
+          "title": "Mesurer une transformation chimique dans le temps",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Le temps de demi-réaction t₁/₂ est la date où x = x_f/2. En volume constant, la vitesse volumique de disparition d’un réactif est −d[A]/dt. Température, concentration initiale et catalyse peuvent modifier la vitesse.\"},{\"type\":\"note\",\"content\":\"Pour une disparition d’ordre 1, [A](t) = [A]₀ e^(−kt), et t₁/₂ = ln(2)/k. Un catalyseur modifie la vitesse sans modifier l’état d’équilibre.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Décroissance radioactive",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Le nombre de noyaux d’un radionucléide suit N(t) = N₀ e^(−λt) pour le modèle de décroissance spontanée. L’activité est A = λN en becquerels : 1 Bq = une désintégration par seconde en moyenne.\"},{\"type\":\"note\",\"content\":\"La demi-vie vaut ln(2)/λ. Après deux demi-vies, il reste un quart du nombre initial de noyaux.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Milieu du chemin réactionnel",
+          "statement": "Une transformation atteint un avancement final de 12 mmol. À quel avancement, en mmol, a-t-on atteint t₁/₂ ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "6",
+          "correction": "Appliquer la définition à l’avancement final, pas à une quantité de réactif quelconque. x = 12/2 = 6 mmol.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Appliquer la définition à l’avancement final, pas à une quantité de réactif quelconque.",
+            "x = 12/2 = 6 mmol."
+          ]
+        },
+        {
+          "title": "Effet d’un catalyseur",
+          "statement": "Pour le même système initial et à température fixée, un catalyseur change-t-il la constante d’équilibre ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Oui, il l’augmente toujours",
+            "Oui, il la divise par deux",
+            "Non"
+          ],
+          "correct_answer": "Non",
+          "correction": "Un catalyseur modifie le chemin réactionnel et les vitesses. Il ne change pas la constante d’équilibre ni l’état final d’équilibre.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Un catalyseur modifie le chemin réactionnel et les vitesses.",
+            "Il ne change pas la constante d’équilibre ni l’état final d’équilibre."
+          ]
+        },
+        {
+          "title": "Lire un temps de demi-réaction",
+          "statement": "La courbe d’avancement atteint un palier final de 10 mmol. Lire le temps de demi-réaction en secondes.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "4",
+          "correction": "Repérer 5 mmol, moitié du palier final. À ce niveau, le graphique indique t₁/₂ = 4 s.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Repérer 5 mmol, moitié du palier final.",
+            "À ce niveau, le graphique indique t₁/₂ = 4 s."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "xMin": 0,
+            "xMax": 28,
+            "yMin": 0,
+            "yMax": 12,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                2.93
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                6,
+                6.46
+              ],
+              [
+                8,
+                7.5
+              ],
+              [
+                12,
+                8.75
+              ],
+              [
+                16,
+                9.38
+              ],
+              [
+                20,
+                9.69
+              ],
+              [
+                24,
+                9.84
+              ],
+              [
+                28,
+                9.92
+              ]
+            ],
+            "caption": "Avancement suivi pendant une transformation dont le palier est voisin de 10 mmol.",
+            "xLabel": "t (s)",
+            "yLabel": "x (mmol)"
+          }
+        },
+        {
+          "title": "Deux demi-vies",
+          "statement": "Une préparation contient initialement 800 noyaux radioactifs en moyenne et sa demi-vie est de 6 h. Quel nombre moyen reste après 12 h ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "200",
+          "correction": "12 h représentent deux demi-vies. N = 800/2² = 200.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 4,
+          "steps": [
+            "12 h représentent deux demi-vies.",
+            "N = 800/2² = 200."
+          ]
+        },
+        {
+          "title": "Constante de vitesse",
+          "statement": "La disparition de A est d’ordre 1. Son temps de demi-réaction est de 10 s. En prenant ln(2) ≈ 0,69, calculer k en s⁻¹.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,069",
+          "correction": "On a t₁/₂ = ln(2)/k pour le modèle d’ordre 1. k ≈ 0,69/10 = 0,069 s⁻¹.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5,
+          "steps": [
+            "On a t₁/₂ = ln(2)/k pour le modèle d’ordre 1.",
+            "k ≈ 0,69/10 = 0,069 s⁻¹."
+          ]
+        },
+        {
+          "title": "Activité d’une source",
+          "statement": "Un échantillon contient 2,0 × 10⁶ noyaux radioactifs de constante λ = 5,0 × 10⁻⁴ s⁻¹. Donner l’activité en Bq.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1000",
+          "correction": "A = λN. A = 5,0 × 10⁻⁴ × 2,0 × 10⁶ = 1,0 × 10³ Bq.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "A = λN.",
+            "A = 5,0 × 10⁻⁴ × 2,0 × 10⁶ = 1,0 × 10³ Bq."
+          ]
+        }
+      ],
+      "order_index": 2
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Équilibres, piles et électrolyse",
+      "summary": "Prévoir un sens d’évolution et relier une quantité transformée à une charge électrique.",
+      "lessons": [
+        {
+          "title": "Comparer Qᵣ à K",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Le quotient de réaction Qᵣ traduit la composition à un instant donné. À l’équilibre, Qᵣ = K à température donnée. Si Qᵣ < K pour l’équation écrite, l’évolution spontanée se fait dans le sens direct ; si Qᵣ > K, dans le sens inverse.\"},{\"type\":\"note\",\"content\":\"Pour HA ⇌ H⁺ + A⁻ en solution diluée, comparer le pH au pKₐ : si pH > pKₐ, la forme A⁻ prédomine.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Piles et transformations forcées",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une pile exploite une réaction spontanée ; l’électrolyse utilise un générateur pour imposer une transformation. L’oxydation a lieu à l’anode ; la réduction, à la cathode. Le sens de ces deux transformations ne dépend pas du signe électrique de l’électrode.\"},{\"type\":\"note\",\"content\":\"La charge transférée vaut Q = I Δt = n(e⁻) F, avec F ≈ 96 500 C/mol ; convertir en secondes avant le calcul.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Prévoir l’évolution",
+          "statement": "Une réaction écrite a K = 40 et Qᵣ = 4. Dans quel sens évolue spontanément le système ?",
+          "exercise_type": "mcq",
+          "options": [
+            "sens inverse",
+            "aucun sens, le système est déjà à l’équilibre",
+            "sens direct"
+          ],
+          "correct_answer": "sens direct",
+          "correction": "Qᵣ est inférieur à K. La réaction évolue dans le sens direct de l’équation écrite.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Qᵣ est inférieur à K.",
+            "La réaction évolue dans le sens direct de l’équation écrite."
+          ]
+        },
+        {
+          "title": "Forme prédominante",
+          "statement": "Dans un couple HA/A⁻ de pKₐ = 4,8, quelle forme prédomine à pH = 6,8 ?",
+          "exercise_type": "mcq",
+          "options": [
+            "A⁻",
+            "HA",
+            "les deux formes sont en quantités égales"
+          ],
+          "correct_answer": "A⁻",
+          "correction": "Le pH est supérieur au pKₐ, de deux unités. La forme basique A⁻ est prédominante.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Le pH est supérieur au pKₐ, de deux unités.",
+            "La forme basique A⁻ est prédominante."
+          ]
+        },
+        {
+          "title": "Électrode de réduction",
+          "statement": "À quelle électrode les espèces captent-elles des électrons lors d’une électrolyse ?",
+          "exercise_type": "mcq",
+          "options": [
+            "anode",
+            "cathode",
+            "pont salin"
+          ],
+          "correct_answer": "cathode",
+          "correction": "Capter un électron est une réduction. L’électrode où se produit la réduction est toujours la cathode.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 3,
+          "steps": [
+            "Capter un électron est une réduction.",
+            "L’électrode où se produit la réduction est toujours la cathode."
+          ]
+        },
+        {
+          "title": "Déterminer les moles d’électrons",
+          "statement": "Un courant constant de 0,965 A circule pendant 1 000 s. Calculer la quantité d’électrons transférés en mol, avec F = 96 500 C/mol.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,01",
+          "correction": "Q = 0,965 × 1 000 = 965 C. n(e⁻) = 965/96 500 = 0,0100 mol.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "Q = 0,965 × 1 000 = 965 C.",
+            "n(e⁻) = 965/96 500 = 0,0100 mol."
+          ]
+        },
+        {
+          "title": "Calcul d’un quotient",
+          "statement": "Pour A(aq) ⇌ B(aq), [A] = 0,10 mol/L et [B] = 0,30 mol/L. On assimile les activités à [espèce]/c°. Calculer Qᵣ.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "Pour cette équation, Qᵣ = ([B]/c°)/([A]/c°). Les concentrations donnent Qᵣ = 0,30/0,10 = 3.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5,
+          "steps": [
+            "Pour cette équation, Qᵣ = ([B]/c°)/([A]/c°).",
+            "Les concentrations donnent Qᵣ = 0,30/0,10 = 3."
+          ]
+        },
+        {
+          "title": "Dépôt à la cathode",
+          "statement": "Dans l’électrolyse d’une solution de Cu²⁺, on transfère 0,040 mol d’électrons intégralement consommés par Cu²⁺ + 2 e⁻ → Cu. Calculer la quantité de cuivre déposée en mol.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,02",
+          "correction": "Deux moles d’électrons réduisent une mole d’ions Cu²⁺. n(Cu) = 0,040/2 = 0,020 mol.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "Deux moles d’électrons réduisent une mole d’ions Cu²⁺.",
+            "n(Cu) = 0,040/2 = 0,020 mol."
+          ]
+        }
+      ],
+      "order_index": 3
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Stratégies de synthèse organique",
+      "summary": "Comparer des voies de transformation et prévoir les conséquences d’un choix expérimental.",
+      "lessons": [
+        {
+          "title": "Identifier les étapes et cibler la bonne fonction",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une synthèse en plusieurs étapes se raisonne à partir de la molécule visée. Identifier les groupes caractéristiques et les transformations nécessaires. Une réaction sélective cible une fonction malgré la présence d’autres fonctions.\"},{\"type\":\"note\",\"content\":\"Si la sélectivité n’est pas suffisante, on peut prévoir protection, transformation puis déprotection ; cette stratégie ajoute des étapes et peut abaisser le rendement global.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Optimiser entre rendement, temps et impact",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Le rendement global est le produit des rendements fractionnaires des étapes successives sur le produit attendu. Un excès de réactif ou un retrait d’un produit peut déplacer certains équilibres ; un catalyseur augmente la vitesse, pas l’équilibre.\"},{\"type\":\"note\",\"content\":\"Une voie ne se juge pas seulement au rendement. Comparer les dangers, les déchets, la quantité de solvant et la dépense énergétique.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Groupe ester",
+          "statement": "Dans CH₃COOCH₂CH₃, quel groupe caractéristique reconnaît-on ?",
+          "exercise_type": "mcq",
+          "options": [
+            "ester",
+            "acide carboxylique",
+            "cétone"
+          ],
+          "correct_answer": "ester",
+          "correction": "Repérer le motif C(=O)–O, où l’oxygène est aussi lié à un autre carbone. Ce motif correspond à un ester.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Repérer le motif C(=O)–O, où l’oxygène est aussi lié à un autre carbone.",
+            "Ce motif correspond à un ester."
+          ]
+        },
+        {
+          "title": "Rendement sur deux étapes",
+          "statement": "Une étape a un rendement de 80 %, la suivante de 75 %. Donner le rendement global en pour cent.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "60",
+          "correction": "Écrire les rendements sous forme de fractions : 0,80 et 0,75. Leur produit est 0,60, donc 60 %.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Écrire les rendements sous forme de fractions : 0,80 et 0,75.",
+            "Leur produit est 0,60, donc 60 %."
+          ]
+        },
+        {
+          "title": "Protection d’une fonction",
+          "statement": "Quelle est la séquence logique quand une fonction doit être temporairement rendue moins réactive ?",
+          "exercise_type": "mcq",
+          "options": [
+            "transformer → protéger → déprotéger",
+            "déprotéger → protéger → transformer",
+            "protéger → transformer → déprotéger"
+          ],
+          "correct_answer": "protéger → transformer → déprotéger",
+          "correction": "Protéger d’abord la fonction qui ne doit pas réagir. Effectuer la transformation voulue puis restaurer la fonction protégée.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Protéger d’abord la fonction qui ne doit pas réagir.",
+            "Effectuer la transformation voulue puis restaurer la fonction protégée."
+          ]
+        },
+        {
+          "title": "Déplacer un équilibre",
+          "statement": "Une estérification réversible produit un ester et de l’eau. Éliminer une partie de l’eau pendant la réaction favorise quel sens d’évolution ?",
+          "exercise_type": "mcq",
+          "options": [
+            "la formation de l’ester",
+            "la disparition de l’ester",
+            "aucun, un retrait de produit équivaut à ajouter un catalyseur"
+          ],
+          "correct_answer": "la formation de l’ester",
+          "correction": "L’eau figure parmi les produits. Son retrait diminue le quotient d’après l’équation directe et favorise la production d’ester et d’eau.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "L’eau figure parmi les produits.",
+            "Son retrait diminue le quotient d’après l’équation directe et favorise la production d’ester et d’eau."
+          ]
+        },
+        {
+          "title": "Comparer deux voies de synthèse",
+          "statement": "La voie A a deux étapes de rendements 90 % et 80 %, la voie B a une étape de rendement 70 %. Quelle voie a le meilleur rendement global, sans considérer les autres critères ?",
+          "exercise_type": "mcq",
+          "options": [
+            "voie B",
+            "voie A",
+            "elles ont le même rendement"
+          ],
+          "correct_answer": "voie A",
+          "correction": "La voie A donne 0,90 × 0,80 = 0,72, soit 72 %. Ce rendement est légèrement supérieur aux 70 % de la voie B.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "La voie A donne 0,90 × 0,80 = 0,72, soit 72 %.",
+            "Ce rendement est légèrement supérieur aux 70 % de la voie B."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Voie",
+              "Rendement étape 1",
+              "Rendement étape 2"
+            ],
+            "rows": [
+              [
+                "A",
+                "90 %",
+                "80 %"
+              ],
+              [
+                "B",
+                "70 %",
+                "Sans objet"
+              ]
+            ],
+            "caption": "Les rendements portent sur le même produit final."
+          }
+        },
+        {
+          "title": "Choisir un critère d’optimisation",
+          "statement": "Deux voies donnent la même masse de produit pur avec le même apport énergétique. Laquelle minimise la quantité de solvant : A avec 80 mL ou B avec 45 mL ?",
+          "exercise_type": "mcq",
+          "options": [
+            "voie A",
+            "impossible sans connaître le rendement",
+            "voie B"
+          ],
+          "correct_answer": "voie B",
+          "correction": "Comparer les volumes pour la même quantité de produit. Avec 45 mL au lieu de 80 mL, la voie B consomme moins de solvant.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "Comparer les volumes pour la même quantité de produit.",
+            "Avec 45 mL au lieu de 80 mL, la voie B consomme moins de solvant."
+          ]
+        }
+      ],
+      "order_index": 4
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Mouvement dans un champ uniforme",
+      "summary": "Relier la deuxième loi de Newton aux équations horaires et à la trajectoire.",
+      "lessons": [
+        {
+          "title": "Décomposer position, vitesse et accélération",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Dans un référentiel galiléen, ΣF = m a pour une masse constante. Les coordonnées de la vitesse sont les dérivées de celles de la position ; celles de l’accélération sont les dérivées de la vitesse.\"},{\"type\":\"note\",\"content\":\"Avec a constante sur un axe, v(t) = v₀ + at et x(t) = x₀ + v₀t + ½ at². Inscrire les conditions initiales avant d’intégrer.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Pesanteur et champ électrique uniformes",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Avec z orienté vers le haut et sans action de l’air, a_z = −g. Le mouvement horizontal est uniforme si aucune force n’a de composante horizontale. Dans un champ électrique uniforme, F = q E : le signe de q détermine le sens de l’accélération électrique.\"},{\"type\":\"note\",\"content\":\"La trajectoire en chute libre s’obtient en éliminant le temps entre x(t) et z(t). Si v₀x ≠ 0 et g est constant, on obtient une parabole.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Sens de l’accélération",
+          "statement": "Une balle monte verticalement après le lâcher. On néglige l’air. Dans quel sens pointe son accélération pendant la montée ?",
+          "exercise_type": "mcq",
+          "options": [
+            "vers le haut",
+            "vers le bas",
+            "l’accélération est nulle"
+          ],
+          "correct_answer": "vers le bas",
+          "correction": "La seule force est le poids. La deuxième loi de Newton donne une accélération vers le bas, même si la vitesse est dirigée vers le haut.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "La seule force est le poids.",
+            "La deuxième loi de Newton donne une accélération vers le bas, même si la vitesse est dirigée vers le haut."
+          ]
+        },
+        {
+          "title": "Calculer une composante de vitesse",
+          "statement": "Sur un axe orienté vers le haut, on donne v_z(0) = 15 m/s et a_z = −10 m/s². Donner v_z à t = 2,0 s, en m/s.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "-5",
+          "correction": "v_z(t) = v_z(0) + a_z t. v_z(2,0) = 15 − 10 × 2,0 = −5 m/s.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "v_z(t) = v_z(0) + a_z t.",
+            "v_z(2,0) = 15 − 10 × 2,0 = −5 m/s."
+          ]
+        },
+        {
+          "title": "Champ et charge négative",
+          "statement": "Une particule de charge négative entre dans un champ électrique uniforme vers la droite. On néglige son poids. Dans quel sens pointe son accélération ?",
+          "exercise_type": "mcq",
+          "options": [
+            "vers la gauche",
+            "vers la droite",
+            "elle est nulle"
+          ],
+          "correct_answer": "vers la gauche",
+          "correction": "La force électrique vaut q E. Comme q < 0, la force et l’accélération sont opposées au champ.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "La force électrique vaut q E.",
+            "Comme q < 0, la force et l’accélération sont opposées au champ."
+          ]
+        },
+        {
+          "title": "Retour à hauteur de départ",
+          "statement": "Une balle est lancée depuis z = 0 avec v₀z = 12 m/s. Sans frottements, g = 10 m/s². À quelle date non nulle retrouve-t-elle z = 0 ? Répondre en secondes.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2,4",
+          "correction": "z(t) = 12 t − 5 t². Poser t(12 − 5t) = 0 ; écarter la date initiale. On obtient t = 12/5 = 2,4 s.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "z(t) = 12 t − 5 t².",
+            "Poser t(12 − 5t) = 0 ; écarter la date initiale.",
+            "On obtient t = 12/5 = 2,4 s."
+          ]
+        },
+        {
+          "title": "Vitesse horizontale en chute libre",
+          "statement": "Une balle quitte une table avec une vitesse horizontale de 3,0 m/s, puis tombe sans frottements. Quelle est sa composante horizontale de vitesse après 0,40 s, en m/s ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "Le poids est vertical : la composante horizontale de l’accélération est nulle. La composante horizontale de la vitesse reste 3,0 m/s.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Le poids est vertical : la composante horizontale de l’accélération est nulle.",
+            "La composante horizontale de la vitesse reste 3,0 m/s."
+          ]
+        },
+        {
+          "title": "Distance pendant une accélération constante",
+          "statement": "Un mobile part du repos à x = 0 et a une accélération constante a = 2,0 m/s². Donner sa position en m après 4,0 s.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "16",
+          "correction": "x = x₀ + v₀t + ½at², les deux premiers termes sont nuls. x = 0,5 × 2,0 × 4,0² = 16 m.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "x = x₀ + v₀t + ½at², les deux premiers termes sont nuls.",
+            "x = 0,5 × 2,0 × 4,0² = 16 m."
+          ]
+        }
+      ],
+      "order_index": 5
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Orbites et gravitation",
+      "summary": "Comprendre l’accélération centripète et exploiter la troisième loi de Kepler.",
+      "lessons": [
+        {
+          "title": "Une force dirigée vers le centre",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Pour une orbite circulaire de rayon r autour d’un astre de masse M, l’accélération est centripète, de norme v²/r. La gravitation donne aussi a = GM/r², donc v = √(GM/r).\"},{\"type\":\"note\",\"content\":\"Le satellite peut avoir une vitesse de valeur constante tout en accélérant : le vecteur vitesse change de direction.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Période orbitale et lois de Kepler",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Pour une orbite circulaire, T = 2πr/v et T²/r³ = 4π²/(GM). Pour une ellipse, la troisième loi utilise le demi-grand axe a à la place du rayon.\"},{\"type\":\"note\",\"content\":\"Dans le modèle képlérien, le corps central se trouve à un foyer et le rayon joignant les corps balaie des aires égales en temps égaux.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Sens de l’accélération orbitale",
+          "statement": "Vers où est dirigée l’accélération d’un satellite en orbite circulaire autour de la Terre ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Dans le sens de la vitesse",
+            "Vers l’extérieur de l’orbite",
+            "Vers le centre de la Terre"
+          ],
+          "correct_answer": "Vers le centre de la Terre",
+          "correction": "La force qui agit sur le satellite est la gravitation. Elle pointe vers le centre de l’orbite dans le modèle circulaire.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "La force qui agit sur le satellite est la gravitation.",
+            "Elle pointe vers le centre de l’orbite dans le modèle circulaire."
+          ]
+        },
+        {
+          "title": "Comparer deux rayons",
+          "statement": "Deux satellites tournent autour du même astre ; le second a un rayon d’orbite quatre fois plus grand. Combien de fois sa période est-elle plus grande ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "8",
+          "correction": "Pour un même astre, T est proportionnelle à r^(3/2). Ainsi T₂/T₁ = 4^(3/2) = 8.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Pour un même astre, T est proportionnelle à r^(3/2).",
+            "Ainsi T₂/T₁ = 4^(3/2) = 8."
+          ]
+        },
+        {
+          "title": "Rapport des vitesses",
+          "statement": "Un satellite voit son rayon d’orbite circulaire multiplié par 9 autour du même astre. Par quel facteur sa vitesse orbitale est-elle divisée ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "v varie comme 1/√r. √9 = 3, donc la vitesse est divisée par 3.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "v varie comme 1/√r.",
+            "√9 = 3, donc la vitesse est divisée par 3."
+          ]
+        },
+        {
+          "title": "Plus près du Soleil",
+          "statement": "Selon la loi des aires, à période de temps fixée, la Terre parcourt-elle un arc plus court ou plus long lorsqu’elle est proche du Soleil ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Plus court",
+            "La longueur parcourue est toujours la même",
+            "Plus long"
+          ],
+          "correct_answer": "Plus long",
+          "correction": "Le rayon Soleil–Terre est alors plus court. À aire balayée égale, parcourir l’arc voisin nécessite un déplacement plus long en temps égal.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "Le rayon Soleil–Terre est alors plus court.",
+            "À aire balayée égale, parcourir l’arc voisin nécessite un déplacement plus long en temps égal."
+          ]
+        },
+        {
+          "title": "Rapport des accélérations",
+          "statement": "Deux satellites sont en orbite circulaire autour du même astre ; le second est deux fois plus loin du centre. Par quel facteur son accélération est-elle divisée ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "4",
+          "correction": "L’accélération gravitationnelle vaut GM/r². Doubler le rayon divise cette accélération par 2².",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "L’accélération gravitationnelle vaut GM/r².",
+            "Doubler le rayon divise cette accélération par 2²."
+          ]
+        },
+        {
+          "title": "Masse centrale et période",
+          "statement": "À même rayon d’orbite circulaire, on remplace l’astre central par un astre de masse quadruple dans le modèle de Kepler. Par combien la période est-elle divisée ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "À rayon fixé, T² varie comme 1/M. Si M est multipliée par quatre, T² est divisée par quatre et T par deux.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "À rayon fixé, T² varie comme 1/M.",
+            "Si M est multipliée par quatre, T² est divisée par quatre et T par deux."
+          ]
+        }
+      ],
+      "order_index": 6
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Fluides en mouvement",
+      "summary": "Relier débit, vitesse, pression et hauteur selon le modèle utilisé.",
+      "lessons": [
+        {
+          "title": "Débit volumique et conservation",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Le débit volumique vaut Q_v = V/Δt. Pour une vitesse uniforme et perpendiculaire à une section de surface S, Q_v = S v. En écoulement permanent incompressible, le débit se conserve le long d’une conduite sans fuite.\"},{\"type\":\"note\",\"content\":\"Si la section est divisée par deux, la vitesse moyenne double à débit identique. Convertir litres en m³ et cm² en m².\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Relation de Bernoulli",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Dans un écoulement permanent d’un fluide incompressible, sans dissipation ni apport d’énergie entre les points et le long de la même ligne de courant, p + ½ρv² + ρgz est constant.\"},{\"type\":\"note\",\"content\":\"Ce modèle ne suffit pas près d’une pompe ni si les pertes de charge sont importantes. Dans un tuyau horizontal, l’augmentation de vitesse peut correspondre à une baisse de pression dans ce modèle.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Convertir un débit",
+          "statement": "Un débit vaut 2,0 L/s. Donner sa valeur en m³/s.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,002",
+          "correction": "1 L = 10⁻³ m³. 2,0 L/s = 2,0 × 10⁻³ m³/s.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "1 L = 10⁻³ m³.",
+            "2,0 L/s = 2,0 × 10⁻³ m³/s."
+          ]
+        },
+        {
+          "title": "Conduite rétrécie",
+          "statement": "Une conduite sans fuite passe d’une section de 12 cm² à 4 cm² ; la vitesse moyenne initiale vaut 0,50 m/s. Calculer la vitesse finale en m/s.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1,5",
+          "correction": "Le débit Q_v reste constant. v₂ = v₁ S₁/S₂ = 0,50 × 12/4 = 1,5 m/s.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Le débit Q_v reste constant.",
+            "v₂ = v₁ S₁/S₂ = 0,50 × 12/4 = 1,5 m/s."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "table",
+            "headers": [
+              "Position",
+              "Section",
+              "Vitesse moyenne"
+            ],
+            "rows": [
+              [
+                "Amont",
+                "12 cm²",
+                "0,50 m/s"
+              ],
+              [
+                "Zone étroite",
+                "4 cm²",
+                "À calculer"
+              ]
+            ],
+            "caption": "Conservation du débit pour la conduite sans fuite."
+          }
+        },
+        {
+          "title": "Comparer les pressions",
+          "statement": "Dans une conduite horizontale idéale, entre deux points de la même ligne de courant, la vitesse augmente. Que fait la pression statique selon Bernoulli ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Elle augmente",
+            "Elle reste constante",
+            "Elle diminue"
+          ],
+          "correct_answer": "Elle diminue",
+          "correction": "Les deux points ont la même altitude. Si ½ρv² augmente, p diminue pour conserver la même somme.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Les deux points ont la même altitude.",
+            "Si ½ρv² augmente, p diminue pour conserver la même somme."
+          ]
+        },
+        {
+          "title": "Baisse de pression chiffrée",
+          "statement": "Dans une conduite horizontale où Bernoulli s’applique, de l’eau (ρ = 1 000 kg/m³) passe de 1,0 m/s à 3,0 m/s. Calculer p₁ − p₂ en Pa.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "4000",
+          "correction": "À hauteur constante, p₁ − p₂ = ½ρ(v₂² − v₁²). Le calcul donne 0,5 × 1 000 × (9 − 1) = 4 000 Pa.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "À hauteur constante, p₁ − p₂ = ½ρ(v₂² − v₁²).",
+            "Le calcul donne 0,5 × 1 000 × (9 − 1) = 4 000 Pa."
+          ]
+        },
+        {
+          "title": "Trouver le débit sous un robinet",
+          "statement": "Un récipient de 1,5 L se remplit en 30 s à débit constant. Calculer le débit en L/s.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "0,05",
+          "correction": "Q_v = V/Δt, en gardant les litres puisque c’est l’unité demandée. Q_v = 1,5/30 = 0,050 L/s.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Q_v = V/Δt, en gardant les litres puisque c’est l’unité demandée.",
+            "Q_v = 1,5/30 = 0,050 L/s."
+          ]
+        },
+        {
+          "title": "Reconnaître les limites du modèle",
+          "statement": "Entre deux points séparés par une pompe qui fournit de l’énergie au fluide, peut-on employer Bernoulli sous sa forme sans apport d’énergie ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Oui, pour toute pompe",
+            "Oui, tant que les deux points sont à la même hauteur",
+            "Non : la pompe apporte de l’énergie"
+          ],
+          "correct_answer": "Non : la pompe apporte de l’énergie",
+          "correction": "Le modèle utilisé suppose une absence d’apport entre les points. Cette condition est violée par la pompe.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "Le modèle utilisé suppose une absence d’apport entre les points.",
+            "Cette condition est violée par la pompe."
+          ]
+        }
+      ],
+      "order_index": 7
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Thermodynamique et transferts thermiques",
+      "summary": "Faire un bilan d’énergie et exploiter des modèles de gaz ou de refroidissement.",
+      "lessons": [
+        {
+          "title": "Premier principe et gaz parfait",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Avec la convention des transferts reçus par le système, ΔU = W + Q si les énergies macroscopiques ne varient pas. Un gaz parfait vérifie pV = nRT, où T est en kelvins. Pour un milieu incompressible sans changement d’état, ΔU ≈ m c ΔT.\"},{\"type\":\"note\",\"content\":\"Un transfert cédé par le système est négatif. Employer les kelvins dans la loi des gaz ; un écart de 1 °C vaut néanmoins un écart de 1 K.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Transferts et température d’équilibre",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"L’énergie peut être transférée par conduction, convection ou rayonnement. Pour un système de capacité thermique C soumis à un échange proportionnel à l’écart de température, C dT/dt = −h S (T − T_ext). L’écart décroît exponentiellement, avec τ = C/(hS).\"},{\"type\":\"note\",\"content\":\"Une surface plus réfléchissante absorbe moins de rayonnement solaire à conditions égales. L’albédo et l’effet de serre sont deux phénomènes distincts.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Bilan des transferts",
+          "statement": "Un système reçoit 400 J par transfert thermique et cède 150 J par travail. Calculer ΔU en J, sans variation macroscopique.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "250",
+          "correction": "Avec les transferts reçus positifs, Q = +400 J et W = −150 J. ΔU = 400 − 150 = 250 J.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Avec les transferts reçus positifs, Q = +400 J et W = −150 J.",
+            "ΔU = 400 − 150 = 250 J."
+          ]
+        },
+        {
+          "title": "Pression d’un gaz chauffé",
+          "statement": "Un gaz parfait en quantité fixe est chauffé de 300 K à 450 K dans un récipient rigide. Quel est le rapport p₂/p₁ ?",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1,5",
+          "correction": "n et V sont constants : p est proportionnelle à T. p₂/p₁ = 450/300 = 1,5.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "n et V sont constants : p est proportionnelle à T.",
+            "p₂/p₁ = 450/300 = 1,5."
+          ]
+        },
+        {
+          "title": "Apport thermique à de l’eau",
+          "statement": "On chauffe 0,50 kg d’eau de 10 K sans changement d’état. Prendre c = 4 200 J/(kg·K). Déterminer ΔU en J.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "21000",
+          "correction": "Utiliser ΔU ≈ m c ΔT pour ce liquide. 0,50 × 4 200 × 10 = 21 000 J.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Utiliser ΔU ≈ m c ΔT pour ce liquide.",
+            "0,50 × 4 200 × 10 = 21 000 J."
+          ]
+        },
+        {
+          "title": "Écart à la température ambiante",
+          "statement": "Un corps initialement à 60 °C refroidit dans une pièce à 20 °C. À t = τ, le modèle donne e⁻¹ ≈ 0,37. Estimer T à l’unité, en °C.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "35",
+          "correction": "L’écart initial vaut 60 − 20 = 40 °C. L’écart restant vaut 0,37 × 40 ≈ 14,8 °C ; T ≈ 20 + 14,8 ≈ 35 °C.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "L’écart initial vaut 60 − 20 = 40 °C.",
+            "L’écart restant vaut 0,37 × 40 ≈ 14,8 °C ; T ≈ 20 + 14,8 ≈ 35 °C."
+          ]
+        },
+        {
+          "title": "Estimer l’énergie interne perdue",
+          "statement": "Un liquide de masse 0,40 kg et de capacité thermique massique 2 000 J/(kg·K) refroidit de 15 K. Donner ΔU en J.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "-12000",
+          "correction": "Le refroidissement signifie ΔT = −15 K. ΔU ≈ 0,40 × 2 000 × (−15) = −12 000 J.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Le refroidissement signifie ΔT = −15 K.",
+            "ΔU ≈ 0,40 × 2 000 × (−15) = −12 000 J."
+          ]
+        },
+        {
+          "title": "Passer à un modèle de gaz parfait",
+          "statement": "Quantité fixe, température constante : le volume d’un gaz parfait est réduit de 6,0 L à 2,0 L. Calculer le rapport p₂/p₁.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "3",
+          "correction": "À n et T fixés, pV est constant. p₂/p₁ = V₁/V₂ = 6,0/2,0 = 3.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "À n et T fixés, pV est constant.",
+            "p₂/p₁ = V₁/V₂ = 6,0/2,0 = 3."
+          ]
+        }
+      ],
+      "order_index": 8
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Diffraction, interférences et effet Doppler",
+      "summary": "Associer une observation au bon modèle et chiffrer ses grandeurs caractéristiques.",
+      "lessons": [
+        {
+          "title": "Ouverture et superposition",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Pour une fente de largeur a et aux petits angles, le demi-angle du premier minimum de diffraction vaut θ ≈ λ/a. En interférences, pour deux sources cohérentes en phase, un maximum correspond à δ = kλ et un minimum à δ = (k + ½)λ.\"},{\"type\":\"note\",\"content\":\"Dans le montage usuel à deux fentes séparées de b et à distance D, l’interfrange vaut i = λD/b, sous les approximations du modèle.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Décalage Doppler et niveau sonore",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Une source sonore qui s’approche d’un observateur immobile donne une fréquence reçue plus élevée ; si elle s’éloigne, la fréquence baisse. Le niveau d’intensité sonore est logarithmique : L = 10 log₁₀(I/I₀).\"},{\"type\":\"note\",\"content\":\"Un écart de 10 dB correspond à un facteur 10 d’intensité et pas à une multiplication par 10 du niveau en dB.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Effet d’une fente plus fine",
+          "statement": "À longueur d’onde fixée, la largeur d’une fente est divisée par deux. Comment varie environ le demi-angle de diffraction ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Il est divisé par deux",
+            "Il reste constant",
+            "Il double"
+          ],
+          "correct_answer": "Il double",
+          "correction": "θ ≈ λ/a aux petits angles. Si a est divisée par deux, θ est multiplié par deux.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "θ ≈ λ/a aux petits angles.",
+            "Si a est divisée par deux, θ est multiplié par deux."
+          ]
+        },
+        {
+          "title": "Interférences en opposition",
+          "statement": "Deux sources cohérentes en phase produisent une différence de marche δ = 1,5 λ au point M. Les interférences y sont-elles constructives ou destructives ?",
+          "exercise_type": "mcq",
+          "options": [
+            "destructives",
+            "constructives",
+            "il n’y a jamais d’interférences en ce point"
+          ],
+          "correct_answer": "destructives",
+          "correction": "1,5 est un demi-entier : 1 + ½. Le déphasage de propagation y vaut un multiple impair de π : interférences destructives.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "1,5 est un demi-entier : 1 + ½.",
+            "Le déphasage de propagation y vaut un multiple impair de π : interférences destructives."
+          ]
+        },
+        {
+          "title": "Calculer un interfrange",
+          "statement": "Deux fentes espacées de 0,50 mm sont éclairées à 500 nm. L’écran est à 2,0 m. Calculer i en mm.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "En SI : i = 500 × 10⁻⁹ × 2,0/(0,50 × 10⁻³) = 2,0 × 10⁻³ m. Cela correspond à 2,0 mm.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 3,
+          "steps": [
+            "En SI : i = 500 × 10⁻⁹ × 2,0/(0,50 × 10⁻³) = 2,0 × 10⁻³ m.",
+            "Cela correspond à 2,0 mm."
+          ]
+        },
+        {
+          "title": "Sirène et déplacement",
+          "statement": "Une sirène mobile s’éloigne d’un observateur immobile. La fréquence perçue est-elle plus élevée ou plus basse que celle émise ?",
+          "exercise_type": "mcq",
+          "options": [
+            "plus élevée",
+            "exactement égale",
+            "plus basse"
+          ],
+          "correct_answer": "plus basse",
+          "correction": "Les fronts successifs atteignent l’observateur plus espacés dans le temps. La période reçue est plus longue : la fréquence est plus basse.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 4,
+          "steps": [
+            "Les fronts successifs atteignent l’observateur plus espacés dans le temps.",
+            "La période reçue est plus longue : la fréquence est plus basse."
+          ]
+        },
+        {
+          "title": "Mesurer un écart sonore",
+          "statement": "Deux sons ont des intensités dans un rapport de 100. Calculer l’écart de niveau sonore en dB.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "20",
+          "correction": "ΔL = 10 log₁₀(I₂/I₁). Si I₂/I₁ = 100, ΔL = 10 × 2 = 20 dB.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "ΔL = 10 log₁₀(I₂/I₁).",
+            "Si I₂/I₁ = 100, ΔL = 10 × 2 = 20 dB."
+          ]
+        },
+        {
+          "title": "Comparer deux longueurs d’onde",
+          "statement": "Dans un montage d’interférences inchangé, on remplace une source de 450 nm par une source de 600 nm. Donner le rapport i(600)/i(450) arrondi au centième.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1,33",
+          "correction": "À D et b fixés, i est proportionnel à λ. 600/450 = 1,333…, soit 1,33.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "À D et b fixés, i est proportionnel à λ.",
+            "600/450 = 1,333…, soit 1,33."
+          ]
+        }
+      ],
+      "order_index": 9
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Lunette astronomique et photons",
+      "summary": "Calculer le grossissement d’une lunette et interpréter un effet photoélectrique.",
+      "lessons": [
+        {
+          "title": "Former et observer une image à l’infini",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Dans une lunette afocale, le foyer image de l’objectif coïncide avec le foyer objet de l’oculaire. La lunette d’astronomie modifie l’angle apparent d’un objet très lointain. En valeur absolue, le grossissement vaut f′_objectif/f′_oculaire.\"},{\"type\":\"note\",\"content\":\"Deux lentilles convergentes séparées de la somme des distances focales constituent une lunette afocale dans le modèle de lentille mince.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Photon et effet photoélectrique",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Un photon possède l’énergie E = hν. Dans le modèle photoélectrique à un photon, l’émission n’est possible que si hν atteint le travail d’extraction W. Au-dessus du seuil, E_c,max = hν − W.\"},{\"type\":\"note\",\"content\":\"Augmenter l’intensité lumineuse à fréquence fixée augmente le flux de photons mais pas leur énergie individuelle. Les cellules photovoltaïques convertissent une partie de l’énergie lumineuse en énergie électrique.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Conception d’une lunette",
+          "statement": "L’objectif a une distance focale de 80 cm et l’oculaire de 4,0 cm. Donner la valeur absolue du grossissement.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "20",
+          "correction": "Employer f′_objectif/f′_oculaire dans les mêmes unités. 80/4,0 = 20.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Employer f′_objectif/f′_oculaire dans les mêmes unités.",
+            "80/4,0 = 20."
+          ]
+        },
+        {
+          "title": "Placer les lentilles",
+          "statement": "Deux lentilles convergentes de distances focales 40 cm et 5,0 cm forment une lunette afocale. Calculer leur séparation en cm.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "45",
+          "correction": "Le foyer image de l’objectif doit coïncider avec le foyer objet de l’oculaire. La séparation vaut 40 + 5 = 45 cm.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Le foyer image de l’objectif doit coïncider avec le foyer objet de l’oculaire.",
+            "La séparation vaut 40 + 5 = 45 cm."
+          ]
+        },
+        {
+          "title": "Éclairage sous le seuil",
+          "statement": "L’énergie de chaque photon vaut 2,0 eV et le travail d’extraction est de 3,0 eV. Un faisceau plus intense à la même fréquence déclenche-t-il l’émission selon le modèle à un photon ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Oui, chaque photon devient plus énergétique",
+            "Oui, le travail d’extraction devient nul",
+            "Non"
+          ],
+          "correct_answer": "Non",
+          "correction": "Chaque photon apporte toujours 2,0 eV. C’est inférieur à 3,0 eV : augmenter le nombre de photons ne change pas l’énergie disponible par événement.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Chaque photon apporte toujours 2,0 eV.",
+            "C’est inférieur à 3,0 eV : augmenter le nombre de photons ne change pas l’énergie disponible par événement."
+          ]
+        },
+        {
+          "title": "Énergie cinétique maximale",
+          "statement": "Des photons de 4,3 eV éclairent un métal de travail d’extraction 2,3 eV. Déterminer E_c,max en eV.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "Un photon fournit 4,3 eV, et libérer l’électron coûte 2,3 eV. E_c,max = 4,3 − 2,3 = 2,0 eV.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "Un photon fournit 4,3 eV, et libérer l’électron coûte 2,3 eV.",
+            "E_c,max = 4,3 − 2,3 = 2,0 eV."
+          ]
+        },
+        {
+          "title": "Trouver une fréquence seuil",
+          "statement": "Un matériau a un travail d’extraction de 3,3 × 10⁻¹⁹ J. Avec h ≈ 6,6 × 10⁻³⁴ J·s, calculer la fréquence seuil en hertz. La notation scientifique type 1e4 est acceptée.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "5e14",
+          "correction": "Au seuil hν = W, donc ν = W/h. ν ≈ (3,3/6,6) × 10¹⁵ = 5,0 × 10¹⁴ Hz.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 5,
+          "steps": [
+            "Au seuil hν = W, donc ν = W/h.",
+            "ν ≈ (3,3/6,6) × 10¹⁵ = 5,0 × 10¹⁴ Hz."
+          ]
+        },
+        {
+          "title": "Comparer deux oculaires",
+          "statement": "Avec le même objectif, on remplace un oculaire de focale 20 mm par un oculaire de 10 mm. Comment varie le grossissement en valeur absolue ?",
+          "exercise_type": "mcq",
+          "options": [
+            "Il est divisé par deux",
+            "Il reste constant",
+            "Il double"
+          ],
+          "correct_answer": "Il double",
+          "correction": "Le grossissement vaut f′_objectif/f′_oculaire. Le dénominateur est divisé par deux, donc le grossissement double.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 6,
+          "steps": [
+            "Le grossissement vaut f′_objectif/f′_oculaire.",
+            "Le dénominateur est divisé par deux, donc le grossissement double."
+          ]
+        }
+      ],
+      "order_index": 10
+    },
+    {
+      "subject": "physique-chimie",
+      "level": "tle",
+      "title": "Condensateurs et circuits RC",
+      "summary": "Lire une charge ou une décharge et relier le temps caractéristique aux composants.",
+      "lessons": [
+        {
+          "title": "Charge, tension et courant",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Pour le condensateur idéal, q = C u_C suivant la convention choisie. En convention récepteur, i = C du_C/dt. Dans un circuit série RC alimenté par une source constante E, la loi des mailles donne RC du_C/dt + u_C = E.\"},{\"type\":\"note\",\"content\":\"La tension aux bornes d’un condensateur ne saute pas si le courant reste fini. En régime permanent de charge, u_C = E et le courant est nul.\"}]",
+          "order_index": 1
+        },
+        {
+          "title": "Solutions temporelles et temps caractéristique",
+          "body": "@@studysprint-blocks@@[{\"type\":\"paragraph\",\"content\":\"Avec u_C(0) = 0, u_C(t) = E[1 − e^(−t/τ)] et τ = RC. En décharge, u_C(t) = u_C(0)e^(−t/τ).\"},{\"type\":\"note\",\"content\":\"À t = τ, la charge atteint environ 63 % de sa valeur finale ; en décharge, il reste environ 37 % de la tension initiale.\"}]",
+          "order_index": 2
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Associer une charge électrique",
+          "statement": "Un condensateur de 2,0 μF est sous une tension de 5,0 V. Donner q en microcoulombs.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "10",
+          "correction": "Utiliser q = C u_C. 2,0 μF × 5,0 V = 10 μC.",
+          "difficulty": 1,
+          "points": 10,
+          "order_index": 1,
+          "steps": [
+            "Utiliser q = C u_C.",
+            "2,0 μF × 5,0 V = 10 μC."
+          ]
+        },
+        {
+          "title": "Calculer une constante de temps",
+          "statement": "Le circuit contient R = 2,0 kΩ et C = 500 μF. Calculer τ en secondes.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "1",
+          "correction": "Convertir R = 2 000 Ω et C = 0,000500 F. τ = 2 000 × 0,000500 = 1,0 s.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 2,
+          "steps": [
+            "Convertir R = 2 000 Ω et C = 0,000500 F.",
+            "τ = 2 000 × 0,000500 = 1,0 s."
+          ]
+        },
+        {
+          "title": "Lire une courbe de décharge",
+          "statement": "Après quelle durée la tension du condensateur est-elle voisine de 37 % de sa valeur initiale, d’après la courbe fournie ? Répondre en secondes.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "2",
+          "correction": "Le niveau cherché est environ 0,37 × 10 = 3,7 V. Sur la courbe, il est atteint vers 2 s : c’est τ.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 3,
+          "steps": [
+            "Le niveau cherché est environ 0,37 × 10 = 3,7 V.",
+            "Sur la courbe, il est atteint vers 2 s : c’est τ."
+          ],
+          "diagram": {
+            "type": "seconde_visual",
+            "kind": "graph",
+            "xMin": 0,
+            "xMax": 8,
+            "yMin": 0,
+            "yMax": 12,
+            "points": [
+              [
+                0,
+                10
+              ],
+              [
+                0.5,
+                7.79
+              ],
+              [
+                1,
+                6.07
+              ],
+              [
+                1.5,
+                4.72
+              ],
+              [
+                2,
+                3.68
+              ],
+              [
+                2.5,
+                2.87
+              ],
+              [
+                3,
+                2.23
+              ],
+              [
+                3.5,
+                1.74
+              ],
+              [
+                4,
+                1.35
+              ],
+              [
+                4.5,
+                1.05
+              ],
+              [
+                5,
+                0.82
+              ],
+              [
+                5.5,
+                0.64
+              ],
+              [
+                6,
+                0.5
+              ],
+              [
+                6.5,
+                0.39
+              ],
+              [
+                7,
+                0.3
+              ],
+              [
+                7.5,
+                0.24
+              ],
+              [
+                8,
+                0.18
+              ]
+            ],
+            "caption": "Décharge d’un condensateur initialement sous 10 V.",
+            "xLabel": "t (s)",
+            "yLabel": "uC (V)"
+          }
+        },
+        {
+          "title": "Régime permanent",
+          "statement": "Dans le circuit série RC alimenté en continu, que deviennent u_C et le courant après une durée très grande devant τ ?",
+          "exercise_type": "mcq",
+          "options": [
+            "u_C tend vers zéro et le courant vers E/R",
+            "u_C tend vers E et le courant tend vers zéro",
+            "u_C et le courant croissent sans limite"
+          ],
+          "correct_answer": "u_C tend vers E et le courant tend vers zéro",
+          "correction": "La tension ne varie pratiquement plus. i = C du_C/dt tend donc vers zéro et la loi des mailles impose u_C ≈ E.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 4,
+          "steps": [
+            "La tension ne varie pratiquement plus.",
+            "i = C du_C/dt tend donc vers zéro et la loi des mailles impose u_C ≈ E."
+          ]
+        },
+        {
+          "title": "Courant juste après la fermeture",
+          "statement": "Une source idéale de 6,0 V alimente R = 1,5 kΩ et C initialement déchargé, montés en série. Calculer le courant initial en mA.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "4",
+          "correction": "Au départ u_C(0) = 0 V, donc la résistance porte 6,0 V. i(0) = 6,0/1 500 = 0,0040 A, soit 4,0 mA.",
+          "difficulty": 2,
+          "points": 15,
+          "order_index": 5,
+          "steps": [
+            "Au départ u_C(0) = 0 V, donc la résistance porte 6,0 V.",
+            "i(0) = 6,0/1 500 = 0,0040 A, soit 4,0 mA."
+          ]
+        },
+        {
+          "title": "Tension à une constante de temps",
+          "statement": "Un condensateur initialement déchargé se charge vers 12 V. Estimer u_C à t = τ, au dixième de volt, sachant que 1 − e⁻¹ ≈ 0,632.",
+          "exercise_type": "text",
+          "options": [],
+          "correct_answer": "7,6",
+          "correction": "À t = τ, utiliser u_C = 12 × (1 − e⁻¹). 12 × 0,632 = 7,584 V, arrondi à 7,6 V.",
+          "difficulty": 3,
+          "points": 20,
+          "order_index": 6,
+          "steps": [
+            "À t = τ, utiliser u_C = 12 × (1 − e⁻¹).",
+            "12 × 0,632 = 7,584 V, arrondi à 7,6 V."
+          ]
+        }
+      ],
+      "order_index": 11
+    }
+  ]
+}

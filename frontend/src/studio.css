@@ -615,3 +615,6 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 .seconde-table th { background: var(--surface-2); }
 .seconde-preview-options { padding-inline-start: 1.4rem; }
 .seconde-preview-options p { margin-block: 4px; }
+
+.parcours-track-links a { text-align: center; }
+.parcours-subject[id] { scroll-margin-top: 6rem; }

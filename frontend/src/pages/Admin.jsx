@@ -1,3 +1,4 @@
+import { levels as schoolLevels, levelLabel } from '../schoolLevels';
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   AlignLeft,
@@ -31,7 +32,7 @@ import {
 } from '../contentFormat';
 import { LessonContent, RichText } from '../components/RichContent';
 
-const levels = ['6e', '5e', '4e', '3e', '2nde', '1re', 'Terminale'];
+const levels = schoolLevels;
 const emptyChapter = { subject_id: '', level: '3e', title: '', summary: '', order_index: 0 };
 const emptyLesson = { chapter_id: '', title: '', body: '', blocks: emptyLessonBlocks(), order_index: 0 };
 const emptyExercise = {
@@ -397,7 +398,7 @@ export default function Admin() {
           </select>
           <select value={levelFilter} onChange={(e) => setLevelFilter(e.target.value)}>
             <option value="all">Tous les niveaux</option>
-            {levels.map((level) => <option key={level}>{level}</option>)}
+            {levels.map((level) => <option key={level} value={level}>{levelLabel(level)}</option>)}
           </select>
           {tab !== 'chapters' && (
             <select value={chapterFilter} onChange={(e) => setChapterFilter(e.target.value)}>
@@ -500,7 +501,7 @@ export default function Admin() {
                     </select>
                   </label>
                   <label>Niveau
-                    <select value={form.level} onChange={(e) => setForm({ ...form, level: e.target.value })}>{levels.map((level) => <option key={level}>{level}</option>)}</select>
+                    <select value={form.level} onChange={(e) => setForm({ ...form, level: e.target.value })}>{levels.map((level) => <option key={level} value={level}>{levelLabel(level)}</option>)}</select>
                   </label>
                 </div>
                 <label>Titre<input value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} required /></label>

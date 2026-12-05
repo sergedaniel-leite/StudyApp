@@ -1,4 +1,4 @@
-import { levelPath, levelLabel } from '../schoolLevels';
+import { levelPath, levelLabel, trackLabel } from '../schoolLevels';
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
@@ -25,8 +25,8 @@ export default function PublicExercisesChapter() {
       if (!current) return;
       setResult({ id, chapter });
       setPageSeo({
-        title: `${chapter.title} ${chapter.level} : exercices corrigés gratuits | ExoDéclic`,
-        description: `Exercices corrigés gratuits sur ${chapter.title} en ${chapter.level}. Entraîne-toi en ${chapter.subject.name} avec ExoDéclic.`,
+        title: `${chapter.title} ${levelLabel(chapter.level)} : exercices corrigés gratuits | ExoDéclic`,
+        description: `Exercices corrigés gratuits sur ${chapter.title} en ${levelLabel(chapter.level)}. Entraîne-toi en ${chapter.subject.name} avec ExoDéclic.`,
         pathname: `/decouvrir/exercices/${id}`,
       });
     }).catch(() => { if (current) setResult({ id, error: true }); });
@@ -52,8 +52,8 @@ export default function PublicExercisesChapter() {
           : !data ? <p role="status">Chargement des exercices…</p> : (
             <>
               <header className="cahier-exercise-intro parcours-hero">
-                <p className="cahier-eyebrow">{data.subject.name} / {data.level}</p>
-                <h1><span className="cahier-highlight">Exercices corrigés : {data.title} · {data.level}</span></h1>
+                <p className="cahier-eyebrow">{data.subject.name} / {levelLabel(data.level)}{data.track ? ` · ${trackLabel(data.track)}` : ''}</p>
+                <h1><span className="cahier-highlight">Exercices corrigés : {data.title} · {levelLabel(data.level)}</span></h1>
                 <p className="cahier-lead">{data.summary}</p>
                 <nav className="parcours-chapter-steps" aria-label="Étapes du chapitre">
                   <Link to={`/decouvrir/cours/${data.id}`}><span>1</span><strong>Comprendre</strong><small>Revoir le cours</small></Link>

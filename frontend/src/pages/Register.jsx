@@ -52,7 +52,7 @@ export default function Register() {
         <form className="auth-card" onSubmit={submit} onFocus={() => { if (!startedTracked) { trackEvent('sign_up_started'); setStartedTracked(true); } }}>
           <StudioBrand className="auth-brand" />
           <h2>Créer mon compte</h2>
-          <p className="muted">ExoDéclic accueille les élèves de la 6e à la seconde générale et technologique.</p>
+          <p className="muted">ExoDéclic accueille les élèves de la 6e à la terminale.</p>
           {error && <div className="alert error">{error}</div>}
           <div className="form-grid">
             <label>Prénom<input required value={form.first_name} onChange={(e) => setForm({ ...form, first_name: e.target.value })} placeholder="Daniel" /></label>

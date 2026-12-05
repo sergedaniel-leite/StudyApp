@@ -33,7 +33,8 @@ from .schemas import (
 )
 from .security import create_session, delete_current_session, get_current_user, hash_password, verify_password
 from .seed import seed
-from .public_seo import COLLEGE_LEVELS, SECONDE_PATH, document_context, public_exercise_hint, render_index
+from .lycee import LYCEE_LEVELS, chapter_track
+from .public_seo import COLLEGE_LEVELS, document_context, public_exercise_hint, render_index
 
 ALLOWED_SUBJECT_SLUGS = ("mathematiques", "physique-chimie")
 
@@ -261,12 +262,14 @@ def public_catalog(db: Session = Depends(get_db)):
         for Model in (Lesson, Exercise)
     }
     by_subject = {subject.id: [] for subject in subjects}
+    slugs = {subject.id: subject.slug for subject in subjects}
     for chapter in chapters:
         by_subject[chapter.subject_id].append({
             "id": chapter.id,
             "title": chapter.title,
             "summary": chapter.summary,
             "level": chapter.level,
+            "track": chapter_track(chapter, slugs[chapter.subject_id]),
             "lesson_count": counts[Lesson].get(chapter.id, 0),
             "exercise_count": counts[Exercise].get(chapter.id, 0),
         })
@@ -295,6 +298,7 @@ def public_chapter(chapter_id: int, db: Session = Depends(get_db)):
         "title": chapter.title,
         "summary": chapter.summary,
         "level": chapter.level,
+        "track": chapter_track(chapter, subject.slug),
         "subject": {"id": subject.id, "name": subject.name, "emoji": subject.emoji, "slug": subject.slug},
         "lessons": [{"id": lesson.id, "title": lesson.title, "body": lesson.body} for lesson in lessons],
         "exercise_count": db.query(Exercise).filter(Exercise.chapter_id == chapter_id).count(),
@@ -325,7 +329,7 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
         if isinstance(diagram, dict) and diagram.get("type") in ("function_graph", "seconde_visual"):
             hints = json.loads(guide.hints_json or "[]")
             context.update(diagram=diagram, hint=hints[0] if hints else context["hint"])
-        if chapter.level == "2nde":
+        if chapter.level in LYCEE_LEVELS:
             if guide:
                 context["steps"] = json.loads(guide.steps_json or "[]")
             if exercise.exercise_type == "mcq":
@@ -334,6 +338,7 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
 
     return {
         "id": chapter.id, "title": chapter.title, "summary": chapter.summary, "level": chapter.level,
+        "track": chapter_track(chapter, subject.slug),
         "subject": {"id": subject.id, "name": subject.name, "emoji": subject.emoji, "slug": subject.slug},
         "exercises": [
             {
@@ -362,7 +367,7 @@ def sitemap_xml(db: Session = Depends(get_db)):
         if subject_ids else []
     )
     urls = [f"{base}/", f"{base}/decouvrir/cours", f"{base}/decouvrir/exercices", f"{base}/confidentialite"]
-    urls += [f"{base}/college/{level}" for level in COLLEGE_LEVELS] + [f"{base}{SECONDE_PATH}"]
+    urls += [f"{base}/college/{level}" for level in COLLEGE_LEVELS] + [f"{base}/lycee/{slug}" for slug in LYCEE_LEVELS.values()]
     urls += [f"{base}/decouvrir/cours/{chapter.id}" for chapter in chapters]
     exercise_chapters = {row[0] for row in db.query(Exercise.chapter_id).distinct()}
     urls += [f"{base}/decouvrir/exercices/{chapter.id}" for chapter in chapters if chapter.id in exercise_chapters]
@@ -793,6 +798,7 @@ def catalog(db: Session = Depends(get_db), user: User = Depends(get_current_user
                     "title": c.title,
                     "summary": c.summary,
                     "level": c.level,
+                    "track": chapter_track(c, subject.slug),
                     "progress": progress_for_chapter(db, user.id, c.id),
                 }
                 for c in chapters
@@ -837,7 +843,7 @@ def exercise_library(db: Session = Depends(get_db), user: User = Depends(get_cur
             "points": exercise.points,
             "order_index": exercise.order_index,
             "status": status,
-            "chapter": {"id": chapter.id, "title": chapter.title},
+            "chapter": {"id": chapter.id, "title": chapter.title, "track": chapter_track(chapter, subject.slug)},
             "subject": {"id": subject.id, "name": subject.name, "slug": subject.slug, "emoji": subject.emoji},
         })
     return result
@@ -979,6 +985,7 @@ def chapter_detail(chapter_id: int, db: Session = Depends(get_db), user: User = 
         "title": chapter.title,
         "summary": chapter.summary,
         "level": chapter.level,
+        "track": chapter_track(chapter, subject.slug),
         "subject": {"id": subject.id, "name": subject.name, "emoji": subject.emoji, "slug": subject.slug},
         "lessons": [{"id": l.id, "title": l.title, "body": l.body} for l in lessons],
         "exercises": exercise_rows,

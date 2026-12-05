@@ -3,7 +3,7 @@ import { ChevronRight, Search } from 'lucide-react';
 import ChapterLoading from './ChapterLoading';
 import { Link } from 'react-router-dom';
 
-import { levels, levelLabel } from '../schoolLevels';
+import { levels, levelLabel, trackLabel } from '../schoolLevels';
 const simplify = (value) => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 export default function StudioCatalog({
@@ -13,14 +13,19 @@ export default function StudioCatalog({
   const [level, setLevel] = useState(initialLevel);
   const [subject, setSubject] = useState(requestedSubject || 'mathematiques');
   const [query, setQuery] = useState('');
+  const [track, setTrack] = useState('');
+  useEffect(() => { setTrack(''); }, [subject, level]);
 
   useEffect(() => { setLevel(initialLevel); }, [initialLevel]);
   useEffect(() => { if (requestedSubject) setSubject(requestedSubject); }, [requestedSubject]);
 
   const subjectData = data?.find((item) => item.slug === subject);
   const search = simplify(query.trim());
-  const rows = (subjectData?.chapters ?? [])
+  const visibleRows = (subjectData?.chapters ?? [])
     .filter((chapter) => (!publicView || level === 'all' || chapter.level === level) && (!practice || chapter.exercise_count > 0))
+    ;
+  const tracks = [...new Set(visibleRows.map(chapter => chapter.track).filter(Boolean))];
+  const rows = visibleRows.filter(chapter => !track || chapter.track === track)
     .filter((chapter) => !search || simplify(`${chapter.title} ${chapter.summary}`).includes(search));
 
   return (
@@ -37,6 +42,12 @@ export default function StudioCatalog({
           </select>
         </label>}
       </div>
+      {tracks.length > 1 && <label className="studio-level">Parcours
+        <select value={track} onChange={(event) => setTrack(event.target.value)}>
+          <option value="">Tous les parcours</option>
+          {tracks.map(item => <option key={item} value={item}>{trackLabel(item)}</option>)}
+        </select>
+      </label>}
       <label className="studio-search">
         <Search size={20} aria-hidden="true" />
         <input aria-label="Rechercher un chapitre" placeholder="Rechercher un chapitre" value={query} onChange={(event) => setQuery(event.target.value)} />
@@ -51,6 +62,7 @@ export default function StudioCatalog({
               <span className="studio-chapter-copy">
                 <strong>{chapter.title}</strong>
                 <span>{chapter.summary}</span>
+                {chapter.track && <small>{trackLabel(chapter.track)}</small>}
                 {chapter.progress
                   ? <small>{chapter.progress.percent} % maîtrisé · {chapter.progress.total} exercices</small>
                   : <small>{level === 'all' ? `${chapter.level} · ` : ''}{practice ? `${Math.min(5, chapter.exercise_count)} exercices publics` : `${chapter.lesson_count} fiches`}</small>}

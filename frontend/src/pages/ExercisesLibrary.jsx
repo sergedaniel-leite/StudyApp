@@ -1,3 +1,4 @@
+import { trackLabel } from '../schoolLevels';
 import { RichText } from '../components/RichContent';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, CheckCircle2, Dumbbell, Filter, RotateCcw, Search, Target, XCircle } from 'lucide-react';
@@ -17,7 +18,7 @@ const statusLabels = {
 export default function ExercisesLibrary() {
   const [data, setData] = useState(null);
   const [query, setQuery] = useState('');
-  const [filters, setFilters] = useState({ subject: 'all', chapter: 'all', difficulty: 'all', status: 'all' });
+  const [filters, setFilters] = useState({ subject: 'all', chapter: 'all', track: '', difficulty: 'all', status: 'all' });
 
   useEffect(() => {
     api('/exercise-library').then(setData);
@@ -30,14 +31,19 @@ export default function ExercisesLibrary() {
     return [...seen.values()];
   }, [data]);
 
+  const tracks = [...new Set((data ?? [])
+    .filter(exercise => filters.subject === 'all' || exercise.subject.slug === filters.subject)
+    .map(exercise => exercise.chapter.track).filter(Boolean))];
+
   const chapters = useMemo(() => {
     if (!data) return [];
     const seen = new Map();
     data
       .filter((exercise) => filters.subject === 'all' || exercise.subject.slug === filters.subject)
+      .filter((exercise) => !filters.track || exercise.chapter.track === filters.track)
       .forEach((exercise) => seen.set(exercise.chapter.id, exercise.chapter));
     return [...seen.values()];
-  }, [data, filters.subject]);
+  }, [data, filters.subject, filters.track]);
 
   const filtered = useMemo(() => {
     if (!data) return [];
@@ -45,6 +51,7 @@ export default function ExercisesLibrary() {
     return data.filter((exercise) => {
       if (search && !searchable(`${exercise.title} ${exercise.chapter.title}`).includes(search)) return false;
       if (filters.subject !== 'all' && exercise.subject.slug !== filters.subject) return false;
+      if (filters.track && exercise.chapter.track !== filters.track) return false;
       if (filters.chapter !== 'all' && String(exercise.chapter.id) !== String(filters.chapter)) return false;
       if (filters.difficulty !== 'all' && String(exercise.difficulty) !== String(filters.difficulty)) return false;
       if (filters.status !== 'all' && exercise.status !== filters.status) return false;
@@ -64,7 +71,7 @@ export default function ExercisesLibrary() {
 
   const reset = () => {
     setQuery('');
-    setFilters({ subject: 'all', chapter: 'all', difficulty: 'all', status: 'all' });
+    setFilters({ subject: 'all', chapter: 'all', track: '', difficulty: 'all', status: 'all' });
   };
 
   return (
@@ -86,11 +93,17 @@ export default function ExercisesLibrary() {
         <div className="filter-title"><Filter size={18} /><strong>Filtres</strong><span>{filtered.length} exercice{filtered.length > 1 ? 's' : ''}</span></div>
         <div className="filter-grid">
           <label>Matière
-            <select value={filters.subject} onChange={(e) => setFilters({ ...filters, subject: e.target.value, chapter: 'all' })}>
+            <select value={filters.subject} onChange={(e) => setFilters({ ...filters, subject: e.target.value, chapter: 'all', track: '' })}>
               <option value="all">Toutes</option>
               {subjects.map((subject) => <option value={subject.slug} key={subject.slug}>{subject.name}</option>)}
             </select>
           </label>
+          {tracks.length > 1 && <label>Parcours
+            <select value={filters.track} onChange={(e) => setFilters({ ...filters, track: e.target.value, chapter: 'all' })}>
+              <option value="">Tous les parcours</option>
+              {tracks.map(track => <option value={track} key={track}>{trackLabel(track)}</option>)}
+            </select>
+          </label>}
           <label>Chapitre
             <select value={filters.chapter} onChange={(e) => setFilters({ ...filters, chapter: e.target.value })}>
               <option value="all">Tous</option>
