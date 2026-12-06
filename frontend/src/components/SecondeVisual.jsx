@@ -70,7 +70,7 @@ export default function SecondeVisual({ diagram }) {
   const { kind, headers, rows, caption, variant } = diagram;
   if (!['graph', 'table', 'optics', 'circuit'].includes(kind)) return null;
   if (kind === 'table' && (!Array.isArray(headers) || !Array.isArray(rows))) return null;
-  return <figure className="seconde-visual">
+  return <figure className="seconde-visual" data-visual-kind={kind}>
     {kind === 'graph' ? <Graph diagram={diagram} />
       : kind === 'table' ? <DataTable headers={headers} rows={rows} />
       : <Schematic kind={kind} variant={variant} />}

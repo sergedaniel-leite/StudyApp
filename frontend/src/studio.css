@@ -618,3 +618,52 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 
 .parcours-track-links a { text-align: center; }
 .parcours-subject[id] { scroll-margin-top: 6rem; }
+
+/* Atelier scientifique : réserver le papier quadrillé aux supports visuels. */
+:root {
+  --atelier-paper: #edf5fd;
+  --atelier-grid: #dce8f4;
+  --atelier-edge: #b7cde4;
+  --atelier-axis-grid: #9eb4c9;
+}
+:root[data-theme='dark'] {
+  --atelier-paper: #1b2533;
+  --atelier-grid: #243246;
+  --atelier-edge: #526981;
+  --atelier-axis-grid: #61778c;
+}
+
+/* Les graphiques ont déjà un repère gradué : ne pas superposer deux grilles. */
+:where(.formula-block, .display-math, .exercise-visual, .function-graph, .seconde-visual[data-visual-kind]:not([data-visual-kind='table'])) {
+  --atelier-ruling: linear-gradient(var(--atelier-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--atelier-grid) 1px, transparent 1px);
+}
+:is(.formula-block, .display-math, .exercise-visual, .function-graph, .seconde-visual[data-visual-kind]:not([data-visual-kind='table'])) {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  background-color: var(--atelier-paper);
+  border: 1px solid var(--atelier-edge);
+  border-radius: 10px;
+}
+:is(.formula-block, .display-math, .exercise-visual, .seconde-visual[data-visual-kind='optics'], .seconde-visual[data-visual-kind='circuit']) {
+  background-image: var(--atelier-ruling);
+  background-size: 16px 16px;
+  background-position: center;
+}
+:is(.formula-block, .display-math) {
+  padding: clamp(8px, 2vw, 14px);
+}
+.function-graph .function-graph-grid,
+.seconde-visual[data-visual-kind='graph'] .seconde-grid {
+  stroke: var(--atelier-axis-grid);
+}
+.seconde-visual[data-visual-kind='circuit'] .seconde-grid {
+  stroke: var(--text);
+}
+.correction-step .lesson-content > .formula-block {
+  padding: 5px clamp(4px, 1.5vw, 9px);
+  background-color: var(--atelier-paper);
+  background-image: var(--atelier-ruling);
+  border: 1px solid var(--atelier-edge);
+}
