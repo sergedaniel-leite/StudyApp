@@ -18,6 +18,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from .config import settings
 from .content_pack import install_default_content_packs
+from .fractions_5e_check import SKILLS as FRACTIONS_CHECK_SKILLS, is_fractions_chapter, select_questions as select_fractions_check
 from .v10_hints import upgrade_existing_hints, contextual_hints
 from .db import Base, SessionLocal, engine, get_db
 from .models import Attempt, Chapter, Exercise, ExerciseGuide, Feedback, Lesson, Subject, User
@@ -989,6 +990,7 @@ def chapter_detail(chapter_id: int, db: Session = Depends(get_db), user: User = 
         "subject": {"id": subject.id, "name": subject.name, "emoji": subject.emoji, "slug": subject.slug},
         "lessons": [{"id": l.id, "title": l.title, "body": l.body} for l in lessons],
         "exercises": exercise_rows,
+        "mini_check_available": bool(select_fractions_check(chapter, subject, exercises)),
         "progress": progress_for_chapter(db, user.id, chapter_id),
     }
 
@@ -1059,6 +1061,55 @@ def exercise_solution(db: Session, exercise: Exercise):
         "steps": json.loads(guide.steps_json or "[]") if guide else [],
         "method": guide.method if guide else "",
     }
+
+
+class MiniCheckAnswers(BaseModel):
+    answers: list[str] = Field(min_length=5, max_length=5)
+
+    @field_validator("answers")
+    @classmethod
+    def limit_answers(cls, value: list[str]) -> list[str]:
+        if any(len(answer) > 120 for answer in value):
+            raise ValueError("Réponse trop longue")
+        return value
+
+
+def fractions_check_questions(chapter_id: int, db: Session):
+    chapter = db.get(Chapter, chapter_id)
+    subject = db.get(Subject, chapter.subject_id) if chapter else None
+    if is_fractions_chapter(chapter, subject):
+        rows = db.query(Exercise).filter_by(chapter_id=chapter.id).order_by(Exercise.id).all()
+        questions = select_fractions_check(chapter, subject, rows)
+        if questions:
+            return questions
+    raise HTTPException(404, "Mini-contrôle indisponible pour ce chapitre")
+
+
+@app.get("/api/chapters/{chapter_id}/mini-check")
+def get_mini_check(chapter_id: int, db: Session = Depends(get_db), user: User = Depends(get_current_user)):
+    questions = fractions_check_questions(chapter_id, db)
+    return {"questions": [{"id": item.id, "statement": item.statement} for item in questions]}
+
+
+@app.post("/api/chapters/{chapter_id}/mini-check")
+def submit_mini_check(chapter_id: int, payload: MiniCheckAnswers, db: Session = Depends(get_db),
+                      user: User = Depends(get_current_user)):
+    questions = fractions_check_questions(chapter_id, db)
+    results = []
+    for question, answer, skill in zip(questions, payload.answers, FRACTIONS_CHECK_SKILLS, strict=True):
+        # Permit typed spaces around the fraction bar without relaxing the required form.
+        canonical_answer = "/".join(part.strip() for part in answer.strip().replace("⁄", "/").split("/"))
+        results.append({
+            "id": question.id,
+            "statement": question.statement,
+            "answer": answer.strip(),
+            "correct": bool(canonical_answer) and answers_match(
+                canonical_answer, question.correct_answer, question.exercise_type,
+            ),
+            "skill": skill,
+            **exercise_solution(db, question),
+        })
+    return {"score": sum(item["correct"] for item in results), "results": results}
 
 
 @app.post("/api/exercises/{exercise_id}/answer")

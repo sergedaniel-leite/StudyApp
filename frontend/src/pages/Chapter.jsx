@@ -6,6 +6,7 @@ import {
   BookOpenCheck,
   CheckCircle2,
   CircleDashed,
+  ClipboardCheck,
   Dumbbell,
   Gauge,
   RotateCcw,
@@ -123,6 +124,11 @@ export default function Chapter() {
           <a href="#course-zone"><span>1</span><strong>Comprendre</strong><small>Lire le cours</small></a>
           <a href="#exercise-zone"><span>2</span><strong>S’entraîner</strong><small>Faire les exercices</small></a>
         </nav>
+        {data.mini_check_available && (
+          <Link className="primary mini-check-entry" to={'/chapitre/' + data.id + '/mini-controle'}>
+            <ClipboardCheck size={18} aria-hidden="true" /> Lancer le mini-contrôle
+          </Link>
+        )}
       </header>
 
       <div className="chapter-layout">
