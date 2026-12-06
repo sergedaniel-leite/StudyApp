@@ -10,7 +10,6 @@ import Catalog from './pages/Catalog';
 import ExercisesLibrary from './pages/ExercisesLibrary';
 import DailySession from './pages/DailySession';
 import Chapter from './pages/Chapter';
-import MiniCheck from './pages/MiniCheck';
 import Exercise from './pages/Exercise';
 import ExerciseCorrection from './pages/ExerciseCorrection';
 import SessionRecap from './pages/SessionRecap';
@@ -110,7 +109,6 @@ export default function App() {
             <Route path="/exercices" element={<ExercisesLibrary />} />
             <Route path="/seance" element={<DailySession />} />
             <Route path="/chapitre/:id" element={<Chapter />} />
-            <Route path="/chapitre/:id/mini-controle" element={<MiniCheck />} />
             <Route path="/exercice/:id" element={<Exercise />} />
             <Route path="/exercice/:id/correction" element={<ExerciseCorrection />} />
             <Route path="/seance/bilan" element={<SessionRecap />} />
