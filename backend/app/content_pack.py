@@ -174,6 +174,7 @@ def install_content_pack(db: Session, filename: str) -> dict:
 
 
 def install_default_content_packs(db: Session) -> list[dict]:
+    from .fractions_5e_patch import apply_fractions_5e_patch
     from .quality_patch import apply_quality_patch
     from .math_patch import apply_math_patch
     from .lycee import LYCEE_PACKS
@@ -184,4 +185,5 @@ def install_default_content_packs(db: Session) -> list[dict]:
     results.append(install_content_pack(db, "seconde_maths.json"))
     results.append(install_content_pack(db, "seconde_physique.json"))
     results.extend(install_content_pack(db, filename) for filename in LYCEE_PACKS)
+    results.append(apply_fractions_5e_patch(db))
     return results
