@@ -8,7 +8,7 @@ from pathlib import Path
 from datetime import date, datetime, time, timedelta
 from decimal import Decimal, InvalidOperation
 
-from fastapi import Depends, FastAPI, HTTPException, Request, Response
+from fastapi import BackgroundTasks, Depends, FastAPI, HTTPException, Request, Response
 from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
@@ -33,6 +33,7 @@ from .schemas import (
 )
 from .security import create_session, delete_current_session, get_current_user, hash_password, verify_password
 from .seed import seed
+from .signup_alert import send_signup_alert, signup_alert_enabled
 from .lycee import LYCEE_LEVELS, chapter_track
 from .public_seo import COLLEGE_LEVELS, document_context, public_exercise_hint, render_index
 
@@ -721,7 +722,8 @@ def admin_delete_exercise(exercise_id: int, db: Session = Depends(get_db), _: Us
 
 
 @app.post("/api/auth/register")
-def register(payload: RegisterIn, response: Response, db: Session = Depends(get_db)):
+def register(payload: RegisterIn, response: Response, background_tasks: BackgroundTasks,
+             db: Session = Depends(get_db)):
     email = payload.email.lower().strip()
     if db.query(User).filter(User.email == email).first():
         raise HTTPException(409, "Un compte existe déjà avec cet email")
@@ -737,6 +739,8 @@ def register(payload: RegisterIn, response: Response, db: Session = Depends(get_
     db.commit()
     db.refresh(user)
     create_session(db, user, response)
+    if signup_alert_enabled():
+        background_tasks.add_task(send_signup_alert)
     return user_dict(user)
 
 

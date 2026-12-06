@@ -1,3 +1,4 @@
+from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -12,6 +13,9 @@ class Settings(BaseSettings):
     admin_email: str = "admin@studysprint.fr"
     admin_password: str = "Admin123!"
     static_dir: str = ""
+    resend_api_key: SecretStr | None = None
+    signup_alert_from: str = ""
+    signup_alert_to: str = ""
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 

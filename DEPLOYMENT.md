@@ -213,3 +213,19 @@ Dans Google Analytics :
 4. Ne transmettez jamais email, prénom, réponses d'exercices ou identifiant interne dans les événements Analytics.
 
 Avant une communication publique large, complétez la page `/confidentialite` avec l'identité de l'éditeur et une adresse de contact RGPD.
+
+### Alerte privée de nouvelle inscription (facultative)
+
+Sans configuration, aucun mail n'est envoyé. Pour activer l'envoi via l'API
+HTTPS de Resend, renseigner dans les variables d'environnement du service
+Render :
+
+- RESEND_API_KEY : clé d'envoi uniquement, à conserver dans Render.
+- SIGNUP_ALERT_FROM : expéditeur autorisé pour le compte Resend.
+- SIGNUP_ALERT_TO : adresse de l'administrateur qui reçoit l'alerte.
+
+Le sujet est « ExoDéclic : nouvelle inscription ». Aucun nom, e-mail, niveau
+ou identifiant d'élève n'est transmis. L'envoi a lieu en tâche de fond après
+création du compte ; un échec est signalé sans données personnelles dans
+les logs et ne remet pas en cause l'inscription. Il n'y a pas de file
+persistante : un incident d'envoi peut faire manquer une alerte.
