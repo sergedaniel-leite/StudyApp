@@ -483,14 +483,18 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 .chapter-course-copy { padding: 0 clamp(10px, 3vw, 16px) 12px; overflow-wrap: anywhere; }
 .chapter-course-copy p { margin: 4px 0 8px; color: var(--text); }
 
-/* Public home: the subject is the first choice, using existing theme tokens. */
+/* Public home: Cahier vivant, using existing theme tokens. */
 .exo-home .cahier-main { max-width: 760px; padding-block: clamp(20px, 5vw, 46px) 30px; }
-.exo-home .cahier-intro { max-width: none; padding: clamp(18px, 4vw, 32px); }
-.exo-home .cahier-intro h1 { max-width: 23ch; font-size: clamp(1.6rem, 4.2vw, 2.45rem); overflow-wrap: normal; }
+.exo-home .cahier-intro {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, .75fr);
+  align-items: center; gap: clamp(16px, 3vw, 28px);
+  max-width: none; padding: clamp(16px, 4vw, 32px);
+}
+.exo-home .cahier-intro h1 { max-width: 23ch; font-size: clamp(1.6rem, 4vw, 2.2rem); overflow-wrap: normal; }
 .exo-home .cahier-eyebrow { margin-bottom: 8px; text-transform: uppercase; }
 .exo-home .cahier-lead { margin-top: 9px; font-size: 1rem; }
 .home-subjects { margin-top: 22px; }
-.exo-home :is(.home-subjects, .home-trial) h2 { font-size: 1.15rem; margin-bottom: 10px; }
+.exo-home .home-subjects h2 { font-size: 1.15rem; margin-bottom: 10px; }
 .home-subject-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .home-subject-card {
   position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between;
@@ -504,17 +508,39 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 .home-level-panel h3 { margin: 0; font-size: .96rem; }
 .home-level-panel h3 span { color: var(--muted); font-weight: 550; }
 .home-level-panel .parcours-levels { margin: 8px 0 0; }
-.home-trial { margin-top: 24px; }
-.home-trial details { max-width: 420px; }
-.home-trial summary {
-  display: flex; align-items: center; justify-content: space-between; gap: 9px; min-height: 44px;
-  padding: 9px 13px; border: 1px solid var(--line-strong); border-radius: 10px; cursor: pointer;
-  background: var(--card); color: var(--studio-accent); font-weight: 750; font-size: .93rem; list-style: none;
+.home-hero-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.home-hero-actions button { padding: 8px 11px; font-size: .88rem; }
+.home-hero-panel:not([hidden]) {
+  margin-top: 10px; padding: 3px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--card);
 }
-.home-trial summary::-webkit-details-marker { display: none; }
-.home-trial summary svg { flex: none; }
-.home-trial details[open] summary svg { transform: rotate(90deg); }
-.home-trial details nav { display: flex; flex-wrap: wrap; column-gap: 22px; padding-inline: 8px; }
+.home-hero-panel .parcours-levels { margin: 4px 0; }
+.home-hero-trial-links { display: flex; flex-wrap: wrap; gap: 0 14px; }
+.home-hero-sketches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.home-hero-sketch-card {
+  min-width: 0; margin: 0; padding: 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--card);
+}
+.home-hero-sketch-card figcaption { margin-top: 5px; font-size: .76rem; font-weight: 700; }
+.home-sketch {
+  display: block; width: 100%; height: auto; max-height: 100px; border-radius: 7px;
+  background-color: var(--atelier-paper, var(--purple-soft));
+  background-image: linear-gradient(var(--atelier-grid, var(--line)) 1px, transparent 1px),
+    linear-gradient(90deg, var(--atelier-grid, var(--line)) 1px, transparent 1px);
+  background-size: 11px 11px;
+}
+.home-sketch path { fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.home-sketch-accent { stroke: var(--studio-accent); }
+.home-sketch-outline { stroke: var(--muted); }
+.home-sketch-warm { stroke: var(--studio-text-accent); }
+.home-sketch-mark { fill: var(--studio-accent); font: 800 17px var(--ui-font); }
+@media (max-width: 635px) {
+  .exo-home .cahier-intro { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .exo-home .cahier-intro h1 { font-size: clamp(1.53rem, 6vw, 1.8rem); max-width: 22ch; }
+  .home-hero-sketches { width: 100%; max-width: 350px; }
+  .home-sketch { max-height: 76px; }
+}
+@media (max-width: 385px) {
+  .home-hero-actions { display: grid; }
+}
 .home-account { margin: 25px 0 0; padding-top: 9px; border-top: 1px solid var(--line); }
 
 /* Geometry sketches: the exercise text is authoritative, not the scale of the SVG. */
