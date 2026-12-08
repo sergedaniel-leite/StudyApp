@@ -41,6 +41,8 @@ export default function PublicHome() {
         <p className="cahier-lead">Fiches de cours et exercices corrigés.<br />Du collège au lycée.</p>
       </section>
 
+      <HomeDemo />
+
       <div className="home-subjects-first-choices" role="group" aria-label="Choisir une matière">
         {subjects.map((item) => <button key={item.slug} type="button" className="home-subjects-first-choice"
           data-subject={item.slug} aria-pressed={subject.slug === item.slug} onClick={() => setSubject(item)}>
@@ -63,7 +65,6 @@ export default function PublicHome() {
         </nav>)}
       </section>
 
-      <HomeDemo />
       <p className="home-subjects-first-guest">Tu peux commencer sans compte.</p>
       <p className="home-subjects-first-account">
         <Link className="cahier-text-link" to="/inscription"
