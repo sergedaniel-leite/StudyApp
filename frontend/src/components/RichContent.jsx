@@ -81,40 +81,43 @@ export function Formula({ value = '' }) {
   return <div className="formula-block" dangerouslySetInnerHTML={{ __html: renderKatex(value, true) }} />;
 }
 
-export function LessonContent({ body = '', blocks = parseLessonBlocks(body) }) {
+function renderLessonBlock(block, index) {
+  if (block.type === 'formula') return <Formula key={index} value={block.content} />;
+  if (block.type === 'list') {
+    return (
+      <ul key={index} className="lesson-bullet-list">
+        {(block.items || []).map((item, itemIndex) => <li key={itemIndex}><RichText text={item} /></li>)}
+      </ul>
+    );
+  }
+  if (block.type === 'note') {
+    return (
+      <aside key={index} className="lesson-note">
+        <Lightbulb size={18} />
+        <div><strong>À retenir</strong><p><RichText text={block.content} /></p></div>
+      </aside>
+    );
+  }
+  if (block.type === 'example') {
+    return (
+      <aside key={index} className="lesson-example">
+        <BookOpen size={18} />
+        <div className="lesson-example-copy">
+          <strong>Exemple</strong>
+          <ExampleContent text={block.content} />
+        </div>
+      </aside>
+    );
+  }
+  return <p key={index}><RichText text={block.content} /></p>;
+}
 
+export function LessonContent({ body = '', blocks = parseLessonBlocks(body), afterFirstBlock = null }) {
   return (
     <div className="lesson-content">
-      {blocks.map((block, index) => {
-        if (block.type === 'formula') return <Formula key={index} value={block.content} />;
-        if (block.type === 'list') {
-          return (
-            <ul key={index} className="lesson-bullet-list">
-              {(block.items || []).map((item, itemIndex) => <li key={itemIndex}><RichText text={item} /></li>)}
-            </ul>
-          );
-        }
-        if (block.type === 'note') {
-          return (
-            <aside key={index} className="lesson-note">
-              <Lightbulb size={18} />
-              <div><strong>À retenir</strong><p><RichText text={block.content} /></p></div>
-            </aside>
-          );
-        }
-        if (block.type === 'example') {
-          return (
-            <aside key={index} className="lesson-example">
-              <BookOpen size={18} />
-              <div className="lesson-example-copy">
-                <strong>Exemple</strong>
-                <ExampleContent text={block.content} />
-              </div>
-            </aside>
-          );
-        }
-        return <p key={index}><RichText text={block.content} /></p>;
-      })}
+      {blocks.map((block, index) => index === 0 && afterFirstBlock
+        ? <React.Fragment key={index}>{renderLessonBlock(block, index)}{afterFirstBlock}</React.Fragment>
+        : renderLessonBlock(block, index))}
     </div>
   );
 }

@@ -1,3 +1,5 @@
+import ElectricityFigure from './ElectricityFigure';
+import { electricityExerciseFigure } from '../electricityVisuals';
 import React from 'react';
 import { exerciseVisual } from '../exerciseVisuals';
 import GeometryDiagram from './GeometryDiagram';
@@ -95,6 +97,8 @@ function describe(data, correction) {
 export default function ExerciseVisual({ statement, diagram, correction = false }) {
   if (diagram?.type === 'seconde_visual') return correction ? null : <SecondeVisual diagram={diagram} />;
   const data = exerciseVisual(statement);
+  const electricity = electricityExerciseFigure(statement, correction);
+  if (electricity) return <ElectricityFigure kind={electricity} />;
   if (!data) return correction ? null : <GeometryDiagram diagram={diagram} />;
   if (correction && data.type !== 'thales' && !data.rightInSolution) return null;
   return <figure className="exercise-visual">

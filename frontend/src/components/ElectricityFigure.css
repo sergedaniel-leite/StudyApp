@@ -1,0 +1,37 @@
+.exercise-visual.electricity-figure {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 430px;
+  min-width: 0;
+  margin: 0.8rem auto;
+  color: var(--text);
+  border-inline-start: 3px solid var(--studio-text-accent);
+}
+
+.electricity-figure svg {
+  max-width: 340px;
+  margin-inline: auto;
+}
+
+.electricity-figure svg path,
+.electricity-figure svg circle:not(.electricity-node) {
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+.electricity-figure svg circle.electricity-node,
+.electricity-figure svg text {
+  fill: currentColor;
+}
+
+.electricity-figure .electricity-annotation {
+  color: var(--studio-text-accent);
+}
+
+.electricity-figure figcaption {
+  text-align: center;
+  font-weight: 650;
+}
