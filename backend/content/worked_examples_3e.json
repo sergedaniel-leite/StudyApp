@@ -1,0 +1,408 @@
+[
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Arithmétique : divisibilité et nombres premiers",
+    "lesson": "Diviseurs et multiples",
+    "example": "Pour tester 126, ajoute ses chiffres : 1 + 2 + 6 = 9. Il est donc divisible par 9, et 126 = 9 × 14 confirme que 126 est un multiple de 9."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Arithmétique : divisibilité et nombres premiers",
+    "lesson": "Nombres premiers",
+    "example": "Pour décomposer 84, divise par 2 deux fois, puis par 3 : 84 = 2 × 42 = 2 × 2 × 21 = 2² × 3 × 7. Les facteurs 2, 3 et 7 sont premiers."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Arithmétique : divisibilité et nombres premiers",
+    "lesson": "PGCD et fractions",
+    "example": "42 = 2 × 3 × 7 et 30 = 2 × 3 × 5. Donc leur PGCD est 2 × 3 = 6, et 42/30 = (42 ÷ 6)/(30 ÷ 6) = 7/5."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Calcul littéral et équations",
+    "lesson": "Calculer une expression",
+    "example": "Pour x = −3, remplace x par (−3) dans x² + 2x : (−3)² + 2 × (−3) = 9 − 6 = 3."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Calcul littéral et équations",
+    "lesson": "Résoudre une équation",
+    "example": "Pour résoudre 4x − 7 = 13, ajoute 7 aux deux membres. Divise ensuite les deux membres par 4.\n\n$$4x = 20$$\n\n$$x=5$$\n\nVérifie : 4 × 5 − 7 = 13."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Racines carrées",
+    "lesson": "Définition",
+    "example": "√49 = 7, puisque 7² = 49. Même si (−7)² vaut aussi 49, le symbole √ désigne la valeur positive ou nulle, pas −7."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Racines carrées",
+    "lesson": "Carrés parfaits",
+    "example": "Puisque 9² = 81 et 10² = 100, on a 9 < √90 < 10. On obtient ainsi un encadrement sans calculatrice."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Racines carrées",
+    "lesson": "Lien avec la géométrie",
+    "example": "Un carré de côté 6 cm a une diagonale d vérifiant d² = 6² + 6² = 72. La longueur est donc d = √72 ≈ 8,5 cm."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Fonctions : images et antécédents",
+    "lesson": "Vocabulaire",
+    "example": "Si f(−2) = 4 et f(2) = 4, l’image de −2 est 4, et 4 a au moins deux antécédents : −2 et 2."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Fonctions : images et antécédents",
+    "lesson": "Tableau et graphique",
+    "example": "Si un tableau donne f(1) = 4 et f(3) = 4, le graphique passe par (1 ; 4) et (3 ; 4). La droite horizontale d’ordonnée 4 rencontre donc la courbe au moins à ces deux endroits."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Statistiques",
+    "lesson": "Moyenne",
+    "example": "Avec 7, 9 et 14, la somme vaut 30. On divise par les 3 valeurs : la moyenne vaut 30 ÷ 3 = 10."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Statistiques",
+    "lesson": "Médiane",
+    "example": "Range 8, 3, 10 et 5 : 3, 5, 8, 10. Les deux valeurs centrales sont 5 et 8 ; leur moyenne (5 + 8)/2 = 6,5 donne la médiane."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Statistiques",
+    "lesson": "Étendue et fréquence",
+    "example": "Dans la série 2, 2, 4, 5, 7, l’étendue vaut 7 − 2 = 5. La valeur 2 apparaît deux fois sur cinq : sa fréquence vaut 2/5 = 0,4 = 40 %."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Probabilités",
+    "lesson": "Expérience aléatoire",
+    "example": "Au lancer d’un dé à six faces, « obtenir 4 » désigne une issue. L’événement « obtenir un nombre pair » rassemble trois issues : 2, 4 et 6."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Probabilités",
+    "lesson": "Probabilité",
+    "example": "Un sac contient 3 jetons verts et 5 jaunes, tous tirés avec la même chance. Il y a 3 issues favorables sur 8 : la probabilité de tirer un vert est 3/8."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Probabilités",
+    "lesson": "Contraire et fréquence",
+    "example": "Sur un dé équilibré, P(ne pas tirer 6) = 1 − 1/6 = 5/6. Si on ne tire pas 6 lors de 48 lancers sur 60, la fréquence mesurée est 48/60 = 0,80, pas exactement 5/6."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Théorème de Thalès",
+    "lesson": "Méthode",
+    "example": "Dans le triangle ABC, D est sur [AB], E sur [AC], et (DE) est parallèle à (BC). Prends AD = 5 cm, AB = 8 cm et BC = 12 cm. On divise toujours un côté du petit triangle par son côté correspondant du grand triangle.\n\n$$\\frac{DE}{12}=\\frac{5}{8}$$\n\n$$DE=12\\times\\frac{5}{8}=7{,}5\\ \\mathrm{cm}$$"
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Trigonométrie dans le triangle rectangle",
+    "lesson": "Choisir",
+    "example": "Une rampe forme un angle α avec le sol. La hauteur de 0,6 m est le côté opposé et les 3 m au sol le côté adjacent. On choisit donc la tangente : tan(α) = 0,6/3 = 0,2."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Transformations et homothéties",
+    "lesson": "Homothétie",
+    "example": "Si OA = 8 cm et k = −0,5, alors OA′ = 0,5 × 8 = 4 cm. Le signe négatif place A′ de l’autre côté de O sur la droite (OA)."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Transformations et homothéties",
+    "lesson": "Aires et volumes",
+    "example": "Une maquette de rapport 1/2 issue d’un solide d’aire 60 dm² et de volume 40 dm³ a une aire de 60 × (1/2)² = 15 dm² et un volume de 40 × (1/2)³ = 5 dm³."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Géométrie dans l'espace",
+    "lesson": "Volumes",
+    "example": "Un cylindre de rayon 3 cm et de hauteur 5 cm a une base d’aire 9π cm². Multiplie cette aire par la hauteur pour obtenir son volume.\n\n$$V=\\pi\\times 3^2\\times 5=45\\pi\\ \\mathrm{cm^3}$$\n\nLe volume est d’environ 141,4 cm³."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Géométrie dans l'espace",
+    "lesson": "Sections",
+    "example": "Pour un cylindre de rayon 4 cm, une coupe parallèle à sa base donne un disque de même rayon. Son aire vaut π × 4² = 16π cm², soit environ 50,3 cm²."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Géométrie dans l'espace",
+    "lesson": "Unités",
+    "example": "Un volume de 250 cm³ correspond à 250 mL puisque 1 cm³ = 1 mL. En litres : 250 ÷ 1 000 = 0,25 L."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique et programmation",
+    "lesson": "Variables",
+    "example": "On initialise score à 7, puis on exécute « score ← score + 3 » : score vaut 10. Après « score ← 2 × score », il vaut 20 ; on utilise la valeur actuelle."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique et programmation",
+    "lesson": "Conditions",
+    "example": "Si n est pair, on calcule n/2 ; sinon, on calcule 3n + 1. Pour n = 5, la condition « n est pair » est fausse : on exécute la seconde branche et on obtient 3 × 5 + 1 = 16."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique et programmation",
+    "lesson": "Boucles",
+    "example": "Pars de s = 1 et répète trois fois « s ← 2s + 1 ». Les valeurs successives sont 3, 7 et 15 : à chaque tour on repart du dernier résultat."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Atomes, ions et molécules",
+    "lesson": "Atome",
+    "example": "Un atome neutre de carbone 12 contient 6 protons. Il a donc 6 électrons et 12 − 6 = 6 neutrons."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Atomes, ions et molécules",
+    "lesson": "Ions",
+    "example": "Un atome de sodium contient 11 protons et 11 électrons. S’il perd un électron, il garde ses 11 protons mais n’a plus que 10 électrons : la charge résultante vaut +1, d’où Na⁺."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Atomes, ions et molécules",
+    "lesson": "Molécules",
+    "example": "Une molécule de CO₂ contient 1 atome de carbone et 2 d’oxygène. Trois molécules contiennent donc 3 × 1 = 3 atomes de carbone et 3 × 2 = 6 d’oxygène."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Transformations chimiques et conservation",
+    "lesson": "Transformation",
+    "example": "Lors d’une combustion complète, le carbone et le dioxygène sont consommés ; le dioxyde de carbone est formé. Observer que le gaz produit trouble l’eau de chaux permet de l’identifier."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Transformations chimiques et conservation",
+    "lesson": "Conservation",
+    "example": "Dans un récipient fermé, on mélange 40 g d’une solution et 5 g d’un réactif solide. Même si un gaz se forme, la masse totale du contenu reste 40 + 5 = 45 g après la réaction."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Transformations chimiques et conservation",
+    "lesson": "Équation",
+    "example": "Dans cette équation, les grands nombres devant les molécules comptent leur nombre.\n\n$$2\\mathrm{H}_{2}+\\mathrm{O}_{2}\\rightarrow 2\\mathrm{H}_{2}\\mathrm{O}$$\n\nÀ gauche, compte 2 × 2 = 4 H et 2 O. À droite, compte aussi 2 × 2 = 4 H et 2 × 1 = 2 O : l’équation est équilibrée."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Acides, bases et pH",
+    "lesson": "Échelle",
+    "example": "Trois solutions ont des pH de 3, 7 et 10. À température ambiante, la première est acide (3 < 7), la deuxième neutre (7), la troisième basique (10 > 7)."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Acides, bases et pH",
+    "lesson": "Mesure",
+    "example": "Le papier pH indique environ 5 pour un jus, tandis qu’un pH-mètre étalonné donne 4,8. Les mesures sont cohérentes : on n’attend pas du papier qu’il distingue des valeurs au dixième."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Acides, bases et pH",
+    "lesson": "Dilution",
+    "example": "Une solution acide passe d’un pH de 3 à 5 après ajout d’eau. Le pH se rapproche de 7, mais 5 reste inférieur à 7 : la solution est toujours acide."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Mouvement et vitesse",
+    "lesson": "Référentiel",
+    "example": "Une personne assise dans un train est immobile par rapport à son siège. Si le train parcourt 150 m en 10 s, elle se déplace de 150 m par rapport au quai pendant ce temps."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Mouvement et vitesse",
+    "lesson": "Évolution",
+    "example": "Une trottinette parcourt 2 m, puis 4 m, puis 6 m sur trois intervalles d’une seconde. Les vitesses moyennes successives sont 2, 4 et 6 m/s : le mouvement est accéléré sur cette durée."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Forces, poids et gravitation",
+    "lesson": "Force",
+    "example": "Une corde tire un chariot horizontalement vers la droite avec une force de 6 N. À l’échelle de 1 cm pour 2 N, dessine depuis le point d’attache une flèche de 6 ÷ 2 = 3 cm, orientée vers la droite."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Forces, poids et gravitation",
+    "lesson": "Équilibre",
+    "example": "Un livre immobile sur une table subit un poids de 8 N vers le bas. Si seules le poids et la réaction de la table agissent, la réaction vaut 8 N vers le haut : les deux forces se compensent."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Énergie, puissance et conversions",
+    "lesson": "Conservation",
+    "example": "Un moteur reçoit 120 J et fournit 85 J sous forme mécanique. Si le reste est dissipé thermiquement, cela représente 120 − 85 = 35 J : 85 + 35 redonne l’énergie reçue."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Énergie, puissance et conversions",
+    "lesson": "Conversions",
+    "example": "Un radiateur électrique consomme 600 J. Si toute l’énergie consommée est convertie en chaleur dans la pièce, il lui cède 600 J sous forme thermique, sans créer d’énergie."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Circuits électriques : tension et intensité",
+    "lesson": "Mesures",
+    "example": "Aux bornes d’une lampe, un voltmètre branché en dérivation indique 4,5 V. L’ampèremètre placé dans la même boucle que la lampe indique 120 mA : cela vaut 120 ÷ 1 000 = 0,120 A."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Circuits électriques : tension et intensité",
+    "lesson": "Série",
+    "example": "Deux lampes sont en série avec une pile. Si l’intensité vaut 0,18 A avant la première lampe, elle vaut aussi 0,18 A entre les deux lampes et après la deuxième."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Circuits électriques : tension et intensité",
+    "lesson": "Dérivation",
+    "example": "Deux lampes sont en dérivation sous 6 V. Si leurs branches sont parcourues par 0,12 A et 0,18 A, l’intensité fournie par la pile vaut 0,12 + 0,18 = 0,30 A. Chaque lampe reçoit 6 V."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Loi d’Ohm et puissance électrique",
+    "lesson": "Résistance",
+    "example": "Deux résistances de 100 Ω et 200 Ω sont essayées séparément sous 6 V. Les intensités sont 6/100 = 0,06 A et 6/200 = 0,03 A. Doubler la résistance divise ici l’intensité par 2."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Signaux sonores et lumineux",
+    "lesson": "Son",
+    "example": "Une corde vibre à 220 Hz, une autre à 440 Hz. La seconde effectue 440/220 = 2 fois plus d’oscillations par seconde : son son est plus aigu, pas nécessairement plus fort."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Signaux sonores et lumineux",
+    "lesson": "Lumière",
+    "example": "Dans le vide, la lumière parcourt environ 300 000 km chaque seconde. En 2 secondes, cela représente environ 300 000 × 2 = 600 000 km."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Signaux sonores et lumineux",
+    "lesson": "Signal",
+    "example": "Sur un enregistrement périodique, deux pics consécutifs se trouvent à 2 ms et 7 ms : la période vaut 7 − 2 = 5 ms, soit 0,005 s. Donc la fréquence est 1/0,005 = 200 Hz."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Univers, gravitation et ordres de grandeur",
+    "lesson": "Système solaire",
+    "example": "Avec 150 millions de km entre le Soleil et la Terre et une vitesse de 300 000 km/s, la lumière du Soleil met environ 150 000 000 ÷ 300 000 = 500 s, soit 8 min 20 s."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Univers, gravitation et ordres de grandeur",
+    "lesson": "Terre et Lune",
+    "example": "La Terre fait environ un tour sur son axe en 24 h. Une demi-rotation dure donc environ 12 h, pendant que la Terre continue à avancer sur son orbite autour du Soleil."
+  },
+  {
+    "level": "3e",
+    "subject": "physique-chimie",
+    "chapter": "Univers, gravitation et ordres de grandeur",
+    "lesson": "Distances",
+    "example": "Une étoile à 4 années-lumière est si loin que sa lumière met 4 ans à nous parvenir. Si une année-lumière vaut environ 9,46 × 10¹² km, la distance vaut environ 3,78 × 10¹³ km."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Factoriser une expression",
+    "lesson": "Reconnaître un facteur commun",
+    "example": "Dans 15x² − 10x, les deux termes contiennent 5x. On obtient 5x(3x − 2), car 5x × 3x = 15x² et 5x × (−2) = −10x."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Factoriser une expression",
+    "lesson": "Différence de deux carrés",
+    "example": "On reconnaît x² − 36 = x² − 6². Il se factorise en (x − 6)(x + 6), car les termes en x s’annulent quand on développe."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Factoriser une expression",
+    "lesson": "Combiner plusieurs méthodes",
+    "example": "Dans 4x³ − 36x, sors d’abord le facteur 4x : 4x(x² − 9). Puis utilise la différence de deux carrés : 4x(x − 3)(x + 3)."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Systèmes de deux équations — approfondissement",
+    "lesson": "Éliminer une inconnue",
+    "example": "Pour x + y = 5 et x − y = 1, additionne : 2x = 6, donc x = 3. En remplaçant dans x + y = 5, on obtient y = 2."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Systèmes de deux équations — approfondissement",
+    "lesson": "Substituer",
+    "example": "Si x = 2y + 1 et x + y = 10, remplace x dans la seconde équation : (2y + 1) + y = 10. Alors 3y = 9, donc y = 3, puis x = 7."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Systèmes de deux équations — approfondissement",
+    "lesson": "Vérifier",
+    "example": "Pour x + y = 9 et 2x − y = 3, teste (4 ; 5) : 4 + 5 = 9 et 2 × 4 − 5 = 3. Les deux égalités sont vérifiées ; (4 ; 5) est donc solution."
+  },
+  {
+    "level": "3e",
+    "subject": "mathematiques",
+    "chapter": "Théorème de Thalès",
+    "lesson": "Configuration",
+    "example": "Dans ABC, D est sur [AB], E sur [AC] et (DE) est parallèle à (BC). Si AD = 5 cm, AB = 8 cm et BC = 12 cm, applique Thalès aux côtés correspondants :\n\n$$\\frac{DE}{12}=\\frac58.$$\n\nOn obtient \\(DE=12\\times\\frac58=7{,}5\\) cm. Le segment DE est plus court que BC, ce qui correspond à la figure."
+  }
+]

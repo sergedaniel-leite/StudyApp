@@ -1,0 +1,989 @@
+[
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Nombres entiers et décimaux",
+    "lesson": "Comprendre : Nombres entiers et décimaux",
+    "example": "Dans 48,307, le chiffre 3 vaut 3 dixièmes, soit 0,3 ; le 7 vaut 7 millièmes, soit 0,007. On lit donc 48 + 0,3 + 0,007."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Nombres entiers et décimaux",
+    "lesson": "Comparer des décimaux",
+    "example": "Compare 6,08 et 6,8 : on écrit 6,080 et 6,800. Comme 80 millièmes sont inférieurs à 800 millièmes, 6,08 < 6,8."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Nombres entiers et décimaux",
+    "lesson": "Encadrer un nombre",
+    "example": "Pour encadrer 12,346 au dixième, repère les dixièmes consécutifs : 12,3 < 12,346 < 12,4."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Addition et soustraction",
+    "lesson": "Comprendre : Addition et soustraction",
+    "example": "Une carte porte 15,80 € et l’on y ajoute 4,75 € : 15,80 + 4,75 = 20,55 €. Après un achat de 3,60 €, il reste 20,55 − 3,60 = 16,95 €."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Addition et soustraction",
+    "lesson": "Calcul posé",
+    "example": "Pour poser 7,4 − 2,68, écris 7,40 sous la même forme et aligne les virgules : 7,40 − 2,68 = 4,72."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Addition et soustraction",
+    "lesson": "Vérifier le résultat",
+    "example": "Avant de calculer 18,9 + 12,2, estime 19 + 12 = 31. Le résultat exact 31,1 est plausible ; 3,11 ne l’est pas."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Multiplication et division",
+    "lesson": "Comprendre : Multiplication et division",
+    "example": "Six sachets de 8 billes contiennent 6 × 8 = 48 billes. En les répartissant entre 4 élèves, chacun reçoit 48 ÷ 4 = 12 billes."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Multiplication et division",
+    "lesson": "Division euclidienne",
+    "example": "Répartis 53 cartes en groupes de 7 : 53 = 7 × 7 + 4. On obtient 7 groupes complets et 4 cartes restent."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Multiplication et division",
+    "lesson": "Contrôler un calcul",
+    "example": "Pour contrôler 84 ÷ 6 = 14, refais l’opération inverse : 14 × 6 = 84. On retrouve bien le nombre de départ."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Fractions et partage",
+    "lesson": "Comprendre : Fractions et partage",
+    "example": "Une tablette est découpée en 12 carrés égaux. Si on en prend 5, il reste 12 − 5 = 7 carrés, soit 7/12 de la tablette."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Fractions et partage",
+    "lesson": "Fractions équivalentes",
+    "example": "Deux bandes de même longueur sont partagées en 3 et 6 parts égales. Une part sur 3 occupe la même longueur que deux sur 6 : 1/3 = 2/6."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Fractions et partage",
+    "lesson": "Fractions d’une quantité",
+    "example": "Calcule 3/5 de 40 : une part vaut 40 ÷ 5 = 8 ; trois parts valent 3 × 8 = 24."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Proportionnalité",
+    "lesson": "Comprendre : Proportionnalité",
+    "example": "Si 2 cahiers coûtent 6 €, 4 cahiers au même prix unitaire coûtent 2 × 6 = 12 € : doubler la quantité double le prix."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Proportionnalité",
+    "lesson": "Passage à l’unité",
+    "example": "5 mètres de ruban coûtent 15 €. Un mètre coûte 15 ÷ 5 = 3 €. Donc 8 mètres coûtent 8 × 3 = 24 €."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Proportionnalité",
+    "lesson": "Tableau proportionnel",
+    "example": "Dans un tableau, 3 objets coûtent 9 € et 7 objets coûtent 21 €. Les quotients 9 ÷ 3 et 21 ÷ 7 valent tous deux 3 : le même coefficient relie les deux lignes."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Pourcentages simples",
+    "lesson": "Comprendre : Pourcentages simples",
+    "example": "Sur 100 billes, 18 sont vertes : la part verte est 18 %. Sur 200 billes, la même part représente 2 × 18 = 36 billes."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Pourcentages simples",
+    "lesson": "Pourcentages usuels",
+    "example": "50 % est la moitié et 25 % le quart. Sur 64 élèves, cela représente respectivement 64 ÷ 2 = 32 et 64 ÷ 4 = 16 élèves."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Pourcentages simples",
+    "lesson": "Pourcentage d’une quantité",
+    "example": "Pour trouver 10 % de 80 €, divise par 10 : 80 ÷ 10 = 8 €. Une réduction de 10 % donne donc 80 − 8 = 72 €."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Longueurs et conversions",
+    "lesson": "Comprendre : Longueurs et conversions",
+    "example": "Une corde de 2 m 35 cm mesure 200 cm + 35 cm = 235 cm. Elle est plus courte qu’une corde de 2,4 m (240 cm)."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Longueurs et conversions",
+    "lesson": "Passage de m à cm",
+    "example": "Convertis 1,28 m en centimètres : 1 m = 100 cm, donc 1,28 × 100 = 128 cm."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Longueurs et conversions",
+    "lesson": "Vérification",
+    "example": "Convertis 680 mm en centimètres : 680 ÷ 10 = 68 cm. Vérifie en sens inverse : 68 × 10 = 680 mm."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Masses et conversions",
+    "lesson": "Comprendre : Masses et conversions",
+    "example": "Un sac de 1 kg et un sachet de 250 g pèsent au total 1 000 + 250 = 1 250 g, soit 1,25 kg."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Masses et conversions",
+    "lesson": "Passage de kg à g",
+    "example": "Convertis 0,42 kg : comme 1 kg = 1 000 g, 0,42 × 1 000 = 420 g."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Masses et conversions",
+    "lesson": "Vérification",
+    "example": "Si 3 600 g donnent 3,6 kg, le contrôle inverse donne 3,6 × 1 000 = 3 600 g. La masse de départ est retrouvée."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Durées et horaires",
+    "lesson": "Comprendre : Durées et horaires",
+    "example": "Un trajet commence à 9 h 50 et dure 25 min : 10 min amènent à 10 h, puis 15 min à 10 h 15."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Durées et horaires",
+    "lesson": "Calculer une durée",
+    "example": "De 14 h 45 à 16 h 10, il y a 15 min jusqu’à 15 h, 60 min jusqu’à 16 h, puis 10 min, soit 85 min = 1 h 25."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Durées et horaires",
+    "lesson": "Contrôler",
+    "example": "Une arrivée à 17 h 20 après 45 min donne un départ à 16 h 35 : 25 min pour atteindre 17 h, puis 20 min."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Périmètres",
+    "lesson": "Comprendre : Périmètres",
+    "example": "Un potager triangulaire a des côtés de 4 m, 5 m et 6 m. Pour en faire le tour une fois, il faut 4 + 5 + 6 = 15 m de bordure."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Périmètres",
+    "lesson": "Rectangle",
+    "example": "Le rectangle de 9 cm sur 4 cm possède deux côtés de chaque longueur : 2 × (9 + 4) = 26 cm de périmètre."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Périmètres",
+    "lesson": "Carré",
+    "example": "Le périmètre d’un carré vaut 32 cm. Puisqu’il comporte quatre côtés égaux, chaque côté mesure 32 ÷ 4 = 8 cm."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Aires du carré et du rectangle",
+    "lesson": "Comprendre : Aires du carré et du rectangle",
+    "example": "Un rectangle de 5 cases sur 3 contient 3 rangées de 5 cases : 3 × 5 = 15. Si chaque case vaut 1 cm², l’aire est 15 cm²."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Aires du carré et du rectangle",
+    "lesson": "Rectangle",
+    "example": "Une nappe de 120 cm sur 80 cm couvre 120 × 80 = 9 600 cm². On utilise des centimètres carrés, pas des centimètres."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Aires du carré et du rectangle",
+    "lesson": "Carré",
+    "example": "Un carré de côté 7 m a une aire de 7 × 7 = 49 m² ; deux carrés identiques sans recouvrement occupent 98 m²."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Volumes et pavés droits",
+    "lesson": "Comprendre : Volumes et pavés droits",
+    "example": "Un pavé contient 3 couches de 10 petits cubes de 1 cm³ : son volume est 3 × 10 = 30 cm³."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Volumes et pavés droits",
+    "lesson": "Pavé droit",
+    "example": "Une boîte de 8 cm × 5 cm × 4 cm a une base de 8 × 5 = 40 cm². Avec 4 cm de hauteur, elle occupe 40 × 4 = 160 cm³."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Volumes et pavés droits",
+    "lesson": "Cube",
+    "example": "Un cube de 6 cm de côté a un volume de 6 × 6 × 6 = 216 cm³."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Angles et instruments",
+    "lesson": "Comprendre : Angles et instruments",
+    "example": "Au rapporteur, place le centre sur le sommet et le 0 sur un côté. Si l’autre côté coupe la même graduation à 55°, l’angle mesure 55°."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Angles et instruments",
+    "lesson": "Classification",
+    "example": "Un angle de 125° est plus grand que 90° et plus petit que 180° : il est obtus. Un angle de 72° est aigu."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Angles et instruments",
+    "lesson": "Angles complémentaires",
+    "example": "Deux angles complémentaires totalisent 90°. Si le premier mesure 38°, le second mesure 90 − 38 = 52°."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Triangles et quadrilatères",
+    "lesson": "Comprendre : Triangles et quadrilatères",
+    "example": "Une figure fermée à 3 côtés a aussi 3 sommets : c’est un triangle. Avec 4 côtés et 4 sommets, c’est un quadrilatère."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Triangles et quadrilatères",
+    "lesson": "Triangles",
+    "example": "Dans un triangle dont deux côtés mesurent 5 cm et le troisième 6 cm, les deux côtés égaux permettent de reconnaître un triangle isocèle."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Triangles et quadrilatères",
+    "lesson": "Quadrilatères",
+    "example": "Avec 4 angles droits et des côtés successifs de 6 cm et 4 cm, on a un rectangle. Comme 6 ≠ 4, ce n’est pas un carré."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Tableaux et statistiques",
+    "lesson": "Comprendre : Tableaux et statistiques",
+    "example": "Une enquête donne 8 votes pour le bus, 5 pour le vélo et 7 à pied. Le total est 8 + 5 + 7 = 20 réponses."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Tableaux et statistiques",
+    "lesson": "Moyenne",
+    "example": "Quatre mesures de 7, 9, 10 et 14 cm totalisent 40 cm. La moyenne est 40 ÷ 4 = 10 cm."
+  },
+  {
+    "level": "6e",
+    "subject": "mathematiques",
+    "chapter": "Tableaux et statistiques",
+    "lesson": "Étendue",
+    "example": "Des températures de 11, 15, 12 et 18 °C vont de 11 à 18 °C : leur étendue est 18 − 11 = 7 °C."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Solides, liquides et gaz",
+    "lesson": "Comprendre : Solides, liquides et gaz",
+    "example": "Une bille, de l’eau et l’air sont dans un bocal : la bille garde sa forme, l’eau épouse le fond, l’air occupe l’espace restant."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Solides, liquides et gaz",
+    "lesson": "Formes et volumes",
+    "example": "On verse 100 mL d’eau d’un verre étroit dans un bol. L’eau monte moins haut, mais la mesure retrouve 100 mL si rien n’a été renversé."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Solides, liquides et gaz",
+    "lesson": "Gaz et récipient",
+    "example": "On bouche une seringue sans aiguille contenant de l’air, puis on pousse le piston : le volume diminue, mais l’air est toujours dans la seringue."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "La matière à l’échelle des particules",
+    "lesson": "Comprendre : La matière à l’échelle des particules",
+    "example": "Dans le modèle de la glace, les particules d’eau restent groupées et vibrent autour d’une place. Dans la vapeur, on représente les mêmes particules très éloignées les unes des autres."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "La matière à l’échelle des particules",
+    "lesson": "Dans un liquide",
+    "example": "Une goutte de colorant finit par s’étaler dans l’eau même sans remuer. Le modèle du liquide explique l’observation : les particules sont proches mais mobiles."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "La matière à l’échelle des particules",
+    "lesson": "Attention",
+    "example": "Un glaçon fond dans une boîte fermée. En passant à l’eau liquide, les particules restent les mêmes ; elles se déplacent plus librement."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Fusion, solidification et évaporation",
+    "lesson": "Comprendre : Fusion, solidification et évaporation",
+    "example": "Du chocolat solide fond lorsqu’il est chauffé. Lorsqu’on le refroidit dans le moule, il redevient solide : c’est la solidification."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Fusion, solidification et évaporation",
+    "lesson": "Vaporisation",
+    "example": "Une coupelle contient 30 mL d’eau le matin puis 25 mL le soir, sans fuite. Les 5 mL de moins sont passés dans l’air sous forme de vapeur."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Fusion, solidification et évaporation",
+    "lesson": "Condensation",
+    "example": "Des gouttes apparaissent à l’extérieur d’un verre très froid. La vapeur d’eau de l’air se refroidit et devient liquide sur la paroi."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Mélanges homogènes et hétérogènes",
+    "lesson": "Comprendre : Mélanges homogènes et hétérogènes",
+    "example": "Dans un verre d’eau salée claire, rien ne distingue le sel à l’œil nu : le mélange est homogène. Dans l’eau avec du sable, les grains restent visibles : il est hétérogène."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Mélanges homogènes et hétérogènes",
+    "lesson": "Exemples",
+    "example": "Après avoir agité de l’eau avec de l’huile, on voit deux couches se reformer au repos. Deux phases visibles : le mélange est hétérogène."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Mélanges homogènes et hétérogènes",
+    "lesson": "Séparation",
+    "example": "Laisse reposer de l’eau boueuse : les grains les plus lourds se déposent. Verse doucement le liquide au-dessus sans remettre le dépôt en suspension."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Dissolution dans l’eau",
+    "lesson": "Comprendre : Dissolution dans l’eau",
+    "example": "Ajoute 5 g de sel à de l’eau et remue jusqu’à ce qu’on ne le voie plus. En laissant ensuite l’eau s’évaporer, on retrouve des cristaux de sel."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Dissolution dans l’eau",
+    "lesson": "Vocabulaire",
+    "example": "Pour une boisson avec du sucre dissous, le sucre est le soluté, l’eau est le solvant et le liquide obtenu est la solution."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Dissolution dans l’eau",
+    "lesson": "Saturation",
+    "example": "Si du sel reste au fond malgré un mélange prolongé, ajoute de l’eau et remue. Si le dépôt disparaît, l’eau ajoutée a permis de dissoudre davantage de sel."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Masse et volume",
+    "lesson": "Comprendre : Masse et volume",
+    "example": "Une éprouvette indique 40 mL puis 55 mL après immersion d’une petite pierre. La pierre déplace 55 − 40 = 15 mL d’eau."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Masse et volume",
+    "lesson": "Unités",
+    "example": "Pour une bouteille, 500 mL désigne ce qu’elle contient en volume ; 35 g peut désigner la masse de la bouteille vide. Les deux mesures ne se comparent pas."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Masse et volume",
+    "lesson": "Conversion",
+    "example": "Une gourde de 0,6 L contient 0,6 × 1 000 = 600 mL. Deux gourdes pleines contiennent 1 200 mL, soit 1,2 L."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Décrire un mouvement",
+    "lesson": "Comprendre : Décrire un mouvement",
+    "example": "En marquant chaque seconde la position d’une bille sur une rampe droite, les points s’alignent. La ligne des positions est sa trajectoire."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Décrire un mouvement",
+    "lesson": "Trajectoires",
+    "example": "La nacelle d’une grande roue suit un cercle vu depuis le sol. Un ascenseur qui monte le long de ses guides suit une droite."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Décrire un mouvement",
+    "lesson": "Mouvement",
+    "example": "Un chariot parcourt 2 m toutes les secondes : de 0 à 3 s, il passe par 0, 2, 4 et 6 m. Si le rythme reste constant, le mouvement est uniforme."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Sources et transformations d’énergie",
+    "lesson": "Comprendre : Sources et transformations d’énergie",
+    "example": "Une lampe alimentée s’allume et chauffe légèrement. La lumière et l’échauffement rendent visibles deux formes d’énergie issues de l’électricité."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Sources et transformations d’énergie",
+    "lesson": "Énergie mécanique",
+    "example": "Une bille immobile n’a pas d’énergie cinétique dans le référentiel de la table. Une fois lancée, elle en possède et peut faire bouger une autre bille."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Sources et transformations d’énergie",
+    "lesson": "Transfert",
+    "example": "Un radiateur chauffe l’air qui l’entoure : l’énergie passe du radiateur vers l’air, dont la température augmente."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Premiers circuits électriques",
+    "lesson": "Comprendre : Premiers circuits électriques",
+    "example": "Dans un montage basse tension pile–lampe, lorsque les deux bornes sont reliées à la lampe par le circuit, la lampe s’allume si tous les composants fonctionnent."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Premiers circuits électriques",
+    "lesson": "Circuit ouvert",
+    "example": "Ouvre l’interrupteur sur un circuit basse tension avec une seule lampe : la boucle est interrompue, la lampe s’éteint."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Premiers circuits électriques",
+    "lesson": "Sécurité",
+    "example": "Si un schéma montre un fil reliant directement les deux bornes d’une pile sans lampe ni autre récepteur, repère le court-circuit sur le schéma et ne réalise pas ce montage."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Lumière, ombres et sources",
+    "lesson": "Comprendre : Lumière, ombres et sources",
+    "example": "Une bougie allumée émet sa propre lumière : c’est une source primaire. Un mur éclairé renvoie seulement une partie de la lumière reçue."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Lumière, ombres et sources",
+    "lesson": "Ombre",
+    "example": "Place un carton opaque entre une petite lampe et un écran. Une zone sombre apparaît là où le carton empêche la lumière d’atteindre l’écran."
+  },
+  {
+    "level": "6e",
+    "subject": "physique-chimie",
+    "chapter": "Lumière, ombres et sources",
+    "lesson": "Propagation",
+    "example": "Dans l’air, un faisceau doit passer tout droit à travers les trous de deux cartons alignés : si un carton est décalé, il intercepte le faisceau."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Nombres relatifs et calculs",
+    "lesson": "Signes et opposés",
+    "example": "L’opposé de −7 est +7 parce que (−7) + 7 = 0. Le nombre −7 est à sept unités de 0 du côté négatif."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Nombres relatifs et calculs",
+    "lesson": "Addition et soustraction",
+    "example": "Calcule −8 − (−3) : soustraire −3 revient à ajouter 3, donc −8 + 3 = −5."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Nombres relatifs et calculs",
+    "lesson": "Produit et quotient",
+    "example": "Avec deux facteurs négatifs, (−4) × (−6) = 24. Avec un seul signe négatif, 24 ÷ (−6) = −4."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Fractions et nombres rationnels",
+    "lesson": "Fractions équivalentes",
+    "example": "Divise les deux termes de 18/24 par 6 : 18/24 = 3/4. Les deux fractions désignent le même nombre."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Fractions et nombres rationnels",
+    "lesson": "Addition et soustraction",
+    "example": "Le plus petit multiple commun de 6 et 9 est 18. Donc 5/6 − 2/9 = 15/18 − 4/18 = 11/18."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Fractions et nombres rationnels",
+    "lesson": "Produit et quotient",
+    "example": "Diviser 3/5 par 9/10 revient à multiplier par 10/9 : (3 × 10)/(5 × 9) = 30/45 = 2/3."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Puissances de dix",
+    "lesson": "Définition",
+    "example": "Avec 10⁻³, on prend l’inverse de 10³ : 10⁻³ = 1/1 000 = 0,001."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Puissances de dix",
+    "lesson": "Opérations",
+    "example": "Dans 10⁵ × 10⁻⁷, additionne les exposants : 5 + (−7) = −2. Le produit vaut 10⁻² = 0,01."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Puissances de dix",
+    "lesson": "Écriture scientifique",
+    "example": "Pour écrire 0,00072, déplace la virgule de quatre rangs vers la droite pour obtenir 7,2. On compense avec 10⁻⁴ : 7,2 × 10⁻⁴."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Calcul littéral et distributivité",
+    "lesson": "Expressions littérales",
+    "example": "Si x désigne la longueur d’un ruban en cm, trois rubans et 4 cm supplémentaires donnent 3x + 4. Pour x = 5, on obtient 3 × 5 + 4 = 19 cm."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Calcul littéral et distributivité",
+    "lesson": "Réduction",
+    "example": "Regroupe les termes de même type : 7x − 2x + 4 − 9 = (7 − 2)x + (4 − 9) = 5x − 5."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Calcul littéral et distributivité",
+    "lesson": "Distributivité",
+    "example": "Distribue le 4 à chacun des termes : 4(2x − 3) = 4 × 2x − 4 × 3 = 8x − 12."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Équations du premier degré",
+    "lesson": "Principe d’équilibre",
+    "example": "Pour résoudre x − 9 = 4, ajoute 9 aux deux membres. On obtient x = 4 + 9 = 13."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Équations du premier degré",
+    "lesson": "Équations avec multiplication",
+    "example": "Dans 4x + 6 = 26, retire 6 des deux côtés pour obtenir 4x = 20 ; divise par 4 et trouve x = 5."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Équations du premier degré",
+    "lesson": "Vérification",
+    "example": "Pour vérifier x = −2 dans 3x + 8 = 2, remplace x : 3 × (−2) + 8 = −6 + 8 = 2. Les deux membres sont égaux."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Proportionnalité et pourcentages",
+    "lesson": "Tableau de proportionnalité",
+    "example": "Pour 4 kg de fruits à 10 €, le prix par kg vaut 10 ÷ 4 = 2,50 €. Pour 7 kg, on obtient 7 × 2,50 = 17,50 €."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Proportionnalité et pourcentages",
+    "lesson": "Pourcentages",
+    "example": "Une remise de 15 % sur 80 € vaut 80 × 0,15 = 12 €. Le prix remisé vaut 80 − 12 = 68 €."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Proportionnalité et pourcentages",
+    "lesson": "Échelles et vitesse constante",
+    "example": "À l’échelle 1:25 000, une distance de 6 cm sur la carte représente 6 × 25 000 = 150 000 cm, soit 1,5 km."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Statistiques : moyenne et médiane",
+    "lesson": "Moyenne",
+    "example": "Sur quatre jours, les mesures 5, 6, 8 et 13 cm totalisent 32 cm. La moyenne est 32 ÷ 4 = 8 cm."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Statistiques : moyenne et médiane",
+    "lesson": "Médiane",
+    "example": "Range les valeurs 12, 4, 9 et 7 : 4, 7, 9, 12. Il y en a quatre, donc la médiane vaut (7 + 9) ÷ 2 = 8."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Statistiques : moyenne et médiane",
+    "lesson": "Étendue et interprétation",
+    "example": "Les temps d’une série vont de 13 à 21 s : étendue 21 − 13 = 8 s. Elle mesure l’écart entre les deux extrêmes."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Probabilités simples",
+    "lesson": "Issue et événement",
+    "example": "Avec un dé numéroté de 1 à 6, obtenir 4 est une issue ; obtenir un nombre pair est l’événement qui réunit 2, 4 et 6."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Probabilités simples",
+    "lesson": "Issues équiprobables",
+    "example": "Dans un sac, quatre jetons bleus et deux jaunes ont chacun la même chance d’être tirés. P(jaune) = 2/6 = 1/3."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Probabilités simples",
+    "lesson": "Événement contraire",
+    "example": "Si la probabilité d’avoir pile est 1/2, celle de ne pas avoir pile est 1 − 1/2 = 1/2 lors d’un lancer de pièce équilibrée."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Théorème de Pythagore",
+    "lesson": "Hypoténuse et angle droit",
+    "example": "Dans ABC rectangle en B, AB et BC forment l’angle droit. AC est le côté opposé à cet angle : c’est l’hypoténuse."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Théorème de Pythagore",
+    "lesson": "Théorème",
+    "example": "Pour un triangle rectangle avec des côtés de l’angle droit de 9 cm et 12 cm, l’hypoténuse vérifie c² = 81 + 144 = 225, donc c = 15 cm."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Théorème de Pythagore",
+    "lesson": "Réciproque",
+    "example": "Avec des longueurs de 7, 24 et 25 cm, 7² + 24² = 49 + 576 = 625 = 25². Le triangle est donc rectangle et son hypoténuse mesure 25 cm."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Triangles, angles et parallèles",
+    "lesson": "Angles du triangle",
+    "example": "Deux angles mesurent 47° et 68°. Le troisième mesure 180 − 47 − 68 = 65°."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Triangles, angles et parallèles",
+    "lesson": "Isocèle et équilatéral",
+    "example": "Dans un triangle isocèle dont l’angle au sommet vaut 44°, les angles à la base totalisent 136° et sont égaux : chacun mesure 68°."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Triangles, angles et parallèles",
+    "lesson": "Angles et droites parallèles",
+    "example": "Une sécante forme un angle de 64° avec l’une de deux parallèles. L’angle alterne-interne correspondant avec l’autre droite vaut aussi 64°."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Translations et rotations",
+    "lesson": "Translation",
+    "example": "La translation de 3 cases à droite et 2 vers le bas envoie A(−1 ; 4) sur A’(2 ; 2) : −1 + 3 = 2 et 4 − 2 = 2."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Translations et rotations",
+    "lesson": "Rotation",
+    "example": "Tourne A(3 ; 0) de 90° dans le sens inverse des aiguilles d’une montre autour de O(0 ; 0). On obtient A’(0 ; 3), toujours à 3 unités du centre."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Translations et rotations",
+    "lesson": "Propriétés communes",
+    "example": "Si AB mesure 4 cm et que A’B’ est son image après une rotation, A’B’ mesure encore 4 cm. La rotation ne déforme pas la figure."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Volumes de solides",
+    "lesson": "Pavé droit",
+    "example": "Une boîte de dimensions 10 cm, 6 cm et 3 cm a une base de 60 cm² et un volume de 60 × 3 = 180 cm³."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Volumes de solides",
+    "lesson": "Cylindre de révolution",
+    "example": "Le cylindre de rayon 3 cm et de hauteur 5 cm a une base de 9π cm² et un volume de 9π × 5 = 45π cm³, soit environ 141,4 cm³."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Volumes de solides",
+    "lesson": "Conversions",
+    "example": "Une capacité de 750 cm³ vaut 750 mL, car 1 cm³ = 1 mL. En litres, 750 ÷ 1 000 = 0,75 L."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique : conditions et boucles",
+    "lesson": "Variables",
+    "example": "Au départ, score = 7. Après l’instruction score ← score + 3, la nouvelle valeur est 7 + 3 = 10."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique : conditions et boucles",
+    "lesson": "Conditions",
+    "example": "Si n = 7, une condition « n est divisible par 2 » est fausse. Le programme choisit donc le bloc « sinon » et affiche « impair »."
+  },
+  {
+    "level": "4e",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique : conditions et boucles",
+    "lesson": "Boucles",
+    "example": "Une boucle répète « ajouter 4 » trois fois à une valeur initiale de 2 : 2 → 6 → 10 → 14. La valeur finale est 14."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Masse et volume",
+    "example": "La balance mesure 80 g pour un verre vide et 200 g une fois rempli. La masse de liquide seule vaut 200 − 80 = 120 g."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Masse volumique",
+    "example": "Un matériau de masse 135 g occupe 50 cm³. Sa masse volumique vaut 135 ÷ 50 = 2,7 g/cm³."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Identifier une substance",
+    "example": "Un échantillon de 20 cm³ a une masse de 54 g, soit 2,7 g/cm³. Un autre de 40 cm³ et 108 g a la même valeur : les mesures sont compatibles avec une même substance dans les mêmes conditions."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Mélanges, dissolution et solubilité",
+    "lesson": "Mélange et dissolution",
+    "example": "Le sucre disparaît à l’œil nu une fois dissous dans l’eau : on observe une seule phase. L’addition de grains de sable laisse des grains visibles et crée un mélange hétérogène."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Mélanges, dissolution et solubilité",
+    "lesson": "Conservation de la masse",
+    "example": "Si 8 g de sucre se dissolvent intégralement dans 100 g d’eau sans aucune perte, la masse de la solution vaut 100 + 8 = 108 g."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Mélanges, dissolution et solubilité",
+    "lesson": "Solubilité",
+    "example": "Si, à température fixée, la solubilité est de 80 g par litre de solvant, 250 mL de solvant peuvent dissoudre au plus 80 × 0,25 = 20 g."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Atomes, molécules et transformations chimiques",
+    "lesson": "Atomes et molécules",
+    "example": "Dans deux molécules d’eau, chacune de formule H₂O, on compte 2 × 2 = 4 atomes d’hydrogène et 2 × 1 = 2 atomes d’oxygène."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Atomes, molécules et transformations chimiques",
+    "lesson": "Réactifs et produits",
+    "example": "Quand le magnésium réagit avec le dioxygène en produisant de l’oxyde de magnésium, magnésium et dioxygène sont les réactifs ; l’oxyde est le produit."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Atomes, molécules et transformations chimiques",
+    "lesson": "Conservation",
+    "example": "Dans un récipient fermé de 180 g avant transformation, aucun gaz ne s’échappe. Après la transformation, la balance indique encore 180 g pour l’ensemble."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Circuits électriques et sécurité",
+    "lesson": "Circuit fermé",
+    "example": "Sur un schéma en basse tension, suis le trajet d’une borne de la pile à l’autre en passant par la lampe. Interrupteur fermé, la boucle permet le passage du courant."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Circuits électriques et sécurité",
+    "lesson": "Montages en série",
+    "example": "Si deux lampes sont sur une seule boucle, une lampe retirée ouvre cette boucle. L’autre s’éteint également."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Circuits électriques et sécurité",
+    "lesson": "Montages en dérivation",
+    "example": "Avec une lampe par branche en dérivation sur une pile, une branche ouverte n’empêche pas l’autre de former une boucle avec la pile : l’autre lampe peut rester allumée."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Tension et intensité électrique",
+    "lesson": "Grandeurs et appareils",
+    "example": "Pour vérifier la tension d’une lampe, le voltmètre se place entre ses deux bornes ; pour mesurer son courant, un ampèremètre s’insère dans sa branche."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Tension et intensité électrique",
+    "lesson": "Intensité en série",
+    "example": "Dans une boucle en série, le courant mesuré avant la première lampe vaut 0,18 A. Il vaut aussi 0,18 A entre les deux lampes."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Tension et intensité électrique",
+    "lesson": "Tension en dérivation",
+    "example": "Deux branches sont reliées aux mêmes bornes d’un générateur de tension constante 4,5 V : la tension aux bornes de chaque branche vaut 4,5 V."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Mouvement, trajectoire et vitesse",
+    "lesson": "Référentiel et trajectoire",
+    "example": "Dans un bus qui roule droit à vitesse constante, une sacoche sur un siège est immobile par rapport au bus, mais suit une droite par rapport à la route."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Mouvement, trajectoire et vitesse",
+    "lesson": "Vitesse moyenne",
+    "example": "Un coureur parcourt 600 m en 120 s. Sa vitesse moyenne vaut 600 ÷ 120 = 5 m/s."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Mouvement, trajectoire et vitesse",
+    "lesson": "Conversion",
+    "example": "Un déplacement à 7,5 m/s correspond à 7,5 × 3,6 = 27 km/h. En sens inverse, 27 ÷ 3,6 donne 7,5 m/s."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Lumière et propagation",
+    "lesson": "Sources et objets diffusants",
+    "example": "Un phare allumé émet de la lumière. Une borne blanche au bord de la route paraît lumineuse parce qu’elle renvoie une partie de cette lumière vers l’observateur."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Lumière et propagation",
+    "lesson": "Propagation rectiligne",
+    "example": "Un écran opaque cache une lampe : un observateur placé dans l’ombre ne voit pas la lampe directement, car l’écran intercepte les trajets rectilignes."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Lumière et propagation",
+    "lesson": "Réflexion et couleurs",
+    "example": "Un filtre vert éclairé en blanc transmet surtout le vert ; une feuille verte éclairée en blanc diffuse surtout du vert. Pour la feuille, la lumière repart vers l’observateur au lieu de traverser l’objet."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Son : vibration et fréquence",
+    "lesson": "Production du son",
+    "example": "Une corde pincée vibre et met l’air voisin en vibration. Dans le vide, il n’y aurait pas de milieu matériel pour transmettre ce son à l’oreille."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Son : vibration et fréquence",
+    "lesson": "Fréquence et hauteur",
+    "example": "Deux sources effectuent respectivement 220 et 440 oscillations en une seconde. La seconde a une fréquence de 440 Hz, deux fois plus grande ; sa note est plus aiguë."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Son : vibration et fréquence",
+    "lesson": "Amplitude et protection",
+    "example": "On joue la même note plus fort en pinçant davantage une corde : son amplitude augmente. À fréquence inchangée, le son est plus intense mais n’est pas plus aigu."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Énergie, transferts et conversions",
+    "lesson": "Formes d’énergie",
+    "example": "Une voiture en mouvement possède de l’énergie cinétique ; le carburant lui fournit de l’énergie chimique, et son moteur échauffe aussi l’air environnant."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Énergie, transferts et conversions",
+    "lesson": "Conversions",
+    "example": "Un appareil reçoit 100 J et fournit 75 J utiles. Les 25 J restants sont transférés sous d’autres formes, par exemple sous forme thermique ; ils n’ont pas disparu."
+  },
+  {
+    "level": "4e",
+    "subject": "physique-chimie",
+    "chapter": "Énergie, transferts et conversions",
+    "lesson": "Puissance, énergie et durée",
+    "example": "Un appareil de puissance constante 40 W fonctionne 30 s. Il transfère 40 × 30 = 1 200 J, soit 1,2 kJ."
+  }
+]

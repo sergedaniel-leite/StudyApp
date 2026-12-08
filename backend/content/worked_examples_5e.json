@@ -1,0 +1,464 @@
+[
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Nombres relatifs : comparer",
+    "lesson": "Comprendre : Nombres relatifs : comparer",
+    "example": "À l’aube, il fait −4 °C ; à midi, il fait +2 °C. Sur la droite graduée, place −4 à gauche de 0 et +2 à droite. En lisant de gauche à droite : −4 < 0 < 2."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Nombres relatifs : comparer",
+    "lesson": "Comparer des relatifs",
+    "example": "Compare −3,5 et −3,8. Leurs distances à zéro sont 3,5 et 3,8. Comme −3,8 est plus loin à gauche, on a −3,8 < −3,5."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Nombres relatifs : comparer",
+    "lesson": "Opposés",
+    "example": "Un plongeur est à 6 m sous la surface : son altitude est −6 m. L’opposé de −6 est +6, à la même distance de zéro, de l’autre côté de la surface."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Addition et soustraction de relatifs",
+    "lesson": "Comprendre : Addition et soustraction de relatifs",
+    "example": "Un jeu enlève 9 points, puis rend 14 points. Le bilan est\n\n$$(-9)+14=14-9=5.$$\n\nOn a gagné 5 points au total."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Addition et soustraction de relatifs",
+    "lesson": "Même signe",
+    "example": "Le thermomètre baisse de 4 °C puis de 6 °C. Additionne les amplitudes, 4 + 6 = 10, et garde le signe négatif : le bilan est −10 °C."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Addition et soustraction de relatifs",
+    "lesson": "Signes opposés",
+    "example": "Compare deux mouvements de compteurs : +7 puis −12. Les distances sont 7 et 12 : calcule 12 − 7 = 5, puis retiens le signe de −12. Le bilan vaut −5."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Comparer les fractions",
+    "lesson": "Comprendre : Comparer les fractions",
+    "example": "Compare 5/8 et 3/8. Les parts sont des huitièmes dans les deux cas. Cinq parts sont plus que trois, donc\n\n$$\\frac58>\\frac38.$$"
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Comparer les fractions",
+    "lesson": "Dénominateur commun",
+    "example": "Compare 3/8 et 2/5. Un multiple commun de 8 et 5 est 40.\n\n$$\\frac38=\\frac{15}{40}\\quad\\text{et}\\quad\\frac25=\\frac{16}{40}.$$\n\nPuis 15 < 16, donc 3/8 < 2/5."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Comparer les fractions",
+    "lesson": "Simplifier",
+    "example": "Réduis 42/56. Les deux termes sont divisibles par 14.\n\n$$\\frac{42}{56}=\\frac{42\\div14}{56\\div14}=\\frac34.$$\n\nLes nombres 3 et 4 n’ont plus de diviseur commun autre que 1."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Additionner des fractions",
+    "lesson": "Comprendre : Additionner des fractions",
+    "example": "Calcule 3/10 + 1/5. Dix convient comme dénominateur commun, car 10 est déjà un multiple de 5.\n\n$$\\frac15=\\frac{2}{10}.$$\n\nAdditionne des dixièmes :\n\n$$\\frac{3}{10}+\\frac{2}{10}=\\frac{5}{10}=\\frac12.$$"
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Additionner des fractions",
+    "lesson": "Mettre au même dénominateur",
+    "example": "Pour réécrire 5/12 et 1/8 avec le même dénominateur, cherche un multiple commun : 24 = 2 × 12 = 3 × 8. Multiplie les deux termes de chaque fraction par le bon facteur :\n\n$$\\frac{5}{12}=\\frac{10}{24}\\quad\\text{et}\\quad\\frac18=\\frac{3}{24}.$$\n\nLes parts ont maintenant la même taille : des vingt-quatrièmes."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Additionner des fractions",
+    "lesson": "Fin du calcul",
+    "example": "Calcule 7/12 + 1/6. Comme 12 est un multiple de 6, réécris le sixième en deux douzièmes.\n\n$$\\frac16=\\frac{2}{12}.$$\n\nAdditionne les numérateurs, puis simplifie en divisant par 3.\n\n$$\\frac7{12}+\\frac2{12}=\\frac9{12}=\\frac34.$$"
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Multiplier des fractions",
+    "lesson": "Comprendre : Multiplier des fractions",
+    "example": "Pour colorier les 3/5 d’une bande mesurant 20 cm, calcule d’abord un cinquième : 20 ÷ 5 = 4 cm. Trois cinquièmes valent alors 3 × 4 = 12 cm."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Multiplier des fractions",
+    "lesson": "Produit",
+    "example": "Multiplie séparément les numérateurs et les dénominateurs.\n\n$$\\frac34\\times\\frac23=\\frac{6}{12}.$$\n\nSimplifie ensuite les deux termes par 6 : la réponse est 1/2."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Multiplier des fractions",
+    "lesson": "Simplification",
+    "example": "Dans 7/15 × 5/14, simplifie 7 avec 14, puis 5 avec 15.\n\n$$\\frac{7}{15}\\times\\frac{5}{14}=\\frac{1}{3}\\times\\frac{1}{2}=\\frac16.$$\n\nOn simplifie entre un numérateur et un dénominateur d’un produit, jamais à travers une addition."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Priorités opératoires",
+    "lesson": "Comprendre : Priorités opératoires",
+    "example": "Combien vaut 7 + 4 × 3 ? Calcule d’abord 4 × 3 = 12, puis 7 + 12 = 19. Si l’on veut additionner 7 et 4 d’abord, il faut écrire (7 + 4) × 3."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Priorités opératoires",
+    "lesson": "Priorité",
+    "example": "Dans 19 − 18 ÷ 3, effectue la division avant la soustraction.\n\n$$19-18\\div3=19-6=13.$$"
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Priorités opératoires",
+    "lesson": "Contrôler",
+    "example": "Recopie l’opération entière après chaque calcul prioritaire :\n\n$$4+2\\times(9-6)=4+2\\times3$$\n\n$$4+2\\times3=4+6=10.$$\n\nChaque ligne reste égale à la précédente."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Premiers calculs littéraux",
+    "lesson": "Réduire",
+    "example": "Réduis 7x − 2 + 3x + 5. Regroupe les termes en x, 7x + 3x = 10x, puis les nombres seuls, −2 + 5 = 3. Le résultat est 10x + 3 ; on ne peut pas les additionner davantage."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Premiers calculs littéraux",
+    "lesson": "Développer",
+    "example": "Développe 4(x − 3). Multiplie x et −3 séparément par 4.\n\n$$4(x-3)=4x+4\\times(-3)=4x-12.$$"
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Équations simples",
+    "lesson": "Comprendre : Équations simples",
+    "example": "Un nombre augmenté de 9 vaut 22. Appelle-le x : x + 9 = 22. Retire 9 des deux côtés et trouve x = 13. En effet, 13 + 9 = 22."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Équations simples",
+    "lesson": "Conserver l’égalité",
+    "example": "Résous 3x − 4 = 17. Ajoute 4 des deux côtés : 3x = 21. Divise ensuite les deux membres par 3 : x = 7."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Équations simples",
+    "lesson": "Vérification",
+    "example": "Un calcul propose x = 8 pour 2x + 7 = 23. Remplace la lettre par 8 : 2 × 8 + 7 = 16 + 7 = 23. Le résultat égale bien le membre de droite, donc 8 est solution."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Proportionnalité et vitesse",
+    "lesson": "Vitesse",
+    "example": "Un vélo parcourt 28 km en 2 h. Divise la distance par la durée :\n\n$$v=\\frac{28\\ \\text{km}}{2\\ \\text{h}}=14\\ \\text{km/h}.$$\n\nIl parcourt 14 km chaque heure si sa vitesse est constante."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Proportionnalité et vitesse",
+    "lesson": "Distance",
+    "example": "À 16 km/h pendant 45 min, quelle distance ? Convertis d’abord : 45 min représentent 45/60 = 0,75 h. Puis multiplie :\n\n$$d=16\\times0{,}75=12\\ \\text{km}.$$"
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Pourcentages et remises",
+    "lesson": "Comprendre : Pourcentages et remises",
+    "example": "Un sac à 50 € est soldé à −30 %. Calcule 50 × 30/100 = 15 € de remise, puis 50 − 15 = 35 €. Le sac coûte 35 €, pas 15 €."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Pourcentages et remises",
+    "lesson": "Valeur de la remise",
+    "example": "Pour une remise de 12 % sur 150 €, calcule d’abord 1 % : 150 ÷ 100 = 1,50 €. Douze fois ce montant font 18 € de remise."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Pourcentages et remises",
+    "lesson": "Prix final",
+    "example": "Un livre de 32 € bénéficie d’une remise de 25 %. Un quart de 32 vaut 8 € : c’est la remise. Le prix à payer est 32 − 8 = 24 €."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Angles des triangles",
+    "lesson": "Comprendre : Angles des triangles",
+    "example": "Deux angles d’un triangle valent 42° et 71°. Leur somme vaut 113°. Le troisième mesure 180° − 113° = 67°. On vérifie : 42 + 71 + 67 = 180."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Angles des triangles",
+    "lesson": "Angle inconnu",
+    "example": "Un triangle rectangle a un angle aigu de 34°. Le deuxième angle aigu mesure 180° − (90° + 34°) = 56°."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Angles des triangles",
+    "lesson": "Triangle isocèle",
+    "example": "L’angle au sommet d’un triangle isocèle vaut 46°. Il reste 180° − 46° = 134° pour deux angles égaux. Chaque angle à la base vaut 134° ÷ 2 = 67°."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Symétrie centrale",
+    "lesson": "Comprendre : Symétrie centrale",
+    "example": "Sur une droite, A se trouve à 3 cm de O à gauche. Place A′ à 3 cm de O à droite. Alors A, O et A′ sont alignés et AO = OA′. Donc O est le milieu de [AA′], qui mesure 6 cm."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Symétrie centrale",
+    "lesson": "Conservation",
+    "example": "Si AB = 7 cm, l’image A′B′ mesure aussi 7 cm. Si l’angle BAC vaut 35°, l’angle image B′A′C′ vaut aussi 35° : la symétrie conserve les longueurs et les angles."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Parallélogrammes",
+    "lesson": "Comprendre : Parallélogrammes",
+    "example": "Dans le parallélogramme ABCD, AB = 9 cm et BC = 4 cm. Les côtés opposés ont les mêmes longueurs : CD = 9 cm et DA = 4 cm. Le périmètre vaut 2 × (9 + 4) = 26 cm."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Parallélogrammes",
+    "lesson": "Côtés",
+    "example": "Dans un parallélogramme, deux côtés consécutifs mesurent 5 et 12 cm. Les côtés opposés mesurent aussi 5 et 12 cm. Le contour est donc 5 + 12 + 5 + 12 = 34 cm."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Parallélogrammes",
+    "lesson": "Diagonales",
+    "example": "Les diagonales [AC] et [BD] d’un parallélogramme se coupent en O. Si AC = 13 cm et BO = 4,5 cm, alors AO = 13 ÷ 2 = 6,5 cm et BD = 2 × 4,5 = 9 cm."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Aires et volumes composés",
+    "lesson": "Comprendre : Aires et volumes composés",
+    "example": "Une forme est composée d’un rectangle de 8 cm par 5 cm et d’un triangle de base 8 cm et de hauteur 3 cm. Calcule 8 × 5 = 40 cm², puis (8 × 3)/2 = 12 cm². Sans chevauchement, l’aire totale vaut 52 cm²."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Aires et volumes composés",
+    "lesson": "Aire du triangle",
+    "example": "La base d’un triangle mesure 11 cm et la hauteur perpendiculaire à cette base, 6 cm. Un rectangle de même base et de même hauteur fait 11 × 6 = 66 cm². Le triangle a la moitié de cette aire, soit 33 cm²."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Aires et volumes composés",
+    "lesson": "Volume du pavé",
+    "example": "Le fond d’une boîte rectangulaire mesure 9 cm sur 4 cm : son aire vaut 36 cm². Multiplie par la hauteur de 5 cm. Le volume vaut 36 × 5 = 180 cm³."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Probabilités et statistiques",
+    "lesson": "Comprendre : Probabilités et statistiques",
+    "example": "Un sac contient 3 jetons verts et 5 jaunes, tous de même taille ; le tirage est uniforme. Il y a 8 jetons dont 3 verts, donc la probabilité d’un vert est 3/8."
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Probabilités et statistiques",
+    "lesson": "Équiprobabilité",
+    "example": "Sur un dé équilibré à six faces, les résultats supérieurs à 4 sont 5 et 6. Deux résultats conviennent sur six équiprobables :\n\n$$\\frac26=\\frac13.$$"
+  },
+  {
+    "level": "5e",
+    "subject": "mathematiques",
+    "chapter": "Probabilités et statistiques",
+    "lesson": "Moyenne",
+    "example": "Une équipe relève 11, 14 et 17 points. La somme vaut 42. On la partage entre les trois relevés : 42 ÷ 3 = 14 points en moyenne."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Séparer les mélanges",
+    "lesson": "Comprendre : Séparer les mélanges",
+    "example": "Verse du sable dans un verre d’eau. Laisse reposer jusqu’à ce que le sable se dépose. Verse lentement l’eau claire dans un autre verre : le sable reste au fond du premier."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Séparer les mélanges",
+    "lesson": "Décantation",
+    "example": "Dans un récipient contenant de l’eau et de l’huile, deux couches apparaissent après repos. L’eau se retrouve en dessous : dans une ampoule à décanter, elle s’écoule en premier si l’on ouvre le robinet du bas."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Séparer les mélanges",
+    "lesson": "Évaporation",
+    "example": "Une coupelle reçoit 40 g d’eau salée dont 3 g de sel dissous. Si toute l’eau s’évapore sans perte de sel, la masse solide restante vaut 3 g ; 37 g d’eau sont passés dans l’air."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Relation",
+    "example": "Un caillou de 54 g fait passer le niveau d’une éprouvette de 60 à 80 mL. Son volume vaut 20 mL.\n\n$$\\rho=\\frac{54\\ \\text{g}}{20\\ \\text{mL}}=2{,}7\\ \\text{g/mL}.$$\n\nOn utilise la différence de niveaux, pas la lecture finale."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Comparaison",
+    "example": "Deux échantillons occupent chacun 25 mL. Le premier a une masse de 20 g, le second de 30 g. Leurs masses volumiques valent 0,8 et 1,2 g/mL. Le second est plus massif à volume égal."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "L’air et les gaz",
+    "lesson": "Comprendre : L’air et les gaz",
+    "example": "Une bouteille dite « vide » est pleine d’air. Retourne-la goulot vers le bas dans un bassin rempli d’eau : l’eau n’occupe pas tout l’intérieur. Incline la bouteille : des bulles s’échappent et l’eau prend progressivement leur place."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "L’air et les gaz",
+    "lesson": "Gaz",
+    "example": "Aspire de l’air jusqu’à 30 mL dans une seringue, puis bouche sa sortie. Pousse jusqu’à 20 mL sans fuite : la quantité d’air est la même, mais il occupe tout le nouveau volume, plus petit."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Transformations physiques et chimiques",
+    "lesson": "Comprendre : Transformations physiques et chimiques",
+    "example": "Place un glaçon dans une coupelle et laisse-le fondre. Le solide devient liquide, mais il reste de l’eau. Le changement d’état est physique et ne fabrique pas une autre substance."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Transformations physiques et chimiques",
+    "lesson": "Exemple physique",
+    "example": "Un morceau de cire fond doucement sans brûler, puis se solidifie en refroidissant. Il change d’état dans un sens puis dans l’autre ; la substance reste de la cire."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Transformations physiques et chimiques",
+    "lesson": "Indices",
+    "example": "De la buée sur une vitre ne prouve pas une réaction : c’est de la vapeur d’eau qui se condense en eau liquide. À l’inverse, la réaction entre vinaigre et bicarbonate forme un nouveau gaz, le dioxyde de carbone."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Trajectoires et vitesses",
+    "lesson": "Relation",
+    "example": "Un robot avance en ligne droite de 45 m en 15 s. Sa trajectoire est rectiligne. Divise la distance par la durée :\n\n$$v=\\frac{45\\ \\text{m}}{15\\ \\text{s}}=3\\ \\text{m/s}.$$"
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Trajectoires et vitesses",
+    "lesson": "Unités",
+    "example": "Un marcheur parcourt 2,7 km en 45 min. Convertis 45 min en 0,75 h, puis calcule\n\n$$v=\\frac{2{,}7}{0{,}75}=3{,}6\\ \\text{km/h}.$$\n\nSans conversion, la division donnerait une vitesse en kilomètres par minute."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Circuits en série et dérivation",
+    "lesson": "Série",
+    "example": "Une pile, un interrupteur et deux lampes sont dans une seule boucle. Si on enlève une lampe, la boucle s’ouvre à cet endroit. Le courant ne passe plus et l’autre lampe s’éteint aussi."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Circuits en série et dérivation",
+    "lesson": "Dérivation",
+    "example": "Une pile alimente deux lampes sur des branches distinctes. Si on ouvre l’interrupteur de la branche A, la lampe A s’éteint. La boucle de la branche B reste fermée et sa lampe reste allumée."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Mesurer la tension et l’intensité",
+    "lesson": "Voltmètre",
+    "example": "Pour mesurer la tension d’une lampe allumée, place une borne du voltmètre de chaque côté de la lampe, sans ouvrir la boucle. S’il affiche 3,1 V en mode continu, la tension mesurée à ses bornes vaut 3,1 V dans le sens du branchement."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Mesurer la tension et l’intensité",
+    "lesson": "Unités",
+    "example": "Un ampèremètre indique 75 mA. Comme 1 A = 1 000 mA, divise la valeur par 1 000 :\n\n$$75\\ \\text{mA}=0{,}075\\ \\text{A}.$$\n\nOn ne convertit pas cette intensité en volts."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Conversions et transferts d’énergie",
+    "lesson": "Comprendre : Conversions et transferts d’énergie",
+    "example": "Dans une lampe à piles, les piles fournissent de l’énergie électrique à la lampe. La lampe la convertit en énergie lumineuse et en chaleur. La lumière reçue par la pièce est le résultat recherché."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Conversions et transferts d’énergie",
+    "lesson": "Exemple",
+    "example": "Un panneau photovoltaïque reçoit de l’énergie lumineuse. Il en convertit une partie en énergie électrique transférée aux fils. Le reste n’est pas transformé en électricité."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Conversions et transferts d’énergie",
+    "lesson": "Rendement",
+    "example": "Un moteur reçoit 120 J et fournit 90 J de travail mécanique. La part non convertie en travail vaut 120 − 90 = 30 J. La part utile vaut 90/120 = 0,75, soit 75 %."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Propagation de la lumière",
+    "lesson": "Milieux",
+    "example": "Place du carton opaque entre une petite lampe et un écran. Le carton bloque la lumière sur son trajet ; derrière lui, une zone moins éclairée apparaît. Une plaque de verre transparent ne formerait pas la même ombre."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Propagation de la lumière",
+    "lesson": "Vision",
+    "example": "Un cahier dans l’obscurité ne se voit pas. Allume une lampe : le cahier renvoie une partie de la lumière reçue dans toutes les directions. Si une partie atteint ton œil, tu le vois."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Sons et vibrations",
+    "lesson": "Comprendre : Sons et vibrations",
+    "example": "Pince une règle plastique qui dépasse d’une table : l’extrémité vibre de haut en bas et produit un son. Quand tu arrêtes sa vibration avec un doigt, ce son cesse."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Sons et vibrations",
+    "lesson": "Fréquence",
+    "example": "Une corde effectue 180 vibrations en une seconde, une autre 240. Les fréquences valent 180 Hz et 240 Hz. La seconde produit le son le plus aigu ; sa fréquence ne dit pas s’il est plus fort."
+  },
+  {
+    "level": "5e",
+    "subject": "physique-chimie",
+    "chapter": "Sons et vibrations",
+    "lesson": "Vide",
+    "example": "Une sonnerie fonctionne dans une enceinte de laboratoire d’où l’on retire l’air. À mesure que l’air est retiré, le son transmis par l’air faiblit. Dans le vide, il n’y a pas de particules pour transmettre ces vibrations."
+  }
+]

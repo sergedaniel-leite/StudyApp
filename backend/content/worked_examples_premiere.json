@@ -1,0 +1,373 @@
+[
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Suites numériques et modèles discrets",
+    "lesson": "Formule explicite ou récurrence",
+    "example": "Pour uₙ = 2n + 3, on remplace directement n par 4 : u₄ = 2 × 4 + 3 = 11. En revanche, si v₀ = 2 et vₙ₊₁ = 3vₙ − 1, on part du terme connu.\n\n$$v_1=3\\times2-1=5$$\n\n$$v_2=3\\times5-1=14$$\n\nChaque nouveau terme utilise alors le précédent."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Suites numériques et modèles discrets",
+    "lesson": "Addition ou multiplication constante",
+    "example": "Deux cagnottes partent de 200 €. La première gagne 20 € par mois : au bout de trois mois, elle vaut 200 + 3 × 20 = 260 €. La seconde gagne 10 % par mois : on multiplie le nouveau montant par 1,10 à chaque étape.\n\n$$200\\times1{,}10^3=266{,}20$$\n\nLa seconde cagnotte vaut 266,20 €."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Suites numériques et modèles discrets",
+    "lesson": "Sommes et évolution",
+    "example": "Un club reçoit successivement 12 €, 24 €, 48 € et 96 €. C’est une somme géométrique de raison 2. On factorise le premier versement, puis on calcule la somme de quatre puissances.\n\n$$12(1+2+2^2+2^3)$$\n\n$$=12\\times\\frac{1-2^4}{1-2}=180$$\n\nLe club a reçu 180 € au total."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Second degré : formes, racines et signe",
+    "lesson": "Forme canonique et sommet",
+    "example": "On cherche le sommet de \\(f(x)=x^2-6x+5\\). En développant \\( (x-3)^2 \\), on obtient \\(x^2-6x+9\\) : on enlève donc 4 pour retrouver \\(f\\).\n\n$$f(x)=(x-3)^2-4$$\n\nLe carré vaut au minimum zéro pour x = 3. Le sommet est donc S(3 ; −4)."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Second degré : formes, racines et signe",
+    "lesson": "Discriminant et factorisation",
+    "example": "Pour \\(f(x)=x^2+x-6\\), le discriminant vaut \\(\\Delta=1^2-4\\times1\\times(-6)=25\\).\n\n$$x_1=\\frac{-1-5}{2}=-3$$\n\n$$x_2=\\frac{-1+5}{2}=2$$\n\nAinsi \\(f(x)=(x+3)(x-2)\\). Entre les racines, le premier facteur est positif et le second négatif : le produit est négatif."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Dérivation : taux de variation et tangente",
+    "lesson": "D’un écart à une pente instantanée",
+    "example": "Pour \\(f(x)=x^2\\), cherchons la pente au point d’abscisse 4. On compare la valeur en 4 à celle en \\(4+h\\), avec \\(h\\ne0\\).\n\n$$\\frac{(4+h)^2-16}{h}=\\frac{8h+h^2}{h}$$\n\nCe quotient vaut \\(8+h\\). Lorsque h se rapproche de zéro, il tend vers 8 : c’est \\(f'(4)\\)."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Dérivation : taux de variation et tangente",
+    "lesson": "Lire ou écrire la tangente",
+    "example": "La courbe passe par A(−1 ; 3) et sa pente en A vaut 2. La tangente passe donc par A et monte de 2 unités par unité d’abscisse.\n\n$$y=2(x+1)+3=2x+5$$\n\nVérification : pour x = −1, on retrouve y = 3."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Dérivées usuelles et variations",
+    "lesson": "Règles de calcul",
+    "example": "Les deux facteurs de \\(f(x)=(x^2+1)(x-2)\\) dépendent de x. On dérive chacun à son tour, en gardant l’autre intact.\n\n$$f'(x)=2x(x-2)+(x^2+1)$$\n\n$$f'(x)=3x^2-4x+1$$"
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Dérivées usuelles et variations",
+    "lesson": "Variations et extrema",
+    "example": "Pour \\(f(x)=x^2-8x+3\\), \\(f'(x)=2x-8\\). La dérivée est négative avant 4 et positive après : la fonction décroît, puis croît.\n\n$$f(4)=16-32+3=-13$$\n\nLa valeur −13 est donc le minimum de f."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Fonction exponentielle",
+    "lesson": "Définition et calcul",
+    "example": "On soustrait les exposants parce que la base e est identique au numérateur et au dénominateur.\n\n$$\\frac{e^2}{e^5}=e^{2-5}=\\frac{1}{e^3}$$\n\nCe résultat est positif et plus petit que 1 ; le signe moins concerne seulement l’exposant."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Fonction exponentielle",
+    "lesson": "Variations et modèles",
+    "example": "Un modèle donne \\(f(t)=40e^{-0{,}1t}\\). Pour comparer l’effectif après 5 heures à l’effectif initial, on divise f(5) par f(0).\n\n$$\\frac{f(5)}{f(0)}=e^{-0{,}5}\\approx0{,}61$$\n\nIl reste environ 61 % de l’effectif initial : la diminution vaut environ 39 %."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Trigonométrie : radians, cercle et fonctions",
+    "lesson": "Radian et cercle trigonométrique",
+    "example": "Un demi-tour vaut 180°, soit π radians. On convertit donc 135° en le rapportant à 180°.\n\n$$135^\\circ=\\frac{135}{180}\\pi=\\frac{3\\pi}{4}$$\n\nLe point est en haut à gauche du cercle. Son abscisse est \\(-\\sqrt2/2\\) et son ordonnée \\(\\sqrt2/2\\)."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Trigonométrie : radians, cercle et fonctions",
+    "lesson": "Symétries et période",
+    "example": "Pour résoudre \\(\\sin x=\\sqrt2/2\\) sur \\([0\\,;\\,2\\pi[\\), on repère d’abord \\(\\pi/4\\) dans le premier quadrant. Le point symétrique par rapport à l’axe vertical a la même ordonnée.\n\n$$x=\\frac\\pi4$$\n\nou\n\n$$ x=\\pi-\\frac\\pi4=\\frac{3\\pi}{4}$$\n\nUn tour complet ajoute \\(2\\pi\\) sans changer le sinus."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Produit scalaire et géométrie des angles",
+    "lesson": "Deux expressions du produit scalaire",
+    "example": "Les vecteurs \\(\\vec u=(3\\,;\\,1)\\) et \\(\\vec v=(2\\,;\\,-1)\\) vérifient :\n\n$$\\vec u\\cdot\\vec v=3\\times2+1\\times(-1)=5$$\n\nComme le produit scalaire est positif, le cosinus de leur angle non orienté est positif : l’angle est aigu."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Produit scalaire et géométrie des angles",
+    "lesson": "Longueurs et projections",
+    "example": "Dans un triangle, deux côtés de longueurs 3 cm et 5 cm forment un angle de 120°. Dans la formule d’Al-Kashi, \\(\\cos(120^\\circ)=-1/2\\).\n\n$$c^2=9+25-30\\times(-1/2)=49$$\n\nOn prend la racine positive, car c est une longueur : c = 7 cm."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Géométrie repérée : normales, droites et cercles",
+    "lesson": "Normale à une droite",
+    "example": "On cherche la droite qui passe par A(1 ; 3) avec une normale (2 ; −1). Pour M(x ; y) sur la droite, le vecteur \\(\\overrightarrow{AM}\\) est orthogonal à cette normale.\n\n$$2(x-1)-(y-3)=0$$\n\nOn obtient y = 2x + 1, ce qui donne bien y = 3 quand x = 1."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Géométrie repérée : normales, droites et cercles",
+    "lesson": "Équation d’un cercle",
+    "example": "Pour identifier le cercle d’équation \\(x^2+y^2+6x-4y+4=0\\), on complète les carrés : \\(x^2+6x=(x+3)^2-9\\) et \\(y^2-4y=(y-2)^2-4\\).\n\n$$(x+3)^2+(y-2)^2=9$$\n\nSon centre est (−3 ; 2) et son rayon vaut 3."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Conditionnement, indépendance et répétitions",
+    "lesson": "Probabilité conditionnelle et arbre",
+    "example": "60 % des élèves d’un groupe viennent en bus. Parmi eux, 10 % arrivent en retard, contre 5 % parmi les autres. Le retard R peut arriver par deux branches différentes.\n\n$$P(R)=0{,}60\\times0{,}10+0{,}40\\times0{,}05$$\n\n$$P(R)=0{,}08$$\n\nAinsi 8 % des élèves arrivent en retard d’après ce modèle."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Conditionnement, indépendance et répétitions",
+    "lesson": "Indépendance et répétitions",
+    "example": "Une roue donne « bleu » avec une probabilité de 0,30. Deux tours indépendants donnent au moins un bleu sauf si aucun tour n’est bleu.\n\n$$P(\\text{aucun bleu})=0{,}70^2=0{,}49$$\n\n$$P(\\text{au moins un bleu})=1-0{,}49=0{,}51$$"
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Variables aléatoires : loi, espérance et dispersion",
+    "lesson": "Construire une loi",
+    "example": "Un dé équilibré rapporte 4 points sur un 6, 1 point sur un 4 ou un 5, et 0 point sinon. Pour construire la loi du gain, on regroupe les faces donnant le même gain.\n\n$$P(X=4)=\\frac16,\\quad P(X=1)=\\frac26$$\n\n$$P(X=0)=\\frac36$$\n\nLes numérateurs totalisent 6 : chaque face est comptée une seule fois."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Variables aléatoires : loi, espérance et dispersion",
+    "lesson": "Espérance, variance et écart type",
+    "example": "Un jeu rapporte 1 point avec une probabilité de 3/4 et 5 points avec une probabilité de 1/4.\n\n$$E(X)=\\tfrac34\\times1+\\tfrac14\\times5=2$$\n\n$$V(X)=\\tfrac34(1-2)^2+\\tfrac14(5-2)^2=3$$\n\nAinsi l’écart type vaut \\(\\sqrt3\\) point : l’écart type revient à l’unité du gain, contrairement à la variance."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique, listes et automatismes de spécialité",
+    "lesson": "Lire et construire des listes",
+    "example": "Soit la liste Python L = [3, 5, 8, 11]. On numérote ses éléments à partir de zéro : L[2] vaut 8. Pour fabriquer la liste des carrés, [x*x for x in L] calcule, dans l’ordre, 3², 5², 8² et 11². On obtient [9, 25, 64, 121]."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique, listes et automatismes de spécialité",
+    "lesson": "Seuil et expérimentation",
+    "example": "On part de u = 30 et on ajoute 15 à chaque pas. Pour dépasser strictement 60, on répète tant que \\(u\\le60\\).\n\n$$30\\xrightarrow{1}45\\xrightarrow{2}60\\xrightarrow{3}75$$\n\nLe seuil est dépassé au troisième pas. Avec le test u < 60, l’algorithme se serait arrêté à 60, ce qui ne suffit pas."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique, listes et automatismes de spécialité",
+    "lesson": "Vocabulaire logique",
+    "example": "Si un entier est multiple de 6, il est pair, car 6k = 2(3k). La contraposée est vraie aussi : si un entier n’est pas pair, il n’est pas multiple de 6.\n\nLa réciproque, elle, est fausse : 8 est pair, mais la division de 8 par 6 ne donne pas un entier."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Information chiffrée et ajustement affine",
+    "lesson": "Choisir le bon indicateur",
+    "example": "Le taux de réussite passe de 60 % à 72 %. L’écart est de 72 − 60 = 12 points de pourcentage. Pour trouver le taux de hausse, on compare ce gain à la valeur de départ :\n\n$$\\frac{72-60}{60}=0{,}20$$\n\nC’est une hausse relative de 20 %, pas de 12 %."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Information chiffrée et ajustement affine",
+    "lesson": "Nuage et point moyen",
+    "example": "Pour les points A(2 ; 5), B(4 ; 6) et C(6 ; 10), on calcule une moyenne par coordonnée, sans mélanger les deux axes.\n\n$$\\bar x=\\frac{2+4+6}{3}=4$$\n\n$$\\bar y=\\frac{5+6+10}{3}=7$$\n\nLe point moyen est donc G(4 ; 7)."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Information chiffrée et ajustement affine",
+    "lesson": "Interpolation et extrapolation",
+    "example": "Sur les mois 1 à 6, un modèle d’ajustement pour des ventes est y = 12x + 40. Le mois 4 donne 12 × 4 + 40 = 88 ventes : c’est une interpolation. Le mois 10 donnerait 12 × 10 + 40 = 160 : c’est une extrapolation, moins sûre car hors période observée."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Hasard, tableaux croisés et essais répétés",
+    "lesson": "Choisir le groupe de référence",
+    "example": "Sur 120 personnes, 40 viennent à vélo et 10 de ces 40 portent un casque. Sachant que la personne vient à vélo, seuls les 40 cyclistes comptent au dénominateur.\n\n$$P_{\\text{vélo}}(\\text{casque})=\\frac{10}{40}=25\\,\\%$$\n\nDiviser par 120 répondrait à une autre question : la proportion de cyclistes casqués dans le groupe entier."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Hasard, tableaux croisés et essais répétés",
+    "lesson": "Indépendance et arbre",
+    "example": "Dans deux essais indépendants, la probabilité de succès vaut 0,40 à chaque essai. Pour un seul succès, il y a deux chemins : succès puis échec, ou échec puis succès.\n\n$$0{,}40\\times0{,}60+0{,}60\\times0{,}40=0{,}48$$\n\nLa probabilité d’exactement un succès vaut 48 %."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Évolutions à variation constante",
+    "lesson": "Variation additive constante",
+    "example": "Un stock de 95 pièces perd 7 pièces par jour. Après 4 jours, on retranche quatre fois la même quantité.\n\n$$u_4=95-4\\times7=67$$\n\nIl reste 67 pièces ; on n’applique pas une baisse en pourcentage."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Évolutions à variation constante",
+    "lesson": "Discret ou continu",
+    "example": "Une machine débite 3 L par minute sans interruption. Après deux minutes et demie, elle a débité 3 × 2,5 = 7,5 L.\n\nSi on compte plutôt des bouteilles remplies une par une, le nombre de bouteilles terminées ne peut prendre que des valeurs entières."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Modèles quadratiques et lecture de paraboles",
+    "lesson": "Sommet et symétrie",
+    "example": "Une parabole donne la même hauteur aux abscisses −2 et 4. Par symétrie, son axe se trouve à mi-chemin.\n\n$$x=\\frac{-2+4}{2}=1$$\n\nSi le modèle est \\(f(x)=-(x+2)(x-4)\\), alors f(1) = −3 × (−3) = 9. Le sommet est (1 ; 9)."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Modèles quadratiques et lecture de paraboles",
+    "lesson": "Racines et signe à partir des facteurs",
+    "example": "Pour \\(f(x)=-2(x+1)(x-4)\\), les racines se lisent sur les facteurs : −1 et 4. Entre elles, x + 1 est positif et x − 4 négatif. Leur produit est négatif, mais le coefficient −2 inverse ce signe.\n\nVérification entre les racines : f(0) = −2 × 1 × (−4) = 8, strictement positif."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Évolutions à taux constant",
+    "lesson": "Multiplier à chaque étape",
+    "example": "Un effectif de 320 augmente de 5 % chaque année. Après deux ans, le coefficient de hausse s’applique deux fois.\n\n$$320\\times1{,}05^2=352{,}8$$\n\nLe modèle prévoit environ 353 individus. Le taux total est 10,25 %, pas exactement 10 %."
+  },
+  {
+    "level": "1re",
+    "subject": "mathematiques",
+    "chapter": "Évolutions à taux constant",
+    "lesson": "Taux moyen et seuils",
+    "example": "Un tarif passe de 80 € à 96,80 € en deux ans. Le coefficient total est 96,80/80 = 1,21. Avec un même taux annuel, les deux coefficients annuels se multiplient.\n\n$$q^2=1{,}21\\quad\\Rightarrow\\quad q=1{,}10$$\n\nLe taux annuel moyen est donc de 10 %."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Quantité de matière et étalonnage",
+    "lesson": "Compter avec la mole",
+    "example": "On dissout 2,92 g de chlorure de sodium (masse molaire arrondie : 58,4 g/mol) pour préparer 250 mL de solution. On calcule la quantité de matière, puis on convertit le volume en litres.\n\n$$n=\\frac{2{,}92}{58{,}4}=0{,}0500\\ \\mathrm{mol}$$\n\n$$c=\\frac{0{,}0500}{0{,}250}=0{,}200\\ \\mathrm{mol/L}$$"
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Quantité de matière et étalonnage",
+    "lesson": "Beer-Lambert et dosage",
+    "example": "Une droite d’étalonnage vérifie \\(A=k\\,c\\) avec \\(k=0{,}20\\ \\mathrm{L/mmol}\\). Une solution diluée au dixième donne une absorbance A = 0,36.\n\n$$c=\\frac{0{,}36}{0{,}20}=1{,}8\\ \\mathrm{mmol/L}$$\n\nL’échantillon initial était dix fois plus concentré, soit 18 mmol/L."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Oxydoréduction, avancement et titrages",
+    "lesson": "Couples et conservation des électrons",
+    "example": "Le zinc métallique perd deux électrons et un ion argent n’en capte qu’un.\n\n$$\\mathrm{Zn\\rightarrow Zn^{2+}+2e^-}$$\n\n$$\\mathrm{Ag^+ + e^-\\rightarrow Ag}$$\n\nOn multiplie la seconde demi-équation par 2 avant de les additionner. Les électrons disparaissent du bilan et il se forme deux atomes d’argent par atome de zinc oxydé."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Oxydoréduction, avancement et titrages",
+    "lesson": "Tableau d’avancement et équivalence",
+    "example": "On dose 20,0 mL d’une solution de fer(II) avec des ions permanganate à 0,0200 mol/L. À l’équivalence, 12,0 mL ont été versés. D’après le bilan en milieu acide, un ion permanganate réagit avec cinq ions fer(II).\n\n$$n_E=0{,}0200\\times0{,}0120$$\n\nIl a été versé \\(0{,}000240\\) mol de permanganate. L’échantillon contenait cinq fois cette quantité en ions fer(II).\n\n$$c=\\frac{5\\times0{,}000240}{0{,}0200}$$\n\nLa concentration en fer(II) est donc de 0,0600 mol/L."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Structure, polarité et solubilité",
+    "lesson": "Lewis, géométrie et polarité",
+    "example": "Dans l’ammoniac \\(\\mathrm{NH_3}\\), l’azote central porte trois doublets liants et un doublet non liant. Les quatre doublets s’écartent, mais seuls les trois hydrogènes occupent les positions autour de l’azote : la forme est pyramidale. Les effets des trois liaisons polarisées ne se compensent pas ; la molécule est polaire."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Structure, polarité et solubilité",
+    "lesson": "Interactions et dissolution",
+    "example": "Dans une ampoule à décanter, de l’eau et du cyclohexane forment deux couches. Pour l’espèce moléculaire diiode, on observe que la couche de cyclohexane devient violette après décantation. Cela indique que du diiode est passé dans le solvant organique. Sa masse volumique, 0,78 g/mL contre 1,0 g/mL pour l’eau, permet de reconnaître la couche du haut."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Chimie organique, synthèses et combustions",
+    "lesson": "Groupes caractéristiques et identification",
+    "example": "On compare le propan-1-ol \\(\\mathrm{CH_3CH_2CH_2OH}\\) et la propanone \\(\\mathrm{CH_3COCH_3}\\). Une large bande O–H et aucune bande C=O sur le spectre orientent vers le propan-1-ol : lui seul possède une liaison O–H. Avec une bande C=O et pas de O–H, c’est au contraire la propanone."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Chimie organique, synthèses et combustions",
+    "lesson": "De la synthèse au bilan d’énergie",
+    "example": "Une réaction pourrait produire au maximum 8,0 g d’un composé, mais après purification on en isole 6,2 g. Comme il s’agit du même produit, les masses et les quantités de matière donnent le même rapport.\n\n$$\\eta=\\frac{6{,}2}{8{,}0}=0{,}775$$\n\nOn récupère environ 78 % de la masse théorique."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Interactions, champs et fluides au repos",
+    "lesson": "Gravitation et électrostatique",
+    "example": "Deux petites charges identiques se repoussent avec une force de 9,0 mN à 2,0 cm. On triple la distance sans changer les charges. La force est multipliée par 1/3² = 1/9.\n\n$$F'=\\frac{9{,}0}{9}=1{,}0\\ \\mathrm{mN}$$\n\nSon intensité baisse, mais elle reste répulsive."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Interactions, champs et fluides au repos",
+    "lesson": "Pression et équilibre d’un fluide",
+    "example": "À 1,5 m sous la surface de l’eau, l’augmentation de pression s’obtient avec \\(\\rho=1000\\ \\mathrm{kg/m^3}\\) et \\(g=9{,}8\\ \\mathrm{N/kg}\\).\n\n$$\\Delta p=1000\\times9{,}8\\times1{,}5$$\n\n$$\\Delta p=14\\,700\\ \\mathrm{Pa}$$\n\nSi l’air à la surface exerce 101 kPa, la pression absolue à cette profondeur est d’environ 116 kPa."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Mouvement et énergie mécanique",
+    "lesson": "Forces et variation de vitesse",
+    "example": "Un chariot de 0,80 kg roule vers la droite. Sa vitesse passe de 1,0 à 1,6 m/s en 0,20 s, sans changer de direction.\n\n$$\\Delta v=1{,}6-1{,}0=0{,}6\\ \\mathrm{m/s}$$\n\n$$\\sum F_x\\approx0{,}80\\times\\frac{0{,}6}{0{,}20}$$\n\nOn trouve +2,4 N : la force résultante est orientée vers la droite."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Mouvement et énergie mécanique",
+    "lesson": "Travail et bilans d’énergie",
+    "example": "Une caisse se déplace de 3,0 m alors qu’une force de frottement de 4,0 N agit en sens opposé. L’angle entre force et déplacement est de 180°.\n\n$$W=4{,}0\\times3{,}0\\times(-1)=-12\\ \\mathrm{J}$$\n\nSi aucune autre force ne travaille, son énergie cinétique diminue de 12 J."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Énergie électrique et sources réelles",
+    "lesson": "Puissance, énergie et effet Joule",
+    "example": "Une résistance de 20 Ω est parcourue par un courant continu de 0,30 A pendant 2 minutes. On calcule la puissance dissipée, puis on multiplie par la durée en secondes.\n\n$$P=20\\times0{,}30^2=1{,}8\\ \\mathrm{W}$$\n\n$$E=1{,}8\\times120=216\\ \\mathrm{J}$$"
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Énergie électrique et sources réelles",
+    "lesson": "Source réelle de tension",
+    "example": "Une source fournit 9,0 V à vide et 8,4 V lorsqu’elle débite 0,20 A. La différence de 0,6 V est la chute de tension dans sa résistance interne.\n\n$$r=\\frac{9{,}0-8{,}4}{0{,}20}=3{,}0\\ \\Omega$$\n\nLe modèle prévoit donc une tension de 7,8 V à 0,40 A."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Ondes mécaniques progressives",
+    "lesson": "Célérité et retard",
+    "example": "Deux capteurs le long d’une corde sont espacés de 1,80 m. La même impulsion passe devant le second avec 0,30 s de retard.\n\n$$v=\\frac{1{,}80}{0{,}30}=6{,}0\\ \\mathrm{m/s}$$\n\nC’est la vitesse de propagation de la perturbation, pas la vitesse de déplacement de la corde."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Ondes mécaniques progressives",
+    "lesson": "Période et longueur d’onde",
+    "example": "Une onde a une fréquence de 8,0 Hz et se propage à 2,4 m/s. Sa période est T = 1/8,0 = 0,125 s.\n\n$$\\lambda=vT=2{,}4\\times0{,}125=0{,}30\\ \\mathrm{m}$$\n\nDeux crêtes successives observées au même instant sont espacées de 30 cm."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Images, couleurs et photons",
+    "lesson": "Lentille mince convergente et grandissement",
+    "example": "Un objet est à 24 cm devant une lentille de distance focale 8,0 cm. Avec l’axe orienté dans le sens de la propagation, \\(\\overline{OA}=-24\\) cm.\n\n$$\\frac1{\\overline{OA'}}=\\frac18-\\frac1{24}=\\frac1{12}$$\n\nL’image est à +12 cm, donc réelle. Le grandissement 12/(−24) = −0,50 indique qu’elle est renversée et deux fois plus petite."
+  },
+  {
+    "level": "1re",
+    "subject": "physique-chimie",
+    "chapter": "Images, couleurs et photons",
+    "lesson": "Couleurs et modèle du photon",
+    "example": "Une lumière de longueur d’onde 600 nm correspond à \\(\\lambda=6{,}00\\times10^{-7}\\) m. Un photon transporte l’énergie \\(E=hc/\\lambda\\).\n\n$$\\nu=\\frac{3{,}00\\times10^8}{6{,}00\\times10^{-7}}$$\n\nAinsi \\(\\nu=5{,}00\\times10^{14}\\) Hz.\n\n$$E=6{,}63\\times10^{-34}\\times\\nu$$\n\nLe photon transporte environ \\(3{,}32\\times10^{-19}\\) J."
+  }
+]

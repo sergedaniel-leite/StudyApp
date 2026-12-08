@@ -1,0 +1,226 @@
+[
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Combinatoire et dénombrement",
+    "lesson": "Compter des choix successifs",
+    "example": "Parmi 7 personnes, on choisit une responsable, un trésorier et une secrétaire. La même personne ne peut pas occuper deux rôles. On a 7 choix, puis 6, puis 5.\n\\[7 \\times 6 \\times 5 = 210\\]\nIl y a donc 210 répartitions. Échanger deux personnes change la répartition."
+  },
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Dérivation composée et convexité",
+    "lesson": "Composer et dériver",
+    "example": "On veut dériver la fonction \\(f(x)=(3x+2)^4\\). La dérivée de la puissance quatrième est \\(4u^3\\), évaluée ici avec \\(u=3x+2\\). Il reste à multiplier par la dérivée de \\(u\\), qui vaut 3.\n\\[f'(x)=4(3x+2)^3\\times 3=12(3x+2)^3\\]\nPar exemple, en \\(x=0\\), la pente vaut 96."
+  },
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Loi binomiale, variables aléatoires et concentration",
+    "lesson": "Moments et moyenne d’un échantillon",
+    "example": "Un dé équilibré indique « succès » lorsqu’il affiche un 6. L’indicatrice d’un succès suit une loi de Bernoulli de paramètre \\(1/6\\). Sa variance est \\((1/6)\\times(5/6)=5/36\\).\nAprès 100 lancers indépendants, la variance de la fréquence observée vaut \\(5/3600\\). Pour un écart d’au moins 0,10 à \\(1/6\\), Bienaymé-Tchebychev donne la borne :\n\\[\\frac{5/3600}{0{,}10^2}=\\frac5{36}\\approx0{,}139\\]\nLa probabilité d’un tel écart est donc au plus d’environ 14 % ; ce n’est pas sa valeur exacte."
+  },
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Graphes, matrices et chaînes de Markov",
+    "lesson": "Adjacence et chemins",
+    "example": "Dans un réseau dirigé, il y a deux arcs de A vers B et trois arcs de B vers C. Les seuls arcs du réseau sont ceux-là.\nPour chaque choix du premier arc, on a trois choix du second :\n\\[(M^2)_{AC}=M_{AB}M_{BC}=2\\times3=6\\]\nLe coefficient \\(M_{AC}\\) est pourtant nul : aucune liaison ne va de A à C en un seul pas."
+  },
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Modèles de fonctions et optimisation",
+    "lesson": "Construire et tester un modèle",
+    "example": "Sur la plage \\([0;12]\\), une courbe de recette est modélisée par \\(R(x)=-x^2+10x\\), en centaines d’euros.\n\\[R'(x)=10-2x\\]\nLa dérivée est positive avant 5, nulle en 5 et négative après 5. La recette maximale du modèle est donc \\(R(5)=25\\), soit 2 500 €. On ne prolonge pas ce modèle hors de la plage choisie."
+  },
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Modèles de fonctions et optimisation",
+    "lesson": "Équations et décisions",
+    "example": "Le seuil de rentabilité d’un modèle est donné par \\(B(x)=x^2-130=0\\), pour \\(10\\le x\\le20\\). Le bénéfice est strictement croissant : il ne peut y avoir qu’un seul seuil.\n\\[B(11)=-9\\quad\\text{et}\\quad B(12)=14\\]\nPar continuité, le seuil est entre 11 et 12. S’il s’agit d’un nombre entier de ventes, 12 ventes sont donc nécessaires pour rendre le bénéfice positif."
+  },
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Évolutions, suites et logarithme en contexte",
+    "lesson": "Modèles discrets",
+    "example": "Après une baisse de 10 % par mois, un montant initial de 120 € est multiplié par 0,90 chaque mois.\n\\[u_3=120\\times0{,}90^3=87{,}48\\]\nIl reste 87,48 €. La baisse totale vaut 32,52 €, soit 27,1 % du montant de départ. On ne retire pas 12 € à chaque mois : le montant auquel s’applique le pourcentage change."
+  },
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Évolutions, suites et logarithme en contexte",
+    "lesson": "Modèle continu et équilibre",
+    "example": "Une boisson à 78 °C se refroidit dans une pièce à 18 °C selon \\(T'=-0{,}3(T-18)\\), le temps étant exprimé en minutes. L’écart initial vaut 60 °C ; il est multiplié par \\(e^{-0{,}3t}\\).\n\\[T(5)=18+60e^{-1{,}5}\\approx31{,}4\\,{}^\\circ\\mathrm{C}\\]\nÀ long terme, l’écart tend vers zéro et la boisson se rapproche de 18 °C."
+  },
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Intégration, aires et répartition des richesses",
+    "lesson": "Courbe de Lorenz et indice de Gini",
+    "example": "Un modèle simplifié donne la courbe de Lorenz \\(L(p)=p^2\\). L’aire sous cette courbe sur \\([0;1]\\) est :\n\\[\\int_0^1 p^2\\,\\mathrm{d}p=\\frac13\\]\nL’indice de Gini vaut donc \\(1-2\\times\\frac13=\\frac13\\), soit environ 0,33."
+  },
+  {
+    "level": "tle",
+    "subject": "mathematiques",
+    "chapter": "Échantillonnage et temps d’attente",
+    "lesson": "Attendre le premier succès",
+    "example": "On répète des essais indépendants, avec 20 % de chances de réussir chacun. Attendre plus de trois essais signifie rater les trois premiers.\n\\[P(T>3)=0{,}80^3=0{,}512\\]\nLa probabilité vaut donc 51,2 %. Pour réussir exactement au quatrième essai, il faut en plus réussir le quatrième : \\(0{,}512\\times0{,}20=0{,}1024\\), soit 10,24 %."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Acides, bases et analyses",
+    "lesson": "Couples acide-base et pH",
+    "example": "Une solution diluée a un pH de 4,50. Pour retrouver sa concentration en ions oxonium, on inverse le logarithme :\n\\[[\\mathrm{H_3O^+}]=10^{-4{,}50}\\,\\mathrm{mol/L}\\approx3{,}2\\times10^{-5}\\,\\mathrm{mol/L}\\]\nSi son pH passait de 4,50 à 5,50, cette concentration serait divisée par 10."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Acides, bases et analyses",
+    "lesson": "Analyser par spectre, conductivité ou titrage",
+    "example": "On titre 20,0 mL d’une solution d’acide éthanoïque par une solution de soude à 0,100 mol/L. L’équivalence est atteinte à 15,0 mL.\nIl faut un ion hydroxyde par molécule d’acide. À l’équivalence, la quantité d’acide initiale vaut celle d’ions hydroxyde versés : \\(0{,}100\\times0{,}0150=0{,}00150\\,\\mathrm{mol}\\).\n\\[c=\\frac{0{,}00150}{0{,}0200}=0{,}0750\\,\\mathrm{mol/L}\\]"
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Cinétique chimique et radioactivité",
+    "lesson": "Mesurer une transformation chimique dans le temps",
+    "example": "Au cours d’une transformation, l’avancement final vaut 8,0 mmol. Le demi-avancement est donc 4,0 mmol.\nLe relevé donne \\(x=3{,}6\\,\\mathrm{mmol}\\) à 20 s et \\(x=4{,}4\\,\\mathrm{mmol}\\) à 30 s. En assimilant ce petit morceau de courbe à un segment, 4,0 mmol est à mi-chemin.\n\\[t_{1/2}\\approx\\frac{20+30}{2}=25\\,\\mathrm{s}\\]"
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Cinétique chimique et radioactivité",
+    "lesson": "Décroissance radioactive",
+    "example": "Un échantillon contient initialement 8 000 noyaux radioactifs de demi-vie 6 h. Au bout de 18 h, trois demi-vies se sont écoulées.\n\\[N(18\\,\\mathrm{h})=8000\\times\\left(\\frac12\\right)^3=1000\\]\nIl reste environ 1 000 noyaux d’après le modèle. Pour le même radionucléide, l’activité a elle aussi été divisée par 8."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Équilibres, piles et électrolyse",
+    "lesson": "Comparer Qᵣ à K",
+    "example": "Dans le modèle des solutions diluées, une transformation \\(\\mathrm{A\\rightleftharpoons B}\\) a une constante d’équilibre \\(K=4{,}0\\). À l’instant considéré, \\([\\mathrm{A}]=0{,}020\\,\\mathrm{mol/L}\\) et \\([\\mathrm{B}]=0{,}010\\,\\mathrm{mol/L}\\).\n\\[Q_r=\\frac{[\\mathrm{B}]}{[\\mathrm{A}]}=0{,}50<4{,}0\\]\nLe système évolue dans le sens direct : B se forme aux dépens de A."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Équilibres, piles et électrolyse",
+    "lesson": "Piles et transformations forcées",
+    "example": "Dans une pile zinc-cuivre en fonctionnement, le zinc métallique cède deux électrons et devient un ion zinc.\n\\[\\mathrm{Zn\\rightarrow Zn^{2+}+2e^-}\\]\nLa réaction est une oxydation : l’électrode de zinc est donc l’anode. Les ions cuivre(II) captent des électrons à la cathode. Dans le circuit extérieur, les électrons vont du zinc vers le cuivre."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Stratégies de synthèse organique",
+    "lesson": "Identifier les étapes et cibler la bonne fonction",
+    "example": "On souhaite préparer l’acide éthanoïque à partir de l’éthanol, sans changer le nombre d’atomes de carbone.\nOn repère le groupe alcool dans l’éthanol et le groupe carboxyle dans le produit. Sur le papier, une première oxydation donne l’éthanal (groupe aldéhyde), puis une seconde donne l’acide éthanoïque.\n\\[\\mathrm{CH_3CH_2OH\\ \\longrightarrow\\ CH_3CHO\\ \\longrightarrow\\ CH_3COOH}\\]\nCette suite permet de distinguer le produit intermédiaire du produit visé."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Stratégies de synthèse organique",
+    "lesson": "Optimiser entre rendement, temps et impact",
+    "example": "Une synthèse transforme théoriquement 20,0 mmol de réactif en 20,0 mmol de produit final en deux étapes de rendements 80 % puis 75 %.\nAprès la première étape, on obtient 16,0 mmol d’intermédiaire.\n\\[n_{\\mathrm{final}}=16{,}0\\times0{,}75=12{,}0\\,\\mathrm{mmol}\\]\nLe rendement global vaut 60 % : on multiplie les rendements, on ne les additionne pas."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Mouvement dans un champ uniforme",
+    "lesson": "Décomposer position, vitesse et accélération",
+    "example": "Sur une piste droite, la position d’un mobile est \\(x(t)=1+2t+0{,}5t^2\\), en mètres si \\(t\\) est en secondes.\nOn dérive une première fois pour trouver \\(v_x=2+t\\), puis une seconde fois pour trouver \\(a_x=1\\,\\mathrm{m/s^2}\\).\nÀ \\(t=3\\,\\mathrm{s}\\), sa vitesse est donc \\(5\\,\\mathrm{m/s}\\) et son accélération reste \\(1\\,\\mathrm{m/s^2}\\)."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Mouvement dans un champ uniforme",
+    "lesson": "Pesanteur et champ électrique uniformes",
+    "example": "Une balle est lancée horizontalement depuis 1,25 m avec une vitesse de 3,0 m/s. On néglige l’air et on prend \\(g\\approx10\\,\\mathrm{m/s^2}\\).\nL’altitude suit \\(z(t)=1{,}25-5t^2\\). Au sol, \\(z=0\\), donc \\(t=0{,}50\\,\\mathrm{s}\\).\n\\[x=3{,}0\\times0{,}50=1{,}5\\,\\mathrm{m}\\]\nLa balle touche le sol à 1,5 m horizontalement de son point de départ."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Orbites et gravitation",
+    "lesson": "Une force dirigée vers le centre",
+    "example": "Un satellite suit une orbite circulaire autour de la Terre à 7 000 km du centre. On prend \\(GM=3{,}99\\times10^{14}\\,\\mathrm{m^3/s^2}\\) et \\(r=7{,}00\\times10^6\\,\\mathrm{m}\\).\n\\[v=\\sqrt{\\frac{GM}{r}}\\approx7{,}55\\times10^3\\,\\mathrm{m/s}\\]\nSa vitesse vaut environ 7,55 km/s, et son accélération est dirigée vers le centre de la Terre."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Orbites et gravitation",
+    "lesson": "Période orbitale et lois de Kepler",
+    "example": "Deux satellites sont en orbite circulaire autour de la même planète. Le rayon du second vaut quatre fois celui du premier, dont la période est 2 h.\n\\[\\frac{T_2}{T_1}=\\left(\\frac{r_2}{r_1}\\right)^{3/2}=4^{3/2}=8\\]\nLe second fait donc le tour en 16 h. Doubler ou quadrupler le rayon ne multiplie pas la période par le même nombre."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Fluides en mouvement",
+    "lesson": "Débit volumique et conservation",
+    "example": "De l’eau circule sans fuite dans une conduite qui rétrécit de 8 à 2 cm². Dans la grande section, son débit vaut 80 cm³/s.\n\\[v_1=\\frac{80}{8}=10\\,\\mathrm{cm/s}\\quad\\text{et}\\quad v_2=\\frac{80}{2}=40\\,\\mathrm{cm/s}\\]\nLe débit est le même dans les deux sections. En divisant l’aire par 4, on multiplie la vitesse par 4."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Fluides en mouvement",
+    "lesson": "Relation de Bernoulli",
+    "example": "Dans un tube horizontal idéalisé, de l’eau de masse volumique 1 000 kg/m³ passe de 2,0 à 4,0 m/s dans un rétrécissement. On néglige les pertes.\nLe terme d’altitude ne change pas. Bernoulli donne :\n\\[p_1-p_2=\\tfrac12\\times1000\\times(4{,}0^2-2{,}0^2)=6000\\,\\mathrm{Pa}\\]\nLa pression statique est plus faible de 6,0 kPa dans la partie étroite."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Thermodynamique et transferts thermiques",
+    "lesson": "Premier principe et gaz parfait",
+    "example": "Un gaz enfermé dans un récipient rigide reçoit 250 J par chauffage. Le volume est fixe : le travail des forces de pression est nul. On suppose qu’il n’y a pas d’autre travail.\n\\[\\Delta U=W+Q=0+250=250\\,\\mathrm{J}\\]\nL’énergie interne du gaz augmente de 250 J, car le transfert thermique est reçu par le gaz."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Thermodynamique et transferts thermiques",
+    "lesson": "Transferts et température d’équilibre",
+    "example": "Un liquide à 60 °C refroidit dans une pièce à 20 °C. Dans le modèle exponentiel, son temps caractéristique vaut 10 min. L’écart initial est 40 °C.\n\\[T(10\\,\\mathrm{min})=20+40e^{-1}\\approx34{,}7\\,{}^\\circ\\mathrm{C}\\]\nAu bout d’un temps caractéristique, il reste environ 37 % de l’écart initial, et non 37 % de la température initiale."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Diffraction, interférences et effet Doppler",
+    "lesson": "Ouverture et superposition",
+    "example": "Une lumière de longueur d’onde 600 nm traverse une fente de largeur 0,20 mm. En mètres, ces valeurs sont \\(6{,}0\\times10^{-7}\\) et \\(2{,}0\\times10^{-4}\\).\n\\[\\theta\\approx\\frac{\\lambda}{a}=3{,}0\\times10^{-3}\\,\\mathrm{rad}\\]\nSur un écran distant de 2,0 m, le premier minimum se trouve à environ 6,0 mm de l’axe. La tache centrale s’étend entre les deux premiers minima, soit environ 12 mm."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Diffraction, interférences et effet Doppler",
+    "lesson": "Décalage Doppler et niveau sonore",
+    "example": "Au même point d’écoute, l’intensité sonore est multipliée par 100. On compare les deux niveaux sans avoir besoin de la référence \\(I_0\\) : elle s’élimine dans la différence.\n\\[L_2-L_1=10\\log_{10}(I_2/I_1)=10\\log_{10}(100)=20\\,\\mathrm{dB}\\]\nAinsi, un niveau initial de 55 dB devient 75 dB."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Lunette astronomique et photons",
+    "lesson": "Former et observer une image à l’infini",
+    "example": "Une lunette afocale possède un objectif de distance focale 600 mm et un oculaire de 25 mm.\n\\[|G|=\\frac{600}{25}=24\\]\nUn objet très lointain est vu sous un angle 24 fois plus grand qu’à l’œil nu. Pour cette lunette à deux lentilles convergentes, les lentilles sont distantes de \\(600+25=625\\,\\mathrm{mm}\\) à l’afocalité."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Lunette astronomique et photons",
+    "lesson": "Photon et effet photoélectrique",
+    "example": "Un photon de fréquence \\(8{,}0\\times10^{14}\\,\\mathrm{Hz}\\) arrive sur un métal de travail d’extraction \\(W=4{,}0\\times10^{-19}\\,\\mathrm{J}\\).\nAvec \\(h=6{,}63\\times10^{-34}\\,\\mathrm{J\\,s}\\), le photon apporte environ \\(5{,}3\\times10^{-19}\\,\\mathrm{J}\\). Son énergie dépasse le seuil.\n\\[E_{c,\\max}=h\\nu-W\\approx1{,}3\\times10^{-19}\\,\\mathrm{J}\\]"
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Condensateurs et circuits RC",
+    "lesson": "Charge, tension et courant",
+    "example": "Un condensateur de 100 µF est à la tension de 5,0 V. On convertit la capacité : \\(C=1{,}0\\times10^{-4}\\,\\mathrm{F}\\).\n\\[q=Cu_C=(1{,}0\\times10^{-4})\\times5{,}0=5{,}0\\times10^{-4}\\,\\mathrm{C}\\]\nL’armature à potentiel plus élevé porte donc une charge de 500 µC ; l’autre porte la charge opposée."
+  },
+  {
+    "level": "tle",
+    "subject": "physique-chimie",
+    "chapter": "Condensateurs et circuits RC",
+    "lesson": "Solutions temporelles et temps caractéristique",
+    "example": "Un condensateur de 200 µF, initialement déchargé, est mis en série avec une résistance de 10 kΩ et une source constante de 6,0 V. On calcule \\(\\tau=RC=2{,}0\\,\\mathrm{s}\\).\n\\[u_C(\\tau)=6{,}0(1-e^{-1})\\approx3{,}8\\,\\mathrm{V}\\]\nAprès 2,0 s, le condensateur a atteint environ 63 % de sa tension finale."
+  }
+]

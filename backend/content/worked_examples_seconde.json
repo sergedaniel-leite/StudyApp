@@ -1,0 +1,478 @@
+[
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Arithmétique et divisibilité",
+    "lesson": "Divisibilité et parité",
+    "example": "Pour vérifier si 54 est divisible par 6, on cherche un entier k tel que 54 = 6k.\n$$54=6\\times9\\qquad54=2\\times27$$\nDonc 54 est divisible par 6 et 54 est pair."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Arithmétique et divisibilité",
+    "lesson": "Nombres premiers et décomposition",
+    "example": "Dans 84 et 30, les facteurs communs sont 2 et 3 : on peut donc simplifier 84/30 par 6."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Arithmétique et divisibilité",
+    "lesson": "Multiples communs",
+    "example": "Le plus petit multiple commun de 12 et 18 est 2² × 3² = 36."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Nombres réels, intervalles et valeur absolue",
+    "lesson": "Les ensembles de nombres",
+    "example": "On veut classer −7/4 dans le plus petit ensemble usuel auquel il appartient.\n$$-\\frac74=-1{,}75$$\nL’écriture décimale est finie : c’est un nombre décimal. Il n’est pas entier, et il est aussi rationnel et réel."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Nombres réels, intervalles et valeur absolue",
+    "lesson": "Intervalles et bornes",
+    "example": "Pour intersecter [−1 ; 4] et ]2 ; 6], on garde les valeurs qui respectent les deux conditions : x > 2 et x ≤ 4.\n$$[-1;4]\\cap\\,]2;6]=\\,]2;4]$$\n2 est exclu par le second intervalle ; 4 est inclus dans les deux."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Nombres réels, intervalles et valeur absolue",
+    "lesson": "Valeur absolue et distances",
+    "example": "Une pièce doit mesurer 16 mm à 0,3 mm près. Si x est sa largeur en mm, on traduit la tolérance par une distance maximale à 16.\n$$\\lvert x-16\\rvert\\le0{,}3\\iff15{,}7\\le x\\le16{,}3$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Puissances, racines et calcul exact",
+    "lesson": "Règles des puissances",
+    "example": "10⁵ × 10⁻⁷ = 10⁻² = 0,01."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Puissances, racines et calcul exact",
+    "lesson": "Simplifier une racine",
+    "example": "Pour simplifier √98, on cherche un carré parfait qui divise 98. Comme 98 = 49 × 2, on extrait la racine de 49.\n$$\\sqrt{98}=\\sqrt{49\\times2}=7\\sqrt2$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Puissances, racines et calcul exact",
+    "lesson": "Écriture scientifique",
+    "example": "5 × 10⁻⁴ ÷ (2 × 10²) = 2,5 × 10⁻⁶."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Calcul littéral, identités et logique",
+    "lesson": "Développer et factoriser",
+    "example": "6x² − 9x = 3x(2x − 3). Le facteur commun dépend ici de x."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Calcul littéral, identités et logique",
+    "lesson": "Trois identités remarquables",
+    "example": "On veut développer (3x − 2)². On utilise le carré d’une différence avec a = 3x et b = 2.\n$$(3x-2)^2=(3x)^2-2\\times3x\\times2+2^2$$\n$$=9x^2-12x+4$$\nLe terme −12x vient du double produit."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Calcul littéral, identités et logique",
+    "lesson": "Implication et contre-exemple",
+    "example": "La réciproque est fausse : x = −2 vérifie x² = 4 sans vérifier x = 2."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Équations, inéquations et formules",
+    "lesson": "Isoler l’inconnue",
+    "example": "Un marcheur avance à 5 km/h et parcourt 12 km. Dans d = vt, on divise les deux membres par v = 5 pour isoler t.\n$$t=\\frac dv=\\frac{12}{5}=2{,}4\\ \\mathrm{h}$$\nComme 0,4 h = 0,4 × 60 min, cela fait 2 h 24 min."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Équations, inéquations et formules",
+    "lesson": "Ordre et inégalités",
+    "example": "La solution est [−2 ; +∞[. Vérifie avec 0, qui donne 1 ≤ 7."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Équations, inéquations et formules",
+    "lesson": "Équation produit nul",
+    "example": "Pour résoudre x² = 25, on ramène 25 à gauche puis on reconnaît une différence de deux carrés.\n$$x^2-25=0\\iff (x-5)(x+5)=0$$\nL’un des facteurs est nul : x = 5 ou x = −5."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Fonctions : graphiques, tableaux et modèles",
+    "lesson": "Images, antécédents et domaine",
+    "example": "2 et −2 sont deux antécédents de 3. En revanche l’image de 2 est uniquement 3."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Fonctions : graphiques, tableaux et modèles",
+    "lesson": "Lire une équation ou une inéquation",
+    "example": "La courbe coupe l’horizontale y = 2 en deux points d’abscisses −1 et 3. Elle est au-dessous de cette horizontale entre les deux points.\n$$f(x)=2\\iff x\\in\\{-1;3\\}$$\n$$f(x)<2\\iff x\\in\\,]-1;3[\\quad\\text{sur la portion étudiée}$$\nLes bornes sont exclues parce que l’inégalité est stricte."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Fonctions : graphiques, tableaux et modèles",
+    "lesson": "Modéliser une situation",
+    "example": "Pour un atelier facturé 7 € plus 4 € par objet, n est un nombre entier positif ou nul. Le modèle donne C(3) = 19 €."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Fonctions de référence et tableaux de signes",
+    "lesson": "Les domaines et les signes",
+    "example": "Pour x = −2 : x² = 4 ; x³ = −8 ; 1/x = −0,5 ; |x| = 2 et √x n’est pas défini dans ℝ."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Fonctions de référence et tableaux de signes",
+    "lesson": "Signe d’une fonction affine",
+    "example": "−2x + 6 s’annule en 3 ; son signe est positif avant 3, négatif après 3."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Fonctions de référence et tableaux de signes",
+    "lesson": "Produit et quotient",
+    "example": "Le quotient est négatif sur ]−2 ; 1[, où les facteurs ont des signes opposés. −2 est interdit."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Variations, maximum et minimum",
+    "lesson": "Croissance et décroissance",
+    "example": "Un abonnement coûte C(x) = 8 + 2x euros pour x séances. On compare deux abscisses, 1 et 4.\n$$C(1)=8+2=10\\qquad C(4)=8+8=16$$\nLe coût passe de 10 € à 16 €. Plus généralement, une séance en plus ajoute 2 € : C est croissante."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Variations, maximum et minimum",
+    "lesson": "Extrémums",
+    "example": "Pour h(t) = 9 − (t − 2)² sur [0 ; 4], on sait que le carré est toujours positif ou nul.\n$$h(t)\\le9\\qquad h(2)=9-(2-2)^2=9$$\nLe maximum est la hauteur 9 ; il est atteint à t = 2."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Variations, maximum et minimum",
+    "lesson": "Variation des fonctions usuelles",
+    "example": "La fonction 2 − 3x décroît : augmenter x de 2 fait diminuer son image de 6."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Vecteurs et géométrie repérée",
+    "lesson": "Déplacements et opérations",
+    "example": "De A(−1 ; 2) à B(3 ; −1), on avance de 4 et descend de 3 : le vecteur est (4 ; −3)."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Vecteurs et géométrie repérée",
+    "lesson": "Norme et milieu dans un repère",
+    "example": "Pour A(−1 ; 2) et B(3 ; −1), la distance vaut √(4² + 3²) = 5."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Vecteurs et géométrie repérée",
+    "lesson": "Colinéarité et déterminant",
+    "example": "Pour u = (2 ; 3) et v = (−4 ; −6), on calcule le produit en diagonale puis on soustrait l’autre produit.\n$$\\det(u,v)=2\\times(-6)-3\\times(-4)=-12+12=0$$\nLes deux vecteurs sont colinéaires : on vérifie aussi que v = −2u."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Droites du plan et intersections",
+    "lesson": "Pente et équation réduite",
+    "example": "Avec A(1 ; 3) et B(3 ; 7), m = 2, puis p = 1 : y = 2x + 1."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Droites du plan et intersections",
+    "lesson": "Forme cartésienne et directeur",
+    "example": "Sur la droite x + 2y − 6 = 0, le point A(0 ; 3) vérifie 0 + 2 × 3 − 6 = 0. Un vecteur directeur est (−2 ; 1). En partant de A et en suivant ce vecteur, on arrive à B(−2 ; 4).\n$$-2+2\\times4-6=0$$\nB est bien sur la même droite."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Droites du plan et intersections",
+    "lesson": "Positions relatives",
+    "example": "On trouve x = 1 puis y = 5 ; le point (1 ; 5) vérifie bien les deux équations."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Proportions et taux d’évolution",
+    "lesson": "Proportion et pourcentage",
+    "example": "45 objets conformes sur 60 donnent 75 %. Passer de 75 % à 80 % représente une hausse de 5 points."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Proportions et taux d’évolution",
+    "lesson": "Taux et coefficient multiplicateur",
+    "example": "Une baisse de 12 % correspond au coefficient 0,88. 50 € deviennent 44 €."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Proportions et taux d’évolution",
+    "lesson": "Évolutions successives et retour",
+    "example": "Une hausse de 25 % puis une baisse de 20 % donnent 1,25 × 0,80 = 1 : retour à la valeur de départ."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Statistique : centre, dispersion et séries continues",
+    "lesson": "Centre d’une série",
+    "example": "Pour 5, 6, 6, la médiane est 6. Si on ajoute 19, la médiane reste 6, mais la moyenne devient 9."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Statistique : centre, dispersion et séries continues",
+    "lesson": "Mesurer la dispersion",
+    "example": "Les valeurs 2 et 8 ont pour moyenne 5 et écart type 3. Les valeurs 4 et 6 ont la même moyenne mais un écart type de 1."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Statistique : centre, dispersion et séries continues",
+    "lesson": "Classes de même largeur",
+    "example": "Si les données sont uniformes dans [10 ; 20[, sa moyenne est le centre 15. Sans information sur leur répartition, cette valeur n’est qu’une approximation."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Tableaux croisés et fréquences",
+    "lesson": "Construire un tableau à double entrée",
+    "example": "Pour le groupe A, il y a 9 personnes à vélo et 11 à pied. Pour B, il y en a 8 à vélo et 12 à pied. La case « groupe B et vélo » contient 8.\n$$\\text{Total du groupe B}=8+12=20$$\n$$\\text{Total à vélo}=9+8=17$$\nCes deux derniers nombres figurent dans les marges, pas dans les cases intérieures."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Tableaux croisés et fréquences",
+    "lesson": "Fréquence marginale ou conditionnelle",
+    "example": "Sur 100 personnes, 30 sont du groupe B et 6 de ces 30 viennent en bus. Au total, 18 personnes viennent en bus.\n$$f(\\mathrm{bus})=\\frac{18}{100}=18\\%$$\n$$f(\\mathrm{bus\\ parmi\\ B})=\\frac6{30}=20\\%$$\nOn ne divise par 30 que quand on se restreint au groupe B."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Tableaux croisés et fréquences",
+    "lesson": "Pourcentage d’un pourcentage",
+    "example": "40 % des élèves sont externes, dont 25 % déjeunent au club : cela concerne 10 % de tous les élèves."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Probabilités, conditionnement et arbres",
+    "lesson": "Univers, unions et intersections",
+    "example": "On lance un dé équilibré. A = « pair » donne {2, 4, 6}, B = « au moins 5 » donne {5, 6}. Dans les deux listes, seul 6 est commun.\n$$P(A\\cup B)=\\frac36+\\frac26-\\frac16=\\frac46=\\frac23$$\nOn retire 1/6 parce que l’issue 6 était comptée deux fois."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Probabilités, conditionnement et arbres",
+    "lesson": "Calculer sachant que…",
+    "example": "Sur un dé équilibré, sachant que le résultat est pair, la probabilité d’obtenir au moins 5 vaut 1/3 ; sachant que le résultat est au moins 5, la probabilité qu’il soit pair vaut 1/2."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Probabilités, conditionnement et arbres",
+    "lesson": "Arbres pondérés",
+    "example": "40 % des pièces proviennent de A, 60 % de B. Parmi les pièces de A, 5 % sont défectueuses, contre 2 % chez B. On multiplie sur chaque chemin, puis on additionne les deux résultats.\n$$P(\\text{défaut})=0{,}40\\times0{,}05+0{,}60\\times0{,}02$$\n$$=0{,}020+0{,}012=0{,}032=3{,}2\\%$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique et Python",
+    "lesson": "Variables et conditions",
+    "example": "Après x = 4 puis x = x + 3, x contient 7. Le test x == 7 donne alors True."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique et Python",
+    "lesson": "Boucles et fonctions",
+    "example": "La fonction définie avec « def f(x): » puis « return 2*x + 1 » renvoie 9 pour f(4)."
+  },
+  {
+    "level": "2nde",
+    "subject": "mathematiques",
+    "chapter": "Algorithmique et Python",
+    "lesson": "Simuler et lire une fréquence",
+    "example": "Si un dé simulé donne 176 fois la face 6 en 1 000 lancers, la fréquence 0,176 est proche de 1/6, mais distincte."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Mesures, unités et incertitudes",
+    "lesson": "Convertir et écrire une mesure",
+    "example": "Une rondelle mesure 6,4 mm d’épaisseur. Pour passer des millimètres aux mètres, on multiplie par 10⁻³.\n$$6{,}4\\ \\mathrm{mm}=6{,}4\\times10^{-3}\\ \\mathrm{m}=0{,}0064\\ \\mathrm{m}$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Mesures, unités et incertitudes",
+    "lesson": "Moyenne, dispersion et incertitude",
+    "example": "On mesure trois fois un diamètre : 9,8 mm, 10,0 mm et 10,2 mm. La moyenne est le total divisé par trois.\n$$\\bar d=\\frac{9{,}8+10{,}0+10{,}2}{3}=10{,}0\\ \\mathrm{mm}$$\nAvec 25 mesures indépendantes donnant un écart-type expérimental de 0,30 mm, l’incertitude-type sur la moyenne vaut 0,30/√25 = 0,06 mm."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Corps purs, mélanges et solutions aqueuses",
+    "lesson": "Reconnaître une espèce",
+    "example": "Un échantillon de 50 mL a une masse de 50 g. On divise la masse par le volume pour obtenir sa masse volumique.\n$$\\rho=\\frac{50\\ \\mathrm{g}}{50\\ \\mathrm{mL}}=1{,}0\\ \\mathrm{g/mL}$$\nC’est compatible avec l’eau liquide, sans prouver que l’échantillon est de l’eau pure."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Corps purs, mélanges et solutions aqueuses",
+    "lesson": "Préparer et doser une solution",
+    "example": "On prélève 20,0 mL d’une solution à 15,0 g/L, puis on complète à 100,0 mL. La fiole finale a un volume cinq fois plus grand et contient la même masse de soluté.\n$$c_{\\mathrm{fille}}=15{,}0\\times\\frac{20{,}0}{100{,}0}=3{,}0\\ \\mathrm{g/L}$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Atomes, ions et classification périodique",
+    "lesson": "Le noyau et ses électrons",
+    "example": "Pour un atome neutre de silicium de nombre de masse 28 et de numéro atomique 14, Z = 14 donne 14 protons et 14 électrons.\n$$N_{\\mathrm{neutrons}}=A-Z=28-14=14$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Atomes, ions et classification périodique",
+    "lesson": "Configuration de valence, familles et ions",
+    "example": "Le fluor a la configuration 1s² 2s² 2p⁵. Sa couche externe est la couche 2 : il est en période 2 et possède 2 + 5 = 7 électrons de valence. En gagnant un électron, il forme F⁻, de configuration 1s² 2s² 2p⁶, comme le néon."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Molécules, schémas de Lewis et quantité de matière",
+    "lesson": "Lire un schéma de Lewis",
+    "example": "Sur le schéma H–Cl, le trait représente un doublet liant. On donne trois doublets non liants sur Cl. L’hydrogène est donc entouré de 2 électrons et le chlore de 2 + 3 × 2 = 8 électrons : on compte le doublet liant autour de chacun des deux atomes."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Molécules, schémas de Lewis et quantité de matière",
+    "lesson": "Compter avec la mole",
+    "example": "Dans un échantillon de 3,01 × 10²² molécules, on divise le nombre d’entités par le nombre d’entités par mole.\n$$n=\\frac{3{,}01\\times10^{22}}{6{,}02\\times10^{23}}=0{,}0500\\ \\mathrm{mol}$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Transformations physiques, nucléaires et énergie",
+    "lesson": "Changements d’état et transfert thermique",
+    "example": "On fait fondre 0,10 kg de glace à 0 °C. Pour une énergie massique de fusion de 334 kJ/kg, on multiplie par la masse.\n$$Q=0{,}10\\times334=33{,}4\\ \\mathrm{kJ}\\approx 33\\ \\mathrm{kJ}$$\nCette énergie est reçue par la glace pendant la fusion."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Transformations physiques, nucléaires et énergie",
+    "lesson": "Isotopes et réactions nucléaires",
+    "example": "Le carbone 14 possède 6 protons et 14 − 6 = 8 neutrons. Le carbone 12 possède lui aussi 6 protons, mais 12 − 6 = 6 neutrons. Même nombre de protons, nombres de neutrons différents : ce sont des isotopes."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Réactions chimiques, réactif limitant et synthèse",
+    "lesson": "Modéliser une réaction",
+    "example": "Pour former de l’eau à partir de H₂ et O₂, placer 2 devant H₂O donne deux oxygènes à droite. Placer ensuite 2 devant H₂ rétablit les quatre hydrogènes à gauche.\n$$2\\,\\mathrm{H_2}+\\mathrm{O_2}\\longrightarrow 2\\,\\mathrm{H_2O}$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Réactions chimiques, réactif limitant et synthèse",
+    "lesson": "Bilan, synthèse et composition",
+    "example": "Pour la réaction 2 A + B → C, on dispose de 0,12 mol de A et 0,09 mol de B.\n$$0{,}12/2=0{,}06\\ \\mathrm{mol}\\qquad 0{,}09/1=0{,}09\\ \\mathrm{mol}$$\nLe premier rapport est le plus petit : si la réaction est totale, A s’épuise et il se forme 0,06 mol de C."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Décrire un mouvement",
+    "lesson": "Système, référentiel et trajectoire",
+    "example": "Sur un tapis roulant horizontal, un sac se trouve à 2 m du bord du tapis. Deux secondes plus tard, il est toujours à 2 m de ce bord, mais il a avancé de 1 m par rapport au sol. Il est donc immobile dans le référentiel du tapis et en mouvement rectiligne dans celui du sol."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Décrire un mouvement",
+    "lesson": "Vitesse moyenne et vecteur vitesse",
+    "example": "Deux images prises à 0,20 s d’intervalle montrent un mobile qui se déplace de 0,50 m vers la gauche.\n$$v\\approx\\frac{0{,}50}{0{,}20}=2{,}5\\ \\mathrm{m/s}$$\nAu premier point, le vecteur vitesse approché est horizontal et orienté vers la gauche."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Forces, gravitation et principe d’inertie",
+    "lesson": "Modéliser une interaction",
+    "example": "Une trousse de masse 0,250 kg est posée sur une table. Pour g = 9,8 N/kg, la Terre exerce sur la trousse un poids vertical vers le bas.\n$$P=0{,}250\\times9{,}8=2{,}45\\ \\mathrm{N}\\approx2{,}5\\ \\mathrm{N}$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Forces, gravitation et principe d’inertie",
+    "lesson": "Inertie et variation de vitesse",
+    "example": "Un chariot subit horizontalement une poussée de 6 N vers la droite et un frottement de 2 N vers la gauche. Le poids et la réaction verticale du support se compensent. La somme des forces est donc de 6 − 2 = 4 N vers la droite : la vitesse ne reste pas constante."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Sons, fréquence et perception",
+    "lesson": "De la vibration à la propagation",
+    "example": "Un son émis face à une paroi revient en écho après 0,40 s. Il parcourt la distance aller-retour à environ 340 m/s.\n$$d_{\\mathrm{paroi}}=\\frac{340\\times0{,}40}{2}=68\\ \\mathrm{m}$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Sons, fréquence et perception",
+    "lesson": "Lire et reconnaître un son",
+    "example": "Les sommets d’un même motif se répètent sur un enregistrement à 2 ms et 7 ms. La période vaut 7 − 2 = 5 ms, soit 0,005 s.\n$$f=\\frac1T=\\frac1{0{,}005}=200\\ \\mathrm{Hz}$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Lumière, réfraction et images",
+    "lesson": "Spectres et propagation de la lumière",
+    "example": "Un tube lumineux émet uniquement quelques raies séparées, dont une à 589 nm. Une lampe à filament chaud émet sur une plage continue sans séparation nette. Le tube a un spectre de raies ; le filament a un spectre continu d’origine thermique."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Lumière, réfraction et images",
+    "lesson": "Réflexion et réfraction",
+    "example": "Un rayon arrive de l’air, d’indice 1,00, vers l’eau, d’indice 1,33, à 45° de la normale.\n$$\\sin i_2=\\frac{1{,}00\\sin45^\\circ}{1{,}33}\\approx0{,}532\\qquad i_2\\approx32^\\circ$$\nL’angle diminue de 45° à environ 32° : le rayon se rapproche de la normale."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Lumière, réfraction et images",
+    "lesson": "Former une image avec une lentille convergente",
+    "example": "Un objet de 4,0 cm forme sur un écran une image renversée haute de 2,0 cm. En orientant les hauteurs vers le haut, on compte +4,0 cm pour l’objet et −2,0 cm pour l’image.\n$$\\gamma=\\frac{-2{,}0}{4{,}0}=-0{,}50$$\nLe signe indique que l’image est renversée et la valeur absolue qu’elle est deux fois moins haute."
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Circuits électriques et capteurs",
+    "lesson": "Intensités et tensions dans un circuit",
+    "example": "Un courant de 0,60 A arrive à un nœud. Dans la première branche, 0,25 A repart. On soustrait ce courant du courant entrant pour trouver celui de la seconde branche.\n$$I_2=0{,}60-0{,}25=0{,}35\\ \\mathrm{A}$$"
+  },
+  {
+    "level": "2nde",
+    "subject": "physique-chimie",
+    "chapter": "Circuits électriques et capteurs",
+    "lesson": "Loi d’Ohm et capteurs",
+    "example": "Une résistance de 120 Ω est parcourue par 25 mA. On convertit d’abord 25 mA en 0,025 A.\n$$U=R\\times I=120\\times0{,}025=3{,}0\\ \\mathrm{V}$$"
+  }
+]
