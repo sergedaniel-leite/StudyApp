@@ -1,3 +1,5 @@
+import OpticsFigure from './OpticsFigure';
+import { opticsExerciseFigure } from '../opticsVisuals';
 import ElectricityFigure from './ElectricityFigure';
 import { electricityExerciseFigure } from '../electricityVisuals';
 import React from 'react';
@@ -99,6 +101,8 @@ export default function ExerciseVisual({ statement, diagram, correction = false 
   const data = exerciseVisual(statement);
   const electricity = electricityExerciseFigure(statement, correction);
   if (electricity) return <ElectricityFigure kind={electricity} />;
+  const optics = opticsExerciseFigure(statement, correction);
+  if (optics) return <OpticsFigure kind={optics} />;
   if (!data) return correction ? null : <GeometryDiagram diagram={diagram} />;
   if (correction && data.type !== 'thales' && !data.rightInSolution) return null;
   return <figure className="exercise-visual">

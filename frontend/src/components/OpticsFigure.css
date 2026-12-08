@@ -1,0 +1,45 @@
+.exercise-visual.optics-figure {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 430px;
+  min-width: 0;
+  margin: 0.8rem auto;
+  color: var(--text);
+  border-inline-start: 3px solid var(--studio-text-accent);
+  --optics-ray: var(--studio-text-accent);
+}
+.optics-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 355px;
+  margin-inline: auto;
+}
+.optics-figure svg text {
+  font: 700 14px var(--ui-font, system-ui);
+  fill: var(--text);
+}
+.optics-figure .optics-line,
+.optics-figure .optics-normal,
+.optics-figure .optics-axis,
+.optics-figure .optics-lens,
+.optics-figure .optics-object,
+.optics-figure .optics-ray {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.optics-figure .optics-ray { stroke: var(--optics-ray); stroke-width: 2.5; }
+.optics-figure .optics-secondary-ray { stroke: var(--studio-accent); }
+.optics-figure .optics-normal,
+.optics-figure .optics-axis { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.optics-figure .optics-cone { fill: var(--text); fill-opacity: .12; }
+.optics-figure .optics-shadowline { stroke: var(--text); stroke-width: 6; }
+.optics-figure .optics-water { fill: var(--purple-soft); }
+.optics-figure .optics-disk { fill: var(--text); }
+.optics-figure .optics-source { fill: var(--optics-ray); }
+.optics-figure .optics-emphasis { fill: var(--optics-ray); }
+.optics-figure figcaption { text-align: center; font-weight: 650; }
+
