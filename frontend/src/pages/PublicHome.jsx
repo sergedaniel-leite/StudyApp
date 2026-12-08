@@ -6,6 +6,7 @@ import { trackEvent } from '../analytics';
 import { collegeLevels, lyceeLevels, levelLabel, levelPath } from '../schoolLevels';
 import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
+import HomeDemo from '../components/HomeDemo';
 import SubjectGlyph from '../components/SubjectGlyph';
 import '../publicHomeSubjects.css';
 
@@ -62,6 +63,7 @@ export default function PublicHome() {
         </nav>)}
       </section>
 
+      <HomeDemo />
       <p className="home-subjects-first-guest">Tu peux commencer sans compte.</p>
       <p className="home-subjects-first-account">
         <Link className="cahier-text-link" to="/inscription"
