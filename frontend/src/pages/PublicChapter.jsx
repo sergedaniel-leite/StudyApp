@@ -1,3 +1,4 @@
+import ShareChapterButton from '../components/ShareChapterButton';
 import { levelPath, levelLabel, trackLabel } from '../schoolLevels';
 import { setPageSeo } from '../seo';
 import React, { useEffect, useState } from 'react';
@@ -39,6 +40,7 @@ export default function PublicChapter() {
             <div>
               <span className="subject-pill">{data.subject.emoji} {data.subject.name} • {levelLabel(data.level)}{data.track ? ` · ${trackLabel(data.track)}` : ''}</span>
               <h1>{data.title}</h1>
+              <ShareChapterButton chapterId={data.id} title={data.title} />
               <p>{data.summary}</p>
             </div>
             {illustration && (

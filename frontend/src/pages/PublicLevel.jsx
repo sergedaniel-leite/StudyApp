@@ -1,7 +1,7 @@
 import ChapterLoading from '../components/ChapterLoading';
 import React, { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { ArrowRight, BookOpenText, Dumbbell } from 'lucide-react';
+import { ArrowRight, BookOpenText, ChartNoAxesCombined, Dumbbell, FlaskConical } from 'lucide-react';
 import { api } from '../api';
 import { setPageSeo } from '../seo';
 import CahierHeader from '../components/CahierHeader';
@@ -9,6 +9,7 @@ import PublicFooter from '../components/PublicFooter';
 
 import LevelLinks from '../components/LevelLinks';
 import { collegeLevels, lyceeLevels, levelLabel, levelPath, trackLabel } from '../schoolLevels';
+import '../publicHomeSearch.css';
 
 export default function PublicLevel({ fixedLevel } = {}) {
   const params = useParams();
@@ -60,9 +61,13 @@ export default function PublicLevel({ fixedLevel } = {}) {
     <main className="public-content studio-content">
       <header className="studio-page-intro parcours-hero">
         <p className="eyebrow">{lycee ? `LYCÉE · ${name.toUpperCase()} ${level === '2nde' ? 'GÉNÉRALE ET TECHNOLOGIQUE' : 'GÉNÉRALE'}` : 'LE PARCOURS COLLÈGE'}</p>
-        <h1>{valid ? (subjectLabel ? `${subjectLabel} ${label} : cours et exercices corrigés` : title) : 'Classe introuvable'}</h1>
+        <h1>{valid ? (subjectLabel ? `${subjectLabel} ${label} : cours et exercices corrigés` : `Réviser en ${label}`) : 'Classe introuvable'}</h1>
         {valid && <p>Choisis un chapitre pour lire le cours ou essayer un exercice corrigé. Pas besoin de compte pour commencer.</p>}
       </header>
+      {valid && !subjectLabel && <nav className="level-subject-shortcuts" aria-label="Choisir une matière">
+        <Link to={`${levelPath(level)}?matiere=mathematiques`}><ChartNoAxesCombined size={17} aria-hidden="true" />Maths</Link>
+        <Link to={`${levelPath(level)}?matiere=physique-chimie`}><FlaskConical size={17} aria-hidden="true" />Physique-chimie</Link>
+      </nav>}
       <LevelLinks active={level} subject={subjectLabel ? slug : undefined} />
       {valid && subjectLabel && <Link className="cahier-text-link" to={levelPath(level)}>Voir les deux matières en {label} <ArrowRight size={16} aria-hidden="true" /></Link>}
       {lycee && level !== '2nde' && sections.length > 1 && <nav className="parcours-levels parcours-track-links" aria-label="Aller à un parcours">

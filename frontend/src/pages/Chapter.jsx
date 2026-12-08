@@ -1,3 +1,4 @@
+import ShareChapterButton from '../components/ShareChapterButton';
 import { levelLabel, trackLabel } from '../schoolLevels';
 import React, { useEffect, useMemo, useState } from 'react';
 import {
@@ -101,6 +102,7 @@ export default function Chapter() {
             <div className="chapter-hero-row">
               <div>
                 <h1>{data.title}</h1>
+                <ShareChapterButton chapterId={data.id} title={data.title} />
                 <p>{data.summary}</p>
               </div>
               {!illustration && <div className={`hero-icon ${meta.accent}`}><Icon size={32} /></div>}
@@ -149,6 +151,7 @@ export default function Chapter() {
             <div className="section-head chapter-exercise-heading">
               <div>
                 <h2><Dumbbell size={21} /> Exercices</h2>
+                <ShareChapterButton chapterId={data.id} kind="exercises" title={`Exercices corrigés : ${data.title}`} />
                 <p>Vois immédiatement ce qui est fait, réussi ou à retravailler.</p>
               </div>
             </div>

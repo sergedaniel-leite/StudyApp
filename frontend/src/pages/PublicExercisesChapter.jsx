@@ -1,3 +1,4 @@
+import ShareChapterButton from '../components/ShareChapterButton';
 import { levelPath, levelLabel, trackLabel } from '../schoolLevels';
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
@@ -54,6 +55,7 @@ export default function PublicExercisesChapter() {
               <header className="cahier-exercise-intro parcours-hero">
                 <p className="cahier-eyebrow">{data.subject.name} / {levelLabel(data.level)}{data.track ? ` · ${trackLabel(data.track)}` : ''}</p>
                 <h1><span className="cahier-highlight">Exercices corrigés : {data.title} · {levelLabel(data.level)}</span></h1>
+                <ShareChapterButton chapterId={data.id} kind="exercises" title={`Exercices corrigés : ${data.title}`} />
                 <p className="cahier-lead">{data.summary}</p>
                 <nav className="parcours-chapter-steps" aria-label="Étapes du chapitre">
                   <Link to={`/decouvrir/cours/${data.id}`}><span>1</span><strong>Comprendre</strong><small>Revoir le cours</small></Link>

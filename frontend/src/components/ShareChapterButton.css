@@ -1,0 +1,30 @@
+.share-chapter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .65rem;
+  margin: .55rem 0;
+  max-width: 100%;
+}
+
+.share-chapter .share-chapter-button {
+  align-items: center;
+  background: var(--card, Canvas);
+  border: 1px solid var(--line-strong, currentColor);
+  border-radius: .6rem;
+  color: var(--text, CanvasText);
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 650;
+  gap: .4rem;
+  min-height: 44px;
+  padding: .35rem .65rem;
+}
+
+.share-chapter-button:hover { border-color: var(--studio-accent, currentColor); }
+.share-chapter-button:focus-visible { outline: 2px solid var(--studio-accent, currentColor); outline-offset: 3px; }
+.share-chapter-status { font-size: .8rem; }
+.share-chapter-manual { display: grid; flex: 1 1 100%; gap: .35rem; min-width: 0; font-size: .85rem; }
+.share-chapter-manual input { min-width: 0; width: 100%; font: inherit; }
