@@ -3,8 +3,8 @@ import { flushSync } from 'react-dom';
 import { Play, X } from 'lucide-react';
 import './HomeDemo.css';
 
-const videoPath = '/media/exodeclic-demo-v4.mp4';
-const posterPath = '/media/exodeclic-demo-v4.webp';
+const videoPath = '/media/exodeclic-demo-v5.mp4';
+const posterPath = '/media/exodeclic-demo-v5.webp';
 
 export default function HomeDemo() {
   const titleId = useId();
