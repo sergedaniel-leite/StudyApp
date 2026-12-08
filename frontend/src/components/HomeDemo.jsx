@@ -3,7 +3,7 @@ import { flushSync } from 'react-dom';
 import { Play, X } from 'lucide-react';
 import './HomeDemo.css';
 
-const videoPath = '/media/exodeclic-demo-v5.mp4';
+const videoPath = '/media/exodeclic-demo-v7.mp4';
 const posterPath = '/media/exodeclic-demo-v5.webp';
 
 export default function HomeDemo() {
