@@ -84,8 +84,10 @@ function ExerciseAttempt({ id, fromSession }) {
       <div className="exercise-shell">
         {fromSession && <div className="session-context"><Sparkles size={15} /> Ta séance du jour</div>}
         <div className="exercise-meta"><span>Exercice {ordinal}</span><span>{['Facile', 'Intermédiaire', 'Difficile'][data.difficulty - 1]}</span><span>{data.points} POINTS</span></div>
-        <h1><RichText text={data.title.replace(/^Exercice \d+\s*[—·-]\s*/, '') || `Exercice ${ordinal}`} /></h1>
-        {!fromSession && <ShareChapterButton chapterId={data.chapter_id} kind="exercises" />}
+        <div className="share-chapter-heading exercise-share-heading">
+          <h1><RichText text={data.title.replace(/^Exercice \d+\s*[—·-]\s*/, '') || `Exercice ${ordinal}`} /></h1>
+          {!fromSession && <ShareChapterButton chapterId={data.chapter_id} kind="exercises" />}
+        </div>
         <div className="v9-statement"><RichText text={data.statement} /><ExerciseVisual statement={data.statement} diagram={data.diagram} /></div>
         <FunctionGraph diagram={data.diagram} />
         <ChapterCourseReminder chapterId={data.chapter_id} statement={data.statement} diagram={data.diagram} />

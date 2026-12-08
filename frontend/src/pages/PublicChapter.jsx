@@ -39,8 +39,10 @@ export default function PublicChapter() {
           <div className={`chapter-hero-split ${illustration ? 'with-visual' : ''}`}>
             <div>
               <span className="subject-pill">{data.subject.emoji} {data.subject.name} • {levelLabel(data.level)}{data.track ? ` · ${trackLabel(data.track)}` : ''}</span>
-              <h1>{data.title}</h1>
-              <ShareChapterButton chapterId={data.id} title={data.title} />
+              <div className="share-chapter-heading">
+                <h1>{data.title}</h1>
+                <ShareChapterButton chapterId={data.id} title={data.title} />
+              </div>
               <p>{data.summary}</p>
             </div>
             {illustration && (

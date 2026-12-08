@@ -60,9 +60,8 @@ export default function ShareChapterButton({ chapterId, kind = 'course', title }
 
   return (
     <div className="share-chapter">
-      <button type="button" className="share-chapter-button" aria-label={`${label} : ${resource}`} onClick={share}>
-        <Icon size={16} aria-hidden="true" />
-        {label}
+      <button type="button" className="share-chapter-button" aria-label={`${label} : ${resource}`} title={label} onClick={share}>
+        <Icon size={17} aria-hidden="true" />
       </button>
       <span className="share-chapter-status" role="status">{copied ? 'Lien copié' : ''}</span>
       {manual && (
