@@ -3,8 +3,8 @@ import { flushSync } from 'react-dom';
 import { Play, X } from 'lucide-react';
 import './HomeDemo.css';
 
-const videoPath = '/media/exodeclic-demo-v3.mp4';
-const posterPath = '/media/exodeclic-demo-v3.webp';
+const videoPath = '/media/exodeclic-demo-v4.mp4';
+const posterPath = '/media/exodeclic-demo-v4.webp';
 
 export default function HomeDemo() {
   const titleId = useId();
@@ -32,11 +32,11 @@ export default function HomeDemo() {
   };
 
   return <div className="home-demo">
-    <button ref={trigger} className="home-demo-open" type="button" aria-haspopup="dialog" aria-label="Voir la démo, 40 secondes" onClick={open}>
+    <button ref={trigger} className="home-demo-open" type="button" aria-haspopup="dialog" aria-label="Voir la démo, 36 secondes" onClick={open}>
       <img src={posterPath} width="960" height="480" alt="" className="home-demo-thumb" />
       <span className="home-demo-play" aria-hidden="true"><Play size={25} fill="currentColor" /></span>
       <span className="home-demo-label">Voir la démo</span>
-      <span className="home-demo-duration" aria-hidden="true">0:40</span>
+      <span className="home-demo-duration" aria-hidden="true">0:36</span>
     </button>
     <dialog ref={dialog} className="home-demo-dialog" aria-labelledby={titleId} aria-describedby={summaryId} onClose={afterClose}>
       <header className="home-demo-header">
