@@ -11,8 +11,7 @@ import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
 import { trackEvent } from '../analytics';
 import { getChapterIllustration } from '../chapterIllustrations';
-import LessonFigure from '../components/LessonFigure';
-import { LessonContent } from '../components/RichContent';
+import { ChapterLessonContent } from '../components/LessonFigure';
 
 export default function PublicChapter() {
   const { id } = useParams();
@@ -62,7 +61,7 @@ export default function PublicChapter() {
         </header>
         <section id="le-cours" className="public-lessons">
           <div className="section-head"><div><h2><BookOpenCheck size={21} /> Le cours</h2><p>Les notions essentielles à connaître.</p></div></div>
-          <div className="lesson-list" data-course-subject={subjectAccent || undefined}>{data.lessons.map((lesson) => <article className="lesson-card" key={lesson.id}><div className="lesson-tag">Fiche cours</div><h3>{lesson.title}</h3><LessonContent body={lesson.body} afterFirstBlock={<LessonFigure chapter={data} lessonTitle={lesson.title} />} /></article>)}</div>
+          <div className="lesson-list" data-course-subject={subjectAccent || undefined}>{data.lessons.map((lesson) => <article className="lesson-card" key={lesson.id}><div className="lesson-tag">Fiche cours</div><h3>{lesson.title}</h3><ChapterLessonContent chapter={data} lesson={lesson} /></article>)}</div>
         </section>
         {data.exercise_count > 0 && (
           <section className="cahier-account">

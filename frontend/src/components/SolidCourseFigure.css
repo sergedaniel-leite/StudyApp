@@ -41,3 +41,11 @@
 .solid-course-formula span { color:var(--muted,#465671); }
 .solid-course-picker { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); max-width:24rem; margin-inline:auto; }
 .solid-course-picker button { padding-inline:.2rem; font-size:.88rem; }
+.solid-course-notebook { margin:.25rem 0 .65rem; }
+.lesson-content .solid-course-notebook .formula-block {
+  width:100%; min-width:0; margin:0; padding:8px 6px;
+}
+.solid-course-notebook .formula-caption {
+  text-align:center; color:var(--muted,#465671); font-size:.87rem;
+  overflow-wrap:anywhere;
+}

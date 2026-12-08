@@ -34,7 +34,7 @@ const squareBase = [[-2,-3,-1.5],[2,-3,-1.5],[2,-3,1.5],[-2,-3,1.5]];
 export const solids = {
   box: {
     name: 'Pavé droit', scale: 30,
-    rule: 'V = L × ℓ × h', calculation: '4 × 3 × 5 = 60 cm³',
+    formula: String.raw`V = L\times \ell \times h`, calculation: '4 × 3 × 5 = 60 cm³',
     faces: boxFaces(vertices),
     dimensions: [
       { a:[-2,-2.5,1.5], b:[2,-2.5,1.5], offset:[0,-.8,.5], text:'L = 4 cm' },
@@ -44,13 +44,13 @@ export const solids = {
   },
   cube: {
     name:'Cube', scale:32,
-    rule:'V = c³', calculation:'4³ = 64 cm³',
+    formula: String.raw`V = c^3`, calculation:'4³ = 64 cm³',
     faces:boxFaces(vertices.map(([x,y,z])=>[x,y*.8,z*4/3])),
     dimensions:[{a:[-2,-2,2],b:[2,-2,2],offset:[0,-.7,.45],text:'c = 4 cm'}],
   },
   cylinder: {
     name:'Cylindre', scale:27,
-    rule: 'V = π × r² × h', calculation: 'π × 3² × 5 = 45π cm³',
+    formula: String.raw`V = \pi r^2 h`, calculation: 'π × 3² × 5 = 45π cm³',
     faces:cylinder(3,-2.5,2.5),
     dimensions: [
       { a:[0,2.5,0], b:[3,2.5,0], offset:[0,.52,0], text:'r = 3 cm', center:true },
@@ -59,7 +59,7 @@ export const solids = {
   },
   cone: {
     name:'Cône', scale:26,
-    rule:'V = π × r² × h ÷ 3', calculation:'π × 3² × 6 ÷ 3 = 18π cm³',
+    formula: String.raw`V = \frac{\pi r^2 h}{3}`, calculation:'π × 3² × 6 ÷ 3 = 18π cm³',
     faces:[{points:coneBase, tone:30, cap:true}, ...coneBase.map((p,i) =>
       ({points:[p,[0,3,0],coneBase[(i+1)%coneBase.length]],tone:i}))],
     dimensions:[
@@ -69,7 +69,7 @@ export const solids = {
   },
   pyramid: {
     name:'Pyramide', scale:29,
-    rule:'V = Aire de la base × h ÷ 3', calculation:'(4 × 3) × 6 ÷ 3 = 24 cm³',
+    formula: String.raw`V = \frac{\mathcal A_{\mathrm{base}}\times h}{3}`, calculation:'(4 × 3) × 6 ÷ 3 = 24 cm³',
     faces:[{points:squareBase,tone:30,cap:true}, ...squareBase.map((p,i) =>
       ({points:[p,[0,3,0],squareBase[(i+1)%squareBase.length]],tone:i*8,cap:true}))],
     dimensions:[
@@ -80,7 +80,7 @@ export const solids = {
   },
   sphere: {
     name:'Boule', scale:29,
-    rule: 'V = 4/3 × π × r³', calculation: '4/3 × π × 3³ = 36π cm³',
+    formula: String.raw`V = \frac{4}{3}\pi r^3`, calculation: '4/3 × π × 3³ = 36π cm³',
     radius:3,
     dimensions: [{ a:[0,0,0], b:[3,0,0], offset:[0,0,0], text:'r = 3 cm', center:true, screenRadius:true }],
   },

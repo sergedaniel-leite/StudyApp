@@ -1,6 +1,7 @@
 import React, { useId, useRef, useState } from 'react';
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, RotateCcw } from 'lucide-react';
 import { project, solidLessonKind, solids } from '../solidCourse';
+import { Formula } from './RichContent';
 import './SolidCourseFigure.css';
 
 const defaultView = { yaw: -.53, pitch: .40 };
@@ -14,7 +15,7 @@ const rings = [
   a => [0,Math.sin(a),Math.cos(a)],
 ];
 
-function SolidDiagram({ model, titleId, descriptionId, view, setView }) {
+function SolidDiagram({ model, titleId, descriptionId, view, setView, belowFigure }) {
   const id = useId();
   const drag = useRef(null);
   const solid = solids[model];
@@ -86,6 +87,7 @@ function SolidDiagram({ model, titleId, descriptionId, view, setView }) {
         })}
       </g>
     </svg>
+    {belowFigure}
     <div className="solid-course-actions" aria-label="Orientation de la figure">
       {controls.map(([Icon,label,yaw,pitch]) => <button key={label} type="button" aria-label={label} title={label}
         onClick={() => (yaw || pitch) ? turn(yaw,pitch) : setView(defaultView)}>
@@ -110,8 +112,11 @@ export function SolidExplorer({ kind }) {
       {viewModes.map(key => <button type="button" key={key} aria-pressed={key === selected}
         onClick={() => {setPicked(key);setView(defaultView);}}>{solids[key].name}</button>)}
     </div>}
-    <SolidDiagram model={selected} titleId={titleId} descriptionId={descriptionId} view={view} setView={setView} />
-    <div className="solid-course-formula"><strong>{solid.rule}</strong><span>{solid.calculation}</span></div>
+    <SolidDiagram model={selected} titleId={titleId} descriptionId={descriptionId} view={view} setView={setView}
+      belowFigure={kind === 'volumes' ? <div className="solid-course-notebook" aria-live="polite" aria-atomic="true">
+        <Formula value={solid.formula} caption={solid.calculation} />
+      </div> : null} />
+    {kind === 'section' && <div className="solid-course-formula"><strong>{solid.rule}</strong><span>{solid.calculation}</span></div>}
   </figure>;
 }
 

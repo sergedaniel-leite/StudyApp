@@ -17,7 +17,7 @@ import { Link, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { getSubjectMeta } from '../subjectMeta';
 import { getChapterIllustration } from '../chapterIllustrations';
-import LessonFigure from '../components/LessonFigure';
+import { ChapterLessonContent } from '../components/LessonFigure';
 import { LessonContent, RichText } from '../components/RichContent';
 
 const FILTERS = [
@@ -145,7 +145,7 @@ export default function Chapter() {
               <article className="lesson-card" key={lesson.id}>
                 <div className="lesson-tag">Fiche cours</div>
                 <h3>{lesson.title}</h3>
-                <LessonContent body={lesson.body} afterFirstBlock={<LessonFigure chapter={data} lessonTitle={lesson.title} />} />
+                <ChapterLessonContent chapter={data} lesson={lesson} />
               </article>
             ))}
           </div>

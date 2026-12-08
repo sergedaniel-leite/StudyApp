@@ -77,8 +77,13 @@ function ExampleContent({ text = '' }) {
   </div>;
 }
 
-export function Formula({ value = '' }) {
-  return <div className="formula-block" dangerouslySetInnerHTML={{ __html: renderKatex(value, true) }} />;
+export function Formula({ value = '', caption = null }) {
+  const html = { __html: renderKatex(value, true) };
+  if (caption) return <div className="formula-block">
+    <div dangerouslySetInnerHTML={html} />
+    <div className="formula-caption">{caption}</div>
+  </div>;
+  return <div className="formula-block" dangerouslySetInnerHTML={html} />;
 }
 
 function renderLessonBlock(block, index) {

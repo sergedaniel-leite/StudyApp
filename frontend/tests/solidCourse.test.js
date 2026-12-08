@@ -21,3 +21,11 @@ test('rotating a 3D point changes its projection; center is stable', () => {
   assert.notDeepEqual(project([2,0,1],0,0,25),project([2,0,1],1,.6,25));
   assert.deepEqual(project([0,0,0],1,.6,25),[180,135,0]);
 });
+
+test('all six volume choices have a single symbolic formula and worked volume', () => {
+  const volumeSolids = Object.values(solids).filter(solid => solid !== solids.section);
+  assert.equal(volumeSolids.length, 6);
+  assert.equal(new Set(volumeSolids.map(solid => solid.formula)).size, 6);
+  assert.ok(volumeSolids.every(solid => solid.formula.startsWith('V = ') && solid.calculation.endsWith('cm³')));
+  assert.equal(solids.section.formula, undefined);
+});
