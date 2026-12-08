@@ -1,0 +1,165 @@
+.exo-home-subjects .cahier-main {
+  width: min(100%, 735px);
+  margin-inline: auto;
+  padding: clamp(24px, 5vw, 56px) clamp(16px, 4vw, 30px) 28px;
+}
+
+.home-subjects-first-intro .cahier-eyebrow {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 5px 10px;
+  border-radius: 100px;
+  background: var(--surface-2);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.exo-home-subjects .home-subjects-first-intro h1 {
+  margin: 0 0 10px;
+  font-size: clamp(1.65rem, 5.7vw, 2.45rem);
+  font-weight: 800;
+}
+
+.exo-home-subjects .home-subjects-first-intro .cahier-lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(.94rem, 3.8vw, 1.13rem);
+  line-height: 1.5;
+}
+
+.exo-home-subjects [data-subject='mathematiques'] {
+  --home-subject-ink: var(--studio-accent);
+  --home-subject-icon-bg: var(--purple-soft);
+  --home-subject-selected: var(--purple-soft);
+}
+.exo-home-subjects [data-subject='physique-chimie'] {
+  --home-subject-ink: #894915;
+  --home-subject-icon-bg: #fdf0dc;
+  --home-subject-selected: #fcf6ec;
+}
+:root[data-theme='dark'] .exo-home-subjects [data-subject='physique-chimie'] {
+  --home-subject-ink: #f0bf80;
+  --home-subject-icon-bg: #463221;
+  --home-subject-selected: #30251d;
+}
+
+.home-subjects-first-choices {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: clamp(7px, 2vw, 12px);
+  margin: clamp(17px, 5vw, 25px) 0 clamp(20px, 5vw, 28px);
+}
+
+.home-subjects-first-choice {
+  position: relative;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  gap: clamp(5px, 1.6vw, 10px);
+  padding: clamp(5px, 2vw, 10px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: clamp(.75rem, 3.55vw, 1.05rem);
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: left;
+  cursor: pointer;
+}
+
+.home-subjects-first-choice:hover { border-color: var(--home-subject-ink); }
+.home-subjects-first-choice[aria-pressed='true'] {
+  color: var(--home-subject-ink);
+  border-color: var(--home-subject-ink);
+  background: var(--home-subject-selected);
+}
+.home-subjects-first-choice[aria-pressed='true']::after {
+  position: absolute;
+  right: 12px;
+  bottom: -3px;
+  left: 12px;
+  height: 4px;
+  border-radius: 0 0 3px 3px;
+  background: var(--home-subject-ink);
+  content: '';
+}
+
+.home-subjects-first-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: clamp(28px, 8vw, 40px);
+  height: clamp(28px, 8vw, 40px);
+  border-radius: 8px;
+  background: var(--home-subject-icon-bg);
+  color: var(--home-subject-ink);
+}
+
+.home-subjects-first-grades {
+  display: grid;
+  gap: 12px;
+  padding: clamp(12px, 3vw, 18px);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--card);
+}
+
+.home-subjects-first-grades h2 {
+  margin: 0 0 4px;
+  padding-left: 9px;
+  border-left: 4px solid var(--home-subject-ink);
+  font-size: clamp(1.15rem, 4.4vw, 1.48rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+.home-subjects-first-grade-group h3 {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: .88rem;
+  font-weight: 750;
+}
+
+.home-subjects-first-grade-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(5px, 1.6vw, 8px);
+}
+.home-subjects-first-grade-links.is-high-school { grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 2fr); }
+.home-subjects-first-grade-links a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: clamp(.8rem, 3.7vw, .98rem);
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+}
+.home-subjects-first-grade-links a:hover {
+  border-color: var(--home-subject-ink);
+  color: var(--home-subject-ink);
+  background: var(--home-subject-selected);
+}
+
+.home-subjects-first-guest {
+  color: var(--muted);
+  font-size: .9rem;
+  margin: 16px 0 0;
+}
+.home-subjects-first-account {
+  border-top: 1px solid var(--line);
+  margin: 17px 0 0;
+  padding-top: 5px;
+  font-size: .9rem;
+}
+@media (forced-colors: active) {
+  .home-subjects-first-choice[aria-pressed='true'] {
+    border: 2px solid Highlight;
+  }
+}

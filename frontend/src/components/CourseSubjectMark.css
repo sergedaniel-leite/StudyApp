@@ -1,0 +1,33 @@
+[data-course-subject="mathematiques"] {
+  --ed-course-ink: #2449c5;
+  --ed-course-wash: #ecf1ff;
+  --ed-course-line: #88a0e9;
+}
+[data-course-subject="physique-chimie"] {
+  --ed-course-ink: #835113;
+  --ed-course-wash: #fff1da;
+  --ed-course-line: #c99451;
+}
+[data-theme="dark"] [data-course-subject="mathematiques"] {
+  --ed-course-ink: #aec3ff;
+  --ed-course-wash: #202c49;
+  --ed-course-line: #7d97e1;
+}
+[data-theme="dark"] [data-course-subject="physique-chimie"] {
+  --ed-course-ink: #f3c680;
+  --ed-course-wash: #382c21;
+  --ed-course-line: #c49559;
+}
+.subject-pill.course-subject-mark[data-course-subject] {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  color: var(--ed-course-ink);
+  background: var(--ed-course-wash);
+  border: 1px solid var(--ed-course-line);
+}
+.course-subject-mark > svg { flex: 0 0 auto; }
+.lesson-list[data-course-subject] .lesson-example {
+  border-inline-start: 2px solid var(--ed-course-line);
+}
+.lesson-list[data-course-subject] .lesson-example > svg { color: var(--ed-course-ink); }

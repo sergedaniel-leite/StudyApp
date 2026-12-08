@@ -1,5 +1,7 @@
+import CourseSubjectMark from '../components/CourseSubjectMark';
+import { courseSubjectTrial } from '../courseSubjectTrial';
 import ShareChapterButton from '../components/ShareChapterButton';
-import { levelPath, levelLabel, trackLabel } from '../schoolLevels';
+import { levelPath, levelLabel } from '../schoolLevels';
 import { setPageSeo } from '../seo';
 import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
@@ -28,6 +30,7 @@ export default function PublicChapter() {
 
   if (!data) return <div className="screen-center"><div className="loader" /></div>;
 
+  const courseSubjectAccent = courseSubjectTrial(data);
   const illustration = getChapterIllustration({ subjectSlug: data.subject.slug, title: data.title, level: data.level });
 
   return (
@@ -38,7 +41,7 @@ export default function PublicChapter() {
         <header className="chapter-hero parcours-hero">
           <div className={`chapter-hero-split ${illustration ? 'with-visual' : ''}`}>
             <div>
-              <span className="subject-pill">{data.subject.emoji} {data.subject.name} • {levelLabel(data.level)}{data.track ? ` · ${trackLabel(data.track)}` : ''}</span>
+              <CourseSubjectMark chapter={data} accent={courseSubjectAccent} />
               <div className="share-chapter-heading">
                 <h1>{data.title}</h1>
                 <ShareChapterButton chapterId={data.id} title={data.title} />
@@ -58,7 +61,7 @@ export default function PublicChapter() {
         </header>
         <section id="le-cours" className="public-lessons">
           <div className="section-head"><div><h2><BookOpenCheck size={21} /> Le cours</h2><p>Les notions essentielles à connaître.</p></div></div>
-          <div className="lesson-list">{data.lessons.map((lesson) => <article className="lesson-card" key={lesson.id}><div className="lesson-tag">Fiche cours</div><h3>{lesson.title}</h3><LessonContent body={lesson.body} /></article>)}</div>
+          <div className="lesson-list" data-course-subject={courseSubjectAccent || undefined}>{data.lessons.map((lesson) => <article className="lesson-card" key={lesson.id}><div className="lesson-tag">Fiche cours</div><h3>{lesson.title}</h3><LessonContent body={lesson.body} /></article>)}</div>
         </section>
         {data.exercise_count > 0 && (
           <section className="cahier-account">
