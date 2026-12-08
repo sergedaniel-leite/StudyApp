@@ -31,3 +31,27 @@
   border-inline-start: 2px solid var(--ed-course-line);
 }
 .lesson-list[data-course-subject] .lesson-example > svg { color: var(--ed-course-ink); }
+
+/* The colour carries from the catalogue into the chapter without tinting the page background. */
+header.chapter-hero[data-course-subject] {
+  border-block-start: 3px solid var(--ed-course-ink);
+}
+.chapter-hero[data-course-subject] .parcours-chapter-steps a span {
+  color: var(--ed-course-ink);
+  background: var(--ed-course-wash);
+}
+.chapter-hero[data-course-subject] .hero-progress .bar > span {
+  background: var(--ed-course-ink);
+}
+.lesson-list[data-course-subject] .lesson-tag {
+  color: var(--ed-course-ink);
+  background: var(--ed-course-wash);
+}
+.lesson-list[data-course-subject] .lesson-example {
+  border-inline-start-width: 3px;
+  border-inline-start-color: var(--ed-course-ink);
+  background: var(--ed-course-wash);
+}
+.lesson-list[data-course-subject] .lesson-example-copy > strong {
+  color: var(--ed-course-ink);
+}

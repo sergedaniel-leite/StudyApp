@@ -1,5 +1,5 @@
 import CourseSubjectMark from '../components/CourseSubjectMark';
-import { courseSubjectTrial } from '../courseSubjectTrial';
+import { courseSubjectAccent } from '../courseSubjectAccent';
 import ShareChapterButton from '../components/ShareChapterButton';
 import React, { useEffect, useMemo, useState } from 'react';
 import {
@@ -90,15 +90,15 @@ export default function Chapter() {
   const continueActionLabel = summary.review ? 'Revoir' : summary.todo ? 'Continuer' : 'Recommencer';
   const meta = getSubjectMeta(data.subject.slug);
   const Icon = meta.icon;
-  const courseSubjectAccent = courseSubjectTrial(data);
+  const subjectAccent = courseSubjectAccent(data);
   const illustration = getChapterIllustration({ subjectSlug: data.subject.slug, title: data.title, level: data.level });
 
   return (
     <>
       <Link className="back" to="/cours"><ArrowLeft size={17} /> Tous les cours</Link>
 
-      <header className="chapter-hero">
-        <CourseSubjectMark chapter={data} accent={courseSubjectAccent} />
+      <header className="chapter-hero" data-course-subject={subjectAccent || undefined}>
+        <CourseSubjectMark chapter={data} accent={subjectAccent} />
         <div className={`chapter-hero-split ${illustration ? 'with-visual' : ''}`}>
           <div>
             <div className="chapter-hero-row">
@@ -139,7 +139,7 @@ export default function Chapter() {
               <p>Lis l'essentiel avant de t'entraîner.</p>
             </div>
           </div>
-          <div className="lesson-list" data-course-subject={courseSubjectAccent || undefined}>
+          <div className="lesson-list" data-course-subject={subjectAccent || undefined}>
             {data.lessons.map((lesson) => (
               <article className="lesson-card" key={lesson.id}>
                 <div className="lesson-tag">Fiche cours</div>

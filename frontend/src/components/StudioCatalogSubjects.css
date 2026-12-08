@@ -1,0 +1,56 @@
+/* Subject identity in the course catalogues and public class pages only. */
+.studio-tabs button[data-course-subject] {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 46px;
+}
+.catalog-subject-glyph {
+  display: inline-grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+  border-radius: 6px;
+  color: var(--ed-course-ink);
+  background: var(--ed-course-wash);
+}
+.studio-tabs button[data-course-subject][aria-pressed='true'] {
+  color: var(--ed-course-ink);
+  border-bottom-color: var(--ed-course-ink);
+}
+.studio-catalog[data-course-subject] .studio-index {
+  color: var(--ed-course-ink);
+  background: var(--ed-course-wash);
+}
+.studio-catalog[data-course-subject] .studio-chevron {
+  color: var(--ed-course-ink);
+}
+.level-subject-shortcuts a[data-course-subject] {
+  color: var(--text);
+  border-bottom-width: 2px;
+}
+.level-subject-shortcuts a[data-course-subject]:hover {
+  border-color: var(--ed-course-ink);
+}
+.level-subject-shortcuts a[data-course-subject][aria-current='page'] {
+  color: var(--ed-course-ink);
+  border-color: var(--ed-course-ink);
+  background: var(--ed-course-wash);
+  border-bottom-width: 3px;
+  padding-bottom: 7px;
+}
+.catalog-parcours-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.parcours-subject[data-course-subject] .parcours-node {
+  color: var(--ed-course-ink);
+  background: var(--ed-course-wash);
+  border-color: var(--ed-course-line);
+}
+@media (forced-colors: active) {
+  .studio-tabs button[data-course-subject][aria-pressed='true'] { border-bottom-color: Highlight; }
+  .level-subject-shortcuts a[data-course-subject][aria-current='page'] { border-color: Highlight; }
+}

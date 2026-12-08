@@ -2,8 +2,14 @@ import React, { useEffect, useState } from 'react';
 import { ChevronRight, Search } from 'lucide-react';
 import ChapterLoading from './ChapterLoading';
 import { Link } from 'react-router-dom';
+import SubjectGlyph from './SubjectGlyph';
+import './StudioCatalogSubjects.css';
 
 import { levels, levelLabel, trackLabel } from '../schoolLevels';
+const catalogSubjects = [
+  { slug: 'mathematiques', label: 'Maths' },
+  { slug: 'physique-chimie', label: 'Physique-chimie' },
+];
 const simplify = (value) => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 export default function StudioCatalog({
@@ -29,11 +35,15 @@ export default function StudioCatalog({
     .filter((chapter) => !search || simplify(`${chapter.title} ${chapter.summary}`).includes(search));
 
   return (
-    <section className="studio-catalog" aria-label="Catalogue des chapitres">
+    <section className="studio-catalog" data-course-subject={practice ? undefined : subject} aria-label="Catalogue des chapitres">
       <div className="studio-catalog-tools">
         <div className="studio-tabs" role="group" aria-label="Matière">
-          <button type="button" aria-pressed={subject === 'mathematiques'} onClick={() => setSubject('mathematiques')}>Maths</button>
-          <button type="button" aria-pressed={subject === 'physique-chimie'} onClick={() => setSubject('physique-chimie')}>Physique-chimie</button>
+          {catalogSubjects.map(({ slug, label }) => <button key={slug} type="button"
+            data-course-subject={practice ? undefined : slug}
+            aria-pressed={subject === slug} onClick={() => setSubject(slug)}>
+            {!practice && <span className="catalog-subject-glyph"><SubjectGlyph subject={slug} size={16} /></span>}
+            {label}
+          </button>)}
         </div>
         {publicView && <label className="studio-level">Classe
           <select aria-label="Classe" value={level} onChange={(event) => setLevel(event.target.value)}>

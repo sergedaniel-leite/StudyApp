@@ -1,15 +1,22 @@
 import ChapterLoading from '../components/ChapterLoading';
 import React, { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { ArrowRight, BookOpenText, ChartNoAxesCombined, Dumbbell, FlaskConical } from 'lucide-react';
+import { ArrowRight, BookOpenText, Dumbbell } from 'lucide-react';
 import { api } from '../api';
 import { setPageSeo } from '../seo';
 import CahierHeader from '../components/CahierHeader';
 import PublicFooter from '../components/PublicFooter';
+import SubjectGlyph from '../components/SubjectGlyph';
+import '../components/StudioCatalogSubjects.css';
 
 import LevelLinks from '../components/LevelLinks';
 import { collegeLevels, lyceeLevels, levelLabel, levelPath, trackLabel } from '../schoolLevels';
 import '../publicHomeSearch.css';
+
+const levelSubjects = [
+  { slug: 'mathematiques', label: 'Maths' },
+  { slug: 'physique-chimie', label: 'Physique-chimie' },
+];
 
 export default function PublicLevel({ fixedLevel } = {}) {
   const params = useParams();
@@ -64,9 +71,12 @@ export default function PublicLevel({ fixedLevel } = {}) {
         <h1>{valid ? (subjectLabel ? `${subjectLabel} ${label} : cours et exercices corrigés` : `Réviser en ${label}`) : 'Classe introuvable'}</h1>
         {valid && <p>Choisis un chapitre pour lire le cours ou essayer un exercice corrigé. Pas besoin de compte pour commencer.</p>}
       </header>
-      {valid && !subjectLabel && <nav className="level-subject-shortcuts" aria-label="Choisir une matière">
-        <Link to={`${levelPath(level)}?matiere=mathematiques`}><ChartNoAxesCombined size={17} aria-hidden="true" />Maths</Link>
-        <Link to={`${levelPath(level)}?matiere=physique-chimie`}><FlaskConical size={17} aria-hidden="true" />Physique-chimie</Link>
+      {valid && <nav className="level-subject-shortcuts" aria-label="Choisir une matière">
+        {levelSubjects.map((item) => <Link key={item.slug} to={`${levelPath(level)}?matiere=${item.slug}`}
+          data-course-subject={item.slug} aria-current={slug === item.slug ? 'page' : undefined}>
+          <span className="catalog-subject-glyph"><SubjectGlyph subject={item.slug} size={16} /></span>
+          {item.label}
+        </Link>)}
       </nav>}
       <LevelLinks active={level} subject={subjectLabel ? slug : undefined} />
       {valid && subjectLabel && <Link className="cahier-text-link" to={levelPath(level)}>Voir les deux matières en {label} <ArrowRight size={16} aria-hidden="true" /></Link>}
@@ -76,8 +86,8 @@ export default function PublicLevel({ fixedLevel } = {}) {
       {valid && (error ? <p role="status">Le catalogue ne se charge pas. Réessaie dans un instant.</p>
         : !catalog ? <ChapterLoading />
         : !subjects.length ? <p>Aucun chapitre disponible pour le moment.</p>
-        : sections.map((subject) => <section key={anchor(subject)} id={anchor(subject)} className="parcours-subject">
-          <h2>{subject.heading}</h2>
+        : sections.map((subject) => <section key={anchor(subject)} id={anchor(subject)} className="parcours-subject" data-course-subject={subject.slug}>
+          <h2 className="catalog-parcours-heading"><span className="catalog-subject-glyph"><SubjectGlyph subject={subject.slug} size={16} /></span>{subject.heading}</h2>
           <ol className="parcours-track">
             {subject.chapters.map((chapter, i) => <li key={chapter.id} className="parcours-stop">
               <span className="parcours-node" aria-hidden="true">{i + 1}</span>
