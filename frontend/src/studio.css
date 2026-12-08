@@ -693,3 +693,21 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
   background-image: var(--atelier-ruling);
   border: 1px solid var(--atelier-edge);
 }
+
+/* Give the subject or level label a distinct line above chapter titles. */
+.chapter-hero .subject-pill + .share-chapter-heading {
+  margin-block-start: .75rem;
+}
+.chapter-hero > .subject-pill + .chapter-hero-split > div:first-child {
+  align-self: start;
+}
+.chapter-hero > .subject-pill + .chapter-hero-split .chapter-hero-row .share-chapter-heading {
+  margin-block-start: 1rem;
+}
+.chapter-hero .subject-pill + .share-chapter-heading > h1,
+.chapter-hero > .subject-pill + .chapter-hero-split .chapter-hero-row .share-chapter-heading > h1 {
+  margin-block-start: 0;
+}
+.cahier-exercise-intro > .cahier-eyebrow + .share-chapter-heading {
+  margin-block-start: .75rem;
+}
