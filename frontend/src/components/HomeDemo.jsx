@@ -3,8 +3,8 @@ import { flushSync } from 'react-dom';
 import { Play, X } from 'lucide-react';
 import './HomeDemo.css';
 
-const videoPath = '/media/exodeclic-demo-v2.mp4';
-const posterPath = '/media/exodeclic-demo-v2.webp';
+const videoPath = '/media/exodeclic-demo-v3.mp4';
+const posterPath = '/media/exodeclic-demo-v3.webp';
 
 export default function HomeDemo() {
   const titleId = useId();
@@ -45,7 +45,7 @@ export default function HomeDemo() {
           <X size={21} aria-hidden="true" />
         </button>
       </header>
-      <p className="home-demo-summary" id={summaryId}>Choisis ta matière et ta classe, lis une fiche et consulte les exercices corrigés sans compte. Avec un compte, saisis tes réponses, suis ta progression et débloque des badges.</p>
+      <p className="home-demo-summary" id={summaryId}>Cours et corrigés sans compte. Progression et badges avec un compte.</p>
       {opened && <>
         <video ref={video} className="home-demo-video" src={videoPath} controls playsInline preload="metadata"
           aria-label="Démonstration du site ExoDéclic" onError={() => setFailed(true)}>

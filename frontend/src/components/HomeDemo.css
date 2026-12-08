@@ -11,8 +11,8 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: #192641;
-  color: #fff;
+  background: #f6f7f9;
+  color: #19202b;
   font: inherit;
   font-weight: 800;
   text-align: left;
@@ -32,7 +32,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(90deg, rgb(9 17 37 / .94) 0%, rgb(9 17 37 / .83) 45%, rgb(9 17 37 / .16) 80%);
+  background: linear-gradient(90deg, #f6f7f9 0%, rgb(246 247 249 / .95) 38%, rgb(246 247 249 / 0) 69%);
   content: '';
 }
 .home-demo-open:hover { border-color: var(--studio-accent); }
@@ -45,10 +45,10 @@
   width: clamp(40px, 12vw, 54px);
   aspect-ratio: 1;
   border-radius: 50%;
-  color: #18338f;
-  background: #fff;
+  color: #fff;
+  background: #2449c5;
 }
-.home-demo-open:hover .home-demo-play { background: #e8eeff; }
+.home-demo-open:hover .home-demo-play { background: #193ba5; }
 .home-demo-play svg { margin-inline-start: 2px; }
 .home-demo-label {
   font-size: clamp(.95rem, 4vw, 1.15rem);
@@ -79,7 +79,7 @@
   color: var(--text);
   background: var(--card);
 }
-.home-demo-dialog::backdrop { background: rgb(11 16 31 / .72); }
+.home-demo-dialog::backdrop { background: rgb(19 20 24 / .56); }
 .home-demo-header {
   display: flex;
   align-items: center;
@@ -119,7 +119,7 @@
   aspect-ratio: 9 / 16;
   margin-inline: auto;
   border-radius: 9px;
-  background: #10131b;
+  background: var(--surface);
   object-fit: contain;
 }
 
