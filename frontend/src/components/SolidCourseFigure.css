@@ -49,3 +49,25 @@
   text-align:center; color:var(--muted,#465671); font-size:.87rem;
   overflow-wrap:anywhere;
 }
+.solid-section-silhouette {
+  fill:var(--solid-light); fill-opacity:.65; stroke:var(--solid-medium); stroke-width:1.55;
+}
+.solid-section-wire,.solid-section-outline {
+  fill:none; stroke:var(--solid-ink); stroke-width:1; stroke-opacity:.43;
+}
+.solid-section-side { fill:var(--solid-light); fill-opacity:.12; }
+.solid-section-plane {
+  fill:var(--solid-cut); fill-opacity:.085; stroke:var(--solid-cut); stroke-opacity:.7;
+  stroke-width:1.15; stroke-dasharray:4 3;
+}
+.solid-section-tangent { fill:var(--solid-cut); }
+.solid-section-control { display:grid; margin:.8rem auto 0; gap:.1rem; width:min(100%,24rem); }
+.solid-section-control label { font-size:.88rem; font-weight:650; }
+.solid-section-control input { width:100%; min-height:44px; margin:0; accent-color:var(--solid-cut); }
+.solid-section-control input:focus-visible { outline:2px solid var(--solid-ink); outline-offset:2px; }
+.solid-section-control small,.solid-section-result small { color:var(--muted,#465671); font-size:.82rem; }
+.solid-section-result {
+  display:grid; gap:.25rem; text-align:center; font-size:.9rem; margin:.25rem 0 .65rem;
+  padding:.55rem .35rem; border-inline-start:3px solid var(--solid-cut);
+  border-radius:8px; background:var(--surface,#f6f7f9);
+}

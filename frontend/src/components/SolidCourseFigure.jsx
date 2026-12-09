@@ -1,6 +1,6 @@
 import React, { useId, useRef, useState } from 'react';
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, RotateCcw } from 'lucide-react';
-import { project, solidLessonKind, solids } from '../solidCourse';
+import { makeSection, project, sectionModes, sectionRanges, solidLessonKind, solids } from '../solidCourse';
 import { Formula } from './RichContent';
 import './SolidCourseFigure.css';
 
@@ -18,7 +18,7 @@ const rings = [
 function SolidDiagram({ model, titleId, descriptionId, view, setView, belowFigure }) {
   const id = useId();
   const drag = useRef(null);
-  const solid = solids[model];
+  const solid = model;
   const p = (point) => project(point, view.yaw, view.pitch, solid.scale);
   const visible = (solid.faces || []).map(f => {
     const points = f.points.map(p);
@@ -48,7 +48,7 @@ function SolidDiagram({ model, titleId, descriptionId, view, setView, belowFigur
         drag.current={id:e.pointerId,x:e.clientX,y:e.clientY};
       }}
       onLostPointerCapture={() => { drag.current=null; }}>
-      <desc id={descriptionId}>{solid.dimensions.map(d=>d.text).join(', ')}. Utilise les flèches pour faire tourner la figure.</desc>
+      <desc id={descriptionId}>{[solid.rule, ...solid.dimensions.map(d=>d.text)].filter(Boolean).join(', ')}. Utilise les flèches pour faire tourner la figure.</desc>
       <defs>
         <radialGradient id={id} cx="30%" cy="24%" r="80%">
           <stop offset="0%" stopColor="var(--solid-light)" />
@@ -59,6 +59,13 @@ function SolidDiagram({ model, titleId, descriptionId, view, setView, belowFigur
         {visible.map((f,i) => <polygon key={i} points={path(f.points)}
           className={`solid-face ${f.shade || 'body'} ${f.cap ? 'rim' : ''}`}
           style={{'--solid-tone': `${Math.round(20+19*Math.cos(f.tone*Math.PI/20))}%`}} />)}
+        {solid.shellRadius && <circle cx="180" cy="135" r={solid.shellRadius*solid.scale} className="solid-section-silhouette" />}
+        {solid.shell?.map((face,i) => face.line
+          ? <polyline key={i} points={path(face.points.map(p))} className="solid-section-wire" />
+          : <polygon key={i} points={path(face.points.map(p))} className={face.cap ? 'solid-section-outline' : 'solid-section-side'} />)}
+        {solid.plane && <polygon points={path(solid.plane.map(p))} className="solid-section-plane" />}
+        {solid.cut && !solid.tangent && <polygon points={path(solid.cut.map(p))} className="solid-face cut" />}
+        {solid.tangent && <circle cx={p(solid.tangent)[0]} cy={p(solid.tangent)[1]} r="4.5" className="solid-section-tangent" />}
         {solid.radius && <>
           <circle cx="180" cy="135" r={solid.radius*solid.scale} fill={`url(#${id})`} className="solid-outline" />
           {rings.map((circle, k) => <g key={k}>
@@ -98,25 +105,35 @@ function SolidDiagram({ model, titleId, descriptionId, view, setView, belowFigur
 }
 
 export function SolidExplorer({ kind }) {
-  const [picked,setPicked] = useState('box');
+  const isSection = kind === 'section';
+  const [picked,setPicked] = useState(isSection ? 'cylinder' : 'box');
   const [view,setView] = useState(defaultView);
-  const titleId = useId(), descriptionId = useId();
-  const selected = kind === 'section' ? 'section' : picked;
-  const solid = solids[selected];
+  const [height,setHeight] = useState(0);
+  const titleId = useId(), descriptionId = useId(), heightId = useId();
+  const solid = isSection ? makeSection(picked, height) : solids[picked];
+  const formattedHeight = height === 0 ? 'au centre' :
+    `${Math.abs(height).toLocaleString('fr-FR')} cm ${height > 0 ? 'au-dessus' : 'en dessous'} du centre`;
   return <figure className="solid-course" aria-labelledby={titleId}>
     <figcaption className="solid-course-heading">
-      <strong id={titleId}>{kind === 'section' ? 'Observer une section en 3D' : 'Explorer les volumes en 3D'}</strong>
+      <strong id={titleId}>{isSection ? 'Observer une section en 3D' : 'Explorer les volumes en 3D'}</strong>
       <small>Glisse pour tourner la figure, ou utilise les flèches.</small>
     </figcaption>
-    {kind !== 'section' && <div className="solid-course-picker" aria-label="Choisir le solide">
-      {viewModes.map(key => <button type="button" key={key} aria-pressed={key === selected}
-        onClick={() => {setPicked(key);setView(defaultView);}}>{solids[key].name}</button>)}
+    <div className="solid-course-picker" aria-label="Choisir le solide">
+      {(isSection ? sectionModes : viewModes).map(key => <button type="button" key={key} aria-pressed={key === picked}
+        onClick={() => {setPicked(key);setView(defaultView);setHeight(0);}}>{solids[key].name}</button>)}
+    </div>
+    {isSection && <div className="solid-section-control">
+      <label htmlFor={heightId}>Déplacer le plan de coupe</label>
+      <input id={heightId} type="range" min={-sectionRanges[picked]} max={sectionRanges[picked]}
+        step=".5" value={height} aria-valuetext={formattedHeight} onChange={event => setHeight(Number(event.target.value))} />
+      <small>Position : {formattedHeight}</small>
     </div>}
-    <SolidDiagram model={selected} titleId={titleId} descriptionId={descriptionId} view={view} setView={setView}
-      belowFigure={kind === 'volumes' ? <div className="solid-course-notebook" aria-live="polite" aria-atomic="true">
+    <SolidDiagram model={solid} titleId={titleId} descriptionId={descriptionId} view={view} setView={setView}
+      belowFigure={isSection ? <div className="solid-section-result" aria-live="polite" aria-atomic="true">
+        <strong>{solid.rule}</strong><span>{solid.calculation}</span><small>{solid.insight}</small>
+      </div> : <div className="solid-course-notebook" aria-live="polite" aria-atomic="true">
         <Formula value={solid.formula} caption={solid.calculation} />
-      </div> : null} />
-    {kind === 'section' && <div className="solid-course-formula"><strong>{solid.rule}</strong><span>{solid.calculation}</span></div>}
+      </div>} />
   </figure>;
 }
 

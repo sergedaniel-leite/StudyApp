@@ -84,16 +84,66 @@ export const solids = {
     radius:3,
     dimensions: [{ a:[0,0,0], b:[3,0,0], offset:[0,0,0], text:'r = 3 cm', center:true, screenRadius:true }],
   },
-  section: {
-    name:'Coupe d’un cylindre', scale:24,
-    rule: 'Section parallèle à la base : un disque', calculation: 'Aire du disque : π × 4² = 16π cm²',
-    faces: [
-      ...cylinder(4,-2.2,0), ...cylinder(4,0,2.2,'ghost'),
-      {points:rings(4,0), shade:'cut', cap:true, tone:7},
-    ],
-    dimensions: [{a:[0,0,0],b:[4,0,0],offset:[0,.3,0],text:'r = 4 cm',center:true}],
-  },
+
 };
+
+export const sectionModes = ['cylinder', 'box', 'sphere'];
+export const sectionRanges = { cylinder: 2.5, box: 2.5, sphere: 5 };
+
+const formatCm = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 }).format;
+const sphereLines = (radius) => {
+  const edge = (points) => ({ points, shade: 'section-wire', line: true, tone: 0 });
+  const point = (latitude, longitude) => [
+    radius * Math.cos(latitude) * Math.cos(longitude), radius * Math.sin(latitude),
+    radius * Math.cos(latitude) * Math.sin(longitude),
+  ];
+  return [
+    ...[-Math.PI / 4, 0, Math.PI / 4].map(y => edge([...rings(radius * Math.cos(y), radius * Math.sin(y)), point(y, 0)])),
+    ...[0, Math.PI / 3, 2 * Math.PI / 3].map(lon =>
+      edge(Array.from({ length: 41 }, (_, i) => point(i * Math.PI / 20, lon)))),
+  ];
+};
+const sphereWireframe = sphereLines(5);
+const sectionCylinderWireframe = cylinder(4, -2.5, 2.5);
+const rectangleAt = (y, x, z) => [[-x,y,-z],[x,y,-z],[x,y,z],[-x,y,z]];
+const boxWireframe = boxFaces(vertices);
+
+export function makeSection(solid, requestedHeight) {
+  const bound = sectionRanges[solid];
+  const y = Math.max(-bound, Math.min(bound, requestedHeight));
+  const absHeight = formatCm(Math.abs(y));
+  if (solid === 'box') return {
+    scale: 29, shell: boxWireframe,
+    cut: rectangleAt(y,2,1.5), plane: rectangleAt(y,2.7,2.2),
+    rule: 'Rectangle de 4 cm sur 3 cm',
+    calculation: 'Aire : 4 × 3 = 12 cm².',
+    insight: 'Une coupe parallèle à la base garde les mêmes dimensions.',
+    dimensions: [
+      { a:[-2,y,1.5], b:[2,y,1.5], offset:[0,0,.4], text:'4 cm' },
+      { a:[2,y,-1.5], b:[2,y,1.5], offset:[.4,0,0], text:'3 cm' },
+    ],
+  };
+  if (solid === 'cylinder') return {
+    scale: 24, shell: sectionCylinderWireframe,
+    cut: rings(4,y), plane: rectangleAt(y,4.55,4.55),
+    rule: 'Disque de rayon 4 cm',
+    calculation: 'Aire : π × 4² = 16π cm².',
+    insight: 'Le rayon reste le même quand la coupe est parallèle aux bases.',
+    dimensions: [{ a:[0,y,0], b:[4,y,0], offset:[0,0,.2], text:'r = 4 cm', center:true }],
+  };
+  const squareRadius = 25 - y ** 2;
+  const radius = Math.sqrt(squareRadius);
+  const approx = Number.isInteger(radius) ? '=' : '≈';
+  return {
+    scale: 20, shell: sphereWireframe, shellRadius: 5,
+    cut: rings(radius,y), plane: rectangleAt(y,5.25,5.25), tangent: radius === 0 ? [0,y,0] : null,
+    rule: radius === 0 ? 'Un seul point : le plan touche la boule' : `Disque : r ${approx} ${formatCm(radius)} cm`,
+    calculation: radius === 0 ? 'Aire : 0 cm².' : `Aire : π × (5² − ${absHeight}²) = ${formatCm(squareRadius)}π cm².`,
+    insight: y === 0 ? 'Au centre, le disque atteint son rayon maximal : 5 cm.' : radius === 0 ? 'La coupe est à 5 cm du centre : le plan est tangent.' : `Par Pythagore : r² + ${absHeight}² = 5².`,
+    dimensions: radius === 0 ? [] : [{ a:[0,y,0], b:[radius,y,0], offset:[0,0,.17],
+      text:`r ${approx} ${formatCm(radius)} cm`, center:true }],
+  };
+}
 
 export function project([x,y,z], yaw, pitch, scale) {
   const cx = Math.cos(yaw), sx = Math.sin(yaw);

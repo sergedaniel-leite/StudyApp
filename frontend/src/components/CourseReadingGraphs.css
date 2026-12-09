@@ -1,0 +1,82 @@
+.course-reading-figure {
+  --reading-accent: var(--studio-text-accent, var(--text));
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: 30rem;
+  margin: 0.85rem auto;
+  padding: clamp(0.55rem, 3vw, 1rem);
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--reading-accent);
+  border-radius: 0.85rem;
+  color: var(--text);
+  background: var(--surface, transparent);
+}
+
+.course-reading-figure > strong { display: block; }
+
+.course-reading-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 25rem;
+  margin: 0.4rem auto 0;
+  overflow: visible;
+}
+
+.course-reading-figure svg text {
+  fill: currentColor;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.course-reading-figure svg :is(path, line, polyline) {
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.course-reading-grid { stroke: var(--line); stroke-width: 1; }
+.course-reading-axis { stroke: currentColor; stroke-width: 1.4; }
+.course-reading-curve { stroke: currentColor; stroke-width: 2.6; }
+.course-reading-guide { stroke: var(--reading-accent); stroke-width: 1.8; stroke-dasharray: 4 3; }
+.course-reading-measure { stroke-dasharray: none; }
+.course-reading-arrow { stroke: var(--reading-accent); stroke-width: 1.4; }
+.course-reading-mark { fill: var(--surface, white); stroke: var(--reading-accent); stroke-width: 2.5; }
+.course-reading-result { font-weight: 750; }
+
+.course-reading-figure figcaption {
+  margin-block: 0.35rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.course-reading-controls {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+  margin-block-start: 0.45rem;
+}
+
+.course-reading-controls button {
+  min-height: 44px;
+  padding: 0.35rem 0.6rem;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  font: inherit;
+  font-size: 0.83rem;
+  cursor: pointer;
+}
+
+.course-reading-controls button[aria-pressed='true'] {
+  border-color: var(--reading-accent);
+  background: color-mix(in srgb, var(--reading-accent) 9%, transparent);
+  font-weight: 700;
+}
+
+.course-reading-controls button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

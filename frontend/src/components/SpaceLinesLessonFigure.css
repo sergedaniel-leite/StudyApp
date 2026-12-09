@@ -1,0 +1,53 @@
+.space-lesson {
+  --space-plan: #2449a6;
+  --space-line: #993e1d;
+  --space-normal: #1b6c58;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: 32rem;
+  margin: .9rem auto;
+  padding: clamp(8px,2.5vw,16px);
+  border: 1px solid var(--line,#dbe2ef);
+  border-radius: 14px;
+  color: var(--text,#19202b);
+  background: var(--card,#fff);
+}
+:is([data-theme="dark"],.dark) .space-lesson {
+  --space-plan: #a7bfff;
+  --space-line: #ffb393;
+  --space-normal: #77dec1;
+}
+.space-lesson-heading { display:grid; gap:.3rem; padding:.15rem .25rem .65rem; }
+.space-lesson-heading small, .space-lesson-note span { color:var(--muted,#465671); font-size:.84rem; }
+.space-lesson-cases, .space-lesson-controls { display:flex; flex-wrap:wrap; gap:.3rem; justify-content:center; }
+.space-lesson button {
+  min-height:44px; min-width:44px; padding:.25rem .5rem; border:1px solid var(--line,#dbe2ef);
+  border-radius:8px; color:inherit; background:var(--surface,#f6f7f9); font:inherit; font-size:.83rem;
+  cursor:pointer;
+}
+.space-lesson button[aria-pressed="true"] { border-color:var(--space-plan); color:var(--space-plan); font-weight:700; }
+.space-lesson :is(button,svg):focus-visible { outline:2px solid var(--space-plan); outline-offset:2px; }
+.space-lesson-stage {
+  display:block; width:100%; max-width:25rem; margin:.2rem auto; touch-action:pan-y;
+  cursor:grab; user-select:none;
+}
+.space-lesson-stage:active { cursor:grabbing; }
+.space-lesson-plane { fill:var(--space-plan); fill-opacity:.12; stroke:var(--space-plan); stroke-width:1.75; }
+.space-lesson-grid { fill:none; stroke:var(--space-plan); stroke-width:1; stroke-opacity:.35; }
+.space-lesson-line { fill:none; stroke:var(--space-line); stroke-width:3.75; stroke-linecap:round; }
+.space-lesson-line.behind { stroke-dasharray:6 5; }
+.space-lesson-normal { fill:none; stroke:var(--space-normal); stroke-width:2.6; }
+.space-label {
+  font-size:17px; font-weight:750; font-style:italic; text-anchor:middle;
+  paint-order:stroke; stroke:var(--card,#fff); stroke-width:3px; stroke-linejoin:round;
+}
+.space-label.plane { fill:var(--space-plan); }
+.space-label.normal { fill:var(--space-normal); }
+.space-label.line, .space-lesson-intersection circle { fill:var(--space-line); }
+.space-lesson-intersection circle { stroke:var(--card,#fff); stroke-width:2px; }
+.space-lesson-note {
+  display:grid; gap:.2rem; margin:.2rem 0 .65rem; padding:.55rem .65rem;
+  border-radius:8px; background:var(--surface,#f6f7f9); font-size:.9rem;
+}
+.space-lesson-controls button { display:grid; place-items:center; padding:0; }

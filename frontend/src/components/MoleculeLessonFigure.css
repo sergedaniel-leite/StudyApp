@@ -1,0 +1,64 @@
+.molecule-lesson {
+  --molecule-ink: #59429e;
+  --molecule-pair: #945418;
+  --molecule-n: #57439c;
+  --molecule-n-text: #fff;
+  --molecule-stage: #f9f8fe;
+  margin: .9rem auto;
+  padding: clamp(8px, 2.5vw, 16px);
+  width: 100%;
+  max-width: 39rem;
+  min-width: 0;
+  box-sizing: border-box;
+  background: var(--card, #fff);
+  color: var(--text, #19202b);
+  border: 1px solid var(--line, #dbe2ef);
+  border-radius: 14px;
+}
+:is([data-theme="dark"], .dark) .molecule-lesson {
+  --molecule-ink: #c8b7ff;
+  --molecule-pair: #ffc687;
+  --molecule-n: #af9aef;
+  --molecule-n-text: #201447;
+  --molecule-stage: #282439;
+}
+.molecule-lesson-title { font-weight: 720; margin-bottom: .65rem; }
+.molecule-lesson-views { display: flex; flex-wrap: wrap; gap: .55rem; }
+.molecule-lesson-view {
+  flex: 1 1 14.5rem;
+  min-width: 0;
+  padding: .55rem .35rem;
+  text-align: center;
+  background: var(--molecule-stage);
+  border-radius: 10px;
+}
+.molecule-lesson-view > svg { display: block; width: 100%; max-width: 15rem; margin-inline: auto; }
+.molecule-lesson-view > svg:not(.molecule-lesson-stage) { max-width: 10.6rem; }
+.molecule-lesson-stage { touch-action: pan-y; cursor: grab; user-select: none; }
+.molecule-lesson-stage:active { cursor: grabbing; }
+.molecule-bond { stroke: var(--molecule-ink); stroke-width: 3.5; stroke-linecap: round; }
+.molecule-base { fill: var(--molecule-ink); fill-opacity: .13; stroke: var(--molecule-ink); stroke-width: 1.4; stroke-dasharray: 4 3; }
+.molecule-cloud ellipse { fill: var(--molecule-pair); fill-opacity: .12; stroke: var(--molecule-pair); stroke-width: 1.2; stroke-dasharray: 3 2; }
+.molecule-cloud circle { fill: var(--molecule-pair); }
+.molecule-nitrogen circle { fill: var(--molecule-n); stroke: var(--molecule-ink); stroke-width: 1.25; }
+.molecule-nitrogen text { fill: var(--molecule-n-text); }
+.molecule-hydrogen circle { fill: var(--molecule-stage); stroke: var(--molecule-ink); stroke-width: 1.45; }
+.molecule-hydrogen text, .molecule-lewis-symbols { fill: var(--text, #19202b); }
+.molecule-lesson-view text { font-size: 15px; font-weight: 720; }
+.molecule-lewis-symbols text { font-size: 20px; }
+.molecule-lesson-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem; }
+.molecule-lesson-controls button {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  background: var(--card, #fff);
+  border: 1px solid var(--line, #dbe2ef);
+  border-radius: 8px;
+  color: inherit;
+  cursor: pointer;
+}
+.molecule-lesson :is(button, svg):focus-visible { outline: 2px solid var(--molecule-ink); outline-offset: 2px; }
+.molecule-lesson small { display: block; margin-top: .4rem; }
+.molecule-lesson-note { margin-top: .65rem; color: var(--text, #19202b); font-size: .9rem; }
