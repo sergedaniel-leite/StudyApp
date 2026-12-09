@@ -6,6 +6,9 @@ import OpticsFigure from './OpticsFigure';
 import SolidCourseFigure from './SolidCourseFigure';
 import { solidLessonKind } from '../solidCourse';
 import { LessonContent } from './RichContent';
+import { courseLessonBlocks, parseLessonBlocks } from '../contentFormat';
+import CollegeCourseVisuals from './CollegeCourseVisuals';
+import LyceeCourseVisuals from './LyceeCourseVisuals';
 import SpaceLinesLessonFigure from './SpaceLinesLessonFigure';
 import MoleculeLessonFigure from './MoleculeLessonFigure';
 import { FunctionReadingLessonFigure, SoundReadingLessonFigure } from './CourseReadingGraphs';
@@ -31,7 +34,15 @@ export default function LessonFigure({ chapter, lessonTitle }) {
 }
 
 export function ChapterLessonContent({ chapter, lesson }) {
-  const figure = <LessonFigure chapter={chapter} lessonTitle={lesson.title} />;
+  // The new Ohm figure incorporates the same circuit next to its graph.
+  const replacesElectricityFigure = chapter?.level === '3e'
+    && chapter?.title === 'Loi d’Ohm et puissance électrique'
+    && lesson.title === "Loi d'Ohm";
+  const figure = <>
+    {!replacesElectricityFigure && <LessonFigure chapter={chapter} lessonTitle={lesson.title} />}
+    <CollegeCourseVisuals chapter={chapter} lessonTitle={lesson.title} />
+    <LyceeCourseVisuals chapter={chapter} lessonTitle={lesson.title} />
+  </>;
   const solidKind = solidLessonKind(chapter, lesson.title);
   if (solidKind === 'section') {
     return <div className="lesson-content">
@@ -47,5 +58,5 @@ export function ChapterLessonContent({ chapter, lesson }) {
       {figure}
     </div>;
   }
-  return <LessonContent body={lesson.body} afterFirstBlock={figure} />;
+  return <LessonContent blocks={courseLessonBlocks(parseLessonBlocks(lesson.body))} afterFirstBlock={figure} />;
 }

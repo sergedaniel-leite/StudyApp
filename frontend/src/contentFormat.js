@@ -153,3 +153,21 @@ export function insertSnippet(value = '', snippet = '') {
   const separator = base && !/[\s\n]$/.test(base) ? ' ' : '';
   return `${base}${separator}${snippet}`;
 }
+
+// A course presents each idea once. Keep useful notes as regular prose,
+// without changing the saved lesson or the editor's block types.
+export function courseLessonBlocks(blocks = []) {
+  const comparable = (value) => String(value ?? '').normalize('NFC').toLowerCase()
+    .replace(/[’‘]/g, "'").replace(/\s+/gu, ' ').trim().replace(/[.!?]+$/u, '').trimEnd();
+  const seen = new Set(blocks.flatMap((block) => block?.type === 'list'
+    ? (block.items || []).map(comparable)
+    : block?.type !== 'note' ? [comparable(block?.content)] : []));
+  return blocks.flatMap((block) => {
+    if (!block) return [];
+    if (block.type !== 'note') return [block];
+    const key = comparable(block.content);
+    if (!key || seen.has(key)) return [];
+    seen.add(key);
+    return [{ ...block, type: 'paragraph' }];
+  });
+}

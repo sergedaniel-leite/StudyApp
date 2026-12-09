@@ -41,7 +41,7 @@ def esc(value: object) -> str:
     return html.escape(str(value or ""), quote=True)
 
 
-def lesson_fragment(raw: str) -> str:
+def lesson_fragment(raw: str, *, course: bool = False) -> str:
     """Render old plain text and current structured lessons without accepting HTML."""
     raw = raw or ""
     if raw.startswith(PREFIX):
@@ -50,7 +50,16 @@ def lesson_fragment(raw: str) -> str:
         except (ValueError, TypeError):
             blocks = []
         fragments = []
-        for block in blocks if isinstance(blocks, list) else []:
+        if not isinstance(blocks, list):
+            blocks = []
+        def comparison_key(text: object) -> str:
+            return re.sub(r"[.!?]+$", "", " ".join(str(text or "").lower().replace("’", "'").replace("‘", "'").split())).rstrip()
+        seen = {
+            comparison_key(value)
+            for block in blocks if isinstance(block, dict) and block.get("type") != "note"
+            for value in ((block.get("items") or []) if block.get("type") == "list" else [block.get("content")])
+        } if course else set()
+        for block in blocks:
             if not isinstance(block, dict):
                 continue
             if block.get("type") == "list":
@@ -60,7 +69,13 @@ def lesson_fragment(raw: str) -> str:
             else:
                 text = str(block.get("content") or "").strip()
                 if text:
-                    tag = "blockquote" if block.get("type") == "note" else "p"
+                    is_note = block.get("type") == "note"
+                    if course and is_note:
+                        key = comparison_key(text)
+                        if not key or key in seen:
+                            continue
+                        seen.add(key)
+                    tag = "blockquote" if is_note and not course else "p"
                     fragments.append(f"<{tag}>{esc(text)}</{tag}>")
         return "".join(fragments)
     return "".join(f"<p>{esc(part.strip())}</p>" for part in re.split(r"\n+", raw) if part.strip())
@@ -202,7 +217,7 @@ def document_context(path: str, db: Session) -> dict | None:
                  f'<h1>{esc(chapter.title)} — {esc(level_label(chapter.level))}</h1>',
                  f'<p>{esc(chapter.summary)}</p>']
         for lesson in lesson_rows:
-            parts.append(f'<section><h2>{esc(lesson.title)}</h2>{lesson_fragment(lesson.body)}</section>')
+            parts.append(f'<section><h2>{esc(lesson.title)}</h2>{lesson_fragment(lesson.body, course=True)}</section>')
         if db.query(Exercise.id).filter(Exercise.chapter_id == chapter.id).first():
             parts.append(f'<p><a href="/decouvrir/exercices/{chapter.id}">Faire les exercices corrigés</a> · '
                          '<a href="/inscription">Garder ma progression</a></p>')
