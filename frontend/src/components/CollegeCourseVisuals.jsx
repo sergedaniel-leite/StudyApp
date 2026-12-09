@@ -119,24 +119,35 @@ function Motion() {
   </Figure>;
 }
 
-const pairs = [
-  ['AD et AB', [89.5, 93.5], [134, 156]],
-  ['AE et AC', [155, 93.5], [265, 156]],
-  ['DE et BC', [155, 93.5], [265, 156]],
+const thalesPairs = [
+  ['AD et AB', 'AD', 'AB'],
+  ['AE et AC', 'AE', 'AC'],
+  ['DE et BC', 'DE', 'BC'],
+];
+const thalesFigures = [
+  { title: 'Triangles emboîtés', points: { A: [45, 31], D: [89.5, 93.5], E: [155, 93.5], B: [134, 156], C: [265, 156] },
+    labels: { A: [31, 26], D: [74, 97], E: [164, 94], B: [122, 175], C: [270, 165] }, edges: ['AB', 'AC', 'DE', 'BC'] },
+  { title: 'Configuration papillon', points: { A: [155, 93], D: [83, 61], E: [83, 125], B: [263, 141], C: [263, 45] },
+    labels: { A: [153, 113], D: [67, 60], E: [68, 139], B: [271, 145], C: [271, 45] }, edges: ['DB', 'EC', 'DE', 'BC'] },
 ];
 
 function Thales() {
   const [pair, setPair] = useState(0);
-  const [name, small, big] = pairs[pair];
-  const highlight = pair < 2 ? [`M45 31L${small.join(' ')}`, `M45 31L${big.join(' ')}`] : ['M89.5 93.5H155', 'M134 156H265'];
+  const [mode, setMode] = useState(0);
+  const [name, small, big] = thalesPairs[pair];
+  const { title, points, labels, edges } = thalesFigures[mode];
+  const line = ([first, last]) => 'M' + points[first].join(' ') + 'L' + points[last].join(' ');
   return <Figure title="Associer les côtés dans la figure de Thalès"
-    controls={<Options label="Paire de côtés" values={pairs.map(([label]) => label)} active={pair} onChange={setPair} />}
+    controls={<>
+      <Options label="Configuration de Thalès" values={thalesFigures.map(f => f.title)} active={mode} onChange={setMode} />
+      <Options label="Paire de côtés" values={thalesPairs.map(([label]) => label)} active={pair} onChange={setPair} />
+    </>}
     caption={`DE et BC sont parallèles. ${name} occupent la même place dans les triangles ADE et ABC : AD/AB = AE/AC = DE/BC.`}>
-    <Diagram height={186} label={`Triangles ADE et ABC emboîtés, DE parallèle à BC ; côtés correspondants sélectionnés : ${name}`}>
-      <path d="M45 31L134 156H265ZM89.5 93.5H155" className="course-reading-axis" />
-      <path d={highlight[1]} className="course-reading-guide course-reading-measure" style={{ strokeWidth: 4 }} />
-      <path d={highlight[0]} className="course-reading-curve" style={{ strokeWidth: 3 }} />
-      {[[31, 26, 'A'], [74, 97, 'D'], [164, 94, 'E'], [122, 175, 'B'], [270, 165, 'C']].map(([x, y, label]) => <text key={label} x={x} y={y}>{label}</text>)}
+    <Diagram height={186} label={`${title} : DE parallèle à BC ; côtés correspondants sélectionnés : ${name}`}>
+      <path d={edges.map(line).join(' ')} className="course-reading-axis" />
+      <path d={line(big)} className="course-reading-guide course-reading-measure" style={{ strokeWidth: 4 }} />
+      <path d={line(small)} className="course-reading-curve" style={{ strokeWidth: 3 }} />
+      {Object.entries(labels).map(([label, [x, y]]) => <text key={label} x={x} y={y}>{label}</text>)}
     </Diagram>
   </Figure>;
 }
@@ -184,6 +195,7 @@ const collegeFigures = [
   ['4e', 'Théorème de Pythagore', 'Hypoténuse et angle droit', Pythagoras],
   ['4e', 'Mouvement, trajectoire et vitesse', 'Vitesse moyenne', Motion],
   ['3e', 'Théorème de Thalès', 'Configuration', Thales],
+  ['3e', 'Théorème de Thalès', 'Repérer les côtés qui se correspondent', Thales],
   ['3e', 'Loi d’Ohm et puissance électrique', "Loi d'Ohm", Ohm],
 ];
 

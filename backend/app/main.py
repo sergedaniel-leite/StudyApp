@@ -35,6 +35,7 @@ from .security import create_session, delete_current_session, get_current_user, 
 from .seed import seed
 from .signup_alert import send_signup_alert, signup_alert_enabled
 from .lycee import LYCEE_LEVELS, chapter_track
+from .course_revisions import course_lessons
 from .public_seo import COLLEGE_LEVELS, document_context, public_exercise_hint, render_index
 
 ALLOWED_SUBJECT_SLUGS = ("mathematiques", "physique-chimie")
@@ -301,7 +302,7 @@ def public_chapter(chapter_id: int, db: Session = Depends(get_db)):
         "level": chapter.level,
         "track": chapter_track(chapter, subject.slug),
         "subject": {"id": subject.id, "name": subject.name, "emoji": subject.emoji, "slug": subject.slug},
-        "lessons": [{"id": lesson.id, "title": lesson.title, "body": lesson.body} for lesson in lessons],
+        "lessons": course_lessons(chapter, subject.slug, lessons),
         "exercise_count": db.query(Exercise).filter(Exercise.chapter_id == chapter_id).count(),
     }
 
@@ -991,7 +992,7 @@ def chapter_detail(chapter_id: int, db: Session = Depends(get_db), user: User = 
         "level": chapter.level,
         "track": chapter_track(chapter, subject.slug),
         "subject": {"id": subject.id, "name": subject.name, "emoji": subject.emoji, "slug": subject.slug},
-        "lessons": [{"id": l.id, "title": l.title, "body": l.body} for l in lessons],
+        "lessons": course_lessons(chapter, subject.slug, lessons),
         "exercises": exercise_rows,
         "progress": progress_for_chapter(db, user.id, chapter_id),
     }

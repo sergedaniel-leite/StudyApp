@@ -13,6 +13,7 @@ import re
 from sqlalchemy import func
 from sqlalchemy.orm import Session
 
+from .course_revisions import course_lessons
 from .lycee import LYCEE_LEVELS, TRACK_LABELS, chapter_track, level_label
 from .models import Chapter, Exercise, Lesson, Subject
 
@@ -216,8 +217,8 @@ def document_context(path: str, db: Session) -> dict | None:
         parts = [f'<p><a href="/decouvrir/cours">Cours gratuits</a> / {esc(subject.name)} / <a href="{esc(level_url(chapter.level))}">{esc(level_label(chapter.level))}</a></p>',
                  f'<h1>{esc(chapter.title)} — {esc(level_label(chapter.level))}</h1>',
                  f'<p>{esc(chapter.summary)}</p>']
-        for lesson in lesson_rows:
-            parts.append(f'<section><h2>{esc(lesson.title)}</h2>{lesson_fragment(lesson.body, course=True)}</section>')
+        for lesson in course_lessons(chapter, subject.slug, lesson_rows):
+            parts.append(f'<section><h2>{esc(lesson["title"])}</h2>{lesson_fragment(lesson["body"], course=True)}</section>')
         if db.query(Exercise.id).filter(Exercise.chapter_id == chapter.id).first():
             parts.append(f'<p><a href="/decouvrir/exercices/{chapter.id}">Faire les exercices corrigés</a> · '
                          '<a href="/inscription">Garder ma progression</a></p>')
