@@ -33,14 +33,9 @@
   --home-subject-selected: var(--purple-soft);
 }
 .exo-home-subjects [data-subject='physique-chimie'] {
-  --home-subject-ink: #894915;
-  --home-subject-icon-bg: #fdf0dc;
-  --home-subject-selected: #fcf6ec;
-}
-:root[data-theme='dark'] .exo-home-subjects [data-subject='physique-chimie'] {
-  --home-subject-ink: #f0bf80;
-  --home-subject-icon-bg: #463221;
-  --home-subject-selected: #30251d;
+  --home-subject-ink: var(--subject-pc-ink);
+  --home-subject-icon-bg: var(--subject-pc-wash);
+  --home-subject-selected: var(--subject-pc-wash);
 }
 
 .home-subjects-first-choices {

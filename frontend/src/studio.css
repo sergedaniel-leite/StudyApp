@@ -4,6 +4,9 @@
   --ui-font: 'DM Sans', system-ui, sans-serif;
   --ui-title-size: clamp(2rem, 3.3vw, 2.5rem);
   --studio-accent: #2449c5;
+  --subject-pc-ink: #7a286d;
+  --subject-pc-wash: #f9eaf7;
+  --subject-pc-line: #9c5f93;
   --studio-text-accent: #79482f;
   --studio-action: #2449c5;
   --studio-action-hover: #193ba5;
@@ -43,6 +46,9 @@
 :root[data-theme='dark'] {
   color-scheme: dark;
   --studio-accent: #9eb4ff;
+  --subject-pc-ink: #efafe8;
+  --subject-pc-wash: #3a253c;
+  --subject-pc-line: #b778ad;
   --studio-text-accent: #e8ba98;
   --studio-action: #9eb4ff;
   --studio-action-hover: #bfcdff;
