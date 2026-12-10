@@ -79,7 +79,7 @@ export default function PublicExercisesChapter() {
                       </ul>}
                       <FunctionGraph diagram={exercise.diagram} />
                       <ExerciseVisual statement={exercise.statement} diagram={exercise.diagram} />
-                      <ChapterCourseReminder chapterId={data.id} statement={exercise.statement} diagram={exercise.diagram} />
+                      <ChapterCourseReminder chapterId={data.id} statement={exercise.statement} diagram={exercise.diagram} reminder={exercise.course_reminder} />
                     </div>
                     <div className="cahier-disclosures">
                       {SHOW_EXERCISE_HINTS && exercise.hint && (

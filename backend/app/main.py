@@ -36,6 +36,7 @@ from .seed import seed
 from .signup_alert import send_signup_alert, signup_alert_enabled
 from .lycee import LYCEE_LEVELS, chapter_track
 from .course_revisions import course_lessons
+from .proportionnalite_3e_patch import is_proportionnalite_3e
 from .public_seo import COLLEGE_LEVELS, document_context, public_exercise_hint, render_index
 
 ALLOWED_SUBJECT_SLUGS = ("mathematiques", "physique-chimie")
@@ -328,6 +329,11 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
         guide = guides.get(exercise.id)
         diagram = json.loads(guide.diagram_json or "null") if guide else None
         context = {"hint": public_exercise_hint(exercise)}
+        if guide and is_proportionnalite_3e(chapter, subject.slug):
+            context["course_reminder"] = context["hint"]
+            context["steps"] = json.loads(guide.steps_json or "[]")
+            if exercise.exercise_type == "mcq":
+                context["options"] = json.loads(exercise.options_json or "[]")
         if isinstance(diagram, dict) and diagram.get("type") in ("function_graph", "seconde_visual"):
             hints = json.loads(guide.hints_json or "[]")
             context.update(diagram=diagram, hint=hints[0] if hints else context["hint"])
@@ -894,7 +900,11 @@ def chapter_detail(chapter_id: int, db: Session = Depends(get_db), user: User = 
         if "racines carrées" in chapter_name:
             return "Calculer une racine carrée"
         if "proportionnalité" in chapter_name:
-            if "%" in title or "hausse" in title or "baisse" in title:
+            if any(word in title for word in ("vitesse", "durée")):
+                return "Calculer une vitesse ou une durée"
+            if any(word in title for word in ("hausse", "baisse", "augmentation", "remise", "évolution", "prix initial", "successifs")):
+                return "Calculer une évolution"
+            if any(word in title for word in ("%", "pourcentage", "une part")):
                 return "Calculer un pourcentage"
             return "Utiliser la proportionnalité"
         if "images et antécédents" in chapter_name:
@@ -1007,10 +1017,12 @@ def exercise_detail(exercise_id: int, db: Session = Depends(get_db), user: User 
     subject = db.get(Subject, chapter.subject_id)
     if subject.slug not in ALLOWED_SUBJECT_SLUGS:
         raise HTTPException(404, "Exercice introuvable")
+    revised_proportion = is_proportionnalite_3e(chapter, subject.slug)
+    order = (Exercise.order_index, Exercise.id) if revised_proportion else (Exercise.difficulty, Exercise.order_index, Exercise.id)
     chapter_exercises = (
         db.query(Exercise.id)
         .filter(Exercise.chapter_id == exercise.chapter_id)
-        .order_by(Exercise.difficulty, Exercise.order_index, Exercise.id)
+        .order_by(*order)
         .all()
     )
     sequence_number = next((index for index, (row_id,) in enumerate(chapter_exercises, 1) if row_id == exercise.id), 1)
@@ -1034,6 +1046,7 @@ def exercise_detail(exercise_id: int, db: Session = Depends(get_db), user: User 
         "last_attempt": None if not previous else {"answer": previous.answer, "is_correct": previous.is_correct},
         "hints": (json.loads(guide.hints_json or "[]") if guide and json.loads(guide.hints_json or "[]") else contextual_hints(chapter.title, exercise.statement, exercise.exercise_type, exercise.options_json)),
         "diagram": json.loads(guide.diagram_json or "null") if guide else None,
+        "course_reminder": public_exercise_hint(exercise) if revised_proportion else "",
         "sequence_total": len(chapter_exercises),
         "previous_exercise_id": chapter_exercises[sequence_number - 2][0] if sequence_number > 1 else None,
         "next_exercise_id": chapter_exercises[sequence_number][0] if sequence_number < len(chapter_exercises) else None,

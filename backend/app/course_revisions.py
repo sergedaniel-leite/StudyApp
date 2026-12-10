@@ -6,6 +6,10 @@ in admin, serve those edits rather than masking them with a bundled revision.
 import json
 from hashlib import sha256
 
+from .atomes_3e_revision import revised_atomes_lessons
+from .probability_course_revision import probability_course_revision
+from .transformation_revision import revised_transformation_lessons
+
 _PREFIX = "@@studysprint-blocks@@"
 _THALES_SOURCE = {
     "Configuration et égalité des rapports": "cb2a53b8a35389377f5805cf5529c5425ab4e17fcb67bd4d7423cedd32fcca5f",
@@ -56,6 +60,10 @@ Les rapports diffèrent : (DE) et (BC) ne sont pas parallèles."""),
 
 def course_lessons(chapter, subject_slug: str, lessons) -> list[dict]:
     original = [{"id": row.id, "title": row.title, "body": row.body} for row in lessons]
+    for revision_for in (probability_course_revision, revised_transformation_lessons, revised_atomes_lessons):
+        revision = revision_for(chapter, subject_slug, original)
+        if revision is not None:
+            return revision
     if (chapter.level, subject_slug, chapter.title) != ("3e", "mathematiques", "Théorème de Thalès"):
         return original
     by_title = {row["title"]: row for row in original}

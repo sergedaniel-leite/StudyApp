@@ -90,7 +90,7 @@ function ExerciseAttempt({ id, fromSession }) {
         </div>
         <div className="v9-statement"><RichText text={data.statement} /><ExerciseVisual statement={data.statement} diagram={data.diagram} /></div>
         <FunctionGraph diagram={data.diagram} />
-        <ChapterCourseReminder chapterId={data.chapter_id} statement={data.statement} diagram={data.diagram} />
+        <ChapterCourseReminder chapterId={data.chapter_id} statement={data.statement} diagram={data.diagram} reminder={data.course_reminder} />
 
         <form ref={answerForm} onSubmit={submit}>
           {data.exercise_type === 'mcq' ? (

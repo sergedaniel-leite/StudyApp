@@ -13,7 +13,18 @@ import SpaceLinesLessonFigure from './SpaceLinesLessonFigure';
 import MoleculeLessonFigure from './MoleculeLessonFigure';
 import { FunctionReadingLessonFigure, SoundReadingLessonFigure } from './CourseReadingGraphs';
 
+import ProportionalityLessonTable from "./ProportionalityLessonTable";
+import { IsometriesLessonFigure, HomothetyLessonFigure } from "./TransformationLessonFigures";
+
+import { AtomStructureFigure, IonChargeFigure, MoleculeReadingFigure } from "./AtomesLessonFigures";
+
 const learningFigures = [
+  ["3e", "Atomes, ions et molécules", "Atome", AtomStructureFigure],
+  ["3e", "Atomes, ions et molécules", "Ions", IonChargeFigure],
+  ["3e", "Atomes, ions et molécules", "Molécules", MoleculeReadingFigure],
+  ["3e", "Transformations et homothéties", "Isométries", IsometriesLessonFigure],
+  ["3e", "Transformations et homothéties", "Homothétie", HomothetyLessonFigure],
+  ["3e", "Proportionnalité, pourcentages et vitesses", "Compléter un tableau", ProportionalityLessonTable],
   ['3e', 'Fonctions : images et antécédents', 'Tableau et graphique', FunctionReadingLessonFigure],
   ['2nde', 'Sons, fréquence et perception', 'Lire et reconnaître un son', SoundReadingLessonFigure],
   ['1re', 'Structure, polarité et solubilité', 'Lewis, géométrie et polarité', MoleculeLessonFigure],

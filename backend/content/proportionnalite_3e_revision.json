@@ -1,0 +1,343 @@
+{
+  "source_lessons": {
+    "Proportionnalité": "0855be6c4184e75067e0312a3386b28909c2cd367be5581de6262928d39df16b",
+    "Pourcentages": "e3be8811cc5ed0019da3a4d0f551ced7a85ff3632c0faa45538036134adf07b0",
+    "Vitesse moyenne": "10f2a307bfd1306965857d86b34aa5fa5eee3a4d1681221f7f4765b901ecfa55"
+  },
+  "source_exercises": [
+    {
+      "statement": "Calcule 25% de 80.",
+      "correct_answer": "20",
+      "exercise_type": "text",
+      "correction": "80×25/100=20."
+    },
+    {
+      "statement": "Calcule 10% de 150.",
+      "correct_answer": "15",
+      "exercise_type": "text",
+      "correction": "150×10/100=15."
+    },
+    {
+      "statement": "Calcule 15% de 240.",
+      "correct_answer": "36",
+      "exercise_type": "text",
+      "correction": "240×15/100=36."
+    },
+    {
+      "statement": "Calcule 30% de 60.",
+      "correct_answer": "18",
+      "exercise_type": "text",
+      "correction": "60×30/100=18."
+    },
+    {
+      "statement": "Un prix de 100 € augmente de 20 %. Nouveau prix ?",
+      "correct_answer": "120",
+      "exercise_type": "text",
+      "correction": "Coefficient multiplicateur : 1.2. Nouveau prix=120 €."
+    },
+    {
+      "statement": "Un prix de 50 € augmente de 10 %. Nouveau prix ?",
+      "correct_answer": "55",
+      "exercise_type": "text",
+      "correction": "Coefficient multiplicateur : 1.1. Nouveau prix=55 €."
+    },
+    {
+      "statement": "Un prix de 200 € augmente de 15 %. Nouveau prix ?",
+      "correct_answer": "230",
+      "exercise_type": "text",
+      "correction": "Coefficient multiplicateur : 1.15. Nouveau prix=230 €."
+    },
+    {
+      "statement": "Un prix de 80 € augmente de 25 %. Nouveau prix ?",
+      "correct_answer": "100",
+      "exercise_type": "text",
+      "correction": "Coefficient multiplicateur : 1.25. Nouveau prix=100 €."
+    },
+    {
+      "statement": "On parcourt 150 km en 3 h. Vitesse moyenne en km/h ?",
+      "correct_answer": "50",
+      "exercise_type": "text",
+      "correction": "v=d/t=150/3=50 km/h."
+    },
+    {
+      "statement": "On parcourt 240 km en 4 h. Vitesse moyenne en km/h ?",
+      "correct_answer": "60",
+      "exercise_type": "text",
+      "correction": "v=d/t=240/4=60 km/h."
+    },
+    {
+      "statement": "On parcourt 90 km en 1,5 h. Vitesse moyenne en km/h ?",
+      "correct_answer": "60",
+      "exercise_type": "text",
+      "correction": "v=d/t=90/1.5=60 km/h."
+    },
+    {
+      "statement": "On parcourt 35 km en 0,5 h. Vitesse moyenne en km/h ?",
+      "correct_answer": "70",
+      "exercise_type": "text",
+      "correction": "v=d/t=35/0.5=70 km/h."
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Reconnaître la proportionnalité",
+      "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Le coefficient de proportionnalité relie deux grandeurs. Le quotient doit être le même pour chaque paire dont la première valeur n’est pas nulle. À 0 de la première grandeur doit correspondre 0 de la seconde.\"}, {\"type\": \"formula\", \"content\": \"k=\\\\frac{\\\\text{valeur de la 2e grandeur}}{\\\\text{valeur de la 1re}}\"}, {\"type\": \"example\", \"content\": \"Au marché, 2 kg coûtent 7 € et 5 kg coûtent 17,50 €.\\n7 ÷ 2 = 3,50\\n17,50 ÷ 5 = 3,50.\\nLe coefficient est de 3,50 €/kg. À ce tarif, 8 kg coûtent 8 × 3,50 = 28 €.\"}, {\"type\": \"paragraph\", \"content\": \"Sur un graphique, les points d’une situation proportionnelle sont alignés sur une droite qui passe par l’origine. Une droite qui coupe l’axe vertical à 4, comme un tarif avec 4 € de frais fixes, ne convient pas.\"}]"
+    },
+    {
+      "title": "Compléter un tableau",
+      "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Si le prix est proportionnel à la quantité, tu peux passer par l’unité ou faire un produit en croix.\"}, {\"type\": \"formula\", \"content\": \"a\\\\times x=b\\\\times c\"}, {\"type\": \"example\", \"content\": \"4 mètres de ruban coûtent 11 €. Combien coûtent 10 mètres ?\\nPar l’unité : 11 ÷ 4 = 2,75 €, puis 10 × 2,75 = 27,50 €.\\nEn croix : 4 × x = 11 × 10, donc x = 110 ÷ 4 = 27,50 €.\"}, {\"type\": \"paragraph\", \"content\": \"Le produit en croix ne prouve pas à lui seul qu’un tableau entier est proportionnel : s’il y a d’autres colonnes, vérifie-les aussi.\"}]"
+    },
+    {
+      "title": "Prélever une part ou retrouver un pourcentage",
+      "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Un pourcentage indique une part du total. Repère d’abord ce qui représente 100 %.\"}, {\"type\": \"formula\", \"content\": \"\\\\text{part}=\\\\text{total}\\\\times\\\\frac{p}{100}\"}, {\"type\": \"formula\", \"content\": \"p=\\\\frac{\\\\text{part}}{\\\\text{total}}\\\\times100\"}, {\"type\": \"example\", \"content\": \"Sur 160 places, 35 % sont réservées : 160 × 0,35 = 56 places.\\nSi 12 places sur 160 restent libres : (12 ÷ 160) × 100 = 7,5 %.\"}, {\"type\": \"paragraph\", \"content\": \"35 % de 160 n’est pas une augmentation de 35 % : dans le premier cas on cherche la part, pas le total après changement.\"}]"
+    },
+    {
+      "title": "Augmenter ou diminuer avec un coefficient",
+      "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Le coefficient multiplicateur fait passer d’une valeur de départ à une valeur finale. Une hausse de 18 % donne 118 % du départ ; une baisse de 18 % en laisse 82 %.\"}, {\"type\": \"formula\", \"content\": \"C_{\\\\text{hausse}}=1+\\\\frac{p}{100}\"}, {\"type\": \"formula\", \"content\": \"C_{\\\\text{baisse}}=1-\\\\frac{p}{100}\"}, {\"type\": \"formula\", \"content\": \"V_{\\\\text{finale}}=V_{\\\\text{initiale}}\\\\times C\"}, {\"type\": \"example\", \"content\": \"Une place à 50 € augmente de 18 % : C = 1 + 0,18 = 1,18.\\n50 × 1,18 = 59 €.\\nSi elle baisse de 18 % : C = 1 − 0,18 = 0,82.\\n50 × 0,82 = 41 €.\"}, {\"type\": \"paragraph\", \"content\": \"Pour une hausse, C > 1. Pour une baisse de moins de 100 %, 0 < C < 1.\"}]"
+    },
+    {
+      "title": "Retrouver le départ ou mesurer l’évolution",
+      "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Si tu connais l’arrivée et le coefficient, remonte au départ en divisant. Si tu connais les deux valeurs, rapporte l’écart au départ. Le coefficient et la valeur de départ doivent être non nuls pour effectuer les divisions correspondantes.\"}, {\"type\": \"formula\", \"content\": \"V_{\\\\text{initiale}}=\\\\frac{V_{\\\\text{finale}}}{C}\"}, {\"type\": \"formula\", \"content\": \"t=\\\\frac{V_{\\\\text{finale}}-V_{\\\\text{initiale}}}{V_{\\\\text{initiale}}}\\\\times100\"}, {\"type\": \"example\", \"content\": \"Un article est à 72 € après −20 %. C = 0,80, donc 72 ÷ 0,80 = 90 € avant la remise.\\nDe 90 € à 72 €, le taux est ((72 − 90) ÷ 90) × 100 = −20 %.\"}, {\"type\": \"paragraph\", \"content\": \"On divise par le prix de départ, pas par le prix d’arrivée, pour calculer le taux.\"}]"
+    },
+    {
+      "title": "Enchaîner deux évolutions · Pour aller plus loin",
+      "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Chaque évolution s’applique à la valeur obtenue juste avant. On multiplie les coefficients, on n’additionne pas les taux.\"}, {\"type\": \"formula\", \"content\": \"C_{\\\\text{global}}=C_1\\\\times C_2\"}, {\"type\": \"formula\", \"content\": \"t_{\\\\text{global}}=(C_{\\\\text{global}}-1)\\\\times100\"}, {\"type\": \"example\", \"content\": \"Une valeur de 100 augmente de 20 %, puis baisse de 20 %.\\n100 × 1,20 = 120, puis 120 × 0,80 = 96.\\n1,20 × 0,80 = 0,96 : au total, la valeur baisse de 4 %.\"}, {\"type\": \"paragraph\", \"content\": \"Ce n’est pas un retour au départ : la deuxième évolution porte sur 120, pas sur 100.\"}]"
+    },
+    {
+      "title": "Vitesse moyenne et conversions",
+      "body": "@@studysprint-blocks@@[{\"type\": \"paragraph\", \"content\": \"Une vitesse moyenne est la distance totale divisée par la durée totale. Pour obtenir des km/h, exprime la distance en km et la durée en heures.\"}, {\"type\": \"formula\", \"content\": \"v=\\\\frac{d}{t},\\\\quad d=v\\\\times t,\\\\quad t=\\\\frac{d}{v}\"}, {\"type\": \"formula\", \"content\": \"\\\\text{km/h}\\\\ \\\\xrightarrow{\\\\div\\\\,3{,}6}\\\\ \\\\text{m/s}\"}, {\"type\": \"formula\", \"content\": \"\\\\text{m/s}\\\\ \\\\xrightarrow{\\\\times\\\\,3{,}6}\\\\ \\\\text{km/h}\"}, {\"type\": \"example\", \"content\": \"30 km en 45 min : 45 ÷ 60 = 0,75 h.\\nv = 30 ÷ 0,75 = 40 km/h.\\nÀ 18 km/h, on avance à 18 ÷ 3,6 = 5 m/s.\"}, {\"type\": \"paragraph\", \"content\": \"1 h 30 min = 1,5 h, pas 1,30 h. Le débit suit la même idée : débit = volume ÷ durée. Par exemple, 24 L en 8 min donnent 3 L/min.\"}]"
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Calculer une part",
+      "statement": "Un club compte 80 membres. 25 % sont inscrits à l’atelier robotique. Combien de membres cela représente-t-il ? Saisis uniquement le nombre, sans unité.",
+      "hint": "Part = total × (p ÷ 100).",
+      "steps": [
+        "Transformer le pourcentage : 25 ÷ 100 = 0,25.",
+        "Calculer l’effectif : 80 × 0,25 = 20.",
+        "Conclure : 20 membres sont inscrits."
+      ],
+      "answer": "20",
+      "options": [],
+      "difficulty": 1
+    },
+    {
+      "title": "Retrouver le pourcentage",
+      "statement": "Dans une classe de 30 élèves, 12 viennent à vélo. Quel pourcentage cela représente-t-il ? Saisis uniquement le nombre, sans unité.",
+      "hint": "Pourcentage = (part ÷ total) × 100.",
+      "steps": [
+        "Repérer le total : 30 élèves représentent 100 %.",
+        "Calculer la proportion : 12 ÷ 30 = 0,4.",
+        "Convertir : 0,4 × 100 = 40 % des élèves."
+      ],
+      "answer": "40",
+      "options": [],
+      "difficulty": 1
+    },
+    {
+      "title": "Reconnaître la proportionnalité",
+      "statement": "Un atelier facture 9 € pour 2 pièces, 18 € pour 4 pièces et 24 € pour 6 pièces. Le prix est-il proportionnel au nombre de pièces ? Compare les trois tarifs avant de répondre.",
+      "hint": "Calcule k = prix ÷ nombre de pièces pour chaque offre.",
+      "steps": [
+        "Comparer les deux premiers prix unitaires : 9 ÷ 2 = 4,50 et 18 ÷ 4 = 4,50.",
+        "Vérifier la dernière offre : 24 ÷ 6 = 4.",
+        "Conclure : les quotients diffèrent ; ce n’est pas proportionnel."
+      ],
+      "answer": "Non",
+      "options": [
+        "Oui",
+        "Non"
+      ],
+      "difficulty": 1
+    },
+    {
+      "title": "Calculer un prix proportionnel",
+      "statement": "À un tarif constant, 6 m de corde coûtent 15 €. Quel prix pour 14 m ? Saisis uniquement le nombre, sans unité.",
+      "hint": "À tarif constant : prix = (prix connu ÷ longueur connue) × longueur demandée.",
+      "steps": [
+        "Trouver le prix du mètre : 15 ÷ 6 = 2,50 €.",
+        "Calculer le prix de 14 m : 14 × 2,50 = 35 €."
+      ],
+      "answer": "35",
+      "options": [],
+      "difficulty": 1
+    },
+    {
+      "title": "Appliquer une augmentation",
+      "statement": "Un abonnement de 100 € augmente de 20 %. Quel est son nouveau prix ? Saisis uniquement le nombre, sans unité.",
+      "hint": "Pour une hausse : C = 1 + p ÷ 100, puis prix final = prix initial × C.",
+      "steps": [
+        "Calculer le coefficient : 1 + 20 ÷ 100 = 1,20.",
+        "L’appliquer : 100 × 1,20 = 120 €.",
+        "Vérifier : le prix final dépasse bien le prix initial."
+      ],
+      "answer": "120",
+      "options": [],
+      "difficulty": 2
+    },
+    {
+      "title": "Appliquer une remise",
+      "statement": "Des baskets à 75 € sont soldées à −12 %. Combien coûtent-elles après la remise ? Saisis uniquement le nombre, sans unité.",
+      "hint": "Pour une baisse : C = 1 − p ÷ 100.",
+      "steps": [
+        "Calculer le coefficient : 1 − 12 ÷ 100 = 0,88.",
+        "L’appliquer : 75 × 0,88 = 66 €.",
+        "Vérifier : l’économie est de 75 − 66 = 9 €."
+      ],
+      "answer": "66",
+      "options": [],
+      "difficulty": 2
+    },
+    {
+      "title": "Retrouver le prix initial",
+      "statement": "Un casque coûte 68 € après une remise de 15 %. Quel était son prix avant la remise ? Saisis uniquement le nombre, sans unité.",
+      "hint": "Prix initial = prix final ÷ C. Pour une remise, C < 1.",
+      "steps": [
+        "Calculer le coefficient : 1 − 15 ÷ 100 = 0,85.",
+        "Remonter au prix initial : 68 ÷ 0,85 = 80 €.",
+        "Vérifier : 80 × 0,85 = 68 €."
+      ],
+      "answer": "80",
+      "options": [],
+      "difficulty": 2
+    },
+    {
+      "title": "Appliquer une hausse de 25 %",
+      "statement": "Un prix de 80 € augmente de 25 %. Quel est le nouveau prix ? Saisis uniquement le nombre, sans unité.",
+      "hint": "Valeur finale = valeur initiale × C, avec C = 1 + p ÷ 100 pour une hausse.",
+      "steps": [
+        "Calculer le coefficient : C = 1 + 25 ÷ 100 = 1,25.",
+        "L’appliquer : 80 × 1,25 = 100 €.",
+        "Interpréter : l’augmentation vaut 100 − 80 = 20 €."
+      ],
+      "answer": "100",
+      "options": [],
+      "difficulty": 2
+    },
+    {
+      "title": "Calculer le taux d’évolution",
+      "statement": "Une médiathèque est passée de 240 à 204 prêts par semaine. De quel pourcentage les prêts ont-ils évolué ? Saisis un nombre signé, sans le symbole %.",
+      "hint": "Taux (%) = ((arrivée − départ) ÷ départ) × 100.",
+      "steps": [
+        "Calculer l’écart : 204 − 240 = −36.",
+        "Rapporter l’écart au départ : (−36 ÷ 240) × 100 = −15 %.",
+        "Conclure : les prêts ont baissé de 15 %."
+      ],
+      "answer": "-15",
+      "options": [],
+      "difficulty": 2
+    },
+    {
+      "title": "Calculer une vitesse moyenne",
+      "statement": "Un bus parcourt 54 km en 45 min. Quelle est sa vitesse moyenne en km/h ? Saisis uniquement le nombre, sans unité.",
+      "hint": "v = d ÷ t. Pour obtenir des km/h, convertis d’abord les minutes en heures.",
+      "steps": [
+        "Convertir : 45 ÷ 60 = 0,75 h.",
+        "Calculer : 54 ÷ 0,75 = 72 km/h."
+      ],
+      "answer": "72",
+      "options": [],
+      "difficulty": 2
+    },
+    {
+      "title": "Retrouver une durée",
+      "statement": "Un cycliste roule à une vitesse moyenne de 18 km/h sur 27 km. Combien de temps roule-t-il, en heures et minutes ?",
+      "hint": "t = d ÷ v. La partie décimale d’une heure se multiplie par 60.",
+      "steps": [
+        "Calculer la durée : 27 ÷ 18 = 1,5 h.",
+        "Convertir la fraction d’heure : 0,5 × 60 = 30 min.",
+        "Conclure : le trajet dure 1 h 30 min."
+      ],
+      "answer": "1 h 30 min",
+      "options": [
+        "1 h 05 min",
+        "1 h 30 min",
+        "1 h 50 min"
+      ],
+      "difficulty": 2
+    },
+    {
+      "title": "Défi · Deux changements successifs",
+      "statement": "Une veste à 120 € baisse de 25 %, puis son prix remonte de 20 %. Quel est le prix final ? De combien a-t-il évolué au total ? Choisis le couple « prix final ; taux global ».",
+      "hint": "C global = C₁ × C₂, puis taux global (%) = (C global − 1) × 100.",
+      "steps": [
+        "Après remise : 120 × 0,75 = 90 €.",
+        "Après hausse : 90 × 1,20 = 108 €.",
+        "Calculer le taux global : (0,75 × 1,20 − 1) × 100 = −10 %."
+      ],
+      "answer": "108 € ; −10 %",
+      "options": [
+        "108 € ; −10 %",
+        "114 € ; −5 %",
+        "120 € ; 0 %"
+      ],
+      "difficulty": 3
+    }
+  ],
+  "extras": {
+    "1": [
+      "Part = total × (p ÷ 100).",
+      [
+        "Convertir le taux : 10 ÷ 100 = 0,10.",
+        "Calculer la part : 150 × 0,10 = 15."
+      ]
+    ],
+    "2": [
+      "Part = total × (p ÷ 100).",
+      [
+        "Convertir le taux : 15 ÷ 100 = 0,15.",
+        "Calculer la part : 240 × 0,15 = 36."
+      ]
+    ],
+    "3": [
+      "Part = total × (p ÷ 100).",
+      [
+        "Convertir le taux : 30 ÷ 100 = 0,30.",
+        "Calculer la part : 60 × 0,30 = 18."
+      ]
+    ],
+    "5": [
+      "Pour une hausse : C = 1 + p ÷ 100 ; prix final = prix initial × C.",
+      [
+        "Calculer le coefficient : 1 + 10 ÷ 100 = 1,10.",
+        "Calculer le nouveau prix : 50 × 1,10 = 55 €."
+      ]
+    ],
+    "6": [
+      "Pour une hausse : C = 1 + p ÷ 100 ; prix final = prix initial × C.",
+      [
+        "Calculer le coefficient : 1 + 15 ÷ 100 = 1,15.",
+        "Calculer le nouveau prix : 200 × 1,15 = 230 €."
+      ]
+    ],
+    "8": [
+      "v = d ÷ t ; pour des km/h, garde la durée en heures.",
+      [
+        "Identifier les données : d = 150 km et t = 3 h.",
+        "Diviser : 150 ÷ 3 = 50 km/h."
+      ]
+    ],
+    "9": [
+      "v = d ÷ t ; pour des km/h, exprime la distance en km et la durée en h.",
+      [
+        "Identifier les données : d = 240 km et t = 4 h.",
+        "Diviser : 240 ÷ 4 = 60 km/h."
+      ]
+    ],
+    "10": [
+      "v = d ÷ t. Une durée de 1,5 h est déjà exprimée en heures.",
+      [
+        "Identifier les données : d = 90 km et t = 1,5 h.",
+        "Diviser : 90 ÷ 1,5 = 60 km/h."
+      ]
+    ],
+    "11": [
+      "v = d ÷ t. Une demi-heure correspond à 0,5 h.",
+      [
+        "Identifier les données : d = 35 km et t = 0,5 h.",
+        "Diviser : 35 ÷ 0,5 = 70 km/h."
+      ]
+    ]
+  }
+}

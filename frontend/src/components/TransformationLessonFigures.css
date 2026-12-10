@@ -1,0 +1,49 @@
+.transformation-figure {
+  --tf-first: var(--subject-accent, var(--accent, #315cce));
+  --tf-next: var(--text, #162139);
+  margin: .85rem 0 1.15rem;
+  padding: clamp(.55rem, 3vw, 1rem);
+  border: 1px solid var(--border, #b2bfd7);
+  border-radius: .75rem;
+  background: color-mix(in srgb, var(--tf-first) 5%, transparent);
+}
+.transformation-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin: .6rem 0;
+}
+.transformation-controls button {
+  min-height: 2.45rem;
+  padding: .3rem .55rem;
+  font: inherit;
+  font-size: .85rem;
+  color: var(--text, #162139);
+  background: var(--surface, transparent);
+  border: 1px solid var(--border, #b2bfd7);
+  border-radius: .5rem;
+  cursor: pointer;
+}
+.transformation-controls button[aria-pressed="true"] {
+  outline: 1px solid var(--tf-first);
+  outline-offset: -2px;
+  background: color-mix(in srgb, var(--tf-first) 15%, transparent);
+  font-weight: 700;
+}
+.transformation-controls button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.transformation-figure svg { display: block; width: min(100%, 30rem); height: auto; margin: .15rem auto; }
+.transformation-figure svg text { fill: currentColor; font: 700 13px system-ui, sans-serif; }
+.transformation-grid { fill: none; stroke: currentColor; stroke-width: .8; opacity: .14; }
+.transformation-axis, .transformation-guide, .transformation-marker { fill: none; stroke: currentColor; }
+.transformation-axis { stroke-width: 1.7; }
+.transformation-guide { stroke-width: 1.35; stroke-dasharray: 4 3; }
+.transformation-marker { stroke-width: 1.6; stroke-linecap: round; }
+.transformation-original { stroke: var(--tf-first); fill: color-mix(in srgb, var(--tf-first) 22%, transparent); stroke-width: 2.1; }
+.transformation-image { stroke: var(--tf-next); fill: color-mix(in srgb, var(--tf-next) 10%, transparent); stroke-dasharray: 4 2; stroke-width: 2.1; }
+.transformation-origin-mark circle { fill: var(--tf-first); }
+.transformation-center circle, .transformation-image-mark circle { fill: var(--tf-next); }
+.transformation-legend { display: flex; flex-wrap: wrap; gap: .25rem .8rem; font-size: .81rem; }
+.transformation-legend span { display: inline-flex; gap: .35rem; align-items: center; }
+.transformation-legend i { width: .9rem; border-top: 2px solid var(--tf-first); }
+.transformation-legend span:nth-child(2) i { border-top: 2px dashed var(--tf-next); }
+.transformation-figure figcaption { margin-top: .6rem; font-size: .9rem; line-height: 1.45; }

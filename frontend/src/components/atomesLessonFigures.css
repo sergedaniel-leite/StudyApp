@@ -1,0 +1,32 @@
+.atomes-course-figure {
+  margin: 0.75rem 0 1rem;
+  padding: clamp(0.55rem, 3vw, 1rem);
+  border: 1px solid var(--border, #b2bfd7);
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+}
+.atomes-course-figure svg {
+  display: block;
+  width: 100%;
+  max-width: 33rem;
+  height: auto;
+  margin-inline: auto;
+  font: 600 12px system-ui, sans-serif;
+}
+.atomes-course-figure svg text:not([fill]) { fill: currentColor; }
+.atomes-course-figure figcaption { margin-top: 0.65rem; font-size: 0.86em; }
+.atomes-ion-grid { display: grid; gap: .45rem; }
+.atomes-ion-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr) minmax(0, 1fr);
+  align-items: center;
+  text-align: center;
+  gap: .2rem;
+  border: 1px solid var(--border, #b2bfd7);
+  border-radius: .65rem;
+  padding: .5rem .3rem;
+}
+.atomes-ion-row span, .atomes-ion-row strong, .atomes-ion-row small { display: block; }
+.atomes-ion-row strong { font-size: 1.15em; }
+.atomes-ion-row span, .atomes-ion-row small { font-size: .83em; overflow-wrap: anywhere; }
+.atomes-ion-arrow b { font-size: 1.2em; }

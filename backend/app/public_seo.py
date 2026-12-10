@@ -14,6 +14,7 @@ from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from .course_revisions import course_lessons
+from .proportionnalite_3e_patch import is_proportionnalite_3e
 from .lycee import LYCEE_LEVELS, TRACK_LABELS, chapter_track, level_label
 from .models import Chapter, Exercise, Lesson, Subject
 
@@ -193,9 +194,11 @@ def document_context(path: str, db: Session) -> dict | None:
                  f'<p>{esc(chapter.summary)}</p>']
         for i, exercise in enumerate(exercises[:5], 1):
             hint = public_exercise_hint(exercise)
-            hint_html = f'<details><summary>Voir un indice</summary>{lesson_fragment(hint)}</details>' if hint and chapter.level not in LYCEE_LEVELS else ''
+            revision = is_proportionnalite_3e(chapter, subject.slug)
+            hint_title = "Rappel de cours" if revision else "Voir un indice"
+            hint_html = f'<details><summary>{hint_title}</summary>{lesson_fragment(hint)}</details>' if hint and chapter.level not in LYCEE_LEVELS else ''
             options_html = ""
-            if chapter.level in LYCEE_LEVELS and exercise.exercise_type == "mcq":
+            if (chapter.level in LYCEE_LEVELS or revision) and exercise.exercise_type == "mcq":
                 options = json.loads(exercise.options_json or "[]")
                 options_html = "<ul>" + "".join(f"<li>{esc(option)}</li>" for option in options) + "</ul>"
             parts.append(f'<article><h2>Exercice {i}</h2>{lesson_fragment(exercise.statement)}'

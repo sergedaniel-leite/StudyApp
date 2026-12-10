@@ -47,13 +47,14 @@ function ChapterCourse({ chapterId, statement, diagram }) {
     : <p>Aucun rappel court n’est disponible pour ce chapitre.</p>;
 }
 
-export default function ChapterCourseReminder({ chapterId, statement, diagram }) {
+export default function ChapterCourseReminder({ chapterId, statement, diagram, reminder }) {
   const [opened, setOpened] = useState(false);
 
   return <details className="chapter-course-reminder" onToggle={(event) => setOpened(event.currentTarget.open)}>
     <summary><BookOpen size={18} aria-hidden="true" /> Rappel de cours</summary>
     {opened && <div className="chapter-course-copy">
-      <ChapterCourse key={chapterId} chapterId={chapterId} statement={statement} diagram={diagram} />
+      {reminder ? <p><RichText text={reminder} /></p>
+        : <ChapterCourse key={chapterId} chapterId={chapterId} statement={statement} diagram={diagram} />}
     </div>}
   </details>;
 }
