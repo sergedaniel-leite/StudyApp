@@ -1,0 +1,763 @@
+[
+  {
+    "id": 4,
+    "title": "Énergie, puissance et conversions",
+    "lessons": [
+      {
+        "source_title": "Conservation",
+        "source_sha": "4b40c79c2d6e5612985f7c5fb8fabe07b999dbcfbc4e228fde96a46fcf7069a0",
+        "title": "Conservation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une source fournit de l’énergie à un système. Un transfert fait passer de l’énergie d’un système à un autre ; une conversion change sa forme. Pour faire un bilan, indique quel système tu étudies et pendant quelle durée."
+          },
+          {
+            "type": "paragraph",
+            "content": "L’énergie ne disparaît pas. Dans un bilan complet, l’énergie reçue se retrouve dans celle cédée et celle stockée. Une énergie dite dissipée, par exemple sous forme thermique, est transférée à l’environnement."
+          },
+          {
+            "type": "formula",
+            "content": "E_{\\text{reçue}}=E_{\\text{cédée}}+\\Delta E_{\\text{stockée}}"
+          },
+          {
+            "type": "example",
+            "content": "Sur la durée étudiée, un moteur reçoit 150 J d’énergie électrique. Il cède 105 J au mécanisme et son énergie stockée ne varie pas. Quelle énergie est transférée à l’environnement ?\n\n\\[E_{\\text{thermique}}=150-105=45\\ \\mathrm{J}\\]\n\nOn vérifie le bilan : \\(105+45=150\\ \\mathrm{J}\\). Les 45 J ne sont pas perdus : ils chauffent l’environnement."
+          }
+        ]
+      },
+      {
+        "source_title": "Conversions utiles",
+        "source_sha": "50877fe371fc1925fe0872c8289745c8d8f0dfdcef3ee55f2d08bb50c734c1f6",
+        "title": "Conversions utiles",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Avant de multiplier une puissance par une durée, choisis les unités du résultat : watts et secondes donnent des joules ; watts et heures donnent des wattheures."
+          },
+          {
+            "type": "list",
+            "items": [
+              "1 min = 60 s ; 1 h = 3 600 s.",
+              "1 kW = 1 000 W ; 1 kWh = 1 000 Wh.",
+              "1 Wh est l’énergie correspondant à 1 W pendant 1 h."
+            ]
+          },
+          {
+            "type": "formula",
+            "content": "1\\ \\mathrm{Wh}=3\\,600\\ \\mathrm{J}"
+          },
+          {
+            "type": "formula",
+            "content": "1\\ \\mathrm{kWh}=3\\,600\\,000\\ \\mathrm{J}"
+          },
+          {
+            "type": "example",
+            "content": "15 minutes représentent \\(15\\times60=900\\ \\mathrm{s}\\), ou \\(15\\div60=0{,}25\\ \\mathrm{h}\\). Pour un appareil de 200 W :\n\n\\[E=200\\times0{,}25=50\\ \\mathrm{Wh}\\]\n\nCela correspond à \\(50\\times3\\,600=180\\,000\\ \\mathrm{J}\\), comme avec \\(200\\times900=180\\,000\\ \\mathrm{J}\\)."
+          }
+        ]
+      },
+      {
+        "source_title": "Puissance",
+        "source_sha": "b9cce3f384f64586628ca8a7866a61945d9017acbaf349c8bb98944995859035",
+        "title": "Puissance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "La puissance indique le rythme d’un transfert d’énergie. Un watt correspond à un joule transféré chaque seconde. Pour une puissance constante sur la durée étudiée, ou avec la puissance moyenne sur cette durée, les relations suivantes s’appliquent."
+          },
+          {
+            "type": "formula",
+            "content": "E=P\\times t"
+          },
+          {
+            "type": "formula",
+            "content": "P=\\frac{E}{t}\\qquad t=\\frac{E}{P}"
+          },
+          {
+            "type": "example",
+            "content": "Une pompe de 80 W fonctionne 45 s.\n\n\\[E=80\\times45=3\\,600\\ \\mathrm{J}\\]\n\nSi un autre appareil transfère ces 3 600 J en 20 s, sa puissance moyenne vaut \\(3\\,600\\div20=180\\ \\mathrm{W}\\). Il a transféré la même énergie, mais plus vite."
+          }
+        ]
+      },
+      {
+        "source_title": "Conversions",
+        "source_sha": "03d696b1ebead725680d40da370c5d33385cbee1ebe4ef381accb1ad09906e8a",
+        "title": "Conversions",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une pile fournit de l’énergie au circuit à partir d’énergie chimique ; une lampe reçoit de l’énergie électrique et cède de l’énergie par lumière et chauffage. Le Soleil, le vent et l’eau en mouvement sont des sources renouvelables ; les combustibles fossiles ne se reconstituent pas à l’échelle humaine."
+          },
+          {
+            "type": "paragraph",
+            "content": "Pour un objet en mouvement, l’énergie cinétique dépend de sa masse m et du carré de sa vitesse v. Dans la formule, utilise la masse en kg et la vitesse en m/s pour obtenir des joules. Un objet en hauteur possède aussi une énergie potentielle de pesanteur par rapport à un niveau de référence."
+          },
+          {
+            "type": "formula",
+            "content": "E_c=\\frac{1}{2}mv^2"
+          },
+          {
+            "type": "example",
+            "content": "Un sac de 4 kg se déplace à 3 m/s : \\(E_c=\\frac12\\times4\\times3^2=18\\ \\mathrm{J}\\). À 6 m/s, \\(E_c=\\frac12\\times4\\times6^2=72\\ \\mathrm{J}\\). Doubler la vitesse à masse constante multiplie l’énergie cinétique par 4, pas par 2."
+          },
+          {
+            "type": "paragraph",
+            "content": "Pendant une descente, l’énergie potentielle peut diminuer tandis que l’énergie cinétique augmente. Si les frottements ne sont pas négligeables, une partie de l’énergie mécanique est transférée sous forme thermique."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "statement": "Unité SI énergie ?",
+        "answer": "joule",
+        "source_correction": "J.",
+        "hint": "Repère l’unité obtenue avec E = P × t pour P en W et t en s.",
+        "steps": [
+          "Dans le SI, on multiplie des watts par des secondes.",
+          "Un watt vaut un joule par seconde : W × s = J.",
+          "L’unité SI d’énergie est le joule (J)."
+        ]
+      },
+      {
+        "statement": "Unité puissance ?",
+        "answer": "watt",
+        "source_correction": "W.",
+        "hint": "Repère l’unité de P = E ÷ t lorsque E est en joules et t en secondes.",
+        "steps": [
+          "La puissance est une énergie transférée chaque seconde.",
+          "Un joule par seconde vaut un watt (W)."
+        ]
+      },
+      {
+        "statement": "Bonne relation ?",
+        "answer": "E=P×t",
+        "source_correction": "Énergie=puissance×durée.",
+        "hint": "Une puissance indique une énergie par seconde. Pour plusieurs secondes, cherche comment cumuler cette énergie.",
+        "steps": [
+          "Si l’appareil transfère P joules en 1 seconde, il en transfère P × t en t secondes.",
+          "La relation est E = P × t."
+        ]
+      },
+      {
+        "statement": "100 W pendant 20 s : énergie J ?",
+        "answer": "2000",
+        "source_correction": "E=100×20=2000 J.",
+        "hint": "Avec P en W et t en s, E = P × t donne le résultat en joules.",
+        "steps": [
+          "Repère P = 100 W et t = 20 s.",
+          "Calcule E = 100 × 20 = 2 000 J."
+        ]
+      },
+      {
+        "statement": "500 W pendant 10 s : énergie J ?",
+        "answer": "5000",
+        "source_correction": "E=5000 J.",
+        "hint": "Avec P en W et t en s, E = P × t donne le résultat en joules.",
+        "steps": [
+          "Repère P = 500 W et t = 10 s.",
+          "Calcule E = 500 × 10 = 5 000 J."
+        ]
+      },
+      {
+        "statement": "6000 J en 30 s : puissance W ?",
+        "answer": "200",
+        "source_correction": "P=6000/30=200 W.",
+        "hint": "Isole la puissance dans E = P × t : P = E ÷ t.",
+        "steps": [
+          "L’appareil transfère 6 000 J en 30 s.",
+          "P = 6 000 ÷ 30 = 200 W."
+        ]
+      },
+      {
+        "statement": "1000 J avec 50 W : durée s ?",
+        "answer": "20",
+        "source_correction": "t=1000/50=20 s.",
+        "hint": "Isole la durée dans E = P × t : t = E ÷ P.",
+        "steps": [
+          "À 50 W, l’appareil transfère 50 J en une seconde.",
+          "t = 1 000 ÷ 50 = 20 s."
+        ]
+      },
+      {
+        "statement": "Énergie du mouvement ?",
+        "answer": "cinétique",
+        "source_correction": "Liée au mouvement.",
+        "hint": "Cherche la forme d’énergie qui dépend à la fois de la masse et de la vitesse.",
+        "steps": [
+          "Un objet se déplace : sa vitesse est non nulle.",
+          "Il possède donc une énergie cinétique, E_c = ½ × m × v²."
+        ]
+      },
+      {
+        "statement": "Objet en hauteur :",
+        "answer": "potentielle de pesanteur",
+        "source_correction": "Liée à la position.",
+        "hint": "Repère si l’énoncé parle de vitesse ou de position par rapport au sol.",
+        "steps": [
+          "L’objet occupe une position élevée par rapport à un niveau de référence.",
+          "Il possède une énergie potentielle de pesanteur, même s’il reste immobile."
+        ]
+      },
+      {
+        "statement": "Lampe : électrique vers :",
+        "answer": "lumière et chaleur",
+        "source_correction": "Conversions énergétique.",
+        "hint": "Repère ce que la lampe reçoit, puis ses deux effets observables dans la pièce.",
+        "steps": [
+          "La lampe reçoit de l’énergie électrique.",
+          "Elle éclaire et réchauffe : elle cède de l’énergie lumineuse et de l’énergie thermique."
+        ]
+      },
+      {
+        "statement": "Conversion réelle :",
+        "answer": "une partie finit souvent en chaleur",
+        "source_correction": "L'énergie totale se conserve.",
+        "hint": "Fais le bilan avec toute l’énergie cédée, pas seulement la sortie utile.",
+        "steps": [
+          "L’énergie reçue se retrouve dans les sorties et l’éventuel stockage.",
+          "Une partie est souvent transférée thermiquement à l’environnement ; elle ne disparaît pas."
+        ]
+      },
+      {
+        "statement": "Source renouvelable ?",
+        "answer": "Soleil",
+        "source_correction": "Solaire renouvelable.",
+        "hint": "Une source est renouvelable si elle se renouvelle à une échelle de temps humaine.",
+        "steps": [
+          "Le pétrole et le charbon exigent des millions d’années pour se former.",
+          "Le rayonnement solaire est disponible naturellement à l’échelle de notre utilisation : le Soleil est la réponse."
+        ]
+      },
+      {
+        "statement": "Un appareil de 100 W fonctionne pendant 10 s. Quelle énergie consomme-t-il en joules ?",
+        "answer": null,
+        "source_correction": "E=P×t=100×10=1000 J.",
+        "hint": "Avec P en W et t en s, E = P × t donne le résultat en joules.",
+        "steps": [
+          "Repère P = 100 W et t = 10 s.",
+          "Calcule E = 100 × 10 = 1 000 J."
+        ]
+      },
+      {
+        "statement": "Quelle relation relie énergie E, puissance P et durée t ?",
+        "answer": null,
+        "source_correction": "La relation à connaître est E = P × t.",
+        "hint": "La puissance indique combien d’énergie est transférée chaque seconde. Que faut-il faire pour plusieurs secondes ?",
+        "steps": [
+          "En 1 seconde, l’appareil transfère P joules.",
+          "En t secondes à puissance constante, E = P × t."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Compléter un bilan énergétique",
+        "statement": "Un moteur reçoit 240 J. Il fournit 170 J au mécanisme et ne stocke pas d’énergie. Quelle énergie est transférée à l’environnement ? Saisis le nombre en joules, sans unité.",
+        "answer": "70",
+        "hint": "Sans stockage, énergie reçue = somme des énergies cédées.",
+        "steps": [
+          "Le moteur reçoit 240 J et fournit 170 J au mécanisme.",
+          "L’autre sortie vaut 240 − 170 = 70 J.",
+          "Vérifie le bilan : 170 + 70 = 240 J."
+        ],
+        "options": [],
+        "difficulty": 2
+      },
+      {
+        "title": "Des minutes aux wattheures",
+        "statement": "Un ventilateur de 320 W fonctionne pendant 45 min. Quelle énergie transfère-t-il ? Saisis le nombre en wattheures, sans unité.",
+        "answer": "240",
+        "hint": "Des watts multipliés par des heures donnent des wattheures. E = P × t.",
+        "steps": [
+          "Convertis la durée : 45 ÷ 60 = 0,75 h.",
+          "L’énergie vaut 320 × 0,75 = 240 Wh."
+        ],
+        "options": [],
+        "difficulty": 2
+      },
+      {
+        "title": "Effet de la vitesse sur l’énergie cinétique",
+        "statement": "Un chariot garde la même masse. Sa vitesse passe de 2 m/s à 6 m/s. Par combien son énergie cinétique est-elle multipliée ? Saisis le nombre seul.",
+        "answer": "9",
+        "hint": "À masse constante, E_c est proportionnelle au carré de la vitesse.",
+        "steps": [
+          "La vitesse est multipliée par 6 ÷ 2 = 3.",
+          "Comme E_c = ½ × m × v², le facteur vaut 3² = 9."
+        ],
+        "options": [],
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Signaux sonores et lumineux",
+    "lessons": [
+      {
+        "source_title": "Son",
+        "source_sha": "d5b0067762661cd949bfb00f1dd3881a81cd60ba10332195119bb0db29ccdeae",
+        "title": "Son",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une corde qui vibre, un haut-parleur ou autre objet vibrant peut produire un son. Le son a besoin d’un milieu matériel (gaz, liquide ou solide) : il ne se propage pas dans le vide. Dans l’air à température ordinaire, sa vitesse vaut environ 340 m/s."
+          },
+          {
+            "type": "paragraph",
+            "content": "La fréquence f donne le nombre de répétitions par seconde. Une fréquence plus élevée correspond à un son plus aigu, pas forcément plus fort. La hauteur du son et le niveau sonore sont deux informations différentes ; un niveau élevé ou une exposition longue peuvent abîmer l’ouïe."
+          },
+          {
+            "type": "formula",
+            "content": "f=\\frac{N}{\\Delta t}\\qquad(f\\ \\text{en Hz},\\ \\Delta t\\ \\text{en s})"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Moins de 20 Hz environ : infrasons.",
+              "De 20 Hz à 20 000 Hz environ : domaine audible pour une oreille humaine jeune.",
+              "Au-delà de 20 000 Hz environ : ultrasons."
+            ]
+          },
+          {
+            "type": "example",
+            "content": "Un capteur repère 12 oscillations en 0,040 s. Le signal est périodique :\n\n\\[f=12\\div0{,}040=300\\ \\mathrm{Hz}\\]\n\n300 Hz est dans le domaine habituellement audible. Une autre source à 600 Hz produit un son plus aigu, indépendamment de son niveau sonore."
+          }
+        ]
+      },
+      {
+        "source_title": "Lumière",
+        "source_sha": "e2c186f842e5718cf9fe7185154036933351b668fd8a74eea18d1301443fef4f",
+        "title": "Lumière",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "À la différence du son, la lumière se propage dans le vide. Sa vitesse dans le vide vaut environ 300 000 km/s, soit 300 millions de m/s. Dans l’air, sa vitesse est presque la même."
+          },
+          {
+            "type": "formula",
+            "content": "c\\simeq3{,}0\\times10^8\\ \\mathrm{m/s}"
+          },
+          {
+            "type": "formula",
+            "content": "d=v\\times t\\qquad t=\\frac{d}{v}"
+          },
+          {
+            "type": "example",
+            "content": "Lorsque la foudre tombe à 1,70 km, l’éclair nous arrive presque aussitôt. Le son parcourt 1 700 m dans l’air à environ 340 m/s.\n\n\\[t=1\\,700\\div340=5{,}0\\ \\mathrm{s}\\]\n\nLe tonnerre arrive donc environ 5 s après l’éclair. La lumière a parcouru la même distance en environ six millionièmes de seconde."
+          }
+        ]
+      },
+      {
+        "source_title": "Signal",
+        "source_sha": "2b90fccdcd4df99776e00ac2e664384de818a59f204f4418a170606198b3c51a",
+        "title": "Signal",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Un émetteur produit un signal, le signal se propage, puis un récepteur le détecte. Une lampe clignotante peut envoyer une information si ses variations suivent un code ; un signal n’a pas besoin d’être périodique pour informer."
+          },
+          {
+            "type": "paragraph",
+            "content": "Un signal périodique contient un motif qui se répète. La période T est la durée du plus petit motif complet. Sur une courbe simple, mesure l’écart entre deux sommets consécutifs du motif avant de convertir en secondes."
+          },
+          {
+            "type": "formula",
+            "content": "f=\\frac{1}{T}\\qquad(T\\ \\text{en s})"
+          },
+          {
+            "type": "example",
+            "content": "Deux sommets équivalents successifs se trouvent à 2 ms et 6 ms. Alors :\n\n\\[T=6-2=4\\ \\mathrm{ms}\\]\n\n\\[T=0{,}004\\ \\mathrm{s}\\qquad f=1\\div0{,}004=250\\ \\mathrm{Hz}\\]"
+          },
+          {
+            "type": "paragraph",
+            "content": "Un écho est un signal sonore réfléchi. Le temps entre l’émission et le retour correspond à un aller-retour : la distance jusqu’à l’obstacle est la moitié de la distance parcourue."
+          },
+          {
+            "type": "formula",
+            "content": "d_{\\text{obstacle}}=\\frac{v\\times\\Delta t}{2}"
+          },
+          {
+            "type": "example",
+            "content": "Un écho revient après 0,20 s. Dans l’air, le son a parcouru environ \\(340\\times0{,}20=68\\ \\mathrm{m}\\) au total. L’obstacle est à environ \\(68\\div2=34\\ \\mathrm{m}\\)."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "statement": "Le son a besoin :",
+        "answer": "d'un milieu matériel",
+        "source_correction": "Pas de son dans le vide.",
+        "hint": "Demande-toi ce qui vibre entre la source sonore et l’oreille.",
+        "steps": [
+          "La source fait vibrer un matériau voisin, par exemple l’air.",
+          "Sans matériau il ne peut pas transmettre cette vibration : il faut un milieu matériel."
+        ]
+      },
+      {
+        "statement": "La lumière se propage :",
+        "answer": "dans le vide",
+        "source_correction": "Oui.",
+        "hint": "Pense à la lumière du Soleil qui atteint la Terre.",
+        "steps": [
+          "Une grande partie du trajet Soleil–Terre se fait dans le vide.",
+          "La lumière franchit ce trajet : elle peut se propager dans le vide."
+        ]
+      },
+      {
+        "statement": "Fréquence en :",
+        "answer": "hertz",
+        "source_correction": "Hz.",
+        "hint": "La fréquence compte des répétitions par seconde. Repère l’unité d’une répétition par seconde.",
+        "steps": [
+          "À 1 répétition par seconde, la fréquence vaut 1 Hz.",
+          "L’unité est donc le hertz."
+        ]
+      },
+      {
+        "statement": "Son plus aigu = fréquence :",
+        "answer": "plus élevée",
+        "source_correction": "Hauteur liée à fréquence.",
+        "hint": "Compare le nombre de vibrations effectuées pendant une même seconde.",
+        "steps": [
+          "Un son aigu correspond à davantage de vibrations par seconde.",
+          "Sa fréquence est donc plus élevée, pas forcément son niveau sonore."
+        ]
+      },
+      {
+        "statement": "Son plus grave = fréquence :",
+        "answer": "plus faible",
+        "source_correction": "Fréquence basse.",
+        "hint": "Compare le nombre de vibrations effectuées pendant une même seconde.",
+        "steps": [
+          "Un son grave correspond à moins de vibrations par seconde.",
+          "Sa fréquence est donc plus faible, pas forcément son niveau sonore."
+        ]
+      },
+      {
+        "statement": "Ultrasons :",
+        "answer": "au-dessus de l'audition humaine",
+        "source_correction": "Au-delà d'environ 20 kHz.",
+        "hint": "Repère le préfixe « ultra » sur l’échelle des fréquences, par rapport aux sons audibles.",
+        "steps": [
+          "Le domaine audible humain s’arrête vers 20 000 Hz.",
+          "Au-dessus de cette fréquence, on parle d’ultrasons."
+        ]
+      },
+      {
+        "statement": "La lumière va :",
+        "answer": "beaucoup plus vite que le son",
+        "source_correction": "c≈3×10^8 m/s.",
+        "hint": "Compare une vitesse de l’ordre de 340 m/s à une de l’ordre de 300 millions de m/s.",
+        "steps": [
+          "Le son dans l’air se propage à environ 340 m/s.",
+          "La lumière va à environ 300 000 000 m/s dans le vide et presque aussi vite dans l’air : elle est beaucoup plus rapide."
+        ]
+      },
+      {
+        "statement": "5 périodes en 1 s. Fréquence Hz ?",
+        "answer": "5",
+        "source_correction": "5/1=5 Hz.",
+        "hint": "f = nombre de périodes ÷ durée en secondes.",
+        "steps": [
+          "On compte 5 périodes pendant 1 seconde.",
+          "f = 5 ÷ 1 = 5 Hz."
+        ]
+      },
+      {
+        "statement": "20 périodes en 2 s. Fréquence Hz ?",
+        "answer": "10",
+        "source_correction": "20/2=10 Hz.",
+        "hint": "f = nombre de périodes ÷ durée en secondes. Ici la durée n’est pas 1 s.",
+        "steps": [
+          "On compte 20 périodes sur 2 secondes.",
+          "f = 20 ÷ 2 = 10 Hz."
+        ]
+      },
+      {
+        "statement": "Signal répétitif à intervalles réguliers :",
+        "answer": "périodique",
+        "source_correction": "Définition.",
+        "hint": "Cherche le nom d’un signal dont le même motif revient après une durée fixe.",
+        "steps": [
+          "Le même motif revient à intervalles réguliers.",
+          "La durée entre deux répétitions s’appelle la période : le signal est périodique."
+        ]
+      },
+      {
+        "statement": "Un signal lumineux peut transporter une information via :",
+        "answer": "des variations contrôlées",
+        "source_correction": "Modulation du signal.",
+        "hint": "Imagine une lampe capable d’alterner éclairages courts et longs.",
+        "steps": [
+          "L’émetteur fait varier la lumière volontairement selon un code.",
+          "Le récepteur reconnaît les variations et peut les décoder."
+        ]
+      },
+      {
+        "statement": "Écho dû à :",
+        "answer": "réflexion du son",
+        "source_correction": "Le son revient après réflexion.",
+        "hint": "Imagine le trajet d’un son émis face à une paroi.",
+        "steps": [
+          "Le signal part vers l’obstacle, puis revient vers l’observateur.",
+          "Ce retour est dû à la réflexion du son sur l’obstacle."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Mesurer la fréquence d’un son enregistré",
+        "statement": "Observe le signal sur le graphique et mesure l’écart entre deux sommets consécutifs. Calcule sa fréquence. Saisis le nombre en hertz, sans unité.",
+        "answer": "200",
+        "hint": "La période est l’écart de temps entre les sommets. Convertis-la en secondes avant d’utiliser f = 1 ÷ T.",
+        "steps": [
+          "On peut utiliser les deux premiers sommets, à 1 ms et 6 ms. La période vaut 6 − 1 = 5 ms.",
+          "Convertis : 5 ms = 0,005 s.",
+          "La fréquence vaut 1 ÷ 0,005 = 200 Hz."
+        ],
+        "options": [],
+        "difficulty": 2,
+        "diagram": {
+          "type": "seconde_visual",
+          "kind": "graph",
+          "xMin": 0,
+          "xMax": 12,
+          "yMin": -2,
+          "yMax": 2,
+          "xLabel": "Temps (ms)",
+          "yLabel": "Signal (unité arb.)",
+          "points": [
+            [
+              0.0,
+              0.494
+            ],
+            [
+              0.25,
+              0.94
+            ],
+            [
+              0.5,
+              1.294
+            ],
+            [
+              0.75,
+              1.522
+            ],
+            [
+              1.0,
+              1.6
+            ],
+            [
+              1.25,
+              1.522
+            ],
+            [
+              1.5,
+              1.294
+            ],
+            [
+              1.75,
+              0.94
+            ],
+            [
+              2.0,
+              0.494
+            ],
+            [
+              2.25,
+              0.0
+            ],
+            [
+              2.5,
+              -0.494
+            ],
+            [
+              2.75,
+              -0.94
+            ],
+            [
+              3.0,
+              -1.294
+            ],
+            [
+              3.25,
+              -1.522
+            ],
+            [
+              3.5,
+              -1.6
+            ],
+            [
+              3.75,
+              -1.522
+            ],
+            [
+              4.0,
+              -1.294
+            ],
+            [
+              4.25,
+              -0.94
+            ],
+            [
+              4.5,
+              -0.494
+            ],
+            [
+              4.75,
+              -0.0
+            ],
+            [
+              5.0,
+              0.494
+            ],
+            [
+              5.25,
+              0.94
+            ],
+            [
+              5.5,
+              1.294
+            ],
+            [
+              5.75,
+              1.522
+            ],
+            [
+              6.0,
+              1.6
+            ],
+            [
+              6.25,
+              1.522
+            ],
+            [
+              6.5,
+              1.294
+            ],
+            [
+              6.75,
+              0.94
+            ],
+            [
+              7.0,
+              0.494
+            ],
+            [
+              7.25,
+              0.0
+            ],
+            [
+              7.5,
+              -0.494
+            ],
+            [
+              7.75,
+              -0.94
+            ],
+            [
+              8.0,
+              -1.294
+            ],
+            [
+              8.25,
+              -1.522
+            ],
+            [
+              8.5,
+              -1.6
+            ],
+            [
+              8.75,
+              -1.522
+            ],
+            [
+              9.0,
+              -1.294
+            ],
+            [
+              9.25,
+              -0.94
+            ],
+            [
+              9.5,
+              -0.494
+            ],
+            [
+              9.75,
+              -0.0
+            ],
+            [
+              10.0,
+              0.494
+            ],
+            [
+              10.25,
+              0.94
+            ],
+            [
+              10.5,
+              1.294
+            ],
+            [
+              10.75,
+              1.522
+            ],
+            [
+              11.0,
+              1.6
+            ],
+            [
+              11.25,
+              1.522
+            ],
+            [
+              11.5,
+              1.294
+            ],
+            [
+              11.75,
+              0.94
+            ],
+            [
+              12.0,
+              0.494
+            ]
+          ],
+          "caption": "Signal mesuré pendant 12 ms."
+        }
+      },
+      {
+        "title": "Distance d’un mur avec un écho",
+        "statement": "Un clap et son écho sont séparés par 0,60 s. La vitesse du son dans l’air est de 340 m/s. À quelle distance est le mur ? Saisis le nombre en mètres, sans unité.",
+        "answer": "102",
+        "hint": "d = v × t donne le trajet complet de l’onde. Repère s’il s’agit d’un aller simple ou d’un aller-retour.",
+        "steps": [
+          "Le son parcourt 340 × 0,60 = 204 m au total.",
+          "Le son a effectué l’aller et le retour. Le mur est à 204 ÷ 2 = 102 m."
+        ],
+        "options": [],
+        "difficulty": 3
+      },
+      {
+        "title": "Identifier un ultrason",
+        "statement": "Un capteur mesure un signal sonore de fréquence 28 kHz. De quel type de son s’agit-il ?",
+        "answer": "Ultrason",
+        "hint": "1 kHz = 1 000 Hz. Compare au domaine audible usuel d’environ 20 Hz à 20 kHz.",
+        "steps": [
+          "28 kHz = 28 000 Hz.",
+          "La fréquence dépasse la limite haute usuelle de 20 000 Hz : c’est un ultrason."
+        ],
+        "options": [
+          "Infrason",
+          "Son audible",
+          "Ultrason"
+        ],
+        "difficulty": 2
+      }
+    ]
+  }
+]

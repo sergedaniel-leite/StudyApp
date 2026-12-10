@@ -176,6 +176,7 @@ def install_content_pack(db: Session, filename: str) -> dict:
 def install_default_content_packs(db: Session) -> list[dict]:
     from .fractions_5e_patch import apply_fractions_5e_patch
     from .worked_examples_patch import apply_worked_examples
+    from .physique_chimie_3e import apply_pc3e_exercises
     from .proportionnalite_3e_patch import apply_proportionnalite_3e_patch
     from .quality_patch import apply_quality_patch
     from .math_patch import apply_math_patch
@@ -190,4 +191,5 @@ def install_default_content_packs(db: Session) -> list[dict]:
     results.append(apply_fractions_5e_patch(db))
     results.append(apply_worked_examples(db))
     results.append(apply_proportionnalite_3e_patch(db))
+    results.extend(apply_pc3e_exercises(db))
     return results

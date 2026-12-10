@@ -1,0 +1,416 @@
+[
+  {
+    "id": 18,
+    "title": "Atomes, ions et molécules",
+    "lessons": [],
+    "exercises": [
+      {
+        "statement": "Charge du proton ?",
+        "answer": "positive",
+        "source_correction": "Le proton est positif.",
+        "hint": "Repère le signe de chaque charge : proton (+), électron (−), neutron (0).",
+        "steps": [
+          "Le proton est une particule du noyau.",
+          "Dans la notation p⁺, le signe + correspond à sa charge : elle est positive."
+        ]
+      },
+      {
+        "statement": "Charge de l'électron ?",
+        "answer": "négative",
+        "source_correction": "L'électron est négatif.",
+        "hint": "Dans le modèle de l’atome, e⁻ désigne un électron ; le signe en exposant indique sa charge.",
+        "steps": [
+          "L’électron se situe autour du noyau, à la différence du proton.",
+          "Sa charge est opposée à celle du proton : elle est négative."
+        ]
+      },
+      {
+        "statement": "Charge du neutron ?",
+        "answer": "nulle",
+        "source_correction": "Le neutron est neutre.",
+        "hint": "Bilan (en unités élémentaires) : proton = +1, électron = −1, neutron = 0. Le lieu où se trouve la particule ne suffit pas.",
+        "steps": [
+          "Le noyau contient deux sortes de particules : protons et neutrons.",
+          "Le neutron n’ajoute ni charge positive ni charge négative : sa charge est nulle."
+        ]
+      },
+      {
+        "statement": "Dans un atome neutre, électrons et protons sont :",
+        "answer": "en nombre égal",
+        "source_correction": "Les charges se compensent.",
+        "hint": "Charge totale (en unités élémentaires) = nombre de protons − nombre d’électrons. Une charge nulle donne une différence nulle.",
+        "steps": [
+          "Compte +1 pour chaque proton et −1 pour chaque électron.",
+          "Pour que les charges se compensent, il faut autant de protons que d’électrons."
+        ]
+      },
+      {
+        "statement": "Un cation se forme lorsqu'un atome :",
+        "answer": "perd des électrons",
+        "source_correction": "Perdre des charges négatives rend positif.",
+        "hint": "Compare les charges avant et après : le noyau reste identique et seul le nombre d’électrons varie.",
+        "steps": [
+          "Un cation a une charge positive, donc plus de protons que d’électrons.",
+          "Comme le nombre de protons reste le même, l’atome a perdu un ou plusieurs électrons."
+        ]
+      },
+      {
+        "statement": "Un anion se forme lorsqu'un atome :",
+        "answer": "gagne des électrons",
+        "source_correction": "Gagner des électrons rend négatif.",
+        "hint": "Pour un ion monoatomique, calcule p − e ; une valeur négative signifie un excès de charges négatives.",
+        "steps": [
+          "Un anion porte une charge négative, donc ses électrons sont plus nombreux que ses protons.",
+          "Le noyau ne change pas : le nombre d’électrons a augmenté. L’atome en a gagné."
+        ]
+      },
+      {
+        "statement": "Formule de l'eau ?",
+        "answer": "H₂O",
+        "source_correction": "Deux H et un O.",
+        "hint": "Dans une formule, l’indice compte l’élément placé juste avant ; sans indice, compte 1.",
+        "steps": [
+          "Une molécule d’eau contient deux atomes H et un atome O.",
+          "On place 2 en indice après H et aucun indice après O : H₂O."
+        ]
+      },
+      {
+        "statement": "Formule du dioxygène ?",
+        "answer": "O₂",
+        "source_correction": "Deux atomes d'oxygène.",
+        "hint": "Distingue le symbole de l’élément (O) et la formule d’une molécule. Un indice indique combien d’atomes sont liés.",
+        "steps": [
+          "Le préfixe « di- » correspond ici à deux atomes d’oxygène.",
+          "La molécule de dioxygène s’écrit O₂ : une seule molécule, deux atomes O."
+        ]
+      },
+      {
+        "statement": "Formule du dioxyde de carbone ?",
+        "answer": "CO₂",
+        "source_correction": "Un C et deux O.",
+        "hint": "Pour lire une formule, associe C au carbone et O à l’oxygène ; l’indice ne vaut que pour l’élément qui le précède.",
+        "steps": [
+          "Le dioxyde de carbone contient un atome de carbone et deux atomes d’oxygène.",
+          "On n’écrit pas l’indice 1 pour C ; l’indice 2 suit O. La formule est CO₂."
+        ]
+      },
+      {
+        "statement": "Le noyau contient :",
+        "answer": "protons et neutrons",
+        "source_correction": "Les électrons sont autour du noyau.",
+        "hint": "Sépare les particules du noyau de celles du nuage électronique. Parmi les trois, deux seulement sont dans le noyau.",
+        "steps": [
+          "Les protons et les neutrons composent le noyau.",
+          "Les électrons sont autour du noyau ; ils n’en font pas partie."
+        ]
+      },
+      {
+        "statement": "À l'échelle du modèle, la majeure partie du volume de l'atome est :",
+        "answer": "du vide",
+        "source_correction": "Le noyau est minuscule devant l'atome.",
+        "hint": "Compare la taille du noyau à celle de l’atome tout entier ; un dessin de cours n’est pas à l’échelle.",
+        "steps": [
+          "Le noyau est très petit par rapport au volume occupé par l’atome.",
+          "Dans le modèle scolaire, on dit donc que l’atome est essentiellement constitué de vide."
+        ]
+      },
+      {
+        "statement": "Na⁺ correspond à un sodium qui a :",
+        "answer": "perdu un électron",
+        "source_correction": "Charge +1 : un électron perdu.",
+        "hint": "Lis la charge en haut à droite du symbole. Le noyau ne change pas ; charge = p − e.",
+        "steps": [
+          "Na⁺ porte une charge +1 : il a un électron de moins que de protons.",
+          "Un sodium neutre a 11 protons et 11 électrons. L’ion en a 10 : il a perdu un électron."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Compter les neutrons dans l’aluminium",
+        "statement": "Un atome neutre d’aluminium a A = 27 et Z = 13. Combien de neutrons contient son noyau ? Saisis seulement le nombre.",
+        "answer": "14",
+        "hint": "A compte les protons et les neutrons ; Z compte les protons. Pour trouver les neutrons, calcule A − Z.",
+        "steps": [
+          "Le noyau compte 27 nucléons, dont 13 protons.",
+          "N = 27 − 13 = 14 neutrons.",
+          "La neutralité ne change pas ce calcul : elle indique seulement que l’atome a aussi 13 électrons."
+        ],
+        "options": [],
+        "difficulty": 2
+      },
+      {
+        "title": "Trouver la charge d’un ion magnésium",
+        "statement": "L’ion magnésium contient 12 protons et 10 électrons. Quelle formule lui correspond ?",
+        "answer": "Mg²⁺",
+        "hint": "Compare les nombres de protons et d’électrons. Charge signée = p − e.",
+        "steps": [
+          "Chaque proton apporte +1 et chaque électron −1.",
+          "La charge vaut 12 − 10 = +2.",
+          "Le symbole est donc Mg²⁺."
+        ],
+        "options": [
+          "Mg²⁺",
+          "Mg²⁻",
+          "Mg⁺"
+        ],
+        "difficulty": 2
+      },
+      {
+        "title": "Compter les atomes dans plusieurs molécules",
+        "statement": "Une formule indique 4 molécules d’ammoniac : 4 NH₃. Combien y a-t-il d’atomes au total ? Saisis seulement le nombre.",
+        "answer": "16",
+        "hint": "Compte les atomes d’une molécule, puis multiplie le résultat par le nombre de molécules.",
+        "steps": [
+          "Une molécule contient 1 atome N et 3 atomes H : 1 + 3 = 4 atomes.",
+          "On a 4 molécules ; le coefficient multiplie toute la formule.",
+          "Au total, 4 × 4 = 16 atomes."
+        ],
+        "options": [],
+        "difficulty": 2
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Transformations chimiques et conservation",
+    "lessons": [
+      {
+        "source_title": "Transformation",
+        "source_sha": "8ce2843371deb72685094a289a1c517d748ca2d52c0e9a04f22c71fd3a44bbf8",
+        "title": "Transformation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une transformation chimique modifie les espèces présentes : les réactifs sont consommés, parfois seulement en partie, et les produits se forment. Le bilan s’écrit dans le sens des transformations."
+          },
+          {
+            "type": "formula",
+            "content": "\\text{réactifs}\\longrightarrow\\text{produits}"
+          },
+          {
+            "type": "example",
+            "content": "Lors d’une combustion complète, le carbone et le dioxygène sont les réactifs. Le dioxyde de carbone est le produit. On peut le mettre en évidence avec de l’eau de chaux, qui se trouble au contact de ce gaz."
+          },
+          {
+            "type": "paragraph",
+            "content": "Compare avec la fusion de la glace : les molécules H₂O restent les mêmes. Une transformation physique peut changer l’état ou l’aspect, mais ne forme pas une nouvelle espèce chimique."
+          }
+        ]
+      },
+      {
+        "source_title": "Conservation",
+        "source_sha": "ae67a120930d35d6bf9b83d03f2b4be3ef32407e38a61c232f54ee13d023b1d4",
+        "title": "Conservation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Les atomes se conservent et s’assemblent autrement. Dans un système fermé, ni solide, ni liquide, ni gaz ne traverse la limite du système : la masse totale est donc la même avant et après."
+          },
+          {
+            "type": "formula",
+            "content": "m_{\\mathrm{avant}}=m_{\\mathrm{après}}"
+          },
+          {
+            "type": "example",
+            "content": "Dans un flacon fermé, on mélange 40 g d’une solution et 5 g d’un solide. La réaction forme un gaz, mais il reste dans le flacon.\n\n\\[m_{\\mathrm{avant}}=40+5=45\\ \\mathrm{g}\\]\n\n\\[m_{\\mathrm{après}}=45\\ \\mathrm{g}\\]"
+          },
+          {
+            "type": "paragraph",
+            "content": "Si un gaz s’échappe d’un récipient ouvert, la masse de ce qui reste diminue. Pour établir le bilan de masse, il faut aussi compter le gaz parti."
+          }
+        ]
+      },
+      {
+        "source_title": "Équation",
+        "source_sha": "47fad336f8343b6c74a91c53b5bddb2e36763ceb924aad11d2e442f2e2d89720",
+        "title": "Équation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Écris d’abord les bonnes formules. Fais l’inventaire des atomes à gauche et à droite ; s’il ne coïncide pas, modifie uniquement les nombres devant les formules. Ne change jamais un indice : cela changerait l’espèce."
+          },
+          {
+            "type": "formula",
+            "content": "N_{\\text{atomes}}=\\text{coefficient}\\times\\text{indice}"
+          },
+          {
+            "type": "example",
+            "content": "Dans H₂ + O₂ → H₂O, il manque un atome O à droite. Place un 2 devant H₂O. Comme tu as maintenant 4 H à droite, place aussi un 2 devant H₂.\n\n\\[2\\mathrm{H}_{2}+\\mathrm{O}_{2}\\longrightarrow2\\mathrm{H}_{2}\\mathrm{O}\\]\n\nVérifie séparément : 4 H à gauche et à droite, puis 2 O à gauche et à droite. Une équation s’écrit avec les plus petits coefficients entiers possibles."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "statement": "Espèces présentes au début ?",
+        "answer": "réactifs",
+        "source_correction": "Les réactifs sont transformés.",
+        "hint": "Dans un bilan, sépare le côté avant et le côté après : ce qui est consommé se place avant la flèche.",
+        "steps": [
+          "Regarde les espèces qui servent à la réaction et dont la quantité diminue.",
+          "Ces espèces sont les réactifs ; tout ce qui est présent au début n’est pas forcément consommé."
+        ]
+      },
+      {
+        "statement": "Espèces formées ?",
+        "answer": "produits",
+        "source_correction": "Les produits apparaissent.",
+        "hint": "Lis le bilan dans le sens de la flèche. Ce qui apparaît se place du côté après.",
+        "steps": [
+          "Une transformation chimique forme de nouvelles espèces.",
+          "On appelle produits les espèces nouvelles formées pendant la transformation."
+        ]
+      },
+      {
+        "statement": "Lors d'une réaction, les atomes :",
+        "answer": "se conservent et se réarrangent",
+        "source_correction": "Ils sont réorganisés.",
+        "hint": "Dresse l’inventaire par élément à gauche puis à droite, sans confondre les atomes et les molécules.",
+        "steps": [
+          "Les atomes ne disparaissent pas et ne sont pas créés pendant la réaction.",
+          "Leur assemblage change : ils se conservent et se réarrangent pour former les produits."
+        ]
+      },
+      {
+        "statement": "Système fermé : masse totale ?",
+        "answer": "se conserve",
+        "source_correction": "Masse réactifs=masse produits.",
+        "hint": "Vérifie d’abord que rien, pas même un gaz, n’entre ou ne sort. Compare m_avant et m_après.",
+        "steps": [
+          "Dans un système fermé, toute la matière reste dans la partie pesée.",
+          "La masse totale se conserve : m_avant = m_après."
+        ]
+      },
+      {
+        "statement": "12 g + 8 g de réactifs. Masse totale des produits ?",
+        "answer": "20",
+        "source_correction": "12+8=20 g.",
+        "hint": "Dans un système fermé, m_après = m_avant. Additionne d’abord les masses initiales.",
+        "steps": [
+          "Masse des réactifs = 12 g + 8 g = 20 g.",
+          "Si les réactifs sont entièrement consommés et que rien ne quitte le système, on obtient 20 g de produits."
+        ]
+      },
+      {
+        "statement": "Produits : 30 g. Un réactif : 18 g. Autre réactif ?",
+        "answer": "12",
+        "source_correction": "30−18=12 g.",
+        "hint": "Utilise l’égalité des masses, puis isole la masse inconnue : m_inconnue = m_totale − m_connue.",
+        "steps": [
+          "La masse des deux réactifs consommés égale celle des produits : 18 g + m = 30 g.",
+          "Soustrais 18 g : m = 30 − 18 = 12 g."
+        ]
+      },
+      {
+        "statement": "Une combustion nécessite :",
+        "answer": "combustible et comburant",
+        "source_correction": "Souvent le dioxygène est le comburant.",
+        "hint": "Pour maintenir une combustion, cherche l’espèce qui brûle et celle qui permet qu’elle brûle.",
+        "steps": [
+          "L’espèce qui brûle est le combustible et l’autre est le comburant, souvent le dioxygène.",
+          "La combustion demande aussi une énergie d’amorçage ; parmi les réponses, choisis les deux espèces nécessaires."
+        ]
+      },
+      {
+        "statement": "Combustion complète du carbone produit surtout :",
+        "answer": "CO₂",
+        "source_correction": "C + O₂ → CO₂.",
+        "hint": "Écris le bilan du carbone qui brûle complètement dans le dioxygène, puis conserve les éléments C et O.",
+        "steps": [
+          "Les réactifs sont le carbone C et le dioxygène O₂.",
+          "Une molécule de CO₂ contient 1 C et 2 O, comme de l’autre côté du bilan : C + O₂ → CO₂."
+        ]
+      },
+      {
+        "statement": "Pourquoi équilibrer une équation ?",
+        "answer": "conserver le nombre d'atomes",
+        "source_correction": "Conservation des atomes.",
+        "hint": "Un coefficient multiplie tous les atomes de la formule. Vérifie pour chaque élément : nombre à gauche = nombre à droite.",
+        "steps": [
+          "Les atomes présents dans les réactifs sont les mêmes que ceux des produits ; ils sont réassemblés.",
+          "On ajuste les coefficients de l’équation pour retrouver le même nombre de chaque type d’atome des deux côtés."
+        ]
+      },
+      {
+        "statement": "Dans H₂O, le 2 indique :",
+        "answer": "deux H",
+        "source_correction": "L'indice s'applique à H.",
+        "hint": "Un indice compte seulement les atomes du symbole écrit juste avant lui.",
+        "steps": [
+          "Dans H₂O, l’indice 2 suit H et ne multiplie pas O.",
+          "Une molécule d’eau contient donc deux H et un O."
+        ]
+      },
+      {
+        "statement": "Faire fondre la glace est :",
+        "answer": "physique",
+        "source_correction": "L'espèce eau ne change pas.",
+        "hint": "Compare les espèces avant et après, pas seulement leur aspect. Même espèce et nouvel état : transformation physique.",
+        "steps": [
+          "La glace et l’eau liquide sont constituées des mêmes molécules H₂O.",
+          "Seul l’état change : la fusion est une transformation physique."
+        ]
+      },
+      {
+        "statement": "Formation de rouille :",
+        "answer": "chimique",
+        "source_correction": "De nouvelles espèces apparaissent.",
+        "hint": "Une transformation est chimique si de nouvelles espèces apparaissent. La variation de couleur seule ne suffit pas à prouver leur présence.",
+        "steps": [
+          "Le fer réagit en présence d’eau et de dioxygène ; de nouvelles espèces constituent la rouille.",
+          "La formation de rouille est donc une transformation chimique."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Équilibrer la formation de l’eau",
+        "statement": "Parmi ces écritures, laquelle équilibre la réaction entre H₂ et O₂ pour former H₂O ?",
+        "answer": "2 H₂ + O₂ → 2 H₂O",
+        "hint": "Un coefficient placé devant la formule multiplie tous ses atomes. Compare les inventaires de H et O des deux côtés.",
+        "steps": [
+          "H₂ + O₂ → H₂O ne conserve pas l’oxygène : 2 à gauche, 1 à droite.",
+          "Écris 2 H₂O à droite : il faut alors 4 H à gauche, donc 2 H₂.",
+          "2 H₂ + O₂ → 2 H₂O donne 4 H et 2 O de chaque côté."
+        ],
+        "options": [
+          "2 H₂ + O₂ → 2 H₂O",
+          "H₂ + O₂ → H₂O",
+          "H₂ + 2 O₂ → 2 H₂O"
+        ],
+        "difficulty": 3
+      },
+      {
+        "title": "Expliquer une masse qui diminue sur la balance",
+        "statement": "Pendant une réaction, le contenu d’un récipient ouvert passe de 152 g à 148 g. Un gaz s’échappe et rien d’autre n’entre ni ne sort. Quelle masse de gaz s’est échappée ? Saisis seulement le nombre en grammes.",
+        "answer": "4",
+        "hint": "Dans le bilan, inclus le gaz sorti : m_avant = m_reste + m_gaz.",
+        "steps": [
+          "Le récipient est ouvert : le gaz n’est plus dans la partie pesée.",
+          "152 g = 148 g + m_gaz.",
+          "m_gaz = 152 − 148 = 4 g. La matière n’a pas disparu : une partie a quitté le récipient."
+        ],
+        "options": [],
+        "difficulty": 2
+      },
+      {
+        "title": "Distinguer indice et coefficient",
+        "statement": "Pour ajuster H₂ + O₂ → H₂O, Inès propose de remplacer H₂O par H₂O₂. Pourquoi ne peut-on pas le faire ?",
+        "answer": "Cela change l’espèce formée",
+        "hint": "Un indice modifie une seule formule ; un coefficient change le nombre de molécules sans changer leur nature.",
+        "steps": [
+          "Le passage de H₂O à H₂O₂ ajoute un atome O à chaque molécule.",
+          "On ne décrit alors plus la même espèce : H₂O₂ est le peroxyde d’hydrogène, pas l’eau.",
+          "Pour équilibrer une équation, les formules ne changent pas : on ajuste uniquement les coefficients."
+        ],
+        "options": [
+          "Cela change l’espèce formée",
+          "Cela change seulement le nombre de molécules",
+          "Cela conserve l’espèce eau"
+        ],
+        "difficulty": 2
+      }
+    ]
+  }
+]

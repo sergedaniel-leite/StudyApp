@@ -36,6 +36,7 @@ from .seed import seed
 from .signup_alert import send_signup_alert, signup_alert_enabled
 from .lycee import LYCEE_LEVELS, chapter_track
 from .course_revisions import course_lessons
+from .physique_chimie_3e import pc3e_chapter_spec, science_public_sample
 from .proportionnalite_3e_patch import is_proportionnalite_3e
 from .public_seo import COLLEGE_LEVELS, document_context, public_exercise_hint, render_index
 
@@ -317,7 +318,8 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
     if not subject or subject.slug not in ALLOWED_SUBJECT_SLUGS:
         raise HTTPException(404, "Chapitre introuvable")
     exercises = db.query(Exercise).filter(Exercise.chapter_id == chapter_id).order_by(Exercise.order_index, Exercise.id).all()
-    visible_exercises = exercises[:5]
+    visible_exercises = science_public_sample(chapter, subject.slug, exercises)
+    revised_content = is_proportionnalite_3e(chapter, subject.slug) or bool(pc3e_chapter_spec(chapter, subject.slug))
     guides = {
         guide.exercise_id: guide
         for guide in db.query(ExerciseGuide).filter(
@@ -329,7 +331,7 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
         guide = guides.get(exercise.id)
         diagram = json.loads(guide.diagram_json or "null") if guide else None
         context = {"hint": public_exercise_hint(exercise)}
-        if guide and is_proportionnalite_3e(chapter, subject.slug):
+        if guide and revised_content:
             context["course_reminder"] = context["hint"]
             context["steps"] = json.loads(guide.steps_json or "[]")
             if exercise.exercise_type == "mcq":
@@ -1018,6 +1020,7 @@ def exercise_detail(exercise_id: int, db: Session = Depends(get_db), user: User 
     if subject.slug not in ALLOWED_SUBJECT_SLUGS:
         raise HTTPException(404, "Exercice introuvable")
     revised_proportion = is_proportionnalite_3e(chapter, subject.slug)
+    revised_content = revised_proportion or bool(pc3e_chapter_spec(chapter, subject.slug))
     order = (Exercise.order_index, Exercise.id) if revised_proportion else (Exercise.difficulty, Exercise.order_index, Exercise.id)
     chapter_exercises = (
         db.query(Exercise.id)
@@ -1046,7 +1049,7 @@ def exercise_detail(exercise_id: int, db: Session = Depends(get_db), user: User 
         "last_attempt": None if not previous else {"answer": previous.answer, "is_correct": previous.is_correct},
         "hints": (json.loads(guide.hints_json or "[]") if guide and json.loads(guide.hints_json or "[]") else contextual_hints(chapter.title, exercise.statement, exercise.exercise_type, exercise.options_json)),
         "diagram": json.loads(guide.diagram_json or "null") if guide else None,
-        "course_reminder": public_exercise_hint(exercise) if revised_proportion else "",
+        "course_reminder": public_exercise_hint(exercise) if revised_content else "",
         "sequence_total": len(chapter_exercises),
         "previous_exercise_id": chapter_exercises[sequence_number - 2][0] if sequence_number > 1 else None,
         "next_exercise_id": chapter_exercises[sequence_number][0] if sequence_number < len(chapter_exercises) else None,

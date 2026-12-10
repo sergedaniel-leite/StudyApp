@@ -1,0 +1,501 @@
+[
+  {
+    "id": 20,
+    "title": "Acides, bases et pH",
+    "lessons": [
+      {
+        "source_title": "Échelle",
+        "source_sha": "d390300b6149c32f18c835c7331689cccd15f0c3c46bfb0648d90c6a9da0e0bd",
+        "title": "Échelle",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Le pH est un nombre sans unité qui indique le caractère acide, neutre ou basique d’une solution aqueuse. Au collège, à température ambiante, on compare le pH à 7."
+          },
+          {
+            "type": "formula",
+            "content": "\\mathrm{pH}<7\\ :\\ \\text{acide}"
+          },
+          {
+            "type": "formula",
+            "content": "\\mathrm{pH}=7\\ :\\ \\text{neutre}"
+          },
+          {
+            "type": "formula",
+            "content": "\\mathrm{pH}>7\\ :\\ \\text{basique}"
+          },
+          {
+            "type": "paragraph",
+            "content": "Une solution contient notamment des ions hydrogène notés \\(\\mathrm{H}^{+}\\) au collège (plus précisément \\(\\mathrm{H}_3\\mathrm{O}^{+}\\) dans l’eau) et des ions hydroxyde \\(\\mathrm{HO}^{-}\\). On compare leurs concentrations :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Plus d’ions hydrogène que d’ions hydroxyde : la solution est acide.",
+              "Autant d’ions hydrogène que d’ions hydroxyde : elle est neutre.",
+              "Plus d’ions hydroxyde que d’ions hydrogène : elle est basique."
+            ]
+          },
+          {
+            "type": "example",
+            "content": "Deux boissons ont pour pH 3,8 et 5,6. Comme 3,8 < 5,6 < 7, les deux sont acides, et celle à pH 3,8 est la plus acide. Le pH ne suffit pas à lui seul pour décider si un produit est dangereux."
+          }
+        ]
+      },
+      {
+        "source_title": "Mesure",
+        "source_sha": "727aba8f94336494cbe20318126de41a866f43681181b4a238c5bf6760c8fbbc",
+        "title": "Mesure",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Pour mesurer le pH d’une solution, on choisit l’instrument selon la précision nécessaire."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Le papier pH donne une estimation : compare la couleur obtenue au nuancier du fabricant.",
+              "Un pH-mètre correctement étalonné donne une mesure chiffrée, généralement plus précise ; sa résolution dépend du modèle.",
+              "Pour une manipulation en classe, suis le protocole de l’enseignant et les consignes de protection du produit. On ne goûte ni ne mélange un produit pour tester son pH."
+            ]
+          },
+          {
+            "type": "example",
+            "content": "Le papier pH donne environ 6, mais le pH-mètre indique 6,3. Les résultats sont compatibles : le papier ne permet pas de trancher au dixième. La mesure 6,3 < 7 indique ici une solution légèrement acide."
+          }
+        ]
+      },
+      {
+        "source_title": "Dilution",
+        "source_sha": "243400af834ba7256c07c705320e2d0f10f05f1c52b223314e961143f35b6ff4",
+        "title": "Dilution",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Diluer une solution, c’est lui ajouter du solvant, ici de l’eau neutre. Pour les dilutions simples étudiées au collège, le pH se rapproche de 7 sans franchir 7."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Si la solution est acide, son pH augmente et reste inférieur à 7.",
+              "Si la solution est basique, son pH diminue et reste supérieur à 7.",
+              "Diluer n’est pas neutraliser : l’eau ajoutée n’est pas un réactif acide ou basique apporté pour neutraliser la solution."
+            ]
+          },
+          {
+            "type": "example",
+            "content": "Une solution initialement à pH 10,8 donne 9,1 après une dilution. 9,1 est plus proche de 7 que 10,8, mais 9,1 > 7 : la solution reste basique. On compare les mesures sans supposer que le pH varie proportionnellement au volume d’eau ajouté."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "statement": "pH 3 :",
+        "answer": "acide",
+        "source_correction": "pH<7.",
+        "hint": "Compare le pH mesuré à 7 : pH < 7 correspond à une solution acide.",
+        "steps": [
+          "Comparer : 3 < 7.",
+          "Classer : cette solution est acide."
+        ]
+      },
+      {
+        "statement": "pH neutre proche de :",
+        "answer": "7",
+        "source_correction": "pH≈7.",
+        "hint": "À température ambiante, pH = 7 pour une solution aqueuse neutre.",
+        "steps": [
+          "Repérer la limite entre la zone acide et la zone basique.",
+          "Lire le repère : une solution neutre a un pH voisin de 7."
+        ]
+      },
+      {
+        "statement": "pH 11 :",
+        "answer": "basique",
+        "source_correction": "pH>7.",
+        "hint": "Compare le pH mesuré à 7 : pH > 7 correspond à une solution basique.",
+        "steps": [
+          "Comparer : 11 > 7.",
+          "Classer : cette solution est basique."
+        ]
+      },
+      {
+        "statement": "Plus acide ?",
+        "answer": "pH 2",
+        "source_correction": "Plus le pH est bas, plus c'est acide.",
+        "hint": "Entre deux solutions acides, celle qui a le pH le plus petit est la plus acide.",
+        "steps": [
+          "Comparer les valeurs proposées sur l’échelle.",
+          "Retenir la plus petite valeur : pH 2."
+        ]
+      },
+      {
+        "statement": "Plus basique ?",
+        "answer": "pH 13",
+        "source_correction": "Plus le pH est haut, plus c'est basique.",
+        "hint": "Entre deux solutions basiques, celle qui a le pH le plus grand est la plus basique.",
+        "steps": [
+          "Comparer les valeurs proposées sur l’échelle.",
+          "Retenir la plus grande valeur : pH 13."
+        ]
+      },
+      {
+        "statement": "Diluer un acide fait tendre le pH vers :",
+        "answer": "7",
+        "source_correction": "La dilution rapproche de la neutralité.",
+        "hint": "Si le départ est en dessous de 7, la dilution simple par de l’eau neutre fait augmenter le pH vers la neutralité.",
+        "steps": [
+          "Un acide a un pH en dessous de 7.",
+          "Après dilution, son pH monte, mais se rapproche de 7 par valeurs inférieures."
+        ]
+      },
+      {
+        "statement": "Diluer une base fait tendre le pH vers :",
+        "answer": "7",
+        "source_correction": "La dilution rapproche de 7.",
+        "hint": "Si le départ est au-dessus de 7, la dilution simple par de l’eau neutre fait baisser le pH vers la neutralité.",
+        "steps": [
+          "Une base a un pH au-dessus de 7.",
+          "Après dilution, son pH diminue, mais se rapproche de 7 par valeurs supérieures."
+        ]
+      },
+      {
+        "statement": "Solution acide associée aux ions :",
+        "answer": "H⁺ (ou H₃O⁺)",
+        "source_correction": "Au collège on associe l'acidité aux ions H⁺/H₃O⁺.",
+        "hint": "Acide : concentration en ions hydrogène supérieure à celle en ions hydroxyde.",
+        "steps": [
+          "Identifier l’ion associé à l’acidité dans l’eau : ion hydrogène.",
+          "On le note H⁺ au collège ; H₃O⁺ est son écriture sous forme hydratée."
+        ]
+      },
+      {
+        "statement": "Solution basique associée aux ions :",
+        "answer": "HO⁻",
+        "source_correction": "Les ions hydroxyde caractérisent une base.",
+        "hint": "Basique : concentration en ions hydroxyde supérieure à celle en ions hydrogène.",
+        "steps": [
+          "Identifier les ions majoritaires entre ces deux espèces.",
+          "Dans une solution basique, ce sont les ions hydroxyde HO⁻."
+        ]
+      },
+      {
+        "statement": "Appareil précis pour pH ?",
+        "answer": "pH-mètre",
+        "source_correction": "Mesure directe du pH.",
+        "hint": "Choisis le papier pour estimer et le pH-mètre étalonné pour lire une valeur plus précise.",
+        "steps": [
+          "Repérer qu’une mesure précise est demandée.",
+          "Choisir le pH-mètre : il affiche une valeur, sans lecture visuelle d’une couleur."
+        ]
+      },
+      {
+        "statement": "Le papier pH utilise :",
+        "answer": "un changement de couleur",
+        "source_correction": "On compare à une échelle.",
+        "hint": "Avec le papier pH, compare une observation au nuancier ; ce n’est pas une lecture numérique directe.",
+        "steps": [
+          "Le papier change de couleur au contact de l’échantillon.",
+          "On compare cette couleur au nuancier pour estimer le pH."
+        ]
+      },
+      {
+        "statement": "Avec un acide concentré :",
+        "answer": "porter des protections",
+        "source_correction": "Les solutions concentrées peuvent être corrosives.",
+        "hint": "Regarde les pictogrammes et applique les consignes de l’enseignant avant toute manipulation.",
+        "steps": [
+          "Un acide concentré peut être corrosif.",
+          "Choisir la réponse qui protège du contact et des projections : porter les protections prévues par le protocole."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Interpréter une mesure après dilution",
+        "statement": "Une solution est à pH 10,5. Après dilution par ajout d’eau neutre, elle est à pH 8,2. Quel est son caractère après la dilution ?",
+        "answer": "Toujours basique",
+        "hint": "Compare le pH final à 7 et repère le sens de son évolution.",
+        "steps": [
+          "Le pH diminue : 8,2 < 10,5. Il se rapproche de 7.",
+          "Le pH reste supérieur à 7 : 8,2 > 7.",
+          "La solution est donc toujours basique."
+        ],
+        "options": [
+          "Toujours basique",
+          "Devenue neutre",
+          "Devenue acide"
+        ],
+        "difficulty": 2
+      },
+      {
+        "title": "Choisir un instrument de mesure",
+        "statement": "Deux échantillons de pH proches donnent la même couleur sur le papier. Quel instrument utiliser pour vérifier s’ils ont des pH de 5,6 et 5,8 ?",
+        "answer": "Un pH-mètre étalonné adapté",
+        "hint": "Regarde la différence recherchée et demande-toi si le nuancier permet de distinguer deux dixièmes.",
+        "steps": [
+          "Calculer l’écart attendu : 5,8 − 5,6 = 0,2.",
+          "Le papier ne distingue pas ces deux échantillons par leur couleur.",
+          "Un pH-mètre étalonné, de résolution au moins adaptée au dixième, est le meilleur choix."
+        ],
+        "options": [
+          "Un pH-mètre étalonné adapté",
+          "Le même papier pH",
+          "Un thermomètre"
+        ],
+        "difficulty": 2
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Mouvement et vitesse",
+    "lessons": [
+      {
+        "source_title": "Référentiel",
+        "source_sha": "3a68084bfe7417a5c7f43147738c64595dff93410b7f33bc57279b8d1c3632ba",
+        "title": "Référentiel",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Un référentiel est le repère lié à l’objet par rapport auquel on décrit le mouvement. On annonce le référentiel avant de dire qu’un objet bouge ou reste immobile."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Trajectoire rectiligne : les positions dessinent une droite.",
+              "Trajectoire circulaire : elles suivent un cercle ou un arc de cercle.",
+              "Si la trajectoire est courbe sans être un arc de cercle, on peut la décrire comme curviligne."
+            ]
+          },
+          {
+            "type": "example",
+            "content": "Un sac est posé dans un tramway qui démarre en ligne droite. Par rapport au sol du tramway, le sac reste immobile. Dans le référentiel du trottoir, sa trajectoire est rectiligne pendant ce départ. Les deux descriptions sont compatibles."
+          }
+        ]
+      },
+      {
+        "source_title": "Vitesse",
+        "source_sha": "b351b06b97e9273e6e24125ccd8ae2abcf349da3558da58a66f4d17fa0394c8c",
+        "title": "Vitesse",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "La valeur de la vitesse moyenne est la distance totale divisée par la durée totale. Sur une trajectoire, une flèche peut représenter la vitesse à un instant : direction tangente à la trajectoire, sens du déplacement et longueur liée à sa valeur."
+          },
+          {
+            "type": "formula",
+            "content": "v_{\\mathrm{moy}}=\\dfrac{d}{\\Delta t}"
+          },
+          {
+            "type": "formula",
+            "content": "d=v_{\\mathrm{moy}}\\times\\Delta t"
+          },
+          {
+            "type": "formula",
+            "content": "\\Delta t=\\dfrac{d}{v_{\\mathrm{moy}}}"
+          },
+          {
+            "type": "paragraph",
+            "content": "Avec d en mètres et Δt en secondes, v s’exprime en m/s. Avec d en kilomètres et Δt en heures, elle s’exprime en km/h. Pour passer de m/s à km/h, multiplie par 3,6 ; fais l’inverse pour revenir en m/s."
+          },
+          {
+            "type": "example",
+            "content": "Une nageuse parcourt 150 m en 2 min. Convertis d’abord les minutes : \\(2\\times60=120\\ \\mathrm{s}\\).\n\n\\[v_{\\mathrm{moy}}=\\dfrac{150}{120}=1{,}25\\ \\mathrm{m/s}\\]\n\n\\[1{,}25\\times3{,}6=4{,}5\\ \\mathrm{km/h}\\]\n\nLa vitesse moyenne ne dit pas si la nageuse a accéléré à un moment."
+          }
+        ]
+      },
+      {
+        "source_title": "Évolution",
+        "source_sha": "259283dc39767c67f369f7efcba1460cfd8848164b5ec2bddc54e705ad7a8b86",
+        "title": "Évolution",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une chronophotographie rassemble les positions successives d’un même objet. Pour estimer comment varie sa vitesse, compare les distances entre deux positions consécutives uniquement si les intervalles de temps sont égaux."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Écarts constants : la valeur de la vitesse est constante, le mouvement est uniforme.",
+              "Écarts de plus en plus grands : le mouvement est accéléré.",
+              "Écarts de plus en plus petits : le mouvement est ralenti."
+            ]
+          },
+          {
+            "type": "example",
+            "content": "Un petit véhicule parcourt 1 m, puis 2 m, puis 3 m, chaque fois en 0,5 s.\n\n\\[v_1=1\\div0{,}5=2\\ \\mathrm{m/s}\\]\n\\[v_2=2\\div0{,}5=4\\ \\mathrm{m/s}\\]\n\\[v_3=3\\div0{,}5=6\\ \\mathrm{m/s}\\]\n\nLa vitesse augmente sur ces intervalles. La forme de la trajectoire (droite, cercle…) est une autre information."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "statement": "100 m parcourus en 20 s. Vitesse moyenne en m/s ?",
+        "answer": "5",
+        "source_correction": "v=d/t=5 m/s.",
+        "hint": "v = d ÷ Δt. Quand d est en m et Δt en s, v est en m/s.",
+        "steps": [
+          "Identifier d = 100 m et Δt = 20 s : les unités conviennent.",
+          "Calculer : v = 100 ÷ 20 = 5 m/s."
+        ]
+      },
+      {
+        "statement": "150 m parcourus en 30 s. Vitesse moyenne en m/s ?",
+        "answer": "5",
+        "source_correction": "v=d/t=5 m/s.",
+        "hint": "v = d ÷ Δt. Divise la distance parcourue par la durée totale.",
+        "steps": [
+          "Identifier d = 150 m et Δt = 30 s.",
+          "Calculer : v = 150 ÷ 30 = 5 m/s."
+        ]
+      },
+      {
+        "statement": "72 km parcourus en 2 h. Vitesse moyenne en km/h ?",
+        "answer": "36",
+        "source_correction": "v=d/t=36 km/h.",
+        "hint": "v = d ÷ Δt. Des kilomètres divisés par des heures donnent des km/h.",
+        "steps": [
+          "Identifier d = 72 km et Δt = 2 h.",
+          "Calculer : v = 72 ÷ 2 = 36 km/h."
+        ]
+      },
+      {
+        "statement": "180 km parcourus en 3 h. Vitesse moyenne en km/h ?",
+        "answer": "60",
+        "source_correction": "v=d/t=60 km/h.",
+        "hint": "v = d ÷ Δt. Garde ici les km et les heures, puisque la réponse attendue est en km/h.",
+        "steps": [
+          "Identifier d = 180 km et Δt = 3 h.",
+          "Calculer : v = 180 ÷ 3 = 60 km/h."
+        ]
+      },
+      {
+        "statement": "Vitesse 5 m/s pendant 10 s. Distance en m ?",
+        "answer": "50",
+        "source_correction": "d=v×t=50.",
+        "hint": "d = v × Δt. Avec v en m/s, utilise une durée en s.",
+        "steps": [
+          "Associer v = 5 m/s et Δt = 10 s.",
+          "Calculer : d = 5 × 10 = 50 m."
+        ]
+      },
+      {
+        "statement": "Vitesse 12 m/s pendant 4 s. Distance en m ?",
+        "answer": "48",
+        "source_correction": "d=v×t=48.",
+        "hint": "d = v × Δt. L’unité s se simplifie quand on multiplie des m/s par des s.",
+        "steps": [
+          "Repérer v = 12 m/s et Δt = 4 s.",
+          "Calculer : d = 12 × 4 = 48 m."
+        ]
+      },
+      {
+        "statement": "Vitesse 60 km/h pendant 2 h. Distance en km ?",
+        "answer": "120",
+        "source_correction": "d=v×t=120.",
+        "hint": "d = v × Δt. Avec v en km/h, utilise une durée en h.",
+        "steps": [
+          "Repérer v = 60 km/h et Δt = 2 h.",
+          "Calculer : d = 60 × 2 = 120 km."
+        ]
+      },
+      {
+        "statement": "Vitesse 90 km/h pendant 0,5 h. Distance en km ?",
+        "answer": "45",
+        "source_correction": "d=v×t=45.",
+        "hint": "d = v × Δt. Une demi-heure est 0,5 h : n’utilise pas 30 avec une vitesse en km/h.",
+        "steps": [
+          "Convertir si nécessaire : 0,5 h est déjà dans l’unité demandée.",
+          "Calculer : d = 90 × 0,5 = 45 km."
+        ]
+      },
+      {
+        "statement": "Trajectoire en ligne droite :",
+        "answer": "rectiligne",
+        "source_correction": "Définition.",
+        "hint": "Pour nommer la trajectoire, regarde la forme dessinée par les positions.",
+        "steps": [
+          "Les positions suivent une ligne droite.",
+          "La trajectoire est rectiligne, indépendamment de la valeur de la vitesse."
+        ]
+      },
+      {
+        "statement": "Vitesse constante :",
+        "answer": "uniforme",
+        "source_correction": "La vitesse ne varie pas.",
+        "hint": "Uniforme décrit la valeur de la vitesse, pas la forme de la trajectoire.",
+        "steps": [
+          "Comparer les valeurs de vitesse à différents instants.",
+          "Si elles ne changent pas, le mouvement est uniforme."
+        ]
+      },
+      {
+        "statement": "Vitesse qui augmente :",
+        "answer": "accéléré",
+        "source_correction": "La vitesse augmente.",
+        "hint": "À durées égales, des distances successives qui augmentent indiquent une vitesse croissante.",
+        "steps": [
+          "L’énoncé précise que la valeur de la vitesse augmente.",
+          "Le mouvement est accéléré."
+        ]
+      },
+      {
+        "statement": "Pour décrire un mouvement, préciser :",
+        "answer": "le référentiel",
+        "source_correction": "Le mouvement dépend du référentiel.",
+        "hint": "Pour décrire le mouvement, commence par nommer l’objet par rapport auquel tu observes.",
+        "steps": [
+          "Un objet peut être immobile par rapport à un siège et en mouvement par rapport à la route.",
+          "Il faut préciser le référentiel pour rendre la description claire."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Convertir une durée avant de calculer",
+        "statement": "Un robot parcourt 180 m en 1 min 15 s. Quelle est sa vitesse moyenne en m/s ? Saisis le nombre seul.",
+        "answer": "2.4",
+        "hint": "v = d ÷ Δt. Convertis toute la durée en secondes avant la division.",
+        "steps": [
+          "Convertir : 1 min 15 s = 60 s + 15 s = 75 s.",
+          "Calculer : 180 ÷ 75 = 2,4.",
+          "La vitesse moyenne est de 2,4 m/s."
+        ],
+        "options": [],
+        "difficulty": 2
+      },
+      {
+        "title": "Lire des positions prises à intervalles égaux",
+        "statement": "Sur une ligne droite, une caméra relève la position d’un mobile toutes les secondes : 0 m, 5 m, 9 m, puis 12 m. Comment varie sa vitesse sur ces intervalles ?",
+        "answer": "Elle diminue",
+        "hint": "Calcule les écarts entre deux positions successives ; chaque intervalle dure 1 s.",
+        "steps": [
+          "Calculer les écarts : 5 − 0 = 5 m, 9 − 5 = 4 m, puis 12 − 9 = 3 m.",
+          "En divisant par 1 s, on obtient 5, 4 puis 3 m/s.",
+          "La vitesse diminue : le mouvement est rectiligne ralenti."
+        ],
+        "options": [
+          "Elle diminue",
+          "Elle augmente",
+          "Elle reste constante"
+        ],
+        "difficulty": 2
+      },
+      {
+        "title": "Retrouver une durée de trajet",
+        "statement": "À 12 km/h de vitesse moyenne, un coureur parcourt 3 km. Combien de minutes dure son trajet ? Saisis le nombre seul.",
+        "answer": "15",
+        "hint": "Δt = d ÷ v. Avec des km et des km/h, le résultat se lit d’abord en heures.",
+        "steps": [
+          "Calculer : 3 ÷ 12 = 0,25 h.",
+          "Convertir : 0,25 × 60 = 15 min.",
+          "Le trajet dure 15 min."
+        ],
+        "options": [],
+        "difficulty": 2
+      }
+    ]
+  }
+]

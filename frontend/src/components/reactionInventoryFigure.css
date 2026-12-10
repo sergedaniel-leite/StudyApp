@@ -1,0 +1,29 @@
+.reaction-inventory {
+  margin: 0.75rem 0 1rem;
+  padding: clamp(0.55rem, 3vw, 1rem);
+  border: 1px solid var(--border, #b2bfd7);
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+}
+.reaction-inventory-controls { display: flex; flex-wrap: wrap; gap: .45rem; }
+.reaction-inventory-controls button {
+  flex: 1 1 8rem;
+  max-width: 100%;
+  min-width: 0;
+  background: var(--surface, transparent);
+  color: inherit;
+  font: inherit;
+  font-size: .86em;
+  font-weight: 650;
+  border: 1px solid var(--border, currentColor);
+  border-radius: .55rem;
+  padding: .5rem;
+  cursor: pointer;
+}
+.reaction-inventory-controls button[aria-pressed="true"] { border-color: currentColor; box-shadow: inset 0 -2px currentColor; }
+.reaction-inventory-equation { text-align: center; margin: .65rem 0; font-size: 1.15em; font-weight: 750; }
+.reaction-inventory table { table-layout: fixed; width: 100%; border-collapse: collapse; }
+.reaction-inventory caption { font-size: .9em; margin-bottom: .35rem; }
+.reaction-inventory th, .reaction-inventory td { padding: .4rem .2rem; border: 1px solid var(--border, currentColor); text-align: center; overflow-wrap: anywhere; }
+.reaction-inventory tr[data-match="false"] { background: color-mix(in srgb, #f8a656 23%, transparent); }
+.reaction-inventory-result, .reaction-inventory figcaption { margin-top: .55rem; font-size: .86em; }

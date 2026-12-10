@@ -14,6 +14,7 @@ from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from .course_revisions import course_lessons
+from .physique_chimie_3e import pc3e_chapter_spec, science_public_sample
 from .proportionnalite_3e_patch import is_proportionnalite_3e
 from .lycee import LYCEE_LEVELS, TRACK_LABELS, chapter_track, level_label
 from .models import Chapter, Exercise, Lesson, Subject
@@ -192,9 +193,9 @@ def document_context(path: str, db: Session) -> dict | None:
         parts = [f'<p><a href="/decouvrir/exercices">Exercices corrigés</a> / {esc(subject.name)} / <a href="{esc(level_url(chapter.level))}">{esc(level_label(chapter.level))}</a></p>',
                  f'<h1>Exercices corrigés : {esc(chapter.title)} — {esc(level_label(chapter.level))}</h1>',
                  f'<p>{esc(chapter.summary)}</p>']
-        for i, exercise in enumerate(exercises[:5], 1):
+        revision = is_proportionnalite_3e(chapter, subject.slug) or bool(pc3e_chapter_spec(chapter, subject.slug))
+        for i, exercise in enumerate(science_public_sample(chapter, subject.slug, exercises), 1):
             hint = public_exercise_hint(exercise)
-            revision = is_proportionnalite_3e(chapter, subject.slug)
             hint_title = "Rappel de cours" if revision else "Voir un indice"
             hint_html = f'<details><summary>{hint_title}</summary>{lesson_fragment(hint)}</details>' if hint and chapter.level not in LYCEE_LEVELS else ''
             options_html = ""

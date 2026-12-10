@@ -18,7 +18,21 @@ import { IsometriesLessonFigure, HomothetyLessonFigure } from "./TransformationL
 
 import { AtomStructureFigure, IonChargeFigure, MoleculeReadingFigure } from "./AtomesLessonFigures";
 
+import ReactionInventoryFigure from './ReactionInventoryFigure';
+import { AcidityScaleFigure, MotionPositionsFigure } from './PcAcidesMouvementFigures';
+
+import { BalancedForcesLessonFigure, UniverseDistancesLessonFigure } from "./ForcesUniversLessonFigures";
+
+import { EnergyBalance3eFigure, SignalPeriod3eFigure } from "./EnergySignals3eFigures";
+
 const learningFigures = [
+  ['3e', 'Énergie, puissance et conversions', 'Conservation', EnergyBalance3eFigure],
+  ['3e', 'Signaux sonores et lumineux', 'Signal', SignalPeriod3eFigure],
+  ["3e", "Forces, poids et gravitation", "Équilibre", BalancedForcesLessonFigure],
+  ["3e", "Univers, gravitation et ordres de grandeur", "Distances", UniverseDistancesLessonFigure],
+  ['3e', 'Transformations chimiques et conservation', 'Équation', ReactionInventoryFigure],
+  ['3e', 'Acides, bases et pH', 'Échelle', AcidityScaleFigure],
+  ['3e', 'Mouvement et vitesse', 'Évolution', MotionPositionsFigure],
   ["3e", "Atomes, ions et molécules", "Atome", AtomStructureFigure],
   ["3e", "Atomes, ions et molécules", "Ions", IonChargeFigure],
   ["3e", "Atomes, ions et molécules", "Molécules", MoleculeReadingFigure],

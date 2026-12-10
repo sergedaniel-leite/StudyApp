@@ -1,0 +1,559 @@
+[
+  {
+    "id": 5,
+    "title": "Circuits électriques : tension et intensité",
+    "lessons": [
+      {
+        "source_title": "Définitions",
+        "source_sha": "66e6cfd361bdc7905e5224be19d3b62f97ee4d2e0c66500c64f8bbaf0be6480c",
+        "title": "Définitions",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "L’intensité I décrit le passage des charges dans le circuit : on la mesure en ampères (A). La tension U compare deux points du circuit : on la mesure en volts (V), toujours entre deux bornes. Un générateur, comme une pile, fournit de l’énergie au circuit."
+          },
+          {
+            "type": "formula",
+            "content": "1\\ \\mathrm{A}=1\\,000\\ \\mathrm{mA}"
+          },
+          {
+            "type": "example",
+            "content": "Un appareil indique 85 mA pour le courant dans un moteur. Pour utiliser une formule en ampères, on divise par 1 000.\n\n\\[85\\ \\mathrm{mA}=0{,}085\\ \\mathrm{A}\\]\n\nSi le voltmètre indique 4,5 V aux bornes du moteur, il s’agit d’une autre grandeur : on ne peut pas comparer 4,5 V à 0,085 A."
+          }
+        ]
+      },
+      {
+        "source_title": "Mesures",
+        "source_sha": "8cb2ec47fa5feff97e41f4485873d00f167c9ce89e1857317b285e04f4b71ec9",
+        "title": "Mesures",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Pour mesurer l’intensité, on place l’ampèremètre dans le trajet du courant, en série avec le dipôle. Pour mesurer la tension, on branche le voltmètre entre les deux bornes du dipôle, en dérivation. Ne branche jamais un ampèremètre directement aux bornes d’une pile : il peut provoquer un court-circuit."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Mesure de I : l’ampèremètre et le dipôle sont traversés par le même courant.",
+              "Mesure de U : le voltmètre touche les deux mêmes points que le dipôle."
+            ]
+          },
+          {
+            "type": "example",
+            "content": "Sur le circuit de la lampe, le voltmètre affiche 3,2 V et l’ampèremètre 0,15 A. Le premier résultat se lit entre les bornes de la lampe ; le second se lit dans le fil de la branche où se trouve la lampe."
+          }
+        ]
+      },
+      {
+        "source_title": "Série et dérivation",
+        "source_sha": "e9bce6320beb5888eef00459691710b6fe24b2dd159dd50cfb141409c160673d",
+        "title": "Série et dérivation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Suis les fils. Une seule boucle, sans séparation, correspond à un montage en série. Un nœud est un point où plusieurs branches se rejoignent : deux dipôles placés entre les mêmes nœuds sont en dérivation."
+          },
+          {
+            "type": "list",
+            "items": [
+              "En série : ouvrir l’unique boucle interrompt le courant partout dans cette boucle.",
+              "En dérivation : si une branche s’ouvre, une autre branche peut rester alimentée si elle forme toujours une boucle fermée avec le générateur."
+            ]
+          },
+          {
+            "type": "example",
+            "content": "Deux lampes sont branchées en dérivation sur une pile. Si on ouvre l’interrupteur de la branche d’une lampe, cette lampe s’éteint. L’autre peut rester allumée : son chemin jusqu’à la pile n’est pas coupé."
+          },
+          {
+            "type": "paragraph",
+            "content": "Dans les fils à l’extérieur du générateur, on dessine le courant conventionnel de la borne + vers la borne −. Un court-circuit peut créer un courant très intense et un échauffement : ne relie pas directement les bornes d’un générateur par un fil."
+          }
+        ]
+      },
+      {
+        "source_title": "Série",
+        "source_sha": "6846e7e457ca4fa2c2630d1107bdc7cce054d0d21254e1272a893d6d331e76ff",
+        "title": "Série",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Dans le montage simple à une boucle représenté ici, la même intensité traverse tous les dipôles. Avec un générateur et deux récepteurs en série, la tension du générateur se répartit entre les deux récepteurs."
+          },
+          {
+            "type": "formula",
+            "content": "I_1=I_2=I_{\\text{générateur}}"
+          },
+          {
+            "type": "formula",
+            "content": "U_{\\text{générateur}}=U_1+U_2"
+          },
+          {
+            "type": "example",
+            "content": "Une pile de 9,0 V alimente deux lampes en série. On mesure 3,8 V aux bornes de la première et 0,22 A entre les deux lampes.\n\n\\[U_2=9{,}0-3{,}8=5{,}2\\ \\mathrm{V}\\]\n\nL’intensité est de 0,22 A dans les deux lampes : elle ne se partage pas."
+          }
+        ]
+      },
+      {
+        "source_title": "Dérivation",
+        "source_sha": "36263d0178747207fd21f8fab2e266a6558f3116b569e84f3d23dc5526520903",
+        "title": "Dérivation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Dans un circuit à deux branches réceptrices entre les mêmes nœuds, chacune a la même tension à ses bornes. Au nœud de séparation, le courant de la branche principale se répartit entre les deux branches."
+          },
+          {
+            "type": "formula",
+            "content": "U_1=U_2=U_{\\text{générateur}}"
+          },
+          {
+            "type": "formula",
+            "content": "I_{\\text{principale}}=I_1+I_2"
+          },
+          {
+            "type": "example",
+            "content": "Une pile alimente deux lampes en dérivation sous 4,5 V. Le courant principal vaut 0,26 A et la première branche reçoit 0,10 A.\n\n\\[I_2=0{,}26-0{,}10=0{,}16\\ \\mathrm{A}\\]\n\nChaque lampe reste soumise à 4,5 V. Ici, on soustrait deux intensités pour retrouver un courant, mais on ne partage pas les 4,5 V."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "statement": "Tension en :",
+        "answer": "volts",
+        "source_correction": "V.",
+        "hint": "Repère la lettre de la grandeur demandée : U désigne la tension, I désigne le courant.",
+        "steps": [
+          "La tension U se mesure entre les deux bornes du dipôle.",
+          "L’unité de U est le volt, de symbole V. Le symbole A désigne l’ampère, unité d’intensité."
+        ]
+      },
+      {
+        "statement": "Intensité en :",
+        "answer": "ampères",
+        "source_correction": "A.",
+        "hint": "Une intensité mesure le passage de charges dans une branche ; ne la confonds pas avec la tension aux bornes.",
+        "steps": [
+          "Le symbole de l’intensité est I et on la mesure avec un ampèremètre.",
+          "Son unité est l’ampère (A). Les volts mesurent la tension et les joules l’énergie."
+        ]
+      },
+      {
+        "statement": "Voltmètre se branche :",
+        "answer": "en dérivation",
+        "source_correction": "Aux bornes du dipôle.",
+        "hint": "Pour mesurer U, repère les deux points entre lesquels tu veux faire la comparaison.",
+        "steps": [
+          "Repère les deux bornes du dipôle dont tu mesures la tension.",
+          "Relie chacune à une borne du voltmètre : c’est un branchement en dérivation. Il ne faut pas placer le voltmètre dans le trajet de la lampe."
+        ]
+      },
+      {
+        "statement": "Ampèremètre se branche :",
+        "answer": "en série",
+        "source_correction": "Le courant le traverse.",
+        "hint": "Pour mesurer I, le courant à mesurer doit passer à travers l’appareil.",
+        "steps": [
+          "Repère le fil de la branche dont tu mesures l’intensité.",
+          "Intercale l’ampèremètre dans la branche : il est en série et le courant le traverse."
+        ]
+      },
+      {
+        "statement": "En série, intensité :",
+        "answer": "la même partout",
+        "source_correction": "Même courant.",
+        "hint": "Observe si le trajet se divise ou s’il reste une seule boucle.",
+        "steps": [
+          "En série, il n’y a pas de nœud où le courant se partage.",
+          "On a donc I₁ = I₂ : l’intensité est la même en tout point du circuit fermé."
+        ]
+      },
+      {
+        "statement": "En dérivation, tension des branches :",
+        "answer": "la même",
+        "source_correction": "Mêmes nœuds.",
+        "hint": "Pour comparer les tensions, demande-toi si les récepteurs sont reliés aux mêmes deux nœuds.",
+        "steps": [
+          "Les deux branches en dérivation ont les mêmes points de départ et d’arrivée.",
+          "La tension se mesure entre ces points : U₁ = U₂. Les intensités de branche, elles, peuvent être différentes."
+        ]
+      },
+      {
+        "statement": "Un générateur :",
+        "answer": "fournit de l'énergie électrique",
+        "source_correction": "Pile/alimentation.",
+        "hint": "Distingue l’élément qui alimente, celui qui utilise l’énergie et celui qui mesure.",
+        "steps": [
+          "Une pile ou une alimentation joue le rôle du générateur.",
+          "Elle fournit de l’énergie électrique au circuit. Le récepteur utilise cette énergie."
+        ]
+      },
+      {
+        "statement": "Interrupteur ouvert :",
+        "answer": "courant interrompu",
+        "source_correction": "Circuit ouvert.",
+        "hint": "Trace le trajet du générateur au récepteur puis au générateur : le courant continu a besoin d’un trajet fermé.",
+        "steps": [
+          "Un interrupteur ouvert crée une coupure dans sa branche.",
+          "Aucun courant ne circule dans cette branche. Si c’est la seule boucle, le courant est interrompu dans tout le circuit."
+        ]
+      },
+      {
+        "statement": "Danger d'un court-circuit :",
+        "answer": "forte intensité et échauffement",
+        "source_correction": "Faible résistance, courant élevé.",
+        "hint": "À tension fixée, utilise I = U ÷ R pour prévoir l’effet d’une résistance très faible.",
+        "steps": [
+          "Un court-circuit offre un trajet de très faible résistance.",
+          "L’intensité peut devenir très forte : les fils peuvent s’échauffer et le matériel peut être endommagé."
+        ]
+      },
+      {
+        "statement": "Sens conventionnel extérieur générateur :",
+        "answer": "du + vers le -",
+        "source_correction": "Convention.",
+        "hint": "On parle du courant conventionnel, pas du déplacement des électrons dans un fil métallique.",
+        "steps": [
+          "Repère les bornes + et − du générateur.",
+          "À l’extérieur du générateur, la flèche du courant conventionnel part de + et va vers −."
+        ]
+      },
+      {
+        "statement": "Deux lampes l'une après l'autre :",
+        "answer": "série",
+        "source_correction": "Une seule branche.",
+        "hint": "Pour identifier le type de montage, suis le fil et compte les chemins proposés au courant.",
+        "steps": [
+          "Le trajet passe par la première lampe, puis par la deuxième, sans bifurquer.",
+          "Elles sont dans la même boucle, donc en série."
+        ]
+      },
+      {
+        "statement": "Deux branches entre mêmes nœuds :",
+        "answer": "dérivation",
+        "source_correction": "Montage parallèle.",
+        "hint": "Un nœud sépare ou réunit les chemins que peut suivre le courant.",
+        "steps": [
+          "Repère les deux mêmes nœuds reliés par deux branches différentes.",
+          "Les branches sont en dérivation : chacune constitue un chemin distinct entre ces deux nœuds."
+        ]
+      },
+      {
+        "statement": "Dans quelle unité s'exprime la tension électrique ?",
+        "answer": null,
+        "source_correction": "La tension se mesure en volts (V).",
+        "hint": "Repère la lettre de la grandeur demandée : U désigne la tension, I désigne le courant.",
+        "steps": [
+          "La tension U se mesure entre les deux bornes du dipôle.",
+          "L’unité de U est le volt, de symbole V. Le symbole A désigne l’ampère, unité d’intensité."
+        ]
+      },
+      {
+        "statement": "Dans un circuit en série, comment est l'intensité du courant ?",
+        "answer": null,
+        "source_correction": "Dans un circuit en série, l'intensité est identique en tout point du circuit.",
+        "hint": "Observe si le trajet se divise ou s’il reste une seule boucle.",
+        "steps": [
+          "En série, il n’y a pas de nœud où le courant se partage.",
+          "On a donc I₁ = I₂ : l’intensité est la même en tout point du circuit fermé."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Partager la tension dans une boucle",
+        "statement": "Une pile de 9,0 V alimente deux récepteurs en série. La tension du premier est de 3,5 V. Quelle est la tension du second ? Saisis le nombre seul, en V.",
+        "answer": "5.5",
+        "difficulty": 2,
+        "options": [],
+        "hint": "Dans une boucle avec deux récepteurs, U générateur = U₁ + U₂.",
+        "steps": [
+          "Les deux récepteurs sont dans la même boucle : leurs tensions s’additionnent.",
+          "U₂ = 9,0 − 3,5 = 5,5 V.",
+          "Vérifie : 3,5 + 5,5 = 9,0 V."
+        ]
+      },
+      {
+        "title": "Retrouver un courant de branche",
+        "statement": "Au nœud d’un circuit en dérivation, le courant de la branche principale est de 0,31 A. Une branche reçoit 140 mA. Quelle intensité reçoit l’autre branche ? Saisis le nombre seul, en mA.",
+        "answer": "170",
+        "difficulty": 2,
+        "options": [],
+        "hint": "Exprime toutes les intensités en mA, puis utilise I principale = I₁ + I₂.",
+        "steps": [
+          "Convertis le courant principal : 0,31 × 1 000 = 310 mA.",
+          "I₂ = 310 − 140 = 170 mA.",
+          "Vérifie : 140 + 170 = 310 mA."
+        ]
+      },
+      {
+        "title": "Diagnostiquer une lampe éteinte",
+        "statement": "Deux lampes sont branchées en dérivation aux bornes d’une pile. On ouvre l’interrupteur de la branche 1 ; la branche 2 reste fermée. Que se passe-t-il ?",
+        "answer": "Seule la lampe 1 s’éteint",
+        "difficulty": 2,
+        "options": [
+          "Seule la lampe 1 s’éteint",
+          "Les deux lampes s’éteignent",
+          "Seule la lampe 2 s’éteint"
+        ],
+        "hint": "Vérifie séparément si chaque branche forme encore un trajet fermé avec la pile.",
+        "steps": [
+          "La branche 1 est coupée : aucun courant ne traverse cette lampe.",
+          "La branche 2 forme encore une boucle fermée avec le générateur. Seule la lampe 1 s’éteint."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Loi d’Ohm et puissance électrique",
+    "lessons": [
+      {
+        "source_title": "Résistance",
+        "source_sha": "df7ec1006a7dfea9cec33365555a0fe1a745e1e0ab999a30eb04e1ea14dd2a47",
+        "title": "Résistance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "La résistance R, exprimée en ohms (Ω), indique à quel point un conducteur ohmique s’oppose au passage du courant. À tension fixée, un conducteur de résistance plus grande laisse passer une intensité plus faible. Ce n’est pas une comparaison valable si on change aussi la tension sans la prendre en compte."
+          },
+          {
+            "type": "formula",
+            "content": "I=\\dfrac{U}{R}"
+          },
+          {
+            "type": "example",
+            "content": "On soumet successivement deux conducteurs ohmiques à une tension de 6 V, l’un de 150 Ω, l’autre de 300 Ω.\n\n\\[I_1=6\\div150=0{,}040\\ \\mathrm{A}\\]\n\n\\[I_2=6\\div300=0{,}020\\ \\mathrm{A}\\]\n\nLa résistance a doublé et l’intensité a été divisée par deux, parce que la tension est restée la même."
+          }
+        ]
+      },
+      {
+        "source_title": "Loi d'Ohm",
+        "source_sha": "107cd884d412482eac16f3eac4fc43026465c05000b01c99ba8d88d35ff8f393",
+        "title": "Loi d'Ohm",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Pour un conducteur ohmique, la tension U à ses bornes est proportionnelle à l’intensité I qui le traverse. Pour appliquer la loi d’Ohm, utilise des volts pour U, des ampères pour I et des ohms pour R. Ne suppose pas qu’une lampe ou une diode obéit toujours à cette loi."
+          },
+          {
+            "type": "formula",
+            "content": "U=R\\times I"
+          },
+          {
+            "type": "formula",
+            "content": "I=\\dfrac{U}{R}\\qquad R=\\dfrac{U}{I}\\ (I\\ne0)"
+          },
+          {
+            "type": "paragraph",
+            "content": "Si I est sur l’axe horizontal et U sur l’axe vertical, la caractéristique est une droite qui passe par l’origine. Pour lire R, choisis un point non nul et calcule U ÷ I après avoir converti les milliampères en ampères."
+          },
+          {
+            "type": "example",
+            "content": "On lit 2,7 V pour 30 mA sur la droite du conducteur.\n\n\\[30\\ \\mathrm{mA}=0{,}030\\ \\mathrm{A}\\]\n\n\\[R=2{,}7\\div0{,}030=90\\ \\Omega\\]"
+          }
+        ]
+      },
+      {
+        "source_title": "Puissance",
+        "source_sha": "3dad92441814b1be8cb17c808e2889dec9bfdfb8bc5ac41ea2a80689d7d77f22",
+        "title": "Puissance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "La puissance électrique P est l’énergie reçue par unité de temps. Dans un circuit en courant continu, la puissance d’un récepteur se calcule avec la tension à ses bornes et l’intensité du courant qui le traverse."
+          },
+          {
+            "type": "formula",
+            "content": "P=U\\times I"
+          },
+          {
+            "type": "formula",
+            "content": "E=P\\times t"
+          },
+          {
+            "type": "paragraph",
+            "content": "Pour P, utilise des watts, avec U en volts et I en ampères. Avec P en watts et t en secondes, E est en joules ; avec t en heures, E est en wattheures."
+          },
+          {
+            "type": "example",
+            "content": "Un petit ventilateur est alimenté sous 12 V et traversé par 0,25 A.\n\n\\[P=12\\times0{,}25=3\\ \\mathrm{W}\\]\n\nIl fonctionne pendant 20 min, soit 1 200 s.\n\n\\[E=3\\times1\\,200=3\\,600\\ \\mathrm{J}\\]\n\nCela correspond aussi à 1 Wh : 20 min = 1/3 h, donc 3 W × 1/3 h = 1 Wh."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "statement": "R=10 Ω, I=2 A. U en V ?",
+        "answer": "20",
+        "source_correction": "U=R×I=20 V.",
+        "hint": "Pour un conducteur ohmique : U = R × I, avec R en Ω et I en A.",
+        "steps": [
+          "Repère les données : R = 10 Ω et I = 2 A. L’intensité est déjà en ampères.",
+          "Applique la relation : U = 10 × 2 = 20 V.",
+          "La tension aux bornes du conducteur vaut 20 V."
+        ]
+      },
+      {
+        "statement": "R=5 Ω, I=3 A. U en V ?",
+        "answer": "15",
+        "source_correction": "U=R×I=15 V.",
+        "hint": "Pour un conducteur ohmique : U = R × I, avec R en Ω et I en A.",
+        "steps": [
+          "Repère les données : R = 5 Ω et I = 3 A. L’intensité est déjà en ampères.",
+          "Applique la relation : U = 5 × 3 = 15 V.",
+          "La tension aux bornes du conducteur vaut 15 V."
+        ]
+      },
+      {
+        "statement": "R=20 Ω, I=0,5 A. U en V ?",
+        "answer": "10",
+        "source_correction": "U=R×I=10 V.",
+        "hint": "Pour un conducteur ohmique : U = R × I, avec R en Ω et I en A.",
+        "steps": [
+          "Repère les données : R = 20 Ω et I = 0,5 A. L’intensité est déjà en ampères.",
+          "Applique la relation : U = 20 × 0,5 = 10 V.",
+          "La tension aux bornes du conducteur vaut 10 V."
+        ]
+      },
+      {
+        "statement": "R=100 Ω, I=0,02 A. U en V ?",
+        "answer": "2",
+        "source_correction": "U=R×I=2 V.",
+        "hint": "Pour un conducteur ohmique : U = R × I, avec R en Ω et I en A.",
+        "steps": [
+          "Repère les données : R = 100 Ω et I = 0,02 A. L’intensité est déjà en ampères.",
+          "Applique la relation : U = 100 × 0,02 = 2 V.",
+          "La tension aux bornes du conducteur vaut 2 V."
+        ]
+      },
+      {
+        "statement": "U=12 V, R=6 Ω. I en A ?",
+        "answer": "2",
+        "source_correction": "I=U/R=2 A.",
+        "hint": "Isole I dans U = R × I : divise la tension aux bornes du conducteur par sa résistance.",
+        "steps": [
+          "Le conducteur a pour résistance 6 Ω et sa tension vaut 12 V.",
+          "I = U ÷ R = 12 ÷ 6 = 2 A.",
+          "L’intensité du courant vaut 2 A."
+        ]
+      },
+      {
+        "statement": "U=9 V, R=3 Ω. I en A ?",
+        "answer": "3",
+        "source_correction": "I=U/R=3 A.",
+        "hint": "Isole I dans U = R × I : divise la tension aux bornes du conducteur par sa résistance.",
+        "steps": [
+          "Le conducteur a pour résistance 3 Ω et sa tension vaut 9 V.",
+          "I = U ÷ R = 9 ÷ 3 = 3 A.",
+          "L’intensité du courant vaut 3 A."
+        ]
+      },
+      {
+        "statement": "U=5 V, R=10 Ω. I en A ?",
+        "answer": "0.5",
+        "source_correction": "I=U/R=0.5 A.",
+        "hint": "Isole I dans U = R × I : divise la tension aux bornes du conducteur par sa résistance.",
+        "steps": [
+          "Le conducteur a pour résistance 10 Ω et sa tension vaut 5 V.",
+          "I = U ÷ R = 5 ÷ 10 = 0,5 A.",
+          "L’intensité du courant vaut 0,5 A."
+        ]
+      },
+      {
+        "statement": "U=24 V, R=12 Ω. I en A ?",
+        "answer": "2",
+        "source_correction": "I=U/R=2 A.",
+        "hint": "Isole I dans U = R × I : divise la tension aux bornes du conducteur par sa résistance.",
+        "steps": [
+          "Le conducteur a pour résistance 12 Ω et sa tension vaut 24 V.",
+          "I = U ÷ R = 24 ÷ 12 = 2 A.",
+          "L’intensité du courant vaut 2 A."
+        ]
+      },
+      {
+        "statement": "Résistance en :",
+        "answer": "ohms",
+        "source_correction": "Ω.",
+        "hint": "Dans U = R × I, R représente la résistance ; ne confonds pas son unité avec celle de U ou de P.",
+        "steps": [
+          "La grandeur demandée est la résistance électrique R, pas la tension U.",
+          "Son unité est l’ohm, de symbole Ω. Le volt et le watt servent à mesurer d’autres grandeurs."
+        ]
+      },
+      {
+        "statement": "Loi d'Ohm :",
+        "answer": "U=R×I",
+        "source_correction": "Relation pour conducteur ohmique.",
+        "hint": "Loi d’Ohm : la tension est proportionnelle à l’intensité, et la résistance est le coefficient de proportionnalité.",
+        "steps": [
+          "La loi relie la tension U, l’intensité I et la résistance R d’un conducteur ohmique.",
+          "On multiplie l’intensité par la résistance : U = R × I. Les autres expressions ne traduisent pas cette relation."
+        ]
+      },
+      {
+        "statement": "U=12 V, I=2 A. P en W ?",
+        "answer": "24",
+        "source_correction": "P=U×I=24 W.",
+        "hint": "P = U × I. Avec U en V et I en A, le résultat est en W.",
+        "steps": [
+          "La tension vaut 12 V et le courant a une intensité de 2 A.",
+          "P = 12 × 2 = 24 W.",
+          "La puissance calculée dans l’exercice est de 24 W."
+        ]
+      },
+      {
+        "statement": "U=230 V, I=2 A. P en W ?",
+        "answer": "460",
+        "source_correction": "P=460 W.",
+        "hint": "P = U × I. Avec U en V et I en A, le résultat est en W.",
+        "steps": [
+          "La tension vaut 230 V et le courant a une intensité de 2 A.",
+          "P = 230 × 2 = 460 W.",
+          "La puissance calculée dans l’exercice est de 460 W."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Vérifier la proportionnalité des mesures",
+        "statement": "I (mA) : 0 ; 20 ; 40. U (V) : 0 ; 1,8 ; 3,6. Si ces mesures conviennent à un conducteur ohmique, quelle résistance indiquent-elles ? Saisis le nombre seul, en Ω.",
+        "answer": "90",
+        "difficulty": 2,
+        "options": [],
+        "hint": "Pour deux points non nuls, compare les résultats de R = U ÷ I après la conversion en A.",
+        "steps": [
+          "20 mA = 0,020 A et 40 mA = 0,040 A.",
+          "1,8 ÷ 0,020 = 90 Ω et 3,6 ÷ 0,040 = 90 Ω.",
+          "Le même rapport et le point (0 ; 0) sont compatibles avec une résistance constante de 90 Ω."
+        ]
+      },
+      {
+        "title": "Enchaîner loi d’Ohm et puissance",
+        "statement": "Une résistance de 120 Ω est parcourue en courant continu par 50 mA. Quelle puissance électrique reçoit-elle ? Saisis le nombre seul, en W.",
+        "answer": "0.3",
+        "difficulty": 3,
+        "options": [],
+        "hint": "Convertis I en ampères, trouve U avec U = R × I, puis applique P = U × I.",
+        "steps": [
+          "50 mA = 0,050 A.",
+          "Avec la loi d’Ohm, U = 120 × 0,050 = 6 V.",
+          "P = 6 × 0,050 = 0,30 W."
+        ]
+      },
+      {
+        "title": "Passer de la puissance à l’énergie",
+        "statement": "Une petite lampe fonctionne sous 12 V en courant continu et consomme un courant de 0,50 A. Elle reste allumée 15 min. Quelle énergie reçoit-elle ? Saisis le nombre seul, en Wh.",
+        "answer": "1.5",
+        "difficulty": 3,
+        "options": [],
+        "hint": "Calcule P = U × I, puis E = P × t avec t en heures pour obtenir des Wh.",
+        "steps": [
+          "P = 12 × 0,50 = 6 W.",
+          "15 min = 15 ÷ 60 = 0,25 h.",
+          "E = 6 × 0,25 = 1,5 Wh."
+        ]
+      }
+    ]
+  }
+]

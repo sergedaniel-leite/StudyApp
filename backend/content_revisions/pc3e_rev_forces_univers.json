@@ -1,0 +1,506 @@
+[
+  {
+    "id": 22,
+    "title": "Forces, poids et gravitation",
+    "lessons": [
+      {
+        "source_title": "Force",
+        "source_sha": "e0a9a2598de24b3634cd54cfd7f3583aeadc08de303254a056b1d70a61a410f2",
+        "title": "Force",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Commence par nommer le système étudié : par exemple, le chariot seul. Puis décris les actions qui s’exercent sur lui sous la forme « qui agit sur quoi ? ». La corde tire le chariot par contact ; la Terre l’attire à distance."
+          },
+          {
+            "type": "paragraph",
+            "content": "Une force est une façon de modéliser une action mécanique. Une action peut modifier un mouvement ou déformer un objet. Pour tracer la force, place le départ de la flèche au point d’application."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Point d’application : endroit où commence la flèche, par exemple le point d’attache de la corde.",
+              "Direction : droite horizontale, verticale ou oblique suivie par la flèche.",
+              "Sens : le côté vers lequel la pointe est orientée.",
+              "Valeur : intensité en newtons (N), lisible au dynamomètre. La longueur de la flèche suit une échelle."
+            ]
+          },
+          {
+            "type": "formula",
+            "content": "L_{\\text{flèche}}=\\frac{F}{\\text{valeur représentée par 1 cm}}"
+          },
+          {
+            "type": "example",
+            "content": "Un élastique tire un chariot vers la gauche avec une force de 9 N. À l’échelle de 1 cm pour 3 N : \\[L=9\\div3=3\\ \\text{cm}\\] Trace une flèche horizontale de 3 cm, qui part du point d’attache et pointe vers la gauche."
+          }
+        ]
+      },
+      {
+        "source_title": "Poids",
+        "source_sha": "185a12997a11699c2b77e9818ad18a9beb65f43c48a7083b5bf8d3eddadf9fec",
+        "title": "Poids",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "La masse mesure la quantité de matière et s’exprime en kilogrammes (kg). Le poids est la force d’attraction exercée par un astre : il s’exprime en newtons (N). Au voisinage de la Terre, la flèche du poids part du centre de gravité de l’objet et pointe vers le centre de la Terre, selon la verticale locale."
+          },
+          {
+            "type": "formula",
+            "content": "P=m\\times g,\\qquad m=\\frac{P}{g}"
+          },
+          {
+            "type": "paragraph",
+            "content": "g dépend de l’astre et du lieu. Près de la surface de la Terre, g vaut environ 9,8 N/kg (ou 10 N/kg si l’énoncé le précise). Près de la surface de la Lune, g vaut environ 1,6 N/kg. On mesure la masse avec une balance, le poids avec un dynamomètre."
+          },
+          {
+            "type": "example",
+            "content": "Une boîte de masse 750 g conserve sur la Lune la même masse : \\[750\\ \\text{g}=0{,}750\\ \\text{kg}\\] Sur Terre : \\[P=0{,}750\\times9{,}8=7{,}35\\ \\text{N}\\] Sur la Lune : \\[P=0{,}750\\times1{,}6=1{,}2\\ \\text{N}\\] La boîte n’a pas perdu de matière : seule l’intensité de la pesanteur a changé."
+          },
+          {
+            "type": "paragraph",
+            "content": "Plus généralement, deux corps massifs s’attirent. Les forces ont la même valeur et des sens opposés le long de la droite des centres, mais ne s’exercent pas sur le même corps. Si la relation est donnée, on utilise les masses en kg, la distance entre les centres en m et la constante G en N·m²/kg²."
+          },
+          {
+            "type": "formula",
+            "content": "F=G\\,\\frac{m_A\\,m_B}{d^2}"
+          },
+          {
+            "type": "example",
+            "content": "À masses fixes, si la distance entre les centres double, le dénominateur est multiplié par \\(2^2=4\\). L’attraction est donc divisée par 4, et non par 2."
+          }
+        ]
+      },
+      {
+        "source_title": "Équilibre",
+        "source_sha": "4d4f9ea8e57a8b88a1381ee5c8f8330c1ed7fb948f6ff807f99fde7cb3390295",
+        "title": "Équilibre",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Un objet au repos peut subir plusieurs forces non nulles. Pour faire son bilan, ne garde que les forces exercées sur cet objet. Par exemple, sur une caisse immobile : la Terre tire vers le bas et la table pousse vers le haut."
+          },
+          {
+            "type": "paragraph",
+            "content": "Si seules deux forces agissent sur un objet immobile, elles ont la même droite d’action et la même valeur, mais des sens opposés. Les deux forces d’une interaction réciproque ne s’annulent pas dans ce bilan : elles agissent sur des objets différents."
+          },
+          {
+            "type": "formula",
+            "content": "R=P\\quad\\text{(deux forces verticales à l’équilibre)}"
+          },
+          {
+            "type": "example",
+            "content": "Une caisse de 1,5 kg repose sur une table horizontale ; prends \\(g=10\\ \\text{N/kg}\\). \\[P=1{,}5\\times10=15\\ \\text{N}\\] La table exerce une force de 15 N vers le haut : elle compense le poids qui pointe vers le bas. À l’échelle de 1 cm pour 5 N, les deux flèches mesurent \\(15\\div5=3\\) cm."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "statement": "Unité d'une force ?",
+        "answer": "newton",
+        "source_correction": "N.",
+        "hint": "Repère ce que l’on mesure : une force, une énergie ou une puissance. Seule la force est mesurée par un dynamomètre.",
+        "steps": [
+          "Identifier la grandeur : on cherche l’unité d’une force, comme celle d’une corde sur un objet.",
+          "Choisir le newton (N). Le joule sert à mesurer une énergie et le watt une puissance."
+        ]
+      },
+      {
+        "statement": "Une force se représente par :",
+        "answer": "un vecteur",
+        "source_correction": "Direction, sens, valeur.",
+        "hint": "La représentation doit préciser le point où l’action s’exerce, sa droite d’action, son orientation et son intensité.",
+        "steps": [
+          "Placer le départ de la flèche au point d’application de la force.",
+          "Orienter la flèche selon la direction et le sens de l’action ; sa longueur représente la valeur.",
+          "Une telle flèche est un vecteur."
+        ]
+      },
+      {
+        "statement": "Le poids est dirigé :",
+        "answer": "vers le centre de la Terre",
+        "source_correction": "Direction verticale locale.",
+        "hint": "La pesanteur correspond à une attraction. Quelle est la source de l’attraction exercée sur l’objet ?",
+        "steps": [
+          "Identifier l’objet étudié et la Terre, qui l’attire à distance.",
+          "La direction est la verticale locale et le sens est vers le centre de la Terre. « Vers le bas » se comprend par rapport à ce centre."
+        ]
+      },
+      {
+        "statement": "g≈10 N/kg. Poids de 2 kg ?",
+        "answer": "20",
+        "source_correction": "P=m×g=20 N.",
+        "hint": "Pour obtenir le poids en N, utilise \\(P=m\\times g\\), avec la masse en kg.",
+        "steps": [
+          "Relever les données : \\(m=2\\ \\text{kg}\\) et \\(g\\approx10\\ \\text{N/kg}\\).",
+          "Calculer : \\(P\\approx2\\times 10=20\\ \\text{N}\\)."
+        ]
+      },
+      {
+        "statement": "g≈10 N/kg. Poids de 5 kg ?",
+        "answer": "50",
+        "source_correction": "P=50 N.",
+        "hint": "Relie la masse au poids avec \\(P=m\\times g\\) ; ici la masse est déjà en kilogrammes.",
+        "steps": [
+          "Relever la masse 5 kg et la valeur approchée de \\(g=10\\ \\text{N/kg}\\).",
+          "Multiplier : \\(P\\approx5\\times10=50\\ \\text{N}\\)."
+        ]
+      },
+      {
+        "statement": "Poids 80 N, g≈10 N/kg. Masse ?",
+        "answer": "8",
+        "source_correction": "m=P/g=8 kg.",
+        "hint": "Tu connais le poids et \\(g\\). Isole la masse dans la relation \\(P=m\\times g\\).",
+        "steps": [
+          "Isoler la masse : \\(m=P/g\\).",
+          "Appliquer la relation : \\(m\\approx80/10=8\\ \\text{kg}\\). Vérifier que \\(8\\times10=80\\)."
+        ]
+      },
+      {
+        "statement": "Masse en :",
+        "answer": "kg",
+        "source_correction": "La masse s'exprime en kilogrammes.",
+        "hint": "Repère l’unité indiquée par une balance. Une masse n’est pas une force.",
+        "steps": [
+          "Identifier la masse : elle se mesure avec une balance.",
+          "Le kilogramme (kg) est son unité. Le newton (N) est l’unité du poids et le watt (W) celle de la puissance."
+        ]
+      },
+      {
+        "statement": "La gravitation est :",
+        "answer": "attractive",
+        "source_correction": "Les masses s'attirent.",
+        "hint": "Imagine les deux flèches le long de la droite reliant les corps : elles partent de deux corps différents.",
+        "steps": [
+          "Deux corps massifs exercent l’un sur l’autre une force gravitationnelle.",
+          "Chaque force est orientée vers le corps qui l’exerce : la gravitation est une attraction."
+        ]
+      },
+      {
+        "statement": "Force d'une table sur un livre :",
+        "answer": "contact",
+        "source_correction": "Il y a contact.",
+        "hint": "Pour distinguer les deux types d’action, regarde si la table et le livre se touchent.",
+        "steps": [
+          "Le livre et la table sont en contact.",
+          "La table pousse le livre vers le haut au niveau du contact : c’est une force de contact. Quelle que soit cette force, le poids est dû à une autre action, celle de la Terre."
+        ]
+      },
+      {
+        "statement": "Poids :",
+        "answer": "action à distance",
+        "source_correction": "Attraction gravitationnelle.",
+        "hint": "Repère l’objet qui exerce le poids et demande-toi si le poids disparaît quand l’objet ne touche plus le sol.",
+        "steps": [
+          "Le poids est dû à l’attraction de la Terre sur l’objet.",
+          "La Terre continue d’attirer un objet en chute libre, qui ne touche pas le sol : c’est une action à distance."
+        ]
+      },
+      {
+        "statement": "Objet immobile : plusieurs forces peuvent :",
+        "answer": "se compenser",
+        "source_correction": "Résultante nulle.",
+        "hint": "Fais le bilan des forces sur le même objet ; une flèche vers le haut peut compenser une flèche vers le bas.",
+        "steps": [
+          "Sur un livre posé, le poids agit vers le bas et la table pousse vers le haut.",
+          "Ces forces peuvent avoir la même direction et la même valeur mais des sens opposés. Elles se compensent.",
+          "Un objet au repos ne subit donc pas forcément des forces toutes nulles."
+        ]
+      },
+      {
+        "statement": "Appareil pour mesurer force ?",
+        "answer": "dynamomètre",
+        "source_correction": "Mesure en newtons.",
+        "hint": "Une force se mesure en newtons. Cherche l’appareil gradué dans cette unité, pas en volts ni en secondes.",
+        "steps": [
+          "Le dynamomètre indique la force appliquée en newtons.",
+          "Le voltmètre mesure une tension et le chronomètre mesure une durée."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Comparer le poids d’un objet sur deux astres",
+        "statement": "Une sonde de 350 g est posée sur Terre puis sur la Lune. Sur la Lune, g vaut 1,6 N/kg. Quel est son poids sur la Lune ? Saisis uniquement le nombre en N.",
+        "answer": "0,56",
+        "hint": "Convertis d’abord les grammes en kilogrammes, puis applique \\(P=m\\times g\\) avec le \\(g\\) du lieu.",
+        "steps": [
+          "Convertir : \\(350\\ \\text{g}=0{,}350\\ \\text{kg}\\).",
+          "Utiliser la pesanteur lunaire : \\(P=0{,}350\\times1{,}6=0{,}56\\ \\text{N}\\).",
+          "La masse vaut toujours 350 g ; le poids change parce que la pesanteur change."
+        ],
+        "options": [],
+        "difficulty": 2
+      },
+      {
+        "title": "Lire les forces sur une caisse",
+        "statement": "Une caisse immobile sur une table subit un poids de 12 N et une force de la table. À l’échelle de 1 cm pour 3 N, quelle flèche représente la force de la table ?",
+        "answer": "4 cm vers le haut",
+        "hint": "Si les deux forces se compensent, elles ont des valeurs égales et des sens opposés. Divise la valeur par les N représentés par 1 cm.",
+        "steps": [
+          "La table compense le poids : sa force vaut \\(12\\ \\text{N}\\) et pointe vers le haut.",
+          "À cette échelle, sa flèche mesure \\(12\\div3=4\\) cm."
+        ],
+        "options": [
+          "4 cm vers le haut",
+          "4 cm vers le bas",
+          "12 cm vers le haut",
+          "0 cm, la caisse est immobile"
+        ],
+        "difficulty": 2
+      },
+      {
+        "title": "Comprendre l’effet de la distance",
+        "statement": "Deux masses s’attirent avec une force de 36 N dans un modèle. On triple la distance entre leurs centres et on garde leurs masses. On donne F = G × m₁ × m₂ ÷ d². Calcule la nouvelle force, en N. Saisis uniquement le nombre.",
+        "answer": "4",
+        "hint": "Dans \\(F=G\\,m_1m_2/d^2\\), seul \\(d\\) change : il faut mettre au carré le facteur de distance.",
+        "steps": [
+          "La distance est multipliée par 3, donc \\(d^2\\) est multiplié par \\(3^2=9\\).",
+          "Le numérateur ne change pas. Calculer \\(36\\div9=4\\ \\text{N}\\)."
+        ],
+        "options": [],
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Univers, gravitation et ordres de grandeur",
+    "lessons": [
+      {
+        "source_title": "Système solaire",
+        "source_sha": "2d57d13dfb29170f47f384f1be107201eba79388136f7976c76f68e016c9f759",
+        "title": "Système solaire",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Le Soleil est une étoile : il émet sa propre lumière. La Terre et les sept autres planètes se déplacent autour du Soleil. La Terre réfléchit la lumière du Soleil, comme la Lune. Une galaxie, comme la Voie lactée, contient un très grand nombre d’étoiles ; le Système solaire n’en occupe qu’une petite partie."
+          },
+          {
+            "type": "paragraph",
+            "content": "La gravitation est une interaction attractive à distance. Elle dévie le mouvement des planètes vers le Soleil. La flèche de la force pointe vers le Soleil ; elle ne pointe pas dans la direction du mouvement instantané."
+          },
+          {
+            "type": "formula",
+            "content": "t=\\frac{d}{v}"
+          },
+          {
+            "type": "example",
+            "content": "La Terre est à environ \\(1{,}5\\times10^8\\) km du Soleil et la lumière se propage à environ \\(3{,}0\\times10^5\\) km/s dans le vide. Le temps de trajet vaut \\[t=\\frac{1{,}5\\times10^8}{3{,}0\\times10^5}=5{,}0\\times10^2\\ \\text{s}\\] Soit 500 s : 8 min et 20 s."
+          }
+        ]
+      },
+      {
+        "source_title": "Terre et Lune",
+        "source_sha": "5bc963ae92aab605f4f9f7b89c25b3a0319abda1914f29bc00ce09f5bea087aa",
+        "title": "Terre et Lune",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Rotation : un astre tourne sur lui-même. Pour la Terre, un tour dure environ 24 h.",
+              "Révolution : un astre fait un tour autour d’un autre. La Terre fait le tour du Soleil en environ un an ; la Lune tourne autour de la Terre."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": "La Lune ne produit pas la lumière que nous voyons : elle réfléchit celle du Soleil. En dehors d’une éclipse, une moitié de la Lune est éclairée. Selon sa position, nous voyons une partie plus ou moins grande de cette moitié : ce sont les phases."
+          },
+          {
+            "type": "paragraph",
+            "content": "En nouvelle Lune, le côté visible est presque sombre. En pleine Lune, il est presque entièrement éclairé. Une éclipse solaire se produit seulement quand la Lune passe assez précisément devant le Soleil pour que son ombre touche la Terre. L’orbite lunaire étant inclinée, il n’y a pas d’éclipse à chaque nouvelle Lune. Pour une éclipse lunaire, c’est la Lune qui passe dans l’ombre de la Terre."
+          },
+          {
+            "type": "example",
+            "content": "En 36 h, la Terre tourne sur elle-même environ \\[36\\div24=1{,}5\\ \\text{tour}\\] Pendant ces 36 h, elle ne réalise qu’une petite fraction de sa révolution annuelle autour du Soleil."
+          }
+        ]
+      },
+      {
+        "source_title": "Distances",
+        "source_sha": "9602eaef822a9466e4d9dd104fcc24edbb39bc222b6e2dc98104617d12212401",
+        "title": "Distances",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Pour comparer des distances, utilise d’abord la même unité. En écriture scientifique, on écrit une distance sous la forme \\(a\\times 10^n\\), avec \\(1\\leq a<10\\). Les puissances de dix aident à voir quels nombres sont des millions de fois plus grands que d’autres."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Distance Terre–Lune : environ 3,84 × 10⁵ km.",
+              "Distance moyenne Terre–Soleil : environ 1,50 × 10⁸ km.",
+              "Une année-lumière : environ 9,46 × 10¹² km. C’est une distance, pas une durée."
+            ]
+          },
+          {
+            "type": "formula",
+            "content": "d=v\\times t"
+          },
+          {
+            "type": "paragraph",
+            "content": "Dans le vide, une année-lumière est la distance que la lumière parcourt en un an. Pour calculer cette distance à partir de la vitesse en km/s, exprime l’année en secondes. Observer un objet lointain, c’est le voir tel qu’il était lorsque la lumière est partie."
+          },
+          {
+            "type": "example",
+            "content": "Un signal lumineux fait le trajet Terre–Lune en environ \\[t=\\frac{384\\,000}{300\\,000}=1{,}28\\ \\text{s}\\] Pour un aller-retour, il met environ \\[2\\times1{,}28=2{,}56\\ \\text{s}\\] Cela correspond au trajet de la lumière, pas au temps de trajet d’un véhicule."
+          },
+          {
+            "type": "paragraph",
+            "content": "Pour dire « combien de fois plus loin », calcule un quotient. Par exemple, 1,50 × 10⁸ ÷ (3,84 × 10⁵) vaut environ 391 : le Soleil est environ 390 fois plus loin de la Terre que la Lune."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "statement": "Étoile du Système solaire ?",
+        "answer": "Soleil",
+        "source_correction": "Le Soleil.",
+        "hint": "Une étoile émet sa propre lumière. Une planète et un satellite la réfléchissent.",
+        "steps": [
+          "Identifier l’objet qui produit la lumière du Système solaire : le Soleil.",
+          "La Terre est une planète et la Lune un satellite naturel ; ni l’une ni l’autre n’est une étoile."
+        ]
+      },
+      {
+        "statement": "Satellite naturel de la Terre ?",
+        "answer": "Lune",
+        "source_correction": "La Lune.",
+        "hint": "Cherche un objet naturel qui tourne autour de la Terre, pas une planète qui tourne autour du Soleil.",
+        "steps": [
+          "Repérer l’orbite demandée : autour de la Terre.",
+          "La Lune suit cette orbite : c’est le satellite naturel de la Terre. Mars et Vénus sont des planètes du Système solaire."
+        ]
+      },
+      {
+        "statement": "Planète rouge ?",
+        "answer": "Mars",
+        "source_correction": "Mars.",
+        "hint": "Ne confonds pas les indices : la planète rouge n’est ni la planète proche du Soleil parmi ces choix, ni une géante lointaine.",
+        "steps": [
+          "La teinte de la planète rouge vient surtout des oxydes de fer présents à sa surface.",
+          "Cette planète se nomme Mars."
+        ]
+      },
+      {
+        "statement": "Une année-lumière mesure :",
+        "answer": "une distance",
+        "source_correction": "Distance parcourue par la lumière en un an.",
+        "hint": "Pour un rayon lumineux, \\(d=v\\times t\\). Réfléchis à la grandeur obtenue après avoir multiplié une vitesse par une durée.",
+        "steps": [
+          "Fixer la durée à un an et considérer un rayon lumineux dans le vide.",
+          "La quantité obtenue, vitesse multipliée par durée, est la distance qu’il parcourt. Une année-lumière n’est donc pas une unité de temps."
+        ]
+      },
+      {
+        "statement": "Les planètes orbitent grâce surtout à :",
+        "answer": "gravitation",
+        "source_correction": "Interaction attractive.",
+        "hint": "Une force à distance, pointant vers le Soleil, dévie le mouvement des planètes sans contact.",
+        "steps": [
+          "Le Soleil attire les planètes par gravitation.",
+          "Cette force change la direction du mouvement ; elle explique que les planètes restent en orbite au lieu d’avancer en ligne droite."
+        ]
+      },
+      {
+        "statement": "Rotation terrestre environ :",
+        "answer": "24 h",
+        "source_correction": "Un jour.",
+        "hint": "Rotation = tour sur soi-même, à distinguer du tour autour du Soleil.",
+        "steps": [
+          "Pour cette question, considère l’axe de la Terre, pas son orbite.",
+          "La Terre fait environ un tour sur elle-même en 24 h."
+        ]
+      },
+      {
+        "statement": "Révolution autour du Soleil environ :",
+        "answer": "1 an",
+        "source_correction": "Une année.",
+        "hint": "Révolution = un tour complet sur une orbite. Ne confonds pas avec la rotation quotidienne.",
+        "steps": [
+          "Le trajet demandé est celui de la Terre autour du Soleil.",
+          "La Terre effectue ce tour en environ un an, pas en 24 h."
+        ]
+      },
+      {
+        "statement": "Phases de la Lune dues à :",
+        "answer": "positions relatives Soleil-Terre-Lune",
+        "source_correction": "Portion éclairée visible.",
+        "hint": "Le Soleil éclaire en principe une moitié de la Lune. Est-ce cette moitié qui disparaît, ou la portion que tu peux en voir qui change ?",
+        "steps": [
+          "La lumière du Soleil éclaire une moitié de la Lune.",
+          "La Lune change de place au fil de son orbite : depuis la Terre, on voit plus ou moins de la moitié éclairée.",
+          "Les phases dépendent des positions du Soleil, de la Terre et de la Lune. Une ombre de la Terre sur la Lune correspond en revanche à une éclipse lunaire."
+        ]
+      },
+      {
+        "statement": "Entre Terre et Soleil lors d'une éclipse solaire :",
+        "answer": "Lune",
+        "source_correction": "La Lune masque le Soleil.",
+        "hint": "Dans une éclipse solaire, un astre doit passer devant le Soleil lorsqu’on le regarde depuis la Terre.",
+        "steps": [
+          "On regarde depuis la Terre : l’astre doit être entre l’observateur et le Soleil.",
+          "C’est la Lune qui peut masquer le disque solaire et projeter son ombre sur une partie de la Terre."
+        ]
+      },
+      {
+        "statement": "Le Système solaire appartient à :",
+        "answer": "Voie lactée",
+        "source_correction": "Notre galaxie.",
+        "hint": "Une galaxie regroupe énormément d’étoiles. Le Soleil est une étoile de notre galaxie, pas le nom de celle-ci.",
+        "steps": [
+          "Le Système solaire est une petite région autour du Soleil.",
+          "Notre galaxie s’appelle la Voie lactée. La Grande Ourse est une constellation, pas une galaxie."
+        ]
+      },
+      {
+        "statement": "Unité adaptée aux distances stellaires :",
+        "answer": "année-lumière",
+        "source_correction": "Distance très grande.",
+        "hint": "Parmi les unités proposées, distingue celles de longueur et celle de volume, puis choisis celle adaptée à des distances immenses.",
+        "steps": [
+          "Un litre mesure un volume ; le millimètre, trop petit ici, mesure une longueur.",
+          "Pour des distances entre étoiles, l’année-lumière est plus pratique : elle vaut environ 9,46 × 10¹² km."
+        ]
+      },
+      {
+        "statement": "Un modèle scientifique sert à :",
+        "answer": "représenter et expliquer certains aspects",
+        "source_correction": "Il est confronté aux observations.",
+        "hint": "Un modèle retient certains aspects de la réalité. Qu’est-ce qui permet de tester s’il marche ?",
+        "steps": [
+          "Un modèle permet de représenter et d’expliquer des aspects choisis d’un phénomène.",
+          "On confronte ses prédictions aux observations. Il ne rend pas les observations inutiles et peut être corrigé."
+        ]
+      }
+    ],
+    "new_exercises": [
+      {
+        "title": "Calculer le temps de trajet d’un signal",
+        "statement": "Un signal lumineux parcourt 900 000 km dans le vide. Sa vitesse vaut 300 000 km/s. Combien de secondes dure le trajet aller ? Saisis uniquement le nombre.",
+        "answer": "3",
+        "hint": "Utilise \\(t=d/v\\). Une distance en km et une vitesse en km/s donnent un temps en secondes.",
+        "steps": [
+          "Relever \\(d=900\\,000\\ \\text{km}\\) et \\(v=300\\,000\\ \\text{km/s}\\).",
+          "Calculer : \\(t=900\\,000\\div300\\,000=3\\ \\text{s}\\)."
+        ],
+        "options": [],
+        "difficulty": 2
+      },
+      {
+        "title": "Comparer deux distances en notation scientifique",
+        "statement": "Deux objets sont éloignés de la Terre de 2 × 10⁶ km et de 8 × 10⁸ km. Combien de fois le second est-il plus éloigné que le premier ? Saisis uniquement le nombre.",
+        "answer": "400",
+        "hint": "Pour comparer « combien de fois », divise la plus grande distance par la plus petite. Les unités se simplifient.",
+        "steps": [
+          "Poser le quotient \\(\\frac{8\\times10^8}{2\\times10^6}\\).",
+          "Diviser les coefficients et soustraire les exposants : \\(4\\times10^{8-6}=4\\times10^2\\).",
+          "Le second objet est 400 fois plus éloigné."
+        ],
+        "options": [],
+        "difficulty": 3
+      }
+    ]
+  }
+]
