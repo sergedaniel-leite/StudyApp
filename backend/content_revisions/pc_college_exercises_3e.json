@@ -1,0 +1,70 @@
+[
+  {
+    "level": "3e",
+    "chapter": "Atomes, ions et molécules",
+    "exercises": [
+      {
+        "title": "Comparer deux noyaux de lithium",
+        "statement": "Le lithium 6 et le lithium 7 ont le même numéro atomique : 3. Combien de neutrons de plus possède le noyau du lithium 7 ?",
+        "answer": "1",
+        "hint": "Dans chaque noyau, \\(N=A-Z\\).",
+        "steps": [
+          "Le lithium 6 a \\(6-3=3\\) neutrons.",
+          "Le lithium 7 a \\(7-3=4\\) neutrons.",
+          "La différence est \\(4-3=1\\) neutron. Le nombre de protons, lui, reste identique."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "3e",
+    "chapter": "Acides, bases et pH",
+    "exercises": [
+      {
+        "title": "Identifier la charge de l’ion fer",
+        "statement": "Deux tests sont réalisés sur des échantillons de la même solution. On observe un précipité brun-orangé avec des ions hydroxyde et un précipité blanc avec du nitrate d’argent. Combien de charges élémentaires positives porte l’ion fer identifié ?",
+        "answer": "3",
+        "hint": "Associe chaque couple « réactif et observation » au test de la fiche. Une couleur seule ne suffit pas.",
+        "steps": [
+          "Le précipité brun-orangé obtenu avec les ions hydroxyde indique des ions fer(III).",
+          "Le précipité blanc indique des ions chlorure ; c’est le premier test qui permet d’identifier l’ion fer.",
+          "L’ion fer(III) s’écrit Fe³⁺ : il porte trois charges élémentaires positives."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "3e",
+    "chapter": "Énergie, puissance et conversions",
+    "exercises": [
+      {
+        "title": "Suivre l’énergie mécanique du chariot",
+        "statement": "Un chariot a initialement 72 J d’énergie potentielle et 8 J d’énergie cinétique. Plus bas, ses énergies potentielle et cinétique valent respectivement 25 J et 37 J. Combien de joules d’énergie mécanique a-t-il perdus entre les deux positions ?",
+        "answer": "18",
+        "hint": "Calcule \\(E_m=E_c+E_p\\) pour chaque position, puis compare les sommes.",
+        "steps": [
+          "Au départ, \\(E_{m,1}=72+8=80\\ \\mathrm{J}\\).",
+          "Plus bas, \\(E_{m,2}=25+37=62\\ \\mathrm{J}\\).",
+          "La diminution vaut \\(80-62=18\\ \\mathrm{J}\\). La hausse de l’énergie cinétique n’empêche pas l’énergie mécanique totale de baisser."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "3e",
+    "chapter": "Loi d’Ohm et puissance électrique",
+    "exercises": [
+      {
+        "title": "Comparer deux consommations",
+        "statement": "Une petite plaque de 800 W chauffe 45 min. Une seconde plaque de 1 200 W consomme autant d’énergie, à puissance constante. Combien de minutes la seconde plaque chauffe-t-elle ?",
+        "answer": "30",
+        "hint": "Puisque \\(E_1=E_2\\), tu peux écrire \\(P_1t_1=P_2t_2\\) et garder les mêmes unités des deux côtés.",
+        "steps": [
+          "En kilowatts et heures, la première consomme \\(0{,}8\\times0{,}75=0{,}60\\ \\mathrm{kWh}\\).",
+          "La seconde chauffe pendant \\(0{,}60/1{,}2=0{,}50\\ \\mathrm{h}\\).",
+          "Une demi-heure représente \\(0{,}50\\times60=30\\ \\mathrm{min}\\)."
+        ]
+      }
+    ]
+  }
+]

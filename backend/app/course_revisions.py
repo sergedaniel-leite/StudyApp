@@ -8,6 +8,7 @@ from hashlib import sha256
 
 from .atomes_3e_revision import revised_atomes_lessons
 from .physique_chimie_3e import revised_pc3e_lessons
+from .physique_chimie_college_revision import revise_college_lessons
 from .physique_chimie_lycee_revision import revised_pc_lycee_lessons
 from .probability_course_revision import probability_course_revision
 from .transformation_revision import revised_transformation_lessons
@@ -65,7 +66,8 @@ def course_lessons(chapter, subject_slug: str, lessons) -> list[dict]:
     for revision_for in (probability_course_revision, revised_transformation_lessons, revised_pc3e_lessons, revised_atomes_lessons, revised_pc_lycee_lessons):
         revision = revision_for(chapter, subject_slug, original)
         if revision is not None:
-            return revision
+            return revise_college_lessons(chapter, subject_slug, revision)
+    original = revise_college_lessons(chapter, subject_slug, original)
     if (chapter.level, subject_slug, chapter.title) != ("3e", "mathematiques", "Théorème de Thalès"):
         return original
     by_title = {row["title"]: row for row in original}

@@ -1,0 +1,586 @@
+[
+  {
+    "level": "5e",
+    "chapter": "Séparer les mélanges",
+    "lesson": "Comprendre : Séparer les mélanges",
+    "source_sha": [
+      "7a0ebdd2a4c1b9b619292320ee254812ab724e7738fbfd335f64a43994b59611"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour séparer un mélange, demande-toi d’abord ce que tu veux récupérer et sous quelle forme se trouve ce constituant. Un solide en suspension peut être retenu par un filtre. Un solide dissous traverse un filtre ordinaire avec l’eau."
+      },
+      {
+        "type": "example",
+        "content": "Une eau contient du sable et du sel dissous. Verse-la à travers un papier filtre : le sable reste dans le filtre et l’eau salée passe. Le liquide recueilli sous le filtre s’appelle le filtrat. Il peut être limpide tout en contenant du sel."
+      },
+      {
+        "type": "paragraph",
+        "content": "Une filtration enlève certaines particules ; elle ne permet pas de déclarer une eau potable."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Séparer les mélanges",
+    "lesson": "Décantation",
+    "source_sha": [
+      "415880ff69a33189fe17662d828e624a27628f5edb29c0e7587733d16f8a6b2e"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La décantation consiste à laisser un mélange hétérogène au repos. Un solide qui se dépose peut rester au fond pendant qu’on verse doucement le liquide au-dessus. Avec deux liquides qui ne se mélangent pas, on attend qu’ils forment deux couches."
+      },
+      {
+        "type": "example",
+        "content": "L’huile flotte sur l’eau dans une ampoule à décanter. Pour récupérer l’eau, ouvre le robinet du bas lorsque les couches sont bien séparées : l’eau s’écoule d’abord. Referme quand la limite entre les couches arrive au robinet."
+      },
+      {
+        "type": "paragraph",
+        "content": "Si le liquide du dessus contient encore des particules visibles, on peut terminer par une filtration."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Séparer les mélanges",
+    "lesson": "Évaporation",
+    "source_sha": [
+      "b7a5767353304caf5434f9fbce250b0bb74aadddcd2b763fa965fa77d04c6615"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Quand l’eau s’évapore, elle quitte le récipient sous forme de vapeur. Un solide dissous non volatil, comme le sel, reste et peut former des cristaux. L’évaporation simple sert à récupérer le sel, pas l’eau. Pour recueillir aussi l’eau, il faudrait refroidir la vapeur puis recueillir le liquide."
+      },
+      {
+        "type": "example",
+        "content": "Une coupelle reçoit 65 g d’eau salée, dont 5 g de sel. Après évaporation complète sans perte de sel, on récupère 5 g de cristaux. La masse d’eau passée dans l’air vaut 65 − 5 = 60 g."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Comprendre : Masse, volume et masse volumique",
+    "source_sha": [
+      "04c74fd1c90126714ec98f313d9e7ed6925673719d92a4ef32db35f941576f18"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La masse mesure la quantité de matière et se lit sur une balance. Le volume indique la place occupée : pour un liquide, on le lit dans un récipient gradué. Pour obtenir la masse du liquide seul, on tare la balance avec le récipient vide, ou on soustrait la masse du récipient."
+      },
+      {
+        "type": "example",
+        "content": "Un bécher vide pèse 48 g. Une fois rempli jusqu’à la graduation 70 mL, la balance indique 118 g. Le liquide a donc une masse de 118 − 48 = 70 g et un volume de 70 mL. Les deux valeurs sont égales ici, mais les grandeurs sont différentes."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour une lecture précise du volume d’eau dans une éprouvette, place l’œil au niveau du bas du ménisque."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Relation",
+    "source_sha": [
+      "acaa54f6441df2e92b711418d4c5887f45d4d386595c76e34f11add2f107f0f6"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La masse volumique indique la masse d’une unité de volume. Pour un objet solide irrégulier, on peut mesurer le volume d’eau déplacé, à condition de l’immerger totalement sans bulles et sans qu’il absorbe de l’eau."
+      },
+      {
+        "type": "formula",
+        "content": "\\rho=\\frac{m}{V}\\qquad 1\\,\\mathrm{mL}=1\\,\\mathrm{cm^3}"
+      },
+      {
+        "type": "example",
+        "content": "Une bille de 39 g fait monter l’eau de 56 mL à 61 mL. Le volume immergé est la différence, pas la lecture finale.\n\n\\[V=61-56=5\\,\\mathrm{mL}\\]\n\n\\[\\rho=\\frac{39}{5}=7{,}8\\,\\mathrm{g/mL}\\]"
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Comparaison",
+    "source_sha": [
+      "426a87b4e9cffaf5c43c2e62c983d81b150f2144f2253d1cd7acdf411796ac9f"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour comparer deux matériaux, ne te fie pas à la masse seule si leurs volumes diffèrent. Si les échantillons sont homogènes et de même matériau, la masse et le volume augmentent dans les mêmes proportions."
+      },
+      {
+        "type": "example",
+        "content": "Un galet A pèse 52 g pour 20 mL : 52 ÷ 20 = 2,6 g/mL. Un bloc B pèse 85 g pour 50 mL : 85 ÷ 50 = 1,7 g/mL. B est plus massif, mais A a la masse volumique la plus grande."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "L’air et les gaz",
+    "lesson": "Comprendre : L’air et les gaz",
+    "source_sha": [
+      "eb0a62a7f403b93de00cef85476590a3078fd22b4efea34c0a10877470e132f3"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "L’air est un mélange homogène composé surtout de diazote, puis de dioxygène. En ordre de grandeur, l’air sec contient 78 % de diazote et 21 % de dioxygène ; le reste contient d’autres gaz. La quantité de vapeur d’eau varie avec l’humidité."
+      },
+      {
+        "type": "example",
+        "content": "Dans 10 L d’air sec, le dioxygène représente environ 21 % du volume, soit 10 × 0,21 = 2,1 L. Le dioxygène n’est donc pas le gaz majoritaire de l’air."
+      },
+      {
+        "type": "paragraph",
+        "content": "Un verre retourné dans l’eau reste en grande partie rempli d’air : ce gaz occupe déjà l’espace."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "L’air et les gaz",
+    "lesson": "Gaz",
+    "source_sha": [
+      "0b4814f98bba50b79643f103ca03448e2aa473f1d2487870eaadb4147d96bf79"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un gaz s’étend dans tout l’espace disponible. Son volume est celui de l’espace accessible et peut changer. Dans une seringue fermée, diminuer le volume ne retire pas du gaz tant qu’il n’y a pas de fuite."
+      },
+      {
+        "type": "example",
+        "content": "Une seringue bouchée contient de l’air sous 32 mL. On enfonce le piston jusqu’à 20 mL : l’air occupe alors 20 mL, soit 12 mL de moins. Sa masse ne change pas si l’ensemble reste étanche."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "L’air et les gaz",
+    "lesson": "Pression",
+    "source_sha": [
+      "bdf87deb6a2b05da607b97f1883ed3cf6a4a5ae4be2d1f5c07235d4f75792c84"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un gaz exerce une pression sur les parois. En le comprimant à température comparable, la même quantité de gaz occupe un espace plus petit : la pression augmente. L’effet inverse se produit quand on le laisse occuper un volume plus grand, à température comparable."
+      },
+      {
+        "type": "example",
+        "content": "Pousse le piston d’une seringue dont l’embout est ouvert : l’air sort. Si l’embout est bouché, l’air reste enfermé et le piston résiste davantage. Faire l’essai dans les deux cas permet d’isoler le rôle de l’air enfermé."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Transformations physiques et chimiques",
+    "lesson": "Comprendre : Transformations physiques et chimiques",
+    "source_sha": [
+      "536bd0dcf433930ce562d17a1c0bdabf2e44cc7a6df201305a1adaa2613c4b4a"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Lors d’une transformation physique, la matière change d’état ou de répartition, mais les espèces chimiques ne changent pas. Lors d’une transformation chimique, des réactifs sont consommés et des produits apparaissent."
+      },
+      {
+        "type": "example",
+        "content": "Quand de l’eau gèle, l’eau liquide devient de la glace : c’est la même espèce, l’eau. Quand une pomme coupée brunit à l’air, certaines substances réagissent avec le dioxygène et forment d’autres substances : c’est une transformation chimique."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Transformations physiques et chimiques",
+    "lesson": "Exemple physique",
+    "source_sha": [
+      "59d7f223bddc98524d81206de5a3aa6fdc8e054cb7f236f6e49f0c2ceae5fc27"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour juger si une transformation est physique, cherche ce qui reste identique avant et après. Une dissolution n’est pas une fusion : le solide se répartit dans un liquide au lieu de devenir liquide à lui seul."
+      },
+      {
+        "type": "example",
+        "content": "Mélange 6 g de sucre et 94 g d’eau. Le sucre n’est plus visible mais il reste dissous. Sans perte de matière, le mélange pèse 6 + 94 = 100 g. Aucun nouveau produit n’est nécessaire pour expliquer l’observation."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Transformations physiques et chimiques",
+    "lesson": "Indices",
+    "source_sha": [
+      "3a0bb913879ec5733be208d75af7bd7910b0efbfb74b22c36b1e2d76c0a015b3"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Des bulles, un changement de couleur, un dépôt ou une variation de température peuvent servir d’indices. Aucun de ces signes ne suffit à lui seul : il faut comparer l’explication physique à l’explication chimique."
+      },
+      {
+        "type": "example",
+        "content": "Les bulles d’eau qui bout contiennent surtout de la vapeur d’eau : l’eau change d’état. Dans une boisson gazeuse qu’on ouvre, le dioxyde de carbone dissous s’échappe : il était déjà présent. Dans une tablette effervescente qui réagit avec l’eau, une réaction produit du dioxyde de carbone."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Trajectoires et vitesses",
+    "lesson": "Comprendre : Trajectoires et vitesses",
+    "source_sha": [
+      "8096ddb8471132da6a6449e4dbe7feba2779c459165bf715bd451f5d40ebcd49"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La trajectoire est l’ensemble des positions successives d’un objet. Elle décrit le chemin, pas la rapidité. Pour dire ce qui bouge, précise l’objet pris comme référence : le sol, une voiture, un vélo…"
+      },
+      {
+        "type": "example",
+        "content": "Une gourde posée dans le panier d’un vélo est immobile par rapport au vélo. Par rapport au trottoir, elle avance et suit le chemin du vélo. Les deux descriptions sont justes : elles utilisent des références différentes."
+      },
+      {
+        "type": "paragraph",
+        "content": "Une trajectoire en ligne droite est rectiligne ; le bord d’une roue qui tourne décrit un cercle par rapport à son axe."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Trajectoires et vitesses",
+    "lesson": "Relation",
+    "source_sha": [
+      "105c59ac7cf4366f8fcb39833064c212374bb353beaf75f33fbf78bb4a2e4132"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La vitesse moyenne indique la distance parcourue par unité de temps. Elle ne dit pas si l’objet a roulé à la même vitesse à chaque instant."
+      },
+      {
+        "type": "formula",
+        "content": "v_{\\mathrm{moy}}=\\frac{d}{\\Delta t}"
+      },
+      {
+        "type": "example",
+        "content": "Un robot avance de 18 m pendant les 6 premières secondes, puis de 6 m pendant les 6 suivantes. Sa distance totale est 24 m et sa durée totale est 12 s.\n\n\\[v_{\\mathrm{moy}}=\\frac{24}{12}=2\\,\\mathrm{m/s}\\]\n\nPour des prises de vue espacées du même temps, un écart qui diminue entre deux positions signale un ralentissement."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Trajectoires et vitesses",
+    "lesson": "Unités",
+    "source_sha": [
+      "1b266872e8650d581ae7aaf73f755cbae0e57601c5110e23886e3c42b1c37bfc"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Si la distance est en mètres et la durée en secondes, la vitesse sort en m/s. Pour obtenir des km/h, utilise des kilomètres et des heures."
+      },
+      {
+        "type": "example",
+        "content": "Une coureuse parcourt 2,4 km en 12 min. Une heure contient 60 min, donc 12 min = 12 ÷ 60 = 0,20 h.\n\n\\[v_{\\mathrm{moy}}=\\frac{2{,}4}{0{,}20}=12\\,\\mathrm{km/h}\\]\n\nEn divisant directement 2,4 par 12, tu obtiendrais des kilomètres par minute, pas des kilomètres par heure."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Circuits en série et dérivation",
+    "lesson": "Comprendre : Circuits en série et dérivation",
+    "source_sha": [
+      "860eaea5c08962d27c1c1e09d75adc841e94f6788ba76783fafff626fda98f85"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour lire un circuit électrique, pars d’une borne du générateur et suis les fils jusqu’à l’autre borne. Dans un circuit en série, tu n’as qu’une seule boucle. Dans un circuit en dérivation, des nœuds séparent des branches et permettent plusieurs boucles."
+      },
+      {
+        "type": "example",
+        "content": "Deux lampes dessinées l’une au-dessus de l’autre ne sont pas forcément en dérivation. Suis les fils : si le trajet traverse obligatoirement les deux lampes successivement avant de revenir à la pile, elles sont en série."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Circuits en série et dérivation",
+    "lesson": "Série",
+    "source_sha": [
+      "84b3e328d305a5c03451f7b2269e937f3ab2e03615277275f0171277c86f1e44"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un interrupteur ouvert coupe la boucle où il est placé. Dans un circuit en série, il n’existe pas d’autre chemin complet pour le courant."
+      },
+      {
+        "type": "example",
+        "content": "Sur une maquette, une pile, un interrupteur et deux lampes forment une seule boucle. L’interrupteur est fermé mais on retire la première lampe : le support vide ouvre la boucle et la deuxième lampe s’éteint aussi. Aucun courant ne circule dans cette boucle."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Circuits en série et dérivation",
+    "lesson": "Dérivation",
+    "source_sha": [
+      "e68ff768154503f26eaffa78c9180f125867a894f07a95207b1f4c63524a1b2b"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans une dérivation, interrompre une branche ne coupe pas nécessairement les autres boucles. À l’inverse, ouvrir la branche principale interrompt toutes les boucles alimentées par le générateur."
+      },
+      {
+        "type": "example",
+        "content": "Une maquette de maison comporte une lampe de cuisine et une lampe de chambre, chacune dans sa branche. Ouvrir l’interrupteur de la chambre coupe seulement cette branche. Ouvrir l’interrupteur placé sur le fil commun près de la pile éteint les deux."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Mesurer la tension et l’intensité",
+    "lesson": "Comprendre : Mesurer la tension et l’intensité",
+    "source_sha": [
+      "1001fd4ee66a033b4f08e485f113a3d9cd0be32f8d121545b8001cda01b1b759"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "L’intensité du courant se note I et se mesure avec un ampèremètre. Pour mesurer le courant qui traverse une lampe, ouvre le fil dans la même branche et insère l’appareil en série : le courant doit le traverser."
+      },
+      {
+        "type": "example",
+        "content": "Dans un circuit à pile et lampe, on coupe l’alimentation avant de retirer le fil entre les deux. On relie les deux extrémités libres à l’ampèremètre réglé pour un courant continu, puis on remet la pile. Si l’écran affiche 0,12 A, c’est l’intensité du courant dans la lampe."
+      },
+      {
+        "type": "paragraph",
+        "content": "Ne branche pas un ampèremètre directement entre les deux bornes de la pile : cela risque de créer un court-circuit."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Mesurer la tension et l’intensité",
+    "lesson": "Voltmètre",
+    "source_sha": [
+      "90d7f407314033922ef652ab4e48007a072253a15063e9a9759dd50a243119c1"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La tension U se mesure entre deux points. Pour mesurer la tension aux bornes d’une lampe, pose une pointe de touche de chaque côté de la lampe, sans retirer le fil de la boucle. Le voltmètre se branche en dérivation."
+      },
+      {
+        "type": "example",
+        "content": "Dans un circuit à pile, relie la borne V du voltmètre au côté de la lampe dirigé vers le + de la pile, et COM vers le côté −. Pour la tension continue, si l’écran indique 2,8 V, la tension mesurée dans ce sens est 2,8 V. Inverser les pointes inverse le signe."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Mesurer la tension et l’intensité",
+    "lesson": "Unités",
+    "source_sha": [
+      "48cdca3059e02ed0e580d476b134af7482d9d7fbff13d1b37e11bc4e829d426c"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "L’ampère (A) et le milliampère (mA) mesurent l’intensité. Le volt (V) mesure la tension. Ce ne sont pas des unités de la même grandeur."
+      },
+      {
+        "type": "formula",
+        "content": "1\\,\\mathrm A=1000\\,\\mathrm{mA}"
+      },
+      {
+        "type": "example",
+        "content": "Une petite lampe est traversée par un courant de 135 mA. Pour passer de mA à A, divise par 1000.\n\n\\[135\\,\\mathrm{mA}=0{,}135\\,\\mathrm A\\]\n\nSi le voltmètre affiche 3,2 V, note cette valeur à part : elle n’intervient pas dans la conversion."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Conversions et transferts d’énergie",
+    "lesson": "Comprendre : Conversions et transferts d’énergie",
+    "source_sha": [
+      "74c8f067d85fe08219d75fe04b9527fb62592cf663257461a759a18db8acbcff"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un transfert fait passer de l’énergie d’un objet à un autre. Une conversion change la forme de l’énergie. Pour faire une chaîne énergétique, repère la source, le convertisseur et ce qui reçoit l’énergie à la sortie."
+      },
+      {
+        "type": "example",
+        "content": "Dans une lampe de vélo à pile, la pile stocke de l’énergie chimique et fournit de l’énergie électrique au circuit. La lampe convertit l’énergie reçue en lumière et transfère aussi de l’énergie à l’environnement en le chauffant."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Conversions et transferts d’énergie",
+    "lesson": "Exemple",
+    "source_sha": [
+      "64aaa353f9abdace36061a3637d05be3bde85e79c0ee1d22d2ac2645f744aa3d"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une même énergie reçue peut donner plusieurs formes d’énergie en sortie. Ce qui compte comme « utile » dépend de l’objectif. On représente les sorties par des flèches distinctes plutôt que par une seule flèche de la source à l’appareil."
+      },
+      {
+        "type": "example",
+        "content": "Le moteur reçoit de l’énergie par les fils et fait tourner les pales d’un ventilateur : la mise en mouvement de l’air est l’effet utile. Le moteur chauffe aussi. Dans un radiateur, au contraire, le chauffage de la pièce est précisément l’effet utile."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Conversions et transferts d’énergie",
+    "lesson": "Rendement",
+    "source_sha": [
+      "3904bc64f1f73785b882e83d702a84e35a44e1152dfe334db67b04fb3d7cc12c"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Si l’appareil ne stocke pas d’énergie pendant le fonctionnement étudié, l’énergie reçue est égale à la somme des énergies transférées en sortie. Le rendement décrit la part utile de cette énergie. L’énergie s’exprime en joules, le rendement est un rapport."
+      },
+      {
+        "type": "formula",
+        "content": "\\text{rendement}=\\frac{E_{\\mathrm{utile}}}{E_{\\text{reçue}}}"
+      },
+      {
+        "type": "example",
+        "content": "Un petit moteur reçoit 80 J et fournit 52 J en mouvement utile. Les autres transferts représentent 80 − 52 = 28 J.\n\n\\[\\frac{52}{80}=0{,}65=65\\,\\%\\]\n\nLes 28 J ne sont pas détruits : ils sont notamment transférés par chauffage."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Propagation de la lumière",
+    "lesson": "Comprendre : Propagation de la lumière",
+    "source_sha": [
+      "6021105f5edc5a830e01baf0ddbe0429ebab8a4ae4dc5f83013826141ec776aa"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un milieu transparent et homogène, la lumière se propage en ligne droite. Un rayon est un modèle de ce trajet : dessine un segment fléché dans le sens de propagation."
+      },
+      {
+        "type": "example",
+        "content": "Aligne une petite lampe, trois cartons percés et un écran. Si les trois trous sont alignés, un point lumineux atteint l’écran. Décale celui du milieu : le carton bloque le trajet rectiligne ; la tache disparaît."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Propagation de la lumière",
+    "lesson": "Milieux",
+    "source_sha": [
+      "9197d0e96c65f24451ef44b905704a95ed7c3b764f28e72cca8ade384cd3c411"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un matériau transparent laisse voir nettement à travers lui. Un matériau translucide laisse passer de la lumière mais la diffuse, si bien qu’on ne voit pas nettement ce qui est derrière. Un matériau opaque bloque la lumière visible."
+      },
+      {
+        "type": "example",
+        "content": "Un écran en verre clair laisse voir les détails d’une lampe. Un papier calque laisse voir une tache lumineuse sans détails. Un carton épais bloque le trajet et dessine une ombre sur le mur situé derrière lui."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Propagation de la lumière",
+    "lesson": "Vision",
+    "source_sha": [
+      "fedcf7b2a587468d553702c9df58e98c95362b90e00c7dc6c9e92a0381514b88"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour voir un objet, il faut que de la lumière provenant de lui parvienne à l’œil. Une source primaire, comme une lampe allumée, produit de la lumière. Une source secondaire, comme un mur éclairé, diffuse une partie de la lumière qu’elle reçoit."
+      },
+      {
+        "type": "example",
+        "content": "Une carte est éclairée par une lampe. Le trajet utile est lampe → carte → œil. Si une main cache la lampe pour l’œil sans masquer la carte ni interrompre son éclairage, on peut toujours voir la carte."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Sons et vibrations",
+    "lesson": "Comprendre : Sons et vibrations",
+    "source_sha": [
+      "e477e99e208f1a93495f21de9d9453807dfb99f1f02af6d6cc47fa0bec75f5ee"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un objet vibrant peut produire un son. Dans l’air, sa vibration entraîne de petites variations de pression qui se propagent sans que l’air dans son ensemble voyage de la source jusqu’à l’oreille."
+      },
+      {
+        "type": "example",
+        "content": "Un haut-parleur en marche déplace sa membrane d’avant en arrière. Un petit morceau de papier très léger posé dessus bouge au rythme de la membrane. Si on arrête le signal, le papier cesse de vibrer et le son s’arrête."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Sons et vibrations",
+    "lesson": "Fréquence",
+    "source_sha": [
+      "90389caf8c1d1f159282eaa84d8258ad3babc9105efce8e98689274c8f7954c0"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La fréquence indique le nombre de vibrations complètes par seconde. Elle s’exprime en hertz. Quand on compare des sons simples, une fréquence plus grande correspond à un son plus aigu ; la fréquence ne mesure pas à quel point le son est fort."
+      },
+      {
+        "type": "formula",
+        "content": "f=\\frac{N}{\\Delta t}\\qquad (\\Delta t\\text{ en secondes})"
+      },
+      {
+        "type": "example",
+        "content": "Une membrane fait 600 vibrations en 2 s.\n\n\\[f=\\frac{600}{2}=300\\,\\mathrm{Hz}\\]\n\nUn autre son simple de 500 Hz est plus aigu ; cette comparaison ne donne pas son niveau sonore."
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Sons et vibrations",
+    "lesson": "Vide",
+    "source_sha": [
+      "8b5937c120a5fbf1da509659db028869423634b8b061cfa9e52095629310ed34"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour se propager, le son a besoin d’un milieu matériel : un gaz, un liquide ou un solide. Dans le vide, il n’y a pas de matière pour transmettre la vibration."
+      },
+      {
+        "type": "example",
+        "content": "Quand on place un avertisseur sous une cloche de laboratoire et qu’on retire l’air, le son transmis par l’air faiblit. Si un son demeure, il peut être transmis par le support solide. Voir l’avertisseur ne prouve pas qu’on l’entend : la lumière peut traverser le vide."
+      }
+    ]
+  }
+]

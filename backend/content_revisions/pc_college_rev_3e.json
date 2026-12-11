@@ -1,0 +1,233 @@
+[
+  {
+    "level": "3e",
+    "chapter": "Atomes, ions et molécules",
+    "lesson": "Atome",
+    "source_sha": [
+      "663d9e933a9afa4e354261b026acf640b185b04034af413482b480609c1562da"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un atome est formé d’un noyau et d’électrons autour de lui. Le noyau contient les protons, chargés positivement, et les neutrons, sans charge. Chaque électron porte une charge négative qui compense celle d’un proton."
+      },
+      {
+        "type": "paragraph",
+        "content": "Le numéro atomique Z donne le nombre de protons : c’est lui qui identifie l’élément. Le nombre de masse A compte tous les protons et neutrons du noyau."
+      },
+      {
+        "type": "formula",
+        "content": "N_{\\text{neutrons}}=A-Z"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans un atome neutre, les charges positives et négatives se compensent. Le nombre d’électrons est alors égal à Z."
+      },
+      {
+        "type": "example",
+        "content": "Le carbone 12 a pour numéro atomique Z = 6. Son noyau contient 6 protons.\n\n\\[N_{\\text{neutrons}}=12-6=6\\]\n\nComme l’atome est neutre, il possède aussi 6 électrons. Les 6 charges positives du noyau sont compensées par les 6 charges négatives des électrons."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour retrouver un élément dans le tableau périodique, repère son symbole et son numéro atomique Z. Les éléments y sont classés par Z croissant. Le nombre de neutrons peut changer sans changer l’élément : deux atomes du même élément dont les noyaux diffèrent ainsi sont des isotopes."
+      },
+      {
+        "type": "example",
+        "content": "Le chlore 35 et le chlore 37 ont tous deux le numéro atomique 17. Ils ont donc 17 protons chacun. Leurs noyaux comptent respectivement \\(35-17=18\\) et \\(37-17=20\\) neutrons : ce sont deux isotopes du chlore."
+      }
+    ]
+  },
+  {
+    "level": "3e",
+    "chapter": "Atomes, ions et molécules",
+    "lesson": "Ions",
+    "source_sha": [
+      "ece103d0c471ec2bdc7f1f73dae3c4de3d35d3f34507ffbb66c98ff913284c66"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un atome devient un ion monoatomique lorsqu’il perd ou gagne des électrons. Son noyau ne change pas : le nombre de protons et l’élément restent les mêmes."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Perdre des électrons laisse un excès de charges positives : on obtient un cation.",
+          "Gagner des électrons crée un excès de charges négatives : on obtient un anion."
+        ]
+      },
+      {
+        "type": "formula",
+        "content": "q/e=N_{\\text{protons}}-N_{\\text{électrons}}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans cette formule, q/e est le nombre de charges élémentaires signées. On écrit la charge en haut à droite du symbole : Ca²⁺ porte deux charges positives ; Cl⁻ en porte une négative."
+      },
+      {
+        "type": "example",
+        "content": "Le calcium neutre a 20 protons et 20 électrons. Après la perte de 2 électrons, il en reste 18.\n\n\\[20-18=+2\\]\n\nSon ion s’écrit Ca²⁺. À l’inverse, un atome de chlore ayant 17 protons devient Cl⁻ s’il gagne un électron : 17 − 18 = −1."
+      },
+      {
+        "type": "paragraph",
+        "content": "Les ions dissous sont mobiles et peuvent transporter des charges à travers une solution. Cela explique que l’eau salée conduise mieux le courant que l’eau pure. Une mesure de conductivité n’identifie toutefois pas un ion précis : pour cela, il faut un test caractéristique."
+      }
+    ]
+  },
+  {
+    "level": "3e",
+    "chapter": "Transformations chimiques et conservation",
+    "lesson": "Transformation",
+    "source_sha": [
+      "0130699da71bef6b26d0751964e36f49450e0f288ac4dd3dc3611200f24b4e33"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une transformation chimique modifie les espèces présentes : les réactifs sont consommés, parfois seulement en partie, et les produits se forment. Le bilan s’écrit dans le sens des transformations."
+      },
+      {
+        "type": "formula",
+        "content": "\\text{réactifs}\\longrightarrow\\text{produits}"
+      },
+      {
+        "type": "example",
+        "content": "Lors d’une combustion complète, le carbone et le dioxygène sont les réactifs. Le dioxyde de carbone est le produit. On peut le mettre en évidence avec de l’eau de chaux, qui se trouble au contact de ce gaz."
+      },
+      {
+        "type": "paragraph",
+        "content": "Compare avec la fusion de la glace : les molécules H₂O restent les mêmes. Une transformation physique peut changer l’état ou l’aspect, mais ne forme pas une nouvelle espèce chimique."
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans une expérience encadrée, une solution d’acide chlorhydrique transforme du fer : du dihydrogène se forme et des ions fer(II) apparaissent en solution. Le fer et les ions hydrogène sont les réactifs de ce bilan. Les ions chlorure ne sont pas consommés."
+      },
+      {
+        "type": "example",
+        "content": "Dans le compte rendu, on lit que le dégagement de gaz est observé et qu’un test identifie le dihydrogène. Des bulles seules ne suffisent pas à identifier le gaz. Le bilan simplifié est \\(\\mathrm{Fe}+2\\,\\mathrm{H}^{+}\\longrightarrow\\mathrm{Fe}^{2+}+\\mathrm{H}_2\\) : le fer et l’hydrogène sont conservés, et la charge totale vaut +2 de chaque côté."
+      }
+    ]
+  },
+  {
+    "level": "3e",
+    "chapter": "Acides, bases et pH",
+    "lesson": "Mesure",
+    "source_sha": [
+      "a2b162cf288e92616ffb226761fda5e166f3f6b43bd6cff9e54e0b2dd1c6aff3"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour mesurer le pH d’une solution, on choisit l’instrument selon la précision nécessaire."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Le papier pH donne une estimation : compare la couleur obtenue au nuancier du fabricant.",
+          "Un pH-mètre correctement étalonné donne une mesure chiffrée, généralement plus précise ; sa résolution dépend du modèle.",
+          "Pour une manipulation en classe, suis le protocole de l’enseignant et les consignes de protection du produit. On ne goûte ni ne mélange un produit pour tester son pH."
+        ]
+      },
+      {
+        "type": "example",
+        "content": "Le papier pH donne environ 6, mais le pH-mètre indique 6,3. Les résultats sont compatibles : le papier ne permet pas de trancher au dixième. La mesure 6,3 < 7 indique ici une solution légèrement acide."
+      },
+      {
+        "type": "paragraph",
+        "content": "Mesurer le pH et identifier un ion sont deux questions différentes. Un test d’identification utilise un réactif et une observation caractéristique. Un précipité est un solide qui apparaît dans la solution. Fais correspondre l’observation au test indiqué, pas seulement à la couleur aperçue."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Avec des ions hydroxyde : précipité bleu pour les ions cuivre(II), vert pour les ions fer(II), brun-orangé pour les ions fer(III).",
+          "Avec du nitrate d’argent : précipité blanc caractéristique des ions chlorure dans les conditions du test scolaire. Pas de conclusion sur le pH à partir de ces observations."
+        ]
+      },
+      {
+        "type": "example",
+        "content": "Une solution inconnue est répartie entre deux tubes en classe. Le compte rendu indique un solide bleu dans le tube testé aux ions hydroxyde et un solide blanc dans celui testé au nitrate d’argent. Avec le tableau de référence du cours, on identifie des ions cuivre(II) et chlorure ; ces résultats n’excluent pas la présence d’autres ions."
+      }
+    ]
+  },
+  {
+    "level": "3e",
+    "chapter": "Énergie, puissance et conversions",
+    "lesson": "Conversions",
+    "source_sha": [
+      "03d696b1ebead725680d40da370c5d33385cbee1ebe4ef381accb1ad09906e8a",
+      "9eae9a365e9bfb7b2652f97b0799108a332be37ed11346681383e6d936eb8f4a"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une pile fournit de l’énergie au circuit à partir d’énergie chimique ; une lampe reçoit de l’énergie électrique et cède de l’énergie par lumière et chauffage. Le Soleil, le vent et l’eau en mouvement sont des sources renouvelables ; les combustibles fossiles ne se reconstituent pas à l’échelle humaine."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour un objet en mouvement, l’énergie cinétique dépend de sa masse m et du carré de sa vitesse v. Dans la formule, utilise la masse en kg et la vitesse en m/s pour obtenir des joules. Un objet en hauteur possède aussi une énergie potentielle de pesanteur par rapport à un niveau de référence."
+      },
+      {
+        "type": "formula",
+        "content": "E_c=\\frac{1}{2}mv^2"
+      },
+      {
+        "type": "example",
+        "content": "Un sac de 4 kg se déplace à 3 m/s : \\(E_c=\\frac12\\times4\\times3^2=18\\ \\mathrm{J}\\). À 6 m/s, \\(E_c=\\frac12\\times4\\times6^2=72\\ \\mathrm{J}\\). Doubler la vitesse à masse constante multiplie l’énergie cinétique par 4, pas par 2."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pendant une descente, l’énergie potentielle peut diminuer tandis que l’énergie cinétique augmente. Si les frottements ne sont pas négligeables, une partie de l’énergie mécanique est transférée sous forme thermique."
+      },
+      {
+        "type": "paragraph",
+        "content": "L’énergie mécanique d’un objet est la somme de son énergie cinétique et de son énergie potentielle de pesanteur. Au cours d’une descente sans frottements, l’une diminue et l’autre augmente de la même quantité. Avec des frottements, l’énergie mécanique diminue, mais l’énergie totale se conserve si l’on compte l’énergie transférée à l’environnement."
+      },
+      {
+        "type": "formula",
+        "content": "E_m=E_c+E_p"
+      },
+      {
+        "type": "example",
+        "content": "Au départ d’une pente, un chariot a \\(E_p=48\\ \\mathrm{J}\\) et \\(E_c=0\\ \\mathrm{J}\\). À l’arrivée, le niveau de référence donne \\(E_p=0\\ \\mathrm{J}\\). Si sa vitesse correspond à \\(E_c=36\\ \\mathrm{J}\\), il ne reste que 36 J d’énergie mécanique : la différence \\(48-36=12\\ \\mathrm{J}\\) est transférée à l’environnement, notamment par échauffement."
+      }
+    ]
+  },
+  {
+    "level": "3e",
+    "chapter": "Loi d’Ohm et puissance électrique",
+    "lesson": "Puissance",
+    "source_sha": [
+      "79152cd49fe7d9ed098ed829f532b719dfa188919eba1d8b0d1ee487c2f4f936"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La puissance électrique P est l’énergie reçue par unité de temps. Dans un circuit en courant continu, la puissance d’un récepteur se calcule avec la tension à ses bornes et l’intensité du courant qui le traverse."
+      },
+      {
+        "type": "formula",
+        "content": "P=U\\times I"
+      },
+      {
+        "type": "formula",
+        "content": "E=P\\times t"
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour P, utilise des watts, avec U en volts et I en ampères. Avec P en watts et t en secondes, E est en joules ; avec t en heures, E est en wattheures."
+      },
+      {
+        "type": "example",
+        "content": "Un petit ventilateur est alimenté sous 12 V et traversé par 0,25 A.\n\n\\[P=12\\times0{,}25=3\\ \\mathrm{W}\\]\n\nIl fonctionne pendant 20 min, soit 1 200 s.\n\n\\[E=3\\times1\\,200=3\\,600\\ \\mathrm{J}\\]\n\nCela correspond aussi à 1 Wh : 20 min = 1/3 h, donc 3 W × 1/3 h = 1 Wh."
+      },
+      {
+        "type": "paragraph",
+        "content": "Un compteur d’énergie électrique affiche des kilowattheures (kWh). Ce n’est pas une puissance : des appareils de puissances différentes peuvent consommer la même énergie s’ils fonctionnent pendant des durées adaptées."
+      },
+      {
+        "type": "example",
+        "content": "Un radiateur de 1 200 W chauffe 45 min à puissance constante. On convertit d’abord : \\(P=1{,}2\\ \\mathrm{kW}\\) et \\(t=0{,}75\\ \\mathrm{h}\\). Sa consommation vaut alors \\(E=1{,}2\\times0{,}75=0{,}90\\ \\mathrm{kWh}\\)."
+      }
+    ]
+  }
+]

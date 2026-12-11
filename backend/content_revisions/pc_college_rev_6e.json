@@ -1,0 +1,558 @@
+[
+  {
+    "level": "6e",
+    "chapter": "Solides, liquides et gaz",
+    "lesson": "Comprendre : Solides, liquides et gaz",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour reconnaître l’état d’un échantillon, observe ce qui change quand on le déplace dans un autre récipient. Un solide garde sa forme. Un liquide coule et prend la forme du fond du récipient. Un gaz se répartit dans tout l’espace auquel il a accès."
+      },
+      {
+        "type": "example",
+        "content": "Une bille de verre reste ronde dans un verre ou dans une boîte. L’eau versée s’adapte à la forme du fond de chaque récipient. L’air déjà présent occupe toutes les parties que ni l’eau ni la bille n’occupent."
+      }
+    ],
+    "source_sha": [
+      "25500531ec39c61004e7ee33567a1e687ec5a6c10992ad2066ae154e3057ff4d"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Solides, liquides et gaz",
+    "lesson": "Formes et volumes",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un liquide a un volume propre, même si sa forme change. À l’équilibre, sa surface libre est horizontale. Un tas de grains peut aussi prendre la forme du récipient : chaque grain reste pourtant solide."
+      },
+      {
+        "type": "example",
+        "content": "On verse 120 mL d’eau d’un verre étroit dans un plat large. La couche d’eau devient moins haute, mais elle occupe encore 120 mL : ni eau ajoutée ni eau retirée."
+      }
+    ],
+    "source_sha": [
+      "b8aae2854ee45ce1b6ac9ac02f0ca646142d29e4775f8bb1c2fd4ccab9556e10"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Solides, liquides et gaz",
+    "lesson": "Gaz et récipient",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un gaz n’a ni forme ni volume propres : il se répartit dans tout le récipient. On peut réduire l’espace d’un gaz enfermé sans en perdre : on le comprime."
+      },
+      {
+        "type": "example",
+        "content": "Dans une seringue bouchée par l’enseignant, l’air passe de 20 mL à 15 mL. Son volume diminue de 5 mL, mais aucun air ne sort. Si on relâche le piston, l’air comprimé le repousse."
+      }
+    ],
+    "source_sha": [
+      "470ff4ad9ae54146fedcecf2c531c9f63f0027f1db37b26f5d9b85726b3b6a6f"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "La matière à l’échelle des particules",
+    "lesson": "Comprendre : La matière à l’échelle des particules",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Les particules sont un modèle qui aide à expliquer ce qu’on observe. Dans un solide, elles restent très proches et vibrent autour de leur place. Dans un gaz, elles sont beaucoup plus espacées et se déplacent dans toutes les directions."
+      },
+      {
+        "type": "example",
+        "content": "Imagine deux dessins avec le même nombre de points. Dans le premier, les points sont rassemblés en bloc : le modèle représente un solide. Dans le second, les points se répartissent dans toute la boîte : le modèle représente un gaz."
+      }
+    ],
+    "source_sha": [
+      "6af9a25a51b8a491f8250c3cc7456f1ecb3917ef65982d2952ba47d2272c9f30"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "La matière à l’échelle des particules",
+    "lesson": "Dans un liquide",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un liquide, les particules restent proches, mais changent de position les unes par rapport aux autres. Cela explique que le liquide s’écoule sans que ses particules s’éloignent beaucoup."
+      },
+      {
+        "type": "example",
+        "content": "Du miel s’étale lentement quand on incline une assiette. Il coule : les particules peuvent se déplacer les unes par rapport aux autres. Le miel ne remplit pas pour autant toute la pièce, contrairement à un gaz."
+      }
+    ],
+    "source_sha": [
+      "d187a220d40a59be382b7270cd05509188c5c8cffed43ea38ec5e98de31c39ca"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "La matière à l’échelle des particules",
+    "lesson": "Attention",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour représenter le changement d’état d’une substance pure sans perte de matière, change la disposition ou les déplacements des particules, pas leur nombre ni leur nature. Les points du dessin ne sont pas visibles à l’œil nu et ne sont pas à l’échelle."
+      },
+      {
+        "type": "example",
+        "content": "On représente un glaçon qui fond dans un récipient fermé. Si le dessin de départ comporte 12 points d’eau, le dessin final comporte encore 12 points d’eau : ils sont proches mais ne restent plus aux mêmes places."
+      }
+    ],
+    "source_sha": [
+      "add9cbd6799c7a3cc6747268b53f28f7b7e7abeb6ca9e14cab62a131e3b05702"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Fusion, solidification et évaporation",
+    "lesson": "Comprendre : Fusion, solidification et évaporation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La fusion est le passage du solide au liquide ; la solidification est le passage inverse. À pression atmosphérique habituelle, la glace d’eau pure fond vers 0 °C."
+      },
+      {
+        "type": "example",
+        "content": "Un glaçon laissé sur une soucoupe devient une flaque : solide vers liquide, donc fusion. Si on place cette eau dans un congélateur, elle devient solide : c’est la solidification."
+      }
+    ],
+    "source_sha": [
+      "a2f92eda20dafca253c4c42c53d3a24989ee068d0638861030aa07d0cea7ae49"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Fusion, solidification et évaporation",
+    "lesson": "Vaporisation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La vaporisation est le passage du liquide au gaz. L’évaporation a lieu à la surface, même à une température inférieure à celle de l’ébullition. Pendant l’ébullition, des bulles de vapeur se forment dans le liquide."
+      },
+      {
+        "type": "example",
+        "content": "Une serpillière humide sèche sans bouillir : l’eau s’évapore à sa surface. Dans une casserole d’eau en pleine ébullition, ce sont des bulles de vapeur d’eau qui apparaissent dans le liquide."
+      }
+    ],
+    "source_sha": [
+      "9bae5859f458fd9f15667b6b7866466d04e34f561524dbd7e635ff4728d69136"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Fusion, solidification et évaporation",
+    "lesson": "Condensation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La liquéfaction, parfois appelée condensation liquide, fait passer une substance de l’état gazeux à l’état liquide. La vapeur d’eau est invisible ; ce sont les petites gouttes d’eau liquide qui forment la buée visible."
+      },
+      {
+        "type": "example",
+        "content": "Un verre d’eau glacée se couvre de gouttes à l’extérieur. L’eau du verre ne traverse pas la paroi : une partie de la vapeur d’eau de l’air, refroidie près du verre, devient liquide."
+      }
+    ],
+    "source_sha": [
+      "3ab31c62aa0de92657d707a61fe5d81ec54b0bb1b9fe684ebbd9c4a19ae90104"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Mélanges homogènes et hétérogènes",
+    "lesson": "Comprendre : Mélanges homogènes et hétérogènes",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un mélange contient plusieurs substances. À l’échelle de l’œil nu, il est homogène si on n’observe qu’une seule partie uniforme. Il est hétérogène si on distingue plusieurs parties : couches, grains, gouttes ou bulles."
+      },
+      {
+        "type": "example",
+        "content": "Une fois le sucre entièrement dissous, l’eau sucrée présente une seule partie uniforme : le mélange est homogène. Dans un verre d’eau et d’huile au repos, tu vois deux couches : le mélange est hétérogène."
+      }
+    ],
+    "source_sha": [
+      "f9d96fdb4d975e2c945206bd59154d100673274a6b7f8cf3e72a2f6ac519e833"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Mélanges homogènes et hétérogènes",
+    "lesson": "Exemples",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Ce qu’on observe dépend de l’instant et de l’échelle d’observation. Transparent ne veut pas dire pur ; le sel dissous ne se voit pas à l’œil nu."
+      },
+      {
+        "type": "example",
+        "content": "Après agitation, de petites gouttes d’huile troublent l’eau. Au repos, une couche d’huile se reforme. L’agitation a dispersé les gouttes, mais n’a pas rendu l’huile soluble dans l’eau."
+      }
+    ],
+    "source_sha": [
+      "6ff4e54367bf9d530ddf12a6c4caa52dd820a3962a463d7486df91b9a686ad1c"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Mélanges homogènes et hétérogènes",
+    "lesson": "Séparation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Choisis la méthode d’après la taille et l’état de ce que tu veux séparer. Par décantation on laisse les parties se séparer au repos ; par filtration on retient des morceaux solides avec un filtre. Le sel dissous traverse un filtre ordinaire."
+      },
+      {
+        "type": "example",
+        "content": "Pour séparer l’eau, le sable et le sel : filtre d’abord pour retenir le sable. L’eau salée passe. Laisse ensuite l’eau s’évaporer dans une coupelle pour récupérer le sel."
+      }
+    ],
+    "source_sha": [
+      "c4ed4814f91ce496b68ed978c83f1635987ca1a10ae5de01e46f604a06ea9288"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Dissolution dans l’eau",
+    "lesson": "Comprendre : Dissolution dans l’eau",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dissoudre un solide dans l’eau, ce n’est ni le faire fondre ni le faire disparaître. S’il se dissout entièrement, il se répartit dans l’eau et le mélange devient uniforme."
+      },
+      {
+        "type": "example",
+        "content": "Dans un récipient fermé, 90 g d’eau et 10 g de sucre donnent 100 g de solution si le sucre se dissout complètement. On ne voit plus les grains, mais la balance indique que le sucre est toujours là."
+      },
+      {
+        "type": "formula",
+        "content": "90\\,\\mathrm{g}+10\\,\\mathrm{g}=100\\,\\mathrm{g}"
+      }
+    ],
+    "source_sha": [
+      "976df17983fa04b5bff4171f02920adf8a66658f3204690bf8d7084d14c148c0"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Dissolution dans l’eau",
+    "lesson": "Vocabulaire",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Le solvant est le liquide qui dissout. Le soluté est la substance dissoute. Le mélange homogène qui en résulte s’appelle une solution ; si le solvant est l’eau, la solution est aqueuse."
+      },
+      {
+        "type": "example",
+        "content": "Dans de l’eau salée transparente, l’eau est le solvant et le sel dissous est le soluté. C’est l’ensemble, et non le sel seul, que l’on appelle la solution."
+      }
+    ],
+    "source_sha": [
+      "09a547bb3e69e7b0055454087c6c1a6ba5299988f3a10fd1607715d349c3d9d2"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Dissolution dans l’eau",
+    "lesson": "Saturation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour une quantité d’eau et une température données, il existe une quantité maximale de soluté que l’on peut dissoudre à l’équilibre. Quand la limite est atteinte, on dit que la solution est saturée. Agiter aide à dissoudre plus vite, mais ne relève pas cette limite."
+      },
+      {
+        "type": "example",
+        "content": "Si des grains subsistent après un temps suffisant et malgré l’agitation, la solution peut être saturée. Pour le vérifier, ajoute de l’eau à la même température : si le dépôt diminue, l’eau ajoutée a permis de dissoudre plus de solide."
+      }
+    ],
+    "source_sha": [
+      "03a41f6d1938970ee7cd63448d117ac997e885c819e5c64d0796a31e297d5ec1"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Masse et volume",
+    "lesson": "Comprendre : Masse et volume",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La masse, exprimée en grammes ou kilogrammes, se mesure avec une balance. Le volume est l’espace occupé, exprimé par exemple en millilitres. Pour lire le volume d’eau dans une éprouvette, pose-la à plat et place l’œil au niveau du bas du ménisque."
+      },
+      {
+        "type": "example",
+        "content": "La balance affiche 42 g pour un verre vide et 112 g pour le même verre avec de l’eau : la masse de l’eau vaut 112 − 42 = 70 g. On aurait aussi pu mettre la balance à zéro avec le verre vide."
+      }
+    ],
+    "source_sha": [
+      "0acd7550378cc1fb8832fd6a5f442af5a82b285a433ff8d870fc5022bfa50a58"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Masse et volume",
+    "lesson": "Unités",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour mesurer le volume d’un objet irrégulier qui coule et ne se dissout pas, note le volume d’eau avant puis après immersion complète. L’objet déplace son propre volume d’eau s’il n’y a ni débordement ni bulle piégée."
+      },
+      {
+        "type": "example",
+        "content": "Le niveau passe de 35 mL à 53 mL quand on plonge un caillou. Le volume du caillou vaut 53 − 35 = 18 mL, soit 18 cm³."
+      },
+      {
+        "type": "formula",
+        "content": "1\\,\\mathrm{mL}=1\\,\\mathrm{cm^{3}}"
+      }
+    ],
+    "source_sha": [
+      "8f27c43ce46267548772ddfc30835468b153f9ec4d967483a0f7857d61115ed5"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Masse et volume",
+    "lesson": "Conversion",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un litre contient 1 000 millilitres et un kilogramme contient 1 000 grammes. On convertit les deux mesures dans la même unité avant de les additionner ou de les comparer. On ne convertit pas des grammes en millilitres : ce sont des grandeurs différentes."
+      },
+      {
+        "type": "example",
+        "content": "Une gourde contient 0,75 L et un gobelet 180 mL. Comme 0,75 L = 750 mL, la contenance totale vaut 750 + 180 = 930 mL."
+      }
+    ],
+    "source_sha": [
+      "8e74bf9b17fab21ed419f639c9ef013d503058b25e8b5ffc7560900e0dab453c"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Décrire un mouvement",
+    "lesson": "Comprendre : Décrire un mouvement",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un mouvement se décrit par rapport à un repère choisi, par exemple le sol ou le véhicule dans lequel on se trouve. Sans préciser ce repère, les mots « immobile » et « en mouvement » peuvent prêter à confusion."
+      },
+      {
+        "type": "example",
+        "content": "Un cartable posé sur un siège du bus reste immobile par rapport au bus. Pour une personne sur le trottoir, il avance avec le bus."
+      }
+    ],
+    "source_sha": [
+      "e7dea2b6ae899756a50f4caa1e1466bf7d64381aa7c40cfa04ca751b27e071a9"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Décrire un mouvement",
+    "lesson": "Trajectoires",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La trajectoire est la ligne formée par les positions successives. Une trajectoire rectiligne suit une droite ; une trajectoire circulaire suit un cercle ou un arc de cercle ; une autre trajectoire en courbe est dite curviligne."
+      },
+      {
+        "type": "example",
+        "content": "Un ascenseur qui monte dans sa gaine suit une droite verticale. Une nacelle de grande roue tourne autour de l’axe et suit une trajectoire circulaire. Le trajet d’un ballon lancé forme généralement une autre courbe."
+      }
+    ],
+    "source_sha": [
+      "345e37b76536d6653cd0aa3cd3f500cac59d4828dace6e48932c9605100536b2"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Décrire un mouvement",
+    "lesson": "Mouvement",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour comparer les vitesses sur des photographies prises à intervalles égaux, compare les distances parcourues entre deux images. De plus grands écarts indiquent une vitesse moyenne plus grande sur ces intervalles. Des écarts constants modélisent ici un mouvement uniforme."
+      },
+      {
+        "type": "example",
+        "content": "Sur une piste droite, un chariot est photographié toutes les secondes aux positions 0 m, 2 m, 4 m puis 6 m. Chaque seconde il parcourt 2 m ; sa vitesse moyenne est 2 m/s sur chacun des intervalles."
+      },
+      {
+        "type": "formula",
+        "content": "v=\\frac{d}{t}\\qquad v_{\\text{moyenne}}=\\frac{6\\,\\mathrm{m}}{3\\,\\mathrm{s}}=2\\,\\mathrm{m/s}"
+      }
+    ],
+    "source_sha": [
+      "02ad51f3fee19900871d782ae4bcd6181c4bd96786ed87af46cba8361ca6b661"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Sources et transformations d’énergie",
+    "lesson": "Comprendre : Sources et transformations d’énergie",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une source fournit de l’énergie ; une forme décrit sous quel aspect cette énergie se manifeste. Le Soleil est une source d’énergie lumineuse. Le vent est de l’air en mouvement, qui peut fournir de l’énergie mécanique."
+      },
+      {
+        "type": "example",
+        "content": "Une petite éolienne utilise le mouvement de l’air pour faire tourner ses pales. Un alternateur peut convertir une partie de l’énergie de rotation en énergie électrique."
+      }
+    ],
+    "source_sha": [
+      "ee1c80fd2a85f571d2434abdb282806ac1d718233b73462fe4d82d9d50a800ea"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Sources et transformations d’énergie",
+    "lesson": "Énergie mécanique",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un objet en mouvement possède une énergie liée à sa vitesse : l’énergie cinétique. Un objet est aussi capable de fournir de l’énergie en descendant : l’énergie liée à sa hauteur est une forme d’énergie mécanique."
+      },
+      {
+        "type": "example",
+        "content": "En descendant une pente, une trottinette peut prendre de la vitesse sans qu’on pousse. La baisse de hauteur permet une augmentation de l’énergie cinétique ; une partie est aussi transférée à l’environnement à cause des frottements."
+      }
+    ],
+    "source_sha": [
+      "cc407f38ff9bee32d60152adc0625988d2dc4beaf0199e83ffd4ce65e1c9f296"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Sources et transformations d’énergie",
+    "lesson": "Transfert",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour tracer une chaîne d’énergie, nomme la source, l’objet qui convertit l’énergie, puis ce que reçoit l’environnement. Un appareil peut produire plusieurs effets à la fois."
+      },
+      {
+        "type": "example",
+        "content": "Dans une lampe à pile : la pile fournit de l’énergie électrique à la lampe. La lampe éclaire et réchauffe un peu ce qui l’entoure. La chaleur n’a pas disparu : c’est un autre effet de la conversion."
+      }
+    ],
+    "source_sha": [
+      "834fd4c8de328e28955594628f93a881b521752cc79048702c04b86f159be99d"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Premiers circuits électriques",
+    "lesson": "Comprendre : Premiers circuits électriques",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un circuit électrique simple comporte un générateur (par exemple une pile), un récepteur (par exemple une lampe adaptée) et des fils qui forment une boucle. La lampe doit être reliée par ses deux bornes ; un seul contact ne suffit pas."
+      },
+      {
+        "type": "example",
+        "content": "Sur un schéma, suis le trajet avec le doigt : pars d’une borne de la pile, passe par la lampe, puis vérifie que tu peux rejoindre l’autre borne sans interruption."
+      }
+    ],
+    "source_sha": [
+      "ade0dfeb59d757cca73691979f5f04bebcf127eeb65d87cf6f3ce52d660fb50f"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Premiers circuits électriques",
+    "lesson": "Circuit ouvert",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un interrupteur ouvert coupe le trajet électrique. Un interrupteur fermé rétablit le contact. Si la pile et la lampe fonctionnent et que le reste du circuit est bien raccordé, la fermeture permet à la lampe de s’allumer."
+      },
+      {
+        "type": "example",
+        "content": "Pendant un contrôle de circuit, l’interrupteur est fermé mais l’un des fils a été débranché. La lampe reste éteinte : fermer l’interrupteur ne répare pas une autre coupure de la boucle."
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans une seule boucle, l’interrupteur coupe le même trajet qu’il soit placé avant ou après la lampe sur le dessin."
+      }
+    ],
+    "source_sha": [
+      "2d05708a3379fbdfebc302329ef8476f2c9ec88e2e21d7db0839626e5059b105"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Premiers circuits électriques",
+    "lesson": "Sécurité",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "On utilise seulement la pile ou le matériel basse tension prévu par l’enseignant et jamais une prise du secteur. Relier directement les bornes d’une pile sans récepteur provoque un court-circuit et peut échauffer fortement la pile et les fils."
+      },
+      {
+        "type": "example",
+        "content": "Sur le dessin d’une lampe à pile, un fil relie directement les deux bornes de la pile. Ne réalise pas ce montage : le trajet direct court-circuite le récepteur et peut faire chauffer les éléments."
+      }
+    ],
+    "source_sha": [
+      "59be066f12f6122f716e48f804248a101c7438f2051ea1e675991170c5956e73"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Lumière, ombres et sources",
+    "lesson": "Comprendre : Lumière, ombres et sources",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une source primaire émet de la lumière. Un objet éclairé ne produit pas cette lumière : il renvoie une partie de celle qu’il reçoit. Pour le voir, une partie de cette lumière doit arriver dans ton œil."
+      },
+      {
+        "type": "example",
+        "content": "Le Soleil produit sa lumière. La Lune est visible parce qu’elle renvoie une partie de la lumière solaire. Le fait qu’on puisse la voir la nuit n’en fait pas une source primaire."
+      }
+    ],
+    "source_sha": [
+      "74ade803e2a1ca3acfaa2a5914cf249c5f7a9e65b74ac633c58def459b0b6325"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Lumière, ombres et sources",
+    "lesson": "Ombre",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un objet opaque placé devant une source empêche certains rayons d’atteindre l’écran derrière lui. La zone de l’écran qui ne reçoit pas directement la lumière de la source forme l’ombre portée. La partie sombre sur l’objet lui-même s’appelle l’ombre propre."
+      },
+      {
+        "type": "example",
+        "content": "Avec une petite lampe, un écran fixe et un disque opaque, rapproche le disque de la lampe en gardant le même alignement : son ombre sur l’écran s’agrandit, car les rayons qui frôlent le disque s’écartent davantage jusqu’à l’écran."
+      }
+    ],
+    "source_sha": [
+      "e310e8bffa5988bb9d27d70a248ccd90dbd2ea78e3d20ffb20bddea4e545d949"
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Lumière, ombres et sources",
+    "lesson": "Propagation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un milieu transparent et homogène, on représente la propagation de la lumière par des rayons droits. Pour construire les limites d’une ombre, trace les deux rayons qui effleurent les bords de l’objet et prolonge-les jusqu’à l’écran."
+      },
+      {
+        "type": "example",
+        "content": "Un carton noir est percé d’un petit trou devant une lampe. Si un deuxième carton percé est décalé, il arrête le faisceau. En alignant les trous avec la lampe, la lumière passe : cela illustre sa propagation rectiligne."
+      }
+    ],
+    "source_sha": [
+      "fe7f2a1dad2f3e85453698c823f4f14dd2435dcf6d74c4495eee728230f67eaf"
+    ]
+  }
+]

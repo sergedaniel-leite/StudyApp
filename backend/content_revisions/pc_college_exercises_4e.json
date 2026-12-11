@@ -1,0 +1,154 @@
+[
+  {
+    "level": "4e",
+    "chapter": "Masse, volume et masse volumique",
+    "exercises": [
+      {
+        "title": "Identifier le matériau d’un bloc",
+        "statement": "Un bloc métallique homogène a une masse de 81 g. Immergé, il fait monter l’eau d’une éprouvette de 40 à 70 mL. Parmi l’aluminium (2,7 g/cm³) et le fer (7,9 g/cm³), de quel matériau pourrait-il s’agir ?",
+        "answer": "aluminium",
+        "hint": "La différence des deux lectures donne le volume du bloc ; calcule ensuite ρ = m/V.",
+        "steps": [
+          "Le volume déplacé vaut 70 − 40 = 30 mL = 30 cm³.",
+          "La masse volumique vaut 81 ÷ 30 = 2,7 g/cm³.",
+          "Parmi les deux choix, c’est l’aluminium qui correspond à la mesure."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Mélanges, dissolution et solubilité",
+    "exercises": [
+      {
+        "title": "Peser une solution saturée",
+        "statement": "À la température de l’expérience, 50 mL d’eau de masse 50 g dissolvent au plus 12 g d’un solide. On verse 16 g de ce solide. Quelle masse de solution liquide se trouve au-dessus du dépôt, en grammes ?",
+        "answer": "62",
+        "hint": "La partie liquide contient le solvant et seulement la fraction dissoute.",
+        "steps": [
+          "Sur 16 g ajoutés, 12 g se dissolvent et 16 − 12 = 4 g restent solides.",
+          "La solution liquide a une masse de 50 + 12 = 62 g.",
+          "Le dépôt n’est pas compté dans ces 62 g ; l’ensemble masse liquide et dépôt fait 66 g."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Atomes, molécules et transformations chimiques",
+    "exercises": [
+      {
+        "title": "Dénombrer l’oxygène après réaction",
+        "statement": "On lit l’équation 2 CO + O₂ → 2 CO₂. Combien d’atomes d’oxygène sont représentés du côté des produits ?",
+        "answer": "4",
+        "hint": "Le coefficient devant CO₂ compte les molécules ; l’indice ₂ compte les atomes d’oxygène dans chacune.",
+        "steps": [
+          "À droite, on a deux molécules de CO₂.",
+          "Chaque molécule a deux atomes d’oxygène.",
+          "Le total est 2 × 2 = 4 atomes d’oxygène. On en compte aussi 2 + 2 = 4 à gauche."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Circuits électriques et sécurité",
+    "exercises": [
+      {
+        "title": "Diagnostiquer une lampe éteinte",
+        "statement": "Deux lampes de mêmes caractéristiques sont reliées en dérivation à une pile. Un interrupteur ouvert se trouve dans la branche de L₁ ; la branche de L₂ est intacte et sans interrupteur. Combien de lampes restent allumées ? Réponds par un nombre.",
+        "answer": "1",
+        "hint": "Suis séparément les trajets reliant les deux bornes de la pile.",
+        "steps": [
+          "La branche de L₁ est ouverte : le courant ne la traverse pas.",
+          "Le chemin qui passe par L₂ reste fermé jusqu’à la pile.",
+          "Une seule lampe reste donc allumée."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Tension et intensité électrique",
+    "exercises": [
+      {
+        "title": "Lire un courant dans une branche",
+        "statement": "Deux lampes sont en dérivation. Un ampèremètre affiche 0,28 A dans le tronçon commun et 110 mA dans la première branche. Quelle intensité traverse la deuxième branche, en mA ?",
+        "answer": "170",
+        "hint": "Convertis d’abord les deux valeurs dans la même unité puis utilise I_total = I₁ + I₂.",
+        "steps": [
+          "0,28 A valent 280 mA.",
+          "L’intensité restante est I₂ = 280 − 110 = 170 mA.",
+          "La vérification donne 110 + 170 = 280 mA."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Mouvement, trajectoire et vitesse",
+    "exercises": [
+      {
+        "title": "Comparer deux trajets en unités cohérentes",
+        "statement": "Sur une piste droite, une trottinette parcourt 84 m en 12 s. À quelle vitesse moyenne, en km/h, se déplace-t-elle ? Donne le nombre seul.",
+        "answer": "25,2",
+        "hint": "Trouve d’abord v = d/Δt en m/s, puis multiplie par 3,6.",
+        "steps": [
+          "La vitesse moyenne est 84 ÷ 12 = 7 m/s.",
+          "En km/h, cela donne 7 × 3,6 = 25,2 km/h."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Lumière et propagation",
+    "exercises": [
+      {
+        "title": "Repérer un trajet lumineux interrompu",
+        "statement": "Un élève regarde une petite DEL allumée à travers trois cartes percées. Les centres des trous des cartes 1, 2 et 3 sont alignés entre son œil et la DEL. On fait coulisser la carte 2 vers le haut : son trou quitte entièrement l’alignement. Combien de cartes bloquent maintenant le trajet direct ? Réponds par un nombre.",
+        "answer": "1",
+        "hint": "Trace mentalement une ligne droite entre la DEL et l’œil et vérifie où elle traverse chaque carte.",
+        "steps": [
+          "La lumière se propage en ligne droite dans l’air du montage.",
+          "Les trous des cartes 1 et 3 sont toujours sur cette droite, mais celui de la carte 2 n’y est plus.",
+          "Une seule carte bloque donc le trajet direct : la carte 2."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Son : vibration et fréquence",
+    "exercises": [
+      {
+        "title": "Déduire une fréquence de plusieurs cycles",
+        "statement": "Un enregistrement montre 6 vibrations complètes entre t = 0 et t = 0,015 s. Calcule la fréquence du son, en hertz.",
+        "answer": "400",
+        "hint": "Divise le nombre de vibrations par la durée exprimée en secondes.",
+        "steps": [
+          "On compte N = 6 cycles pendant Δt = 0,015 s.",
+          "On calcule f = 6 ÷ 0,015 = 400 Hz.",
+          "La source effectue donc 400 vibrations par seconde."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Énergie, transferts et conversions",
+    "exercises": [
+      {
+        "title": "Comparer deux façons de compter l’énergie",
+        "statement": "Une petite pompe de 12 W fonctionne 2 minutes à puissance constante. Quelle énergie reçoit-elle en joules ?",
+        "answer": "1440",
+        "hint": "Pour un résultat en joules, convertis les minutes en secondes avant d’appliquer E = P × Δt.",
+        "steps": [
+          "2 min = 2 × 60 = 120 s.",
+          "E = 12 × 120 = 1 440 J.",
+          "L’unité convient : un watt correspond à un joule transféré chaque seconde."
+        ]
+      }
+    ]
+  }
+]

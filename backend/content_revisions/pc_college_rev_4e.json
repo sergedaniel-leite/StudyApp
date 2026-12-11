@@ -1,0 +1,544 @@
+[
+  {
+    "level": "4e",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Masse et volume",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La masse indique combien de matière contient un échantillon ; le volume indique la place qu’il occupe. Mesure la masse avec une balance tarée et le volume d’un liquide avec une éprouvette graduée, posée à plat. Pour l’eau, lis le bas du ménisque à hauteur des yeux."
+      },
+      {
+        "type": "formula",
+        "content": "1\\,\\mathrm{mL}=1\\,\\mathrm{cm^3}\\qquad 1\\,\\mathrm L=1000\\,\\mathrm{mL}"
+      },
+      {
+        "type": "example",
+        "content": "Une éprouvette contient 32 mL d’eau. Quand on y immerge complètement une bille qui ne se dissout pas, on lit 45 mL. La bille a déplacé 45 − 32 = 13 mL : son volume vaut donc 13 cm³. Les 45 mL mesurent l’ensemble eau + bille jusqu’au niveau atteint."
+      }
+    ],
+    "source_sha": [
+      "7697940debf9b52065a38a13c27ca1bc7aa03651aebbd834aa53d151257ebf37"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Masse volumique",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "À volume égal, une substance plus dense a une masse plus grande. La masse volumique, notée ρ, compare les masses pour une même unité de volume. Avec m en grammes et V en cm³, le résultat est en g/cm³."
+      },
+      {
+        "type": "formula",
+        "content": "\\rho=\\frac{m}{V}\\qquad m=\\rho V"
+      },
+      {
+        "type": "example",
+        "content": "Un bloc homogène de volume 20 cm³ a une masse de 54 g. On calcule ρ = 54 ÷ 20 = 2,7 g/cm³. Cela signifie qu’un centimètre cube de ce matériau a une masse de 2,7 g."
+      }
+    ],
+    "source_sha": [
+      "9d180cb8c5f04e74cc704691357ee204cb159f4f8d942b8858949cc088042031"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Masse, volume et masse volumique",
+    "lesson": "Identifier une substance",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour identifier un matériau, compare sa masse volumique à des valeurs de référence, avec les mêmes unités. Une valeur proche donne un indice, pas une preuve : plusieurs matériaux peuvent avoir des masses volumiques voisines. Un objet creux peut aussi flotter même si le matériau de sa coque est plus dense que l’eau."
+      },
+      {
+        "type": "example",
+        "content": "Un bloc plein de 10 cm³ pèse 78 g : sa masse volumique est 7,8 g/cm³. On te propose aluminium (2,7 g/cm³) ou acier (environ 7,8 g/cm³). La mesure est compatible avec l’acier, pas avec l’aluminium."
+      }
+    ],
+    "source_sha": [
+      "4a377606299f13da352f3c735932762ee146bd5e8f7d70253bc801ff77e51602"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Mélanges, dissolution et solubilité",
+    "lesson": "Mélange et dissolution",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un mélange homogène paraît uniforme à l’œil nu ; dans un mélange hétérogène, on distingue plusieurs parties. Lors d’une dissolution, le soluté se répartit dans le solvant. Il n’est plus visible mais il est encore présent dans la solution."
+      },
+      {
+        "type": "example",
+        "content": "Dans un verre contenant de l’eau et du sucre complètement dissous, on ne distingue plus les grains : le mélange est homogène. Dans un verre d’eau et d’huile laissé au repos, deux couches restent visibles : le mélange est hétérogène."
+      }
+    ],
+    "source_sha": [
+      "78c18548d9023f7d562227c91e22f0e9fe96c79ef0cb2bf289f5f851681a1474"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Mélanges, dissolution et solubilité",
+    "lesson": "Conservation de la masse",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Lors d’une dissolution, la masse se conserve si aucune matière n’entre ou ne sort. Quand tout le soluté se dissout, la masse de la solution est la somme des masses du solvant et du soluté. Quand il reste un dépôt, la masse totale inclut aussi ce dépôt."
+      },
+      {
+        "type": "formula",
+        "content": "m_{\\mathrm{solution}}=m_{\\mathrm{solvant}}+m_{\\text{soluté dissous}}"
+      },
+      {
+        "type": "example",
+        "content": "On ajoute 7 g de sel à 93 g d’eau et le sel se dissout entièrement. La solution pèse 93 + 7 = 100 g, même si les grains sont invisibles. Pour vérifier à la balance, il faut retrancher la masse du récipient ou le tarer."
+      }
+    ],
+    "source_sha": [
+      "b56f59f95bc46451e3846085314b73eec87120799147851d3e7dfa6f0afbe940"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Mélanges, dissolution et solubilité",
+    "lesson": "Solubilité",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "À température fixée, une solution ne peut dissoudre qu’une quantité limitée de soluté pour un volume donné de solvant. Au-delà, la solution est saturée et l’excès reste solide. Agiter aide à atteindre l’équilibre plus vite, mais ne change pas cette limite à température constante."
+      },
+      {
+        "type": "example",
+        "content": "À la température de l’essai, 100 mL de solvant peuvent dissoudre au plus 20 g d’un solide. Pour 50 mL, la limite est 20 ÷ 2 = 10 g. Si on verse 13 g, il reste 13 − 10 = 3 g de solide après agitation et attente."
+      }
+    ],
+    "source_sha": [
+      "66f14aadaa446b40c11a94c1e84b26ca38b8555a433a3097768b3473df7b7bf6"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Atomes, molécules et transformations chimiques",
+    "lesson": "Atomes et molécules",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un atome est représenté par un symbole chimique. Une molécule est un assemblage d’atomes liés. Dans une formule, l’indice indique le nombre d’atomes de l’élément qui le précède. Sans indice, il y en a un."
+      },
+      {
+        "type": "formula",
+        "content": "\\mathrm{CO_2}\\qquad \\mathrm{H_2O}"
+      },
+      {
+        "type": "example",
+        "content": "Une molécule de CO₂ contient 1 atome de carbone et 2 d’oxygène. Dans 3 molécules de CO₂, on compte donc 3 × 1 = 3 atomes de carbone et 3 × 2 = 6 atomes d’oxygène. Le 3 devant la formule multiplie toute la molécule."
+      }
+    ],
+    "source_sha": [
+      "a7f69f5718baca45cfd64687d7d609f33348832fc7093b36a9fc78fe46442f64"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Atomes, molécules et transformations chimiques",
+    "lesson": "Réactifs et produits",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une transformation chimique consomme des espèces, les réactifs, et en forme d’autres, les produits. Sur une équation, les réactifs sont à gauche et les produits à droite. Observer des bulles est un indice à interpréter : l’eau qui bout en produit sans créer une nouvelle espèce chimique."
+      },
+      {
+        "type": "formula",
+        "content": "\\mathrm{C+O_2\\rightarrow CO_2}"
+      },
+      {
+        "type": "example",
+        "content": "Quand le carbone brûle complètement dans le dioxygène, il se forme du dioxyde de carbone. Le carbone et le dioxygène sont les deux réactifs ; le dioxyde de carbone est le produit. À l’inverse, la fusion de la glace conserve la même espèce, l’eau."
+      }
+    ],
+    "source_sha": [
+      "02e21b8a6328fc76793997dd7e7c66ead67631e28898a8389746c521d36fbece"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Atomes, molécules et transformations chimiques",
+    "lesson": "Conservation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour vérifier une équation, compte chaque type d’atome avant et après. Change seulement les coefficients devant les formules : changer un indice changerait l’espèce chimique. Si aucun échange de matière n’a lieu avec l’extérieur, la masse du système se conserve."
+      },
+      {
+        "type": "formula",
+        "content": "\\mathrm{2H_2+O_2\\rightarrow 2H_2O}"
+      },
+      {
+        "type": "example",
+        "content": "À gauche, deux molécules H₂ apportent 4 atomes H et O₂ apporte 2 atomes O. À droite, deux molécules H₂O contiennent aussi 4 H et 2 O. Le bilan est équilibré : les atomes sont réorganisés, pas créés."
+      }
+    ],
+    "source_sha": [
+      "8515a227f6a0fbbf150103b34cfc4eba7b47ce43b2b8cd474546dd389c32da98"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Circuits électriques et sécurité",
+    "lesson": "Circuit fermé",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour qu’une lampe soit traversée par un courant, trace un chemin conducteur continu entre les deux bornes de la pile, en passant par la lampe. Un interrupteur ouvert coupe ce chemin. Un fil direct entre les deux bornes de la pile fait un court-circuit : on ne réalise jamais ce montage."
+      },
+      {
+        "type": "example",
+        "content": "Dans pile → interrupteur → lampe → pile, l’interrupteur ouvert laisse un espace : la lampe est éteinte. Fermé, il rétablit le chemin complet : la lampe s’allume si les composants sont adaptés."
+      }
+    ],
+    "source_sha": [
+      "03409acc9887c738cf054b263ee42f8fc7dde164efee15db857e6e83642004ba"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Circuits électriques et sécurité",
+    "lesson": "Montages en série",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un circuit en série, les dipôles d’une même boucle sont les uns à la suite des autres. Si un dipôle est débranché ou tombe en panne en ouvrant le circuit, il n’existe plus de chemin fermé dans cette boucle."
+      },
+      {
+        "type": "example",
+        "content": "Deux lampes sont en série avec une pile. On dévisse la première : la deuxième s’éteint aussi, même si elle fonctionne encore. Sur le schéma, suis le fil jusqu’au culot absent : il n’existe pas d’autre trajet pour rejoindre l’autre borne de la pile."
+      }
+    ],
+    "source_sha": [
+      "591943f855fcce8d78c6edc8492c43888f3d9aa846d1b58cc75a8f631c24c561"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Circuits électriques et sécurité",
+    "lesson": "Montages en dérivation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Deux branches sont en dérivation lorsqu’elles relient les mêmes deux nœuds. Pour prévoir l’effet d’une ouverture, repère si l’interrupteur est dans une seule branche ou sur un tronçon commun."
+      },
+      {
+        "type": "example",
+        "content": "Un interrupteur commande uniquement la branche de la lampe L₁. Si on l’ouvre, L₁ s’éteint mais L₂ reste allumée dans l’autre branche. En revanche, ouvrir un interrupteur sur le tronçon commun coupe les deux trajets."
+      }
+    ],
+    "source_sha": [
+      "9585c8416cbac899c172d97adb8f5e3bb6979a59e9446bf2bbd66a65515395d0"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Tension et intensité électrique",
+    "lesson": "Grandeurs et appareils",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "L’intensité I caractérise le courant qui traverse un dipôle : un ampèremètre s’insère en série sur son trajet. La tension U compare deux points : les deux fils du voltmètre se branchent sur les bornes du dipôle sans couper son circuit."
+      },
+      {
+        "type": "formula",
+        "content": "1\\,\\mathrm A=1000\\,\\mathrm{mA}"
+      },
+      {
+        "type": "example",
+        "content": "Pour mesurer la tension d’une lampe, relie une borne du voltmètre à chacune des bornes de la lampe. Pour mesurer les 120 mA qui traversent la lampe, insère l’ampèremètre dans le fil de sa branche. 120 mA = 0,120 A."
+      }
+    ],
+    "source_sha": [
+      "0f3e46a243cfa39a4e43a699dbf781769121ca5767702d23618e0181b26cea63"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Tension et intensité électrique",
+    "lesson": "Intensité en série",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans une boucle en série, l’intensité a la même valeur avant et après chaque dipôle. Une lampe reçoit de l’énergie mais ne consomme pas le courant : le courant n’est pas plus faible après la lampe."
+      },
+      {
+        "type": "formula",
+        "content": "I_1=I_2"
+      },
+      {
+        "type": "example",
+        "content": "Un ampèremètre placé avant la première de deux lampes en série affiche 165 mA. En le déplaçant après la deuxième lampe, on retrouve 165 mA, soit 0,165 A, si le reste du circuit est inchangé."
+      }
+    ],
+    "source_sha": [
+      "f6dbd1da166ae4b04ddb21a86427e533a378eada4c0a67d3a90fbfc8638b6d98"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Tension et intensité électrique",
+    "lesson": "Tension en dérivation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Deux dipôles reliés aux mêmes deux nœuds ont la même tension à leurs bornes, même si leurs intensités diffèrent. À la séparation des branches, l’intensité du tronçon commun est la somme des intensités dans les branches."
+      },
+      {
+        "type": "formula",
+        "content": "U_1=U_2\\qquad I_{\\mathrm{total}}=I_1+I_2"
+      },
+      {
+        "type": "example",
+        "content": "Deux branches reliées aux mêmes nœuds sont sous 6,0 V. La première reçoit 90 mA et la seconde 140 mA. Chacune a 6,0 V à ses bornes ; le tronçon commun porte 90 + 140 = 230 mA, et non 6 + 6 = 12 V."
+      }
+    ],
+    "source_sha": [
+      "0d0e1acb77eb8430660fbac27bf792e8fad912c22c6247c9c68ffdbb747d513f"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Mouvement, trajectoire et vitesse",
+    "lesson": "Référentiel et trajectoire",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dire qu’un objet bouge n’a de sens que par rapport à un référentiel. La trajectoire est l’ensemble de ses positions successives dans ce référentiel. La forme de la trajectoire et l’évolution de la vitesse se décrivent séparément."
+      },
+      {
+        "type": "example",
+        "content": "Un élève assis dans un bus roulant tout droit est immobile par rapport à son siège. Par rapport à un arrêt sur le trottoir, il avance sur une trajectoire rectiligne. Les deux descriptions sont compatibles car les référentiels sont différents."
+      }
+    ],
+    "source_sha": [
+      "842aefda17d650279b8fa5253bf772a046a50a6f03682197f78befaa931df18c"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Mouvement, trajectoire et vitesse",
+    "lesson": "Vitesse moyenne",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La vitesse moyenne se calcule sur la distance effectivement parcourue, pas sur la distance à vol d’oiseau entre le départ et l’arrivée. Avec des mètres et des secondes, le résultat est en m/s. La vitesse peut varier pendant le trajet."
+      },
+      {
+        "type": "formula",
+        "content": "v_{\\mathrm{moy}}=\\frac{d}{\\Delta t}"
+      },
+      {
+        "type": "example",
+        "content": "Une coureuse boucle une piste de 400 m en 80 s. Sa vitesse moyenne vaut 400 ÷ 80 = 5,0 m/s même si elle revient au point de départ. Sur un dessin de positions prises à intervalles égaux, des écarts qui augmentent indiquent qu’elle accélère."
+      }
+    ],
+    "source_sha": [
+      "e549d0e67fa58608ce8ff649f7d72d9825f7cfc12a7e271cc8d2382dadbbe7ed"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Mouvement, trajectoire et vitesse",
+    "lesson": "Conversion",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un kilomètre contient 1000 mètres et une heure 3600 secondes. Pour passer de m/s à km/h, multiplie par 3,6. Dans l’autre sens, divise par 3,6."
+      },
+      {
+        "type": "formula",
+        "content": "1\\,\\mathrm{m/s}=3{,}6\\,\\mathrm{km/h}"
+      },
+      {
+        "type": "example",
+        "content": "Un vélo roule à 18 km/h : 18 ÷ 3,6 = 5 m/s. En 4 s à cette vitesse, il parcourt 5 × 4 = 20 m. Ne multiplie pas 18 par 4 : les heures et les secondes ne sont pas compatibles."
+      }
+    ],
+    "source_sha": [
+      "575be3f5faca103ac418308bc819a1c68b2325a77e9995083aba6c1c8c59dd32"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Lumière et propagation",
+    "lesson": "Sources et objets diffusants",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une source primaire émet sa propre lumière. Un objet diffusant renvoie dans plusieurs directions une partie de la lumière reçue. Pour le voir, une partie de cette lumière doit entrer dans ton œil."
+      },
+      {
+        "type": "example",
+        "content": "Dans une pièce sombre, l’écran allumé d’une montre est une source primaire. Un cahier blanc posé à côté reste difficile à voir. Éclaire-le avec une lampe : le cahier diffuse cette lumière vers ton œil, sans devenir une source primaire."
+      }
+    ],
+    "source_sha": [
+      "1b68a730d9d98d82a49dcd186ee9e5a20bdc2ec381199fb157010d45e2f4bd60"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Lumière et propagation",
+    "lesson": "Propagation rectiligne",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un milieu transparent et homogène, on représente un rayon de lumière par un trait droit orienté dans le sens de propagation. Un obstacle opaque intercepte les rayons qui le rencontrent. Pour tracer l’ombre d’une source ponctuelle, prolonge les deux rayons limites qui frôlent l’obstacle."
+      },
+      {
+        "type": "example",
+        "content": "Place une figurine opaque entre une petite lampe et un écran. Trace un rayon de chaque côté de la figurine : la zone de l’écran située entre les points où arrivent ces deux rayons ne reçoit pas directement la lumière de la lampe."
+      }
+    ],
+    "source_sha": [
+      "48b1824129fc50bab0da7b6f5457de7d91695474d0ce4a59e2c8a57990c41098"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Lumière et propagation",
+    "lesson": "Réflexion et couleurs",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un miroir réfléchit la lumière dans une direction précise, contrairement à un carton mat qui la diffuse. Une surface colorée ne renvoie pas toutes les composantes de la lumière : son apparence dépend aussi de la lumière utilisée pour l’éclairer."
+      },
+      {
+        "type": "example",
+        "content": "Un carton bleu éclairé en blanc paraît bleu car il diffuse surtout la composante bleue. Éclairé seulement en rouge, il paraît très sombre : il ne reçoit pas de lumière bleue à diffuser."
+      }
+    ],
+    "source_sha": [
+      "c7435261469b66910cf7ca44856946500dee99c26b74d6d1ff4b9b80b2101fcc"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Son : vibration et fréquence",
+    "lesson": "Production du son",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une source sonore vibre. Elle met en vibration la matière voisine, qui transmet de proche en proche la perturbation. L’air, l’eau et les solides peuvent transmettre un son ; dans le vide, il n’y a pas de matière pour le transmettre."
+      },
+      {
+        "type": "example",
+        "content": "Tiens une règle souple au bord d’une table et fais vibrer son extrémité libre : tu entends un son. Maintiens l’extrémité pour stopper le mouvement : le son cesse. La règle est la source, et l’air transmet le son jusqu’à toi."
+      }
+    ],
+    "source_sha": [
+      "1e28f2ce8b478e112ba2bbd7091812b18bda4313e130ad6cf07a68494962e693"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Son : vibration et fréquence",
+    "lesson": "Fréquence et hauteur",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La fréquence f donne le nombre de vibrations effectuées en une seconde, en hertz. Sur deux enregistrements tracés à la même échelle de temps, le son qui présente le plus de cycles sur la même durée est le plus aigu."
+      },
+      {
+        "type": "formula",
+        "content": "f=\\frac{N}{\\Delta t}"
+      },
+      {
+        "type": "example",
+        "content": "En 0,020 s, on compte 5 vibrations complètes. Cela fait 5 ÷ 0,020 = 250 Hz. Un deuxième son qui effectue 10 vibrations dans cette même durée vaut 500 Hz : il est plus aigu."
+      }
+    ],
+    "source_sha": [
+      "abdba1ff79dd0f50dc50cedd8d06f6629da1765b182e15e04617ec7d3eeffd56"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Son : vibration et fréquence",
+    "lesson": "Amplitude et protection",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "L’amplitude est l’écart maximal du signal par rapport à sa valeur au repos. Sur deux tracés obtenus dans les mêmes conditions, une amplitude plus grande correspond généralement à un son perçu plus fort, pas plus aigu. Le risque auditif dépend du niveau sonore et du temps d’exposition."
+      },
+      {
+        "type": "example",
+        "content": "Deux signaux ont chacun 4 cycles sur 0,010 s : leur fréquence est la même, 400 Hz. Si les crêtes du premier sont deux fois plus éloignées de l’axe central, son amplitude est plus grande, mais sa hauteur ne change pas."
+      }
+    ],
+    "source_sha": [
+      "06291ae3546fdf2d65ead6d2de41b867eacb31be7f3503b043c6349bdba8e748"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Énergie, transferts et conversions",
+    "lesson": "Formes d’énergie",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un système peut stocker de l’énergie, par exemple sous forme chimique dans une pile ou sous forme cinétique dans un véhicule en mouvement. On parle de transfert quand l’énergie passe d’un système à un autre, et de conversion lorsque sa forme change."
+      },
+      {
+        "type": "example",
+        "content": "La pile fournit de l’énergie au moteur par un transfert électrique. Le moteur met les roues en mouvement. Le transfert et la conversion sont deux descriptions différentes : de la pile au moteur, puis du moteur aux roues et à l’environnement."
+      }
+    ],
+    "source_sha": [
+      "a64e440cf497bc5a9d9bc0fffbe7ae408824f374fb2b3007bba356b6cd63663b"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Énergie, transferts et conversions",
+    "lesson": "Conversions",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une chaîne énergétique relie une source, un convertisseur et ce qui reçoit l’énergie. Toute l’énergie reçue est comptée, y compris celle dissipée vers l’environnement. Une conversion n’efface pas de l’énergie."
+      },
+      {
+        "type": "formula",
+        "content": "E_{\\text{reçue}}=E_{\\text{utile}}+E_{\\text{dissipée}}"
+      },
+      {
+        "type": "example",
+        "content": "Un moteur reçoit 120 J pendant un essai et fournit 90 J de travail utile. Le reste vaut 120 − 90 = 30 J : dans ce bilan simple, cette énergie est dissipée, principalement par échauffement."
+      }
+    ],
+    "source_sha": [
+      "51e5928c0ae710e089ee4dbda82484c707498059c4b2924a69d37497e0eeb34c"
+    ]
+  },
+  {
+    "level": "4e",
+    "chapter": "Énergie, transferts et conversions",
+    "lesson": "Puissance, énergie et durée",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La puissance indique à quel rythme l’énergie est transférée. À puissance constante, l’énergie est proportionnelle à la durée. Pour des joules, utilise des watts et des secondes ; pour des wattheures, utilise des watts et des heures."
+      },
+      {
+        "type": "formula",
+        "content": "E=P\\,\\Delta t\\qquad 1\\,\\mathrm{Wh}=3600\\,\\mathrm J"
+      },
+      {
+        "type": "example",
+        "content": "Une lampe de 5 W fonctionne 12 min, soit 720 s. Elle reçoit E = 5 × 720 = 3 600 J. Autre calcul : 12 min = 0,20 h, donc E = 5 × 0,20 = 1,0 Wh."
+      }
+    ],
+    "source_sha": [
+      "853bba6bdb6b3084cce2d291e834cb03299a363afc4efa9310045437f7914d7b"
+    ]
+  }
+]

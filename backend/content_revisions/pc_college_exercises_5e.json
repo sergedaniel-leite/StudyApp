@@ -1,0 +1,172 @@
+[
+  {
+    "level": "5e",
+    "chapter": "Séparer les mélanges",
+    "exercises": [
+      {
+        "title": "Récupérer le sel d’un mélange trouble",
+        "statement": "Une eau contient du sable fin en suspension et du sel dissous. On commence par retirer le sable avec un filtre. Quelle méthode permet ensuite de récupérer les cristaux de sel  ? Saisis 1 pour « une deuxième filtration », 2 pour « évaporation ».",
+        "answer": "2",
+        "hint": "Le sel est passé avec l’eau à travers le filtre : il faut retirer l’eau du filtrat.",
+        "steps": [
+          "Filtrer le mélange : le papier retient les grains de sable.",
+          "Faire évaporer l’eau du filtrat : le sel non volatil reste dans la coupelle."
+        ]
+      },
+      {
+        "title": "Peser les cristaux après évaporation",
+        "statement": "Une coupelle vide pèse 22 g. Après évaporation complète de l’eau salée, la coupelle et les cristaux pèsent ensemble 27 g. Quelle est la masse de sel récupérée, en g ?",
+        "answer": "5",
+        "hint": "Soustrais la masse du récipient vide de la masse totale.",
+        "steps": [
+          "La pesée de 27 g comprend la coupelle et le sel.",
+          "Masse de sel : 27 − 22 = 5 g."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Masse, volume et masse volumique",
+    "exercises": [
+      {
+        "title": "Mesurer le volume d’une pièce immergée",
+        "statement": "Une pièce métallique fait passer le niveau de l’eau de 32 mL à 40 mL. Quelle est sa masse volumique, en g/mL, si la pièce pèse 64 g ?",
+        "answer": "8",
+        "hint": "Détermine d’abord le volume déplacé. Puis utilise \\(\\rho=m/V\\).",
+        "steps": [
+          "La pièce occupe 40 − 32 = 8 mL.",
+          "\\(\\rho=64/8=8\\,\\mathrm{g/mL}\\)."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "L’air et les gaz",
+    "exercises": [
+      {
+        "title": "Estimer le dioxygène dans une enceinte",
+        "statement": "Une enceinte contient 20 L d’air sec. On prend 21 % de dioxygène en volume. Quel volume de dioxygène, en L, cela représente-t-il ?",
+        "answer": "4,2",
+        "hint": "21 % correspond à 21/100 du volume total.",
+        "steps": [
+          "Pose le calcul : 20 × 21/100.",
+          "Le volume de dioxygène vaut environ 4,2 L."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Transformations physiques et chimiques",
+    "exercises": [
+      {
+        "title": "Reconnaître le changement dans une casserole",
+        "statement": "On chauffe de l’eau jusqu’à ébullition. Les bulles sont constituées principalement de vapeur d’eau. Cette transformation est-elle physique ou chimique ? Saisis 1 pour « physique », 2 pour « chimique ».",
+        "answer": "1",
+        "hint": "Compare les espèces chimiques avant et après, pas seulement leur aspect.",
+        "steps": [
+          "Dans l’eau liquide et dans la vapeur, l’espèce chimique reste l’eau.",
+          "Le passage du liquide au gaz est un changement d’état : il est physique."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Trajectoires et vitesses",
+    "exercises": [
+      {
+        "title": "Trouver l’allure moyenne de Sam",
+        "statement": "Sam court 1,5 km en 10 minutes à côté du canal, puis s’arrête. Quelle a été sa vitesse moyenne pendant la course, en km/h ?",
+        "answer": "9",
+        "hint": "Utilise la durée de la course, convertie en heures : 10 min = 10/60 h.",
+        "steps": [
+          "Convertis 10 min en 1/6 h.",
+          "Divise 1,5 par 1/6 : la vitesse moyenne est 9 km/h."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Circuits en série et dérivation",
+    "exercises": [
+      {
+        "title": "Choisir un branchement pour deux pièces",
+        "statement": "Deux lampes doivent fonctionner indépendamment dans la maquette d’une maison. Comment les brancher : en série ou en dérivation ? Saisis 1 pour « série », 2 pour « dérivation ».",
+        "answer": "2",
+        "hint": "Demande-toi si chaque lampe peut appartenir à sa propre boucle.",
+        "steps": [
+          "En série, il n’y a qu’une boucle ; si elle s’ouvre, les deux lampes s’éteignent.",
+          "En dérivation, l’une des boucles peut rester fermée quand l’autre s’ouvre."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Mesurer la tension et l’intensité",
+    "exercises": [
+      {
+        "title": "Lire le courant d’un petit moteur",
+        "statement": "Un ampèremètre monté en série dans la branche d’un moteur affiche 0,18 A. Quelle est cette intensité en mA ?",
+        "answer": "180",
+        "hint": "De A à mA, multiplie par 1000.",
+        "steps": [
+          "La mesure porte sur l’intensité : il faut garder une unité d’intensité.",
+          "0,18 A = 0,18 × 1000 mA = 180 mA."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Conversions et transferts d’énergie",
+    "exercises": [
+      {
+        "title": "Faire le bilan énergétique d’une maquette",
+        "statement": "Un moteur reçoit 50 J et transfère 35 J sous forme de mouvement utile. Il ne stocke pas d’énergie pendant l’essai. Combien de joules sont transférés sous d’autres formes ?",
+        "answer": "15",
+        "hint": "Énergie reçue = énergie utile + autres énergies transférées.",
+        "steps": [
+          "L’énergie reçue vaut 50 J et le mouvement utile représente 35 J.",
+          "Les autres sorties représentent 50 − 35 = 15 J."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Propagation de la lumière",
+    "exercises": [
+      {
+        "title": "Lire une flèche lumineuse",
+        "statement": "Une lampe éclaire un livre. Pour montrer le trajet de la lumière entre le livre et ton œil, dessine-t-on la flèche vers le livre ou vers l’œil ? Saisis 1 pour « vers l’œil », 2 pour « vers le livre ».",
+        "answer": "1",
+        "hint": "Les flèches suivent le trajet de la lumière, pas le sens du regard.",
+        "steps": [
+          "Le livre éclairé diffuse de la lumière.",
+          "Le segment fléché qui correspond à la vision va du livre vers l’œil."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "5e",
+    "chapter": "Sons et vibrations",
+    "exercises": [
+      {
+        "title": "Compter des vibrations sur plusieurs secondes",
+        "statement": "Une membrane effectue exactement 900 vibrations complètes en 3 s. Quelle est la fréquence de son mouvement, en Hz ?",
+        "answer": "300",
+        "hint": "Une fréquence en hertz compte les vibrations pendant une seule seconde.",
+        "steps": [
+          "Divise le nombre total de vibrations par la durée en secondes.",
+          "900 ÷ 3 = 300 vibrations par seconde, soit 300 Hz."
+        ]
+      }
+    ]
+  }
+]

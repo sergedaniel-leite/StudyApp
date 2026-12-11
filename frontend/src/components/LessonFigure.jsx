@@ -8,6 +8,7 @@ import { solidLessonKind } from '../solidCourse';
 import { LessonContent } from './RichContent';
 import { courseLessonBlocks, parseLessonBlocks } from '../contentFormat';
 import CollegeCourseVisuals from './CollegeCourseVisuals';
+import CollegeScienceFigures from './CollegeScienceFigures';
 import LyceeCourseVisuals from './LyceeCourseVisuals';
 import TerminaleCourseFigures from './TerminaleCourseFigures';
 import { DilutionSeconde, ResistorSeconde } from './SecondeCourseFigures';
@@ -80,6 +81,7 @@ export function ChapterLessonContent({ chapter, lesson }) {
   const figure = <>
     {!replacesElectricityFigure && <LessonFigure chapter={chapter} lessonTitle={lesson.title} />}
     <CollegeCourseVisuals chapter={chapter} lessonTitle={lesson.title} />
+    <CollegeScienceFigures chapter={chapter} lessonTitle={lesson.title} />
     <LyceeCourseVisuals chapter={chapter} lessonTitle={lesson.title} />
     <TerminaleCourseFigures chapter={chapter} lessonTitle={lesson.title} />
   </>;

@@ -1,0 +1,162 @@
+[
+  {
+    "level": "6e",
+    "chapter": "Solides, liquides et gaz",
+    "exercises": [
+      {
+        "title": "Air comprimé dans une seringue",
+        "statement": "Dans une seringue bouchée, l’air occupe d’abord 24 mL, puis 18 mL après compression. De combien de mL son volume a-t-il diminué ?",
+        "answer": "6",
+        "hint": "Compare les deux volumes exprimés dans la même unité.",
+        "steps": [
+          "Le volume de départ est 24 mL, le volume final vaut 18 mL.",
+          "24 − 18 = 6 mL. La seringue est bouchée : l’air est toujours présent, mais comprimé."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "La matière à l’échelle des particules",
+    "exercises": [
+      {
+        "title": "Même eau à l’échelle des particules",
+        "statement": "Tu représentes 16 particules d’eau dans un glaçon. Après fusion complète dans un récipient fermé, combien de particules faut-il représenter pour la même eau ?",
+        "answer": "16",
+        "hint": "Un changement d’état ne change ni la nature ni le nombre des particules de l’échantillon fermé.",
+        "steps": [
+          "Le changement est la fusion : l’eau passe du solide au liquide.",
+          "Représente encore 16 particules, toujours proches mais capables de changer de place."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Fusion, solidification et évaporation",
+    "exercises": [
+      {
+        "title": "La buée sur une vitre",
+        "statement": "L’air humide touche une vitre froide et des gouttes apparaissent. Quel trajet décrit l’eau de ces gouttes ? Réponds 1 pour solide → liquide, 2 pour liquide → gaz ou 3 pour gaz → liquide.",
+        "answer": "3",
+        "hint": "La vapeur d’eau de l’air est invisible ; les gouttes sont liquides.",
+        "steps": [
+          "L’eau qui s’accumule sur la vitre est d’abord présente dans l’air sous forme de vapeur.",
+          "Le refroidissement permet à une partie de la vapeur de devenir liquide : trajet 3, liquéfaction."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Mélanges homogènes et hétérogènes",
+    "exercises": [
+      {
+        "title": "Filtrer une eau avec sable et sel",
+        "statement": "Dans un verre contenant de l’eau, du sel entièrement dissous et du sable, tu filtres une seule fois. Combien des trois constituants traversent le filtre ordinaire ?",
+        "answer": "2",
+        "hint": "Les grains et les substances dissoutes ne se comportent pas de la même façon dans le filtre.",
+        "steps": [
+          "Le papier filtre retient les grains de sable.",
+          "L’eau et le sel dissous traversent : 2 constituants. Le liquide recueilli n’est pas pur."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Dissolution dans l’eau",
+    "exercises": [
+      {
+        "title": "Peser après dissolution",
+        "statement": "Un récipient contient 145 g d’eau. On y ajoute 12 g de sucre qui se dissout entièrement, sans rien renverser ni évaporer. Quelle est la masse de la solution, en g, sans le récipient ?",
+        "answer": "157",
+        "hint": "Additionne les masses : le sucre est toujours dans le récipient.",
+        "steps": [
+          "L’eau apporte 145 g et le sucre 12 g à la solution.",
+          "145 + 12 = 157 g. La disparition des grains visibles n’est pas une perte de matière."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Masse et volume",
+    "exercises": [
+      {
+        "title": "Mesurer un galet par déplacement d’eau",
+        "statement": "Une éprouvette contient 42 mL d’eau ; après immersion complète d’un galet, elle indique 67 mL. Sans débordement ni bulle, quel est le volume du galet en cm³ ?",
+        "answer": "25",
+        "hint": "Soustrais le volume d’eau de départ à la lecture finale, puis utilise 1 mL = 1 cm³.",
+        "steps": [
+          "67 − 42 = 25 mL supplémentaires dans la graduation.",
+          "Ces 25 mL correspondent au volume déplacé par le galet, soit 25 cm³."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Décrire un mouvement",
+    "exercises": [
+      {
+        "title": "Comparer des écarts sur trois intervalles",
+        "statement": "Sur une piste droite, un chariot passe en 0, 1, 2 puis 3 secondes aux positions 0, 1, 3 puis 6 mètres. Combien de mètres a-t-il parcourus entre 2 et 3 secondes ?",
+        "answer": "3",
+        "hint": "Pour trouver la distance sur cet intervalle, utilise les positions aux deux instants demandés.",
+        "steps": [
+          "À 2 s, le chariot est à 3 m ; à 3 s, il est à 6 m.",
+          "6 − 3 = 3 m. Les écarts successifs (1, 2 et 3 m) augmentent : il va de plus en plus vite dans ce modèle."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Sources et transformations d’énergie",
+    "exercises": [
+      {
+        "title": "Suivre l’énergie d’une calculatrice solaire",
+        "statement": "Une calculatrice allumée sans pile reçoit la lumière d’une lampe sur sa cellule photovoltaïque. Quel transfert reçoit d’abord la cellule ? Réponds 1 pour lumineux, 2 pour mécanique ou 3 pour électrique.",
+        "answer": "1",
+        "hint": "Cherche ce qui va de la lampe jusqu’à la cellule, avant la conversion.",
+        "steps": [
+          "La lampe éclaire la cellule : celle-ci reçoit de l’énergie par la lumière, donc réponse 1.",
+          "La cellule convertit une partie de cette énergie en énergie électrique pour alimenter la calculatrice."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Premiers circuits électriques",
+    "exercises": [
+      {
+        "title": "Trouver l’interruption dans un circuit",
+        "statement": "Une pile, un interrupteur fermé et une lampe sont reliés en une seule boucle. Un fil se débranche entre la lampe et la pile. Combien de trajets complets reste-t-il entre les bornes de la pile dans ce montage ?",
+        "answer": "0",
+        "hint": "Suis toute la boucle, pas seulement la position de l’interrupteur.",
+        "steps": [
+          "L’interrupteur est fermé, mais le fil débranché coupe la seule boucle.",
+          "Il reste 0 trajet complet entre les bornes : la lampe ne peut pas s’allumer."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "6e",
+    "chapter": "Lumière, ombres et sources",
+    "exercises": [
+      {
+        "title": "Reconnaître la source primaire",
+        "statement": "Dans une observation, on distingue une lampe allumée, la Lune et un mur éclairé. Combien de ces trois objets produisent eux-mêmes la lumière visible qui parvient à nos yeux ?",
+        "answer": "1",
+        "hint": "Ne compte pas les surfaces qui renvoient simplement une lumière qu’elles reçoivent.",
+        "steps": [
+          "La Lune renvoie la lumière solaire et le mur renvoie celle qui l’éclaire.",
+          "Seule la lampe allumée émet sa propre lumière : 1 source primaire."
+        ]
+      }
+    ]
+  }
+]
