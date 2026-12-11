@@ -261,6 +261,12 @@ def render_index(index_html: str, context: dict | None, url: str, path: str) -> 
     if context is not None:
         head = (f'<link rel="canonical" href="{esc(url)}" />'
                 f'<meta property="og:url" content="{esc(url)}" />')
+        if path == "/":
+            # Publish the preferred site name and its accent-free spelling on the canonical homepage only.
+            site_name = {"@context": "https://schema.org", "@type": "WebSite",
+                         "url": url, "name": "ExoDéclic", "alternateName": "Exodeclic"}
+            structured_data = json.dumps(site_name, ensure_ascii=False).replace("<", "\\u003c")
+            head += f'<script type="application/ld+json">{structured_data}</script>'
         index_html = index_html.replace("</head>", f"    {head}\n  </head>", 1)
         # React replaces this snapshot immediately. Search engines can read it
         # even if their JS renderer is delayed or unavailable.
