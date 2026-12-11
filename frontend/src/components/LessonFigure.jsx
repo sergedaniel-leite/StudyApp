@@ -9,6 +9,10 @@ import { LessonContent } from './RichContent';
 import { courseLessonBlocks, parseLessonBlocks } from '../contentFormat';
 import CollegeCourseVisuals from './CollegeCourseVisuals';
 import LyceeCourseVisuals from './LyceeCourseVisuals';
+import TerminaleCourseFigures from './TerminaleCourseFigures';
+import { DilutionSeconde, ResistorSeconde } from './SecondeCourseFigures';
+import { ScreenWaves, DopplerFronts } from './WaveLessonFigures';
+import { Titration, HalfLife, WaveSpacing, SourceVoltage, Telescope, Dispersion } from './LyceeScienceFigures';
 import SpaceLinesLessonFigure from './SpaceLinesLessonFigure';
 import MoleculeLessonFigure from './MoleculeLessonFigure';
 import { FunctionReadingLessonFigure, SoundReadingLessonFigure } from './CourseReadingGraphs';
@@ -26,6 +30,16 @@ import { BalancedForcesLessonFigure, UniverseDistancesLessonFigure } from "./For
 import { EnergyBalance3eFigure, SignalPeriod3eFigure } from "./EnergySignals3eFigures";
 
 const learningFigures = [
+  ['2nde', 'Corps purs, mélanges et solutions aqueuses', 'Préparer et doser une solution', DilutionSeconde],
+  ['2nde', 'Circuits électriques et capteurs', 'Loi d’Ohm et capteurs', ResistorSeconde],
+  ['tle', 'Lunette astronomique et photons', 'Former et observer une image à l’infini', Telescope],
+  ['2nde', 'Mesures, unités et incertitudes', 'Moyenne, dispersion et incertitude', Dispersion],
+  ['tle', 'Acides, bases et analyses', 'Analyser par spectre, conductivité ou titrage', Titration],
+  ['tle', 'Cinétique chimique et radioactivité', 'Décroissance radioactive', HalfLife],
+  ['1re', 'Ondes mécaniques progressives', 'Période et longueur d’onde', WaveSpacing],
+  ['1re', 'Énergie électrique et sources réelles', 'Source réelle de tension', SourceVoltage],
+  ['tle', 'Diffraction, interférences et effet Doppler', 'Ouverture et superposition', ScreenWaves],
+  ['tle', 'Diffraction, interférences et effet Doppler', 'Décalage Doppler et niveau sonore', DopplerFronts],
   ['3e', 'Énergie, puissance et conversions', 'Conservation', EnergyBalance3eFigure],
   ['3e', 'Signaux sonores et lumineux', 'Signal', SignalPeriod3eFigure],
   ["3e", "Forces, poids et gravitation", "Équilibre", BalancedForcesLessonFigure],
@@ -67,6 +81,7 @@ export function ChapterLessonContent({ chapter, lesson }) {
     {!replacesElectricityFigure && <LessonFigure chapter={chapter} lessonTitle={lesson.title} />}
     <CollegeCourseVisuals chapter={chapter} lessonTitle={lesson.title} />
     <LyceeCourseVisuals chapter={chapter} lessonTitle={lesson.title} />
+    <TerminaleCourseFigures chapter={chapter} lessonTitle={lesson.title} />
   </>;
   const solidKind = solidLessonKind(chapter, lesson.title);
   if (solidKind === 'section') {

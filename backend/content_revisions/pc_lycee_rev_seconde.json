@@ -1,0 +1,619 @@
+[
+  {
+    "chapter": "Mesures, unités et incertitudes",
+    "lesson": "Convertir et écrire une mesure",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une mesure associe une valeur à une unité. Avant de remplacer les lettres d’une formule, choisis des unités compatibles. Le même volume peut s’écrire en millilitres ou en centimètres cubes, mais il faut le convertir en litres si la concentration est exprimée en g/L."
+      },
+      {
+        "type": "formula",
+        "content": "1\\,\\mathrm{mL}=1\\,\\mathrm{cm^3}=10^{-3}\\,\\mathrm L \\qquad 1\\,\\mathrm{mm}=10^{-3}\\,\\mathrm m"
+      },
+      {
+        "type": "example",
+        "content": "Une cuve contient 38,5 mL. Pour utiliser un volume en litres, multiplie par 10⁻³ : 38,5 mL = 0,0385 L. En écriture scientifique, cela donne 3,85 × 10⁻² L ; le coefficient 3,85 est compris entre 1 et 10."
+      },
+      {
+        "type": "paragraph",
+        "content": "Les zéros qui précèdent 3,85 servent à placer la virgule. Un zéro final après la virgule, comme dans 3,850, indique en revanche un rang décimal de plus dans l’écriture de la mesure."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "65b3029931e04e6eb9a981e84703eed2a7e9866611fedce33df21fe58575a5a1",
+      "da043c5be51fb95e5918c56fa3533df3ad7216ec8bfa2b59ed4b47b3a7acf732"
+    ]
+  },
+  {
+    "chapter": "Mesures, unités et incertitudes",
+    "lesson": "Moyenne, dispersion et incertitude",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Si plusieurs essais mesurent la même grandeur dans les mêmes conditions, leur moyenne donne une estimation de la valeur. L’écart-type expérimental s décrit la dispersion des résultats ; un histogramme indique combien de résultats tombent dans chaque intervalle."
+      },
+      {
+        "type": "formula",
+        "content": "\\overline{x}=\\frac{x_1+\\cdots+x_N}{N}\\qquad u(\\overline{x})=\\frac{s}{\\sqrt{N}}"
+      },
+      {
+        "type": "example",
+        "content": "Seize mesures indépendantes d’une durée donnent une moyenne de 1,20 s et un écart-type de 0,04 s. L’incertitude-type sur la moyenne vaut 0,04 ÷ 4 = 0,01 s. On annonce la moyenne à 0,01 s près dans son écriture et on indique son incertitude-type séparément."
+      },
+      {
+        "type": "paragraph",
+        "content": "Répéter les essais réduit l’effet de la dispersion aléatoire sur la moyenne. Cela ne corrige pas un chronomètre qui avance toujours : une série resserrée peut rester biaisée."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "62c2475f1281eb49790d76b267ff38122cc3f115c46015bcd93769639c79e436",
+      "ff2ebeeb7cf1752803caff86250bc83c0443fbf00e1fb051d3bb87b4da105b1f"
+    ]
+  },
+  {
+    "chapter": "Corps purs, mélanges et solutions aqueuses",
+    "lesson": "Reconnaître une espèce",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un corps pur contient une seule espèce chimique. Un mélange homogène paraît uniforme à l’œil nu, mais peut contenir plusieurs espèces, comme l’air : environ 78 % de diazote et 21 % de dioxygène en volume."
+      },
+      {
+        "type": "formula",
+        "content": "\\rho=\\frac{m}{V}"
+      },
+      {
+        "type": "example",
+        "content": "Un liquide a une masse de 39,5 g pour un volume de 50,0 mL. Sa masse volumique vaut 39,5 ÷ 50,0 = 0,790 g/mL. C’est proche de celle de l’éthanol à température ambiante, mais la mesure seule ne prouve pas l’identité ; il faut la recouper."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour recouper un résultat, on peut comparer une température de changement d’état à pression fixée, ou superposer les niveaux des taches d’une chromatographie et de témoins placés sur la même plaque. En laboratoire, l’eau de chaux trouble signale le dioxyde de carbone ; le sulfate de cuivre anhydre bleuit en présence d’eau. Le dioxygène ravive une bûchette incandescente. Le test du dihydrogène se reconnaît à une brève détonation dans une expérience encadrée."
+      },
+      {
+        "type": "paragraph",
+        "content": "Un mélange hétérogène présente plusieurs phases observables, comme deux couches d’huile et d’eau. Un liquide transparent n’est pas forcément pur : de l’eau salée peut être limpide. À température ambiante, la masse volumique de l’eau est voisine de 1,0 g/mL et celle de l’air, de l’ordre de 1 kg/m³."
+      },
+      {
+        "type": "example",
+        "content": "Un mélange de 40 g contient 2,0 g de sel : la proportion massique de sel vaut (2,0 ÷ 40) × 100 = 5,0 %. Ce pourcentage n’est pas un pourcentage en volume."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "0c8b06a1a621d2fd039fbd896d77446711d9b750457193e843997ebf8e80cd36",
+      "2db26ca9e798890518b655495334bcf495efd4f7579cd812460874e4c1cf5f2a"
+    ]
+  },
+  {
+    "chapter": "Corps purs, mélanges et solutions aqueuses",
+    "lesson": "Préparer et doser une solution",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Le soluté est l’espèce dissoute. Dans une solution aqueuse, le solvant est l’eau. La concentration en masse rapporte la masse de soluté au volume final de solution, et non au volume d’eau ajouté."
+      },
+      {
+        "type": "formula",
+        "content": "c_m=\\frac{m_{\\text{soluté}}}{V_{\\text{solution}}}\\qquad c_{m,\\text{mère}}\\,V_{\\text{prélevé}}=c_{m,\\text{fille}}\\,V_{\\text{final}}"
+      },
+      {
+        "type": "example",
+        "content": "On veut 100 mL à 3,0 g/L, à partir d’une solution mère à 15 g/L. La masse de soluté voulue est 3,0 × 0,100 = 0,30 g. Il faut donc prélever 0,30 ÷ 15 = 0,020 L, soit 20 mL. Transvase le prélèvement dans une fiole jaugée de 100 mL puis complète jusqu’au trait avec de l’eau."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour une dissolution directe, on partirait de 0,30 g de soluté solide avant de compléter jusqu’à 100 mL. Pour doser une solution inconnue, on peut comparer sa teinte ou sa masse volumique à celles de solutions étalons : on obtient une valeur ou un encadrement."
+      },
+      {
+        "type": "paragraph",
+        "content": "À température fixée, la concentration maximale correspond à une solution saturée. Au-delà, du soluté ajouté reste non dissous : il ne faut pas le compter dans la masse de soluté de la phase liquide."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "d0a41616a7c8f578f033fcbc4a8597b9c0e7f7c47d20089c5669ba05785908ba",
+      "d547896c3e4c5045463c6cd7e4e17c95b5acb1fc673f81eb97ae55638bc39676"
+    ]
+  },
+  {
+    "chapter": "Atomes, ions et classification périodique",
+    "lesson": "Le noyau et ses électrons",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans la notation d’un noyau, Z, placé en bas à gauche, donne le nombre de protons : il fixe l’identité de l’élément. A, en haut à gauche, donne le nombre total de protons et de neutrons. L’atome neutre possède autant d’électrons que de protons."
+      },
+      {
+        "type": "formula",
+        "content": "{}^{A}_{Z}X\\qquad N_{\\text{neutrons}}=A-Z"
+      },
+      {
+        "type": "example",
+        "content": "Le noyau du chlore 35 porte A = 35 et Z = 17 : il contient 17 protons et 35 − 17 = 18 neutrons. L’atome neutre possède 17 électrons. Pour le chlore 37, le nombre de protons reste 17 mais celui des neutrons monte à 20 : ce sont deux isotopes."
+      },
+      {
+        "type": "paragraph",
+        "content": "Un atome mesure environ 10⁻¹⁰ m et son noyau environ 10⁻¹⁵ m : le diamètre du noyau est de l’ordre de 100 000 fois plus petit. La quasi-totalité de la masse de l’atome se trouve pourtant dans le noyau."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "5a37cfc4ab0561c7e67d842641f1436c9dbab792487628afef592b0fc9a77dd3",
+      "8410df18b05701bdd717528e8c5621f35cabf7c1e11645f256c3fdfff2e64df2"
+    ]
+  },
+  {
+    "chapter": "Atomes, ions et classification périodique",
+    "lesson": "Configuration de valence, familles et ions",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour les 18 premiers éléments, remplis les sous-couches dans l’ordre 1s, 2s, 2p, 3s, 3p. Une sous-couche s contient au plus deux électrons et une sous-couche p, six. Les électrons de valence occupent ici la couche de plus grand numéro ; ce numéro indique la période."
+      },
+      {
+        "type": "example",
+        "content": "Le magnésium neutre, Z = 12, a la configuration 1s² 2s² 2p⁶ 3s². Il possède deux électrons de valence. S’il les perd, il reste 10 électrons autour de 12 protons : l’ion obtenu est Mg²⁺."
+      },
+      {
+        "type": "example",
+        "content": "Dans un solide formé d’ions Mg²⁺ et Cl⁻, il faut deux ions chlorure par ion magnésium : (+2) + 2 × (−1) = 0. La formule du composé est MgCl₂."
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans un même groupe, les éléments ont généralement le même nombre d’électrons de valence pour les familles étudiées ici. Un cation a perdu un ou plusieurs électrons ; un anion en a gagné. Le nombre de protons ne change pas."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "b18085916a36ac4880d1b159e212e329c209e018a0ced2377360f01d8556ffab",
+      "cfb1037b5faee0f13a61ca80f76368f83eb4df50db3d7d11b55a0b3ae3d400e8"
+    ]
+  },
+  {
+    "chapter": "Molécules, schémas de Lewis et quantité de matière",
+    "lesson": "Lire un schéma de Lewis",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un schéma de Lewis, un tiret entre deux atomes représente deux électrons partagés, le doublet liant. Deux points ou un trait disposés autour d’un seul atome représentent un doublet non liant. Pour compter les électrons autour d’un atome, compte aussi les doublets qu’il partage."
+      },
+      {
+        "type": "example",
+        "content": "Dans NH₃, N fournit 5 électrons de valence et les trois H en fournissent 3 : 8 électrons au total. Trois liaisons N–H utilisent 6 électrons et les 2 restants forment un doublet non liant sur N. Chaque H est entouré de 2 électrons et N de 8."
+      },
+      {
+        "type": "paragraph",
+        "content": "Les règles du duet et de l’octet sont des repères pour les molécules simples étudiées ici, pas des règles universelles. Rompre une liaison nécessite un apport d’énergie."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "54580dc4cbb865f6265d5c13c4b4752965e7b6fe2e4d87f6fbc78a3a4aa8dcf0",
+      "624928578a1160b5978b9c442239af071b9b3b88b47c448e14686b398b4ef5c1"
+    ]
+  },
+  {
+    "chapter": "Molécules, schémas de Lewis et quantité de matière",
+    "lesson": "Compter avec la mole",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La mole compte un très grand nombre d’entités d’un type donné : atomes, ions ou molécules. Précise l’entité comptée. N est le nombre d’entités et n la quantité de matière en mol."
+      },
+      {
+        "type": "formula",
+        "content": "N=\\frac{m}{m_{\\text{entité}}}\\qquad n=\\frac{N}{N_A}\\qquad N_A\\simeq6{,}02\\times10^{23}\\,\\mathrm{mol^{-1}}"
+      },
+      {
+        "type": "example",
+        "content": "On prélève 0,90 g d’eau, soit 9,0 × 10⁻⁴ kg. Une molécule d’eau a une masse voisine de 3,0 × 10⁻²⁶ kg. On obtient N = (9,0 × 10⁻⁴) ÷ (3,0 × 10⁻²⁶) = 3,0 × 10²² molécules. Puis n = (3,0 × 10²²) ÷ (6,02 × 10²³) ≈ 0,050 mol."
+      },
+      {
+        "type": "paragraph",
+        "content": "Il faut exprimer m et la masse d’une entité dans la même unité. Pour estimer la masse d’une molécule à partir de sa formule, additionne les masses de ses atomes."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "53bb9354b0cb340094164f38fe110c8d5e9e5d6e2cefac6e2f025d463b0bb5b2",
+      "8ea8209323c1043d18b46ddd2a0fb0eac90f6ac0aece07497303dfe2e66eaa8a"
+    ]
+  },
+  {
+    "chapter": "Transformations physiques, nucléaires et énergie",
+    "lesson": "Changements d’état et transfert thermique",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Quand la glace fond, les molécules H₂O ne sont pas remplacées par une nouvelle espèce : c’est une transformation physique. Les indices d’état (s), (l) et (g) distinguent solide, liquide et gaz. La fusion et la vaporisation absorbent de l’énergie ; les transformations inverses en cèdent au milieu extérieur."
+      },
+      {
+        "type": "formula",
+        "content": "Q=m\\,L_{\\text{fusion}}\\qquad \\mathrm{H_2O(s)}\\rightarrow\\mathrm{H_2O(l)}"
+      },
+      {
+        "type": "example",
+        "content": "Pour faire fondre 60 g de glace déjà à 0 °C, sans réchauffer l’eau obtenue, prends m = 0,060 kg et L = 334 kJ/kg. L’énergie reçue vaut 0,060 × 334 = 20,0 kJ environ, soit 2,0 × 10⁴ J."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour un corps pur à pression constante, les deux phases coexistent à la température de changement d’état. Le calcul de fusion ne comprend pas l’énergie qu’il faudrait fournir à de la glace au départ sous 0 °C."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "548bd7ea5d2a49ae31e54149a9f3b0d8658a3064ef3506072e54628ff5093703",
+      "ab2f77c4aa106faa3596b6b58a62badc2ad2ae3dca858b11e8cf58a9d67c6427"
+    ]
+  },
+  {
+    "chapter": "Transformations physiques, nucléaires et énergie",
+    "lesson": "Isotopes et réactions nucléaires",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Deux isotopes sont des noyaux de même Z mais de A différents. Une transformation nucléaire change les noyaux, à la différence d’une réaction chimique qui réorganise les atomes sans modifier les noyaux."
+      },
+      {
+        "type": "example",
+        "content": "Le carbone 14 se transforme en azote 14 en émettant notamment un électron. Compare les écritures : en haut, 14 = 14 + 0 ; en bas, 6 = 7 + (−1). L’électron émis ne venait pas du cortège électronique."
+      },
+      {
+        "type": "formula",
+        "content": "{}^{14}_{6}\\mathrm C\\rightarrow{}^{14}_{7}\\mathrm N+{}^{0}_{-1}\\mathrm e+\\overline{\\nu}_e"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans l’étape ci-dessus, l’antineutrino a A = 0 et une charge nulle. L’addition des A et des Z (charge écrite en unités élémentaires) sert à vérifier l’équation. La fusion assemble des noyaux légers, par exemple dans le Soleil ; la fission sépare un noyau lourd."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "1b555fac8b04293183fb1ae9e0254b06c0fd16926863ef21bd047b384bc4407f",
+      "fedd6d527d1919ebc2cbb2cd48203ff240fb54a48b3f22ccee399a90ccdd4369"
+    ]
+  },
+  {
+    "chapter": "Réactions chimiques, réactif limitant et synthèse",
+    "lesson": "Modéliser une réaction",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Les espèces consommées sont les réactifs, et les espèces formées les produits. Une équation ajustée conserve chaque élément et la charge totale. Change les coefficients devant les espèces, pas les indices dans leurs formules."
+      },
+      {
+        "type": "example",
+        "content": "Pour la combustion complète du méthane, un atome C impose un CO₂ et quatre atomes H imposent deux H₂O. À droite, on compte alors quatre atomes O : il faut deux O₂ à gauche."
+      },
+      {
+        "type": "formula",
+        "content": "\\mathrm{CH_4}+2\\,\\mathrm{O_2}\\rightarrow\\mathrm{CO_2}+2\\,\\mathrm{H_2O}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans une solution, les espèces présentes ne réagissent pas toutes. Par exemple, les ions chlorure et sodium restent spectateurs lors de la neutralisation d’une solution d’acide chlorhydrique par l’hydroxyde de sodium."
+      },
+      {
+        "type": "formula",
+        "content": "\\mathrm{H_3O^+}+\\mathrm{HO^-}\\rightarrow 2\\,\\mathrm{H_2O}"
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "b1c167350ba6eccec755665a689e614b409fc826714ae254346f39ad6c016e98",
+      "de58ea4e98898a1ba7bb57b570e068424194ecdf68cb6f2ea7048d96190b95e5"
+    ]
+  },
+  {
+    "chapter": "Réactions chimiques, réactif limitant et synthèse",
+    "lesson": "Bilan, synthèse et composition",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans une transformation totale, divise la quantité initiale de chaque réactif par son coefficient dans l’équation. Le plus petit résultat fixe le nombre de fois que le bilan peut être réalisé : le réactif correspondant s’épuise. Si deux rapports sont égaux, les deux réactifs peuvent s’épuiser ensemble."
+      },
+      {
+        "type": "example",
+        "content": "Pour CH₄ + 2 O₂ → CO₂ + 2 H₂O, on dispose de 0,30 mol de CH₄ et 0,40 mol de O₂. Les rapports sont 0,30 ÷ 1 = 0,30 mol et 0,40 ÷ 2 = 0,20 mol. Le dioxygène est limitant. On forme 0,20 mol de CO₂ et il reste 0,30 − 0,20 = 0,10 mol de CH₄ dans ce modèle."
+      },
+      {
+        "type": "paragraph",
+        "content": "En synthèse, un chauffage à reflux accélère certaines transformations en évitant de perdre une grande partie des vapeurs : elles se condensent et retombent. Pour examiner le produit, compare ses taches à celles de témoins sur une même plaque de chromatographie. Une tache à la même hauteur est un indice d’identité, pas une preuve suffisante."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "3dcbe34ed0f9152d3fea7e50a0b9e3d199d1aa2afa2bbaf5dfe2f2c44dd56c81",
+      "a3be68577badd95572b9317f37829c8a808812a6e1adb7c57ade7fb4bb19de39"
+    ]
+  },
+  {
+    "chapter": "Décrire un mouvement",
+    "lesson": "Système, référentiel et trajectoire",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Le système est l’objet étudié ; le référentiel fixe par rapport à quoi on décrit ses positions. La trajectoire est l’ensemble des positions successives. Décrire le mouvement d’un ballon par son centre est pertinent si sa rotation n’est pas l’objet de l’étude."
+      },
+      {
+        "type": "example",
+        "content": "Tu laisses tomber un ballon dans un train qui avance tout droit à vitesse constante. Pour toi, dans le référentiel du train, le ballon tombe suivant une verticale. Pour une personne sur le quai, il conserve d’abord sa vitesse horizontale : sa trajectoire est courbe si l’air est négligé."
+      },
+      {
+        "type": "paragraph",
+        "content": "Rectiligne signifie que la trajectoire est une droite. Uniforme signifie que la valeur de la vitesse ne change pas. Un mouvement circulaire uniforme garde la même valeur de vitesse mais change sans cesse de direction."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "151ee38fa0403008c7905a4c65d9c02b6cfa8f8e70bfaaabc1d37f709dea1c17",
+      "6085399416537d443f5b56c7f4499b5de7fe096dc394b781cb4e6f6f194242f6"
+    ]
+  },
+  {
+    "chapter": "Décrire un mouvement",
+    "lesson": "Vitesse moyenne et vecteur vitesse",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "La vitesse moyenne se calcule sur la distance totale parcourue, pas seulement sur la distance entre le départ et l’arrivée. Pour représenter la vitesse à un instant, on trace un vecteur tangent à la trajectoire, orienté dans le sens du mouvement."
+      },
+      {
+        "type": "formula",
+        "content": "v_{\\text{moy}}=\\frac{d_{\\text{parcourue}}}{\\Delta t}\\qquad \\vec v_i\\simeq\\frac{\\overrightarrow{M_iM_{i+1}}}{\\Delta t}"
+      },
+      {
+        "type": "example",
+        "content": "Sur une chronophotographie prise toutes les 0,20 s, deux positions successives sont séparées de 0,30 m sur la trajectoire quasi rectiligne. On estime la vitesse à 0,30 ÷ 0,20 = 1,5 m/s, soit 5,4 km/h. Avec l’échelle 1 cm pour 1 m/s, la flèche mesure 1,5 cm."
+      },
+      {
+        "type": "paragraph",
+        "content": "La seconde formule est une approximation : plus les positions sont rapprochées dans le temps, mieux la direction du déplacement approche la tangente. À intervalles égaux, des points qui s’écartent indiquent une vitesse qui augmente."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "482a93d8c9856acde6a8f86418095f004e9348b8b5df3f1c9f4eb8f51b7398be",
+      "c845bb2aa97171ccdb7d5fd0b6c6afd2018043d0ff23673ae681c1e0e3713f4b"
+    ]
+  },
+  {
+    "chapter": "Forces, gravitation et principe d’inertie",
+    "lesson": "Modéliser une interaction",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une force représente une action d’un objet sur le système. On distingue contact et action à distance. Le vecteur force possède un point d’application, une direction, un sens et une valeur en newtons."
+      },
+      {
+        "type": "formula",
+        "content": "P=mg\\qquad F=G\\,\\frac{m_1m_2}{d^2}"
+      },
+      {
+        "type": "example",
+        "content": "Une trousse de 350 g a une masse de 0,350 kg. Près de la surface terrestre, son poids vaut 0,350 × 9,81 ≈ 3,43 N. On trace une flèche verticale vers le bas. Posée et immobile sur une table horizontale, elle subit aussi une force de contact vers le haut de même valeur."
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans la formule de gravitation, d est la distance entre les centres pour les objets sphériques que l’on modélise ici ; si d double à masses inchangées, la force est divisée par quatre. Les deux forces d’interaction s’exercent sur deux objets différents, donc ne s’annulent pas dans le bilan d’un seul objet."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "97911e04f89dc3e6980c4471b9895cf66472086d4c4c1e55866fbb3ee139e630",
+      "dc029c798dabd165d14797813ff0b7775361f3ac1e2d5e435fdc14b788d0591b"
+    ]
+  },
+  {
+    "chapter": "Forces, gravitation et principe d’inertie",
+    "lesson": "Inertie et variation de vitesse",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un référentiel galiléen, si les forces sur un objet se compensent, il reste au repos ou en mouvement rectiligne uniforme. Inversement, si la vitesse varie en valeur ou en direction, la somme des forces n’est pas nulle. Près du sol et sur des durées courtes, on assimile souvent le référentiel terrestre à un référentiel galiléen."
+      },
+      {
+        "type": "example",
+        "content": "Un palet glisse sur une piste horizontale. On néglige les frottements. Après que la main l’a lâché, il ne reste que le poids et la réaction de la piste ; leurs vecteurs se compensent. Le palet continue d’avancer en ligne droite à vitesse constante, sans force dirigée vers l’avant."
+      },
+      {
+        "type": "paragraph",
+        "content": "Lors d’une chute libre, seule l’action du poids est prise en compte. Cela ne signifie pas que la vitesse est constante : le poids ne se compense pas. Sur un virage, même si le compteur affiche la même vitesse, sa direction change."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "015bf86b8230a5f1a108c7282820f94ba134425821050514f632268b3db535fd",
+      "82bfab3d1c3664b308ea6bf5fddd7d62876997b9196fca33485de62d87453c8b"
+    ]
+  },
+  {
+    "chapter": "Sons, fréquence et perception",
+    "lesson": "De la vibration à la propagation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un son est émis par un objet qui vibre, par exemple une membrane. Les vibrations se propagent dans un milieu matériel : air, eau ou solide, mais pas dans le vide. L’air ne se déplace pas globalement de la source vers l’oreille ; c’est la perturbation qui se propage."
+      },
+      {
+        "type": "formula",
+        "content": "d=v\\,\\Delta t\\qquad d_{\\text{obstacle}}=\\frac{v\\,\\Delta t_{\\text{écho}}}2"
+      },
+      {
+        "type": "example",
+        "content": "Dans l’air vers 20 °C, on prend v ≈ 340 m/s. Un claquement revient sous forme d’écho au bout de 80 ms, soit 0,080 s. Il a parcouru 340 × 0,080 = 27,2 m en tout : la paroi est à environ 14 m."
+      },
+      {
+        "type": "paragraph",
+        "content": "Le temps d’écho compte le trajet jusqu’à la paroi et le trajet de retour. Pour une mesure aller simple entre deux micros, on ne divise pas par deux."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "7011abd4f377ac0e2c2d8c3468745624a3ee0dafa9167de3803d01e1d9aebffd",
+      "e93037a4e5246881aa77d0a05383af9cf7029de1cb16e6c13fa6cff03e1b49e1"
+    ]
+  },
+  {
+    "chapter": "Sons, fréquence et perception",
+    "lesson": "Lire et reconnaître un son",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Sur un signal périodique, repère deux points successifs qui occupent la même place dans le motif, par exemple deux sommets identiques. Leur écart horizontal est la période T ; la fréquence f est le nombre de périodes par seconde."
+      },
+      {
+        "type": "formula",
+        "content": "f=\\frac1T"
+      },
+      {
+        "type": "example",
+        "content": "Sur la courbe, deux sommets de même motif sont à 2,0 ms et 7,0 ms. Ainsi T = 5,0 ms = 0,0050 s, et f = 1 ÷ 0,0050 = 200 Hz. Le son est plus grave qu’un son à 400 Hz."
+      },
+      {
+        "type": "paragraph",
+        "content": "La hauteur dépend surtout de la fréquence fondamentale ; le timbre change avec la forme du signal, même à hauteur égale. L’oreille humaine jeune entend approximativement de 20 Hz à 20 kHz. Un niveau élevé et une exposition plus longue augmentent le risque auditif."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "55f118e47f74d31f01c5519353eb1269af327f8bf017c155bbe1e1d2e7ca4951",
+      "7052349791d6518799b7354306c4320f9fab5adbde12f3248891e1c27f7f7e54"
+    ]
+  },
+  {
+    "chapter": "Lumière, réfraction et images",
+    "lesson": "Spectres et propagation de la lumière",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un milieu transparent et homogène, on modélise la lumière par des rayons rectilignes. Dans le vide, et approximativement dans l’air, sa célérité est 3,00 × 10⁸ m/s. La lumière visible couvre approximativement les longueurs d’onde de 400 à 800 nm dans le vide."
+      },
+      {
+        "type": "example",
+        "content": "Un laser vert de 532 nm n’émet qu’une bande très étroite : 532 nm = 5,32 × 10⁻⁷ m. En revanche, la lumière d’un filament chaud présente une bande continue. Le spectre d’un gaz atomique excité présente des raies d’émission à des longueurs d’onde caractéristiques."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour identifier un élément, on compare les positions de plusieurs raies avec un spectre de référence. Un prisme sépare les couleurs de la lumière : son indice de réfraction dépend de la longueur d’onde."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "0163b9466945f83fb686f32a31eb4df54fbba00bf288be4bcfd89be434e215b7",
+      "47b00fe45d75a06221d62b617b3197689c5d42f018cfe719fb7c32342d90352a"
+    ]
+  },
+  {
+    "chapter": "Lumière, réfraction et images",
+    "lesson": "Réflexion et réfraction",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "À la séparation de deux milieux, trace d’abord la normale, perpendiculaire à la surface. Les angles se mesurent depuis cette droite, pas depuis la surface. En réflexion, l’angle réfléchi est égal à l’angle incident."
+      },
+      {
+        "type": "formula",
+        "content": "r=i_1\\qquad n_1\\sin i_1=n_2\\sin i_2"
+      },
+      {
+        "type": "example",
+        "content": "Un rayon passe de l’air, n₁ = 1,00, au verre, n₂ = 1,50, avec i₁ = 30°. On trouve sin i₂ = (1,00 ÷ 1,50) × sin 30° ≈ 0,333, puis i₂ ≈ 19°. Le rayon réfracté est plus proche de la normale."
+      },
+      {
+        "type": "paragraph",
+        "content": "Calcule le sinus de l’angle en degrés, puis utilise la fonction arcsinus pour retrouver l’angle. Le rayon réfléchi reste dans l’air ; le rayon réfracté entre dans le verre."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "4a84cea69c51340420a1711e40c5a8de7d834e1eebbb25e06916eb23bdebcf17",
+      "bdbf1d05010e753954854de76e5c56dc5c34fe697ebdf1edaebb4acd17ef69d8"
+    ]
+  },
+  {
+    "chapter": "Lumière, réfraction et images",
+    "lesson": "Former une image avec une lentille convergente",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour construire l’image d’un point B, trace un rayon parallèle à l’axe : il ressort en passant par le foyer image F′. Trace un deuxième rayon passant par le centre optique O : dans le modèle de la lentille mince, il n’est pas dévié. Leur intersection donne B′."
+      },
+      {
+        "type": "formula",
+        "content": "\\gamma=\\frac{\\overline{A'B'}}{\\overline{AB}}"
+      },
+      {
+        "type": "example",
+        "content": "Sur un dessin à l’échelle, l’objet mesure 1,0 cm vers le haut et son image 1,5 cm vers le bas. Le grandissement est (−1,5) ÷ (+1,0) = −1,5 : l’image est renversée et 1,5 fois plus grande."
+      },
+      {
+        "type": "paragraph",
+        "content": "Un écran ne reçoit une image nette que si les rayons convergent réellement à son emplacement. Dans le modèle réduit de l’œil, une lentille convergente représente le système optique et l’écran représente la rétine."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "e3bcbcdcc7ccdb1ec9723eb322c3ffc349efb2fd6e772127170267f36c6df395",
+      "ee6ec93b335e272161f4a658bbd7d5c07f745d9dc671d74038129dc6e1fff589"
+    ]
+  },
+  {
+    "chapter": "Circuits électriques et capteurs",
+    "lesson": "Intensités et tensions dans un circuit",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "L’intensité se conserve au niveau d’un nœud : la somme des intensités qui arrivent est égale à la somme de celles qui repartent. Les tensions se combinent le long d’une boucle : avec des signes cohérents, la somme des tensions le long d’une maille fermée est nulle."
+      },
+      {
+        "type": "formula",
+        "content": "\\sum I_{\\text{entrants}}=\\sum I_{\\text{sortants}}\\qquad \\sum_{\\text{maille}}U=0"
+      },
+      {
+        "type": "example",
+        "content": "À un nœud, 0,46 A arrive et 0,18 A sort par la première branche. L’autre branche transporte 0,46 − 0,18 = 0,28 A. Dans une autre situation, deux lampes en série alimentées sous 9,0 V se partagent la tension : si l’une a 3,8 V à ses bornes, l’autre a 5,2 V."
+      },
+      {
+        "type": "paragraph",
+        "content": "L’ampèremètre s’insère en série sur la branche mesurée ; le voltmètre se branche en dérivation aux bornes du dipôle. Des dipôles branchés entre les mêmes deux nœuds ont la même tension à leurs bornes, pour une même orientation."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "4c96b15cf2cea0623ddf23bbfbb64c7f7570b2895ee18b6c5eec30657d0fcb0b",
+      "68bb54c5f85c3bde29a8889a1ca755fed1bc0c8fe64116fcc5a1f1427b3cb13b"
+    ]
+  },
+  {
+    "chapter": "Circuits électriques et capteurs",
+    "lesson": "Loi d’Ohm et capteurs",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour un conducteur ohmique, la caractéristique U en fonction de I est une droite passant par l’origine. Sa pente donne la résistance R si U est en volts et I en ampères."
+      },
+      {
+        "type": "formula",
+        "content": "U=RI\\qquad R=\\frac{U}{I}"
+      },
+      {
+        "type": "example",
+        "content": "On mesure 2,4 V pour 30 mA, soit 0,030 A. La résistance vaut 2,4 ÷ 0,030 = 80 Ω. Si le dipôle reste ohmique à la même température, 45 mA donneraient 80 × 0,045 = 3,6 V."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour mesurer une température avec une thermistance, on compare sa résistance à une courbe d’étalonnage. Si l’étalonnage indique 4,0 kΩ à 20 °C et 3,0 kΩ à 30 °C, une résistance de 3,5 kΩ correspond à environ 25 °C en supposant la courbe quasi linéaire entre ces deux points."
+      }
+    ],
+    "level": "2nde",
+    "source_sha": [
+      "81ddda19293157cc5a7557e61a4a58a5d9352f38ae3c56589c7a1d1f39a9ffe8",
+      "adcf8a04f6d945cb103cd487eb0397a1c38284025bdef048911419abb6d04c9a"
+    ]
+  }
+]

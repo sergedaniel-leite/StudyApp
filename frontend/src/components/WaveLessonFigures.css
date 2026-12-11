@@ -1,0 +1,4 @@
+.wave-lesson-figure svg { max-height: 230px; }
+.wave-lesson-figure .wave-front { fill: none; stroke: var(--subject-pc-ink, var(--text)); stroke-width: 1.4; }
+.wave-lesson-figure .course-reading-controls { flex-wrap: wrap; }
+.wave-lesson-figure button[aria-pressed="true"] { border-color: var(--subject-pc-ink, var(--text)); color: var(--subject-pc-ink, var(--text)); background: var(--subject-pc-wash, var(--card)); }

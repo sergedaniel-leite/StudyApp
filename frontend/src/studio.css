@@ -43,28 +43,29 @@
   background: var(--surface);
   font-family: var(--ui-font);
 }
+/* Nuit indigo : des surfaces distinctes, sans changer les couleurs matière. */
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --studio-accent: #9eb4ff;
+  --studio-accent: #a9bcff;
   --subject-pc-ink: #efafe8;
   --subject-pc-wash: #3a253c;
   --subject-pc-line: #b778ad;
-  --studio-text-accent: #e8ba98;
-  --studio-action: #9eb4ff;
-  --studio-action-hover: #bfcdff;
-  --studio-action-text: #141c32;
-  --studio-navy: #1c1d22;
-  --studio-keyline: #383a44;
-  --ink: #f3f4f7;
-  --text: #f3f4f7;
-  --muted: #b9bbc4;
-  --surface: #121316;
-  --card: #1c1d22;
-  --surface-2: #24262e;
-  --soft: #24262e;
-  --line-strong: #747888;
-  --sidebar-bg: #121316;
-  --purple-soft: #252d43;
+  --studio-text-accent: #f0baab;
+  --studio-action: #a9bcff;
+  --studio-action-hover: #c4d2ff;
+  --studio-action-text: #141b37;
+  --studio-navy: #1f2448;
+  --studio-keyline: #414c75;
+  --ink: #f5f2ee;
+  --text: #f5f2ee;
+  --muted: #bec6df;
+  --surface: #151932;
+  --card: #202644;
+  --surface-2: #2a3357;
+  --soft: #2a3357;
+  --line-strong: #7e8bb7;
+  --sidebar-bg: #151932;
+  --purple-soft: #303b65;
   --green: #8be1b9;
   --green-bg: #183b35;
   --red: #ffa9b1;
@@ -126,6 +127,7 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 }
 .studio-tabs button[aria-pressed='true'] { color: var(--text); border-bottom-color: var(--studio-accent); }
 .studio-level { color: var(--muted); font-size: .83rem; font-weight: 700; display: flex; gap: 8px; align-items: center; margin-bottom: 7px; }
+.studio-level.studio-track { margin-top: 12px; }
 .studio-level select {
   min-height: 39px; padding: 4px 8px; border: 1px solid var(--line-strong); border-radius: 8px;
   background: var(--card); color: var(--text);
@@ -659,10 +661,10 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
   --atelier-axis-grid: #9eb4c9;
 }
 :root[data-theme='dark'] {
-  --atelier-paper: #1b2533;
-  --atelier-grid: #243246;
-  --atelier-edge: #526981;
-  --atelier-axis-grid: #61778c;
+  --atelier-paper: #1d2846;
+  --atelier-grid: #293655;
+  --atelier-edge: #596e98;
+  --atelier-axis-grid: #7184ab;
 }
 
 /* Les graphiques ont déjà un repère gradué : ne pas superposer deux grilles. */

@@ -52,7 +52,7 @@ export default function StudioCatalog({
           </select>
         </label>}
       </div>
-      {tracks.length > 1 && <label className="studio-level">Parcours
+      {tracks.length > 1 && <label className="studio-level studio-track">Parcours
         <select value={track} onChange={(event) => setTrack(event.target.value)}>
           <option value="">Tous les parcours</option>
           {tracks.map(item => <option key={item} value={item}>{trackLabel(item)}</option>)}

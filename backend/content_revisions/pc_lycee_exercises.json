@@ -1,0 +1,270 @@
+[
+  {
+    "level": "2nde",
+    "chapter": "Corps purs, mélanges et solutions aqueuses",
+    "exercises": [
+      {
+        "title": "Préparer une solution quatre fois moins concentrée",
+        "statement": "Une solution mère a une concentration en masse de 16,0 g/L. On veut préparer 100,0 mL de solution fille à 4,0 g/L. Quel volume de solution mère faut-il prélever, en mL ?",
+        "answer": "25",
+        "hint": "Pendant la dilution, la masse de soluté se conserve : \\(C_m V_m=C_f V_f\\).",
+        "steps": [
+          "Calculer le facteur de dilution : \\(F=C_m/C_f=16{,}0/4{,}0=4\\).",
+          "Le volume prélevé est donc \\(V_m=V_f/F=100{,}0/4=25{,}0\\ \\mathrm{mL}\\).",
+          "Prélever 25 mL de solution mère, puis compléter avec de l’eau jusqu’au trait de jauge de 100 mL."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "1re",
+    "chapter": "Énergie électrique et sources réelles",
+    "exercises": [
+      {
+        "title": "Lire la résistance interne d’une source",
+        "statement": "Le graphique donne la tension aux bornes d’une source réelle en fonction du courant. Détermine sa résistance interne, en ohms.",
+        "answer": "3",
+        "hint": "Sur la caractéristique \\(U=E-rI\\), la résistance interne vaut l’opposé de la pente.",
+        "steps": [
+          "Lis deux points : à \\(I=0\\), \\(U=9\\ \\mathrm{V}\\) ; à \\(I=1\\ \\mathrm{A}\\), \\(U=6\\ \\mathrm{V}\\).",
+          "Calcule la chute par ampère : \\(r=(9-6)/(1-0)=3\\ \\Omega\\)."
+        ],
+        "diagram": {
+          "type": "seconde_visual",
+          "kind": "graph",
+          "xMin": 0,
+          "xMax": 2,
+          "yMin": 0,
+          "yMax": 10,
+          "xLabel": "I (A)",
+          "yLabel": "U (V)",
+          "points": [
+            [
+              0,
+              9
+            ],
+            [
+              0.5,
+              7.5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1.5,
+              4.5
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "level": "tle",
+    "chapter": "Diffraction, interférences et effet Doppler",
+    "exercises": [
+      {
+        "title": "Calculer une fréquence reçue par effet Doppler",
+        "statement": "Une sonnerie émet à 580 Hz et s’approche à 20,0 m/s d’un observateur immobile. La célérité du son vaut 340 m/s. Donne la fréquence reçue, en Hz, arrondie à l’unité.",
+        "answer": "616",
+        "hint": "Source en rapprochement : \\(f_R=f_E\\,c/(c-v)\\).",
+        "steps": [
+          "La source se rapproche : entre deux émissions, elle avance vers l’observateur. Les fronts d’onde se resserrent.",
+          "Utilise \\(f_R=f_E c/(c-v)\\) et calcule \\(c-v=340-20=320\\ \\mathrm{m\\,s^{-1}}\\).",
+          "On obtient \\(f_R=580\\times340/320=616{,}25\\ \\mathrm{Hz}\\), soit 616 Hz. C’est bien supérieur à la fréquence émise."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "tle",
+    "chapter": "Acides, bases et analyses",
+    "exercises": [
+      {
+        "title": "Lire l’équivalence d’un titrage sur la courbe",
+        "statement": "Une solution acide est titrée par une base. Sur la courbe schématique, quel volume versé à l’équivalence lit-on au milieu du saut de pH ? Réponds en mL.",
+        "answer": "12",
+        "hint": "Cherche la portion où le pH change le plus vite, puis lis son abscisse vers le milieu du saut.",
+        "steps": [
+          "Avant le saut, le pH augmente lentement. Il augmente le plus vite entre 11,5 mL et 12,5 mL.",
+          "Le milieu de ce saut correspond à environ 12 mL : c’est le volume équivalent estimé."
+        ],
+        "diagram": {
+          "type": "seconde_visual",
+          "kind": "graph",
+          "xMin": 0,
+          "xMax": 20,
+          "yMin": 0,
+          "yMax": 14,
+          "xLabel": "V (mL)",
+          "yLabel": "pH",
+          "points": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              2.4
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              11.5,
+              5.1
+            ],
+            [
+              12,
+              7
+            ],
+            [
+              12.5,
+              8.9
+            ],
+            [
+              14,
+              10.2
+            ],
+            [
+              17,
+              11
+            ],
+            [
+              20,
+              11.4
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "level": "1re",
+    "chapter": "Quantité de matière et étalonnage",
+    "exercises": [
+      {
+        "title": "Mesurer une quantité de gaz",
+        "statement": "À la température et à la pression de l’expérience, le volume molaire d’un gaz vaut 24,0 L/mol. Un échantillon de gaz pur occupe 360 mL. Calculer sa quantité de matière en mol.",
+        "answer": "0,015",
+        "hint": "Utilise \\(n=V/V_m\\) avec deux volumes dans la même unité.",
+        "steps": [
+          "Convertir 360 mL en litres : V = 0,360 L.",
+          "Utiliser n = V/Vₘ, avec les deux volumes exprimés en litres.",
+          "n = 0,360/24,0 = 0,0150 mol."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "1re",
+    "chapter": "Oxydoréduction, avancement et titrages",
+    "exercises": [
+      {
+        "title": "Reconnaître une transformation non totale",
+        "statement": "Pour 2 A + B → C, on introduit 0,060 mol de A et 0,050 mol de B. L’avancement final mesuré vaut 0,018 mol. Quelle quantité de A reste, en mol ?",
+        "answer": "0,024",
+        "hint": "Compare \\(x_f\\) et \\(x_{\\max}\\), puis raisonne avec le coefficient stœchiométrique de A.",
+        "steps": [
+          "Comparer les rapports initiaux : 0,060/2 = 0,030 mol et 0,050/1 = 0,050 mol.",
+          "L’avancement final mesuré (0,018 mol) est inférieur à l’avancement maximal (0,030 mol) : la transformation n’est pas totale.",
+          "Utiliser l’avancement mesuré : n(A) = 0,060 − 2 × 0,018 = 0,024 mol."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "1re",
+    "chapter": "Interactions, champs et fluides au repos",
+    "exercises": [
+      {
+        "title": "Compression à température constante",
+        "statement": "Une seringue étanche contient 36 mL d’air à la pression absolue de 1,0 bar. On pousse lentement jusqu’à 24 mL, sans changer la température. Quelle est la nouvelle pression absolue en bar ?",
+        "answer": "1,5",
+        "hint": "À température constante et avec la même quantité de gaz, \\(p_1V_1=p_2V_2\\).",
+        "steps": [
+          "L’air est enfermé et sa température est constante : on peut utiliser la loi de Mariotte, p₁V₁ = p₂V₂.",
+          "Les deux volumes peuvent rester en mL puisqu’ils interviennent dans un rapport.",
+          "p₂ = 1,0 × 36/24 = 1,5 bar. La pression augmente quand le volume diminue."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "1re",
+    "chapter": "Chimie organique, synthèses et combustions",
+    "exercises": [
+      {
+        "title": "Prévoir le signe d’un bilan énergétique",
+        "statement": "Pour une réaction, la rupture des liaisons demande 810 kJ/mol et la formation des nouvelles liaisons libère 1 190 kJ/mol. Les deux valeurs sont données par mole de réaction. Donner l’énergie de réaction algébrique, en kJ/mol.",
+        "answer": "-380",
+        "hint": "Sépare l’énergie consommée pour rompre les liaisons et l’énergie libérée quand elles se forment.",
+        "steps": [
+          "Compter positivement l’énergie reçue pour rompre les liaisons, négativement celle libérée lors de leur formation.",
+          "Le bilan vaut +810 − 1 190 = −380 kJ/mol. Le signe négatif signifie que la réaction libère de l’énergie."
+        ]
+      }
+    ]
+  },
+  {
+    "level": "1re",
+    "chapter": "Ondes mécaniques progressives",
+    "exercises": [
+      {
+        "title": "Comparer deux enregistrements",
+        "statement": "Deux capteurs sont espacés de 0,72 m. Dans le tableau, repérer le même maximum de l’impulsion pour chaque capteur et calculer la célérité en m/s.",
+        "answer": "120",
+        "hint": "Lis le retard entre deux signaux, convertis en secondes puis applique \\(v=d/\\Delta t\\).",
+        "steps": [
+          "Le maximum du premier signal se trouve à 2 ms et celui du second à 8 ms.",
+          "Le retard vaut 8 − 2 = 6 ms = 0,006 s.",
+          "v = 0,72/0,006 = 120 m/s."
+        ],
+        "diagram": {
+          "type": "seconde_visual",
+          "kind": "table",
+          "headers": [
+            "Temps t (ms)",
+            "0",
+            "2",
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "rows": [
+            [
+              "Capteur A (V)",
+              "0",
+              "4",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "Capteur B (V)",
+              "0",
+              "0",
+              "0",
+              "0",
+              "4",
+              "0"
+            ]
+          ],
+          "caption": "Deux enregistrements de la même impulsion."
+        }
+      }
+    ]
+  }
+]

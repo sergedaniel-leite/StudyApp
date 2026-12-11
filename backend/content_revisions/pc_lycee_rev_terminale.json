@@ -1,0 +1,672 @@
+[
+  {
+    "chapter": "Diffraction, interférences et effet Doppler",
+    "lesson": "Ouverture et superposition",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une seule fente élargit la lumière sur l’écran : c’est la diffraction. Deux ouvertures éclairées par la même lumière peuvent en plus donner une alternance de franges claires et sombres : ce sont les interférences. La largeur de la tache centrale et l’interfrange ne représentent pas la même distance."
+      },
+      {
+        "type": "paragraph",
+        "content": "Diffraction. Repère d’abord le centre de la tache et le premier minimum d’un côté. Pour une fente de largeur a très supérieure à la longueur d’onde λ, aux petits angles, θ est le demi-angle entre ces deux directions. L est la largeur totale entre les deux premiers minima, et D la distance fente-écran."
+      },
+      {
+        "type": "formula",
+        "content": "\\theta\\simeq\\frac{\\lambda}{a}\\qquad L\\simeq 2D\\theta"
+      },
+      {
+        "type": "example",
+        "content": "Un laser a une longueur d’onde de 600 nm. La fente mesure 0,20 mm et l’écran se trouve à 2,0 m. Convertis a et λ en mètres.\\[\\theta\\simeq\\frac{6{,}0\\times10^{-7}}{2{,}0\\times10^{-4}}=3{,}0\\times10^{-3}\\,\\mathrm{rad}\\]\\[L\\simeq2\\times2{,}0\\times3{,}0\\times10^{-3}=1{,}2\\times10^{-2}\\,\\mathrm m=12\\,\\mathrm{mm}\\]Le premier minimum est donc à 6 mm de l’axe, pas à 12 mm."
+      },
+      {
+        "type": "paragraph",
+        "content": "Interférences. Deux sources cohérentes gardent un déphasage constant. Si elles émettent en phase, compare la différence de marche δ (la différence des distances parcourues jusqu’au point observé) à la longueur d’onde. Dans le montage de Young, l’interfrange i sépare deux franges brillantes successives ; b est l’écartement entre les deux ouvertures."
+      },
+      {
+        "type": "formula",
+        "content": "\\begin{aligned}\\delta&=k\\lambda\\ (\\text{maximum})\\\\\\delta&=(k+\\tfrac12)\\lambda\\ (\\text{minimum})\\end{aligned}"
+      },
+      {
+        "type": "formula",
+        "content": "i=\\frac{\\lambda D}{b}"
+      },
+      {
+        "type": "example",
+        "content": "À 2,0 m de deux fentes séparées de 0,40 mm, le même laser donne : \\[i=\\frac{6{,}0\\times10^{-7}\\times2{,}0}{4{,}0\\times10^{-4}}=3{,}0\\,\\mathrm{mm}\\]Sur une photo, mesurer la distance entre cinq maxima permet de calculer i en divisant par quatre, car il y a quatre intervalles."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "6f235469e570f1d7acd1b1b4496eee353bfada1701684e6057a655963c7eab91",
+      "a7a94a4567ad4c6564a736723ca8f4b2b6587c11378fefe483fc5a0732734cc9"
+    ]
+  },
+  {
+    "chapter": "Diffraction, interférences et effet Doppler",
+    "lesson": "Décalage Doppler et niveau sonore",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Effet Doppler. Une source en mouvement continue à émettre la même fréquence, mais ses fronts d’onde sont plus serrés devant elle et plus espacés derrière. Un observateur immobile reçoit donc une fréquence plus haute à l’approche et plus basse à l’éloignement."
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans l’air immobile, pour un mouvement dans l’axe source-observateur, v est la valeur positive de la vitesse de la source, c la célérité du son et fₑ la fréquence émise. Le signe du décalage se vérifie en comparant la fréquence reçue à fₑ."
+      },
+      {
+        "type": "formula",
+        "content": "\\begin{aligned}f_{\\mathrm r}&=\\frac{c}{c-v}f_{\\mathrm e}\\ (\\text{approche})\\\\f_{\\mathrm r}&=\\frac{c}{c+v}f_{\\mathrm e}\\ (\\text{éloignement})\\end{aligned}"
+      },
+      {
+        "type": "example",
+        "content": "Une sirène émet 600 Hz et se déplace à 24 m/s ; prends c = 343 m/s.\\[f_{\\mathrm{approche}}=600\\times\\frac{343}{343-24}\\simeq645\\,\\mathrm{Hz}\\]\\[f_{\\text{éloignement}}=600\\times\\frac{343}{343+24}\\simeq561\\,\\mathrm{Hz}\\]Par rapport à 600 Hz, les décalages valent environ +45 Hz et −39 Hz. Une mesure de fréquence peut donc renseigner sur un mouvement."
+      },
+      {
+        "type": "paragraph",
+        "content": "Niveau sonore. Il décrit l’intensité du son, pas sa hauteur. À la distance r d’une source ponctuelle qui rayonne uniformément, sans obstacle ni absorption, l’intensité est la puissance acoustique répartie sur une sphère."
+      },
+      {
+        "type": "formula",
+        "content": "\\begin{aligned}I&=\\frac{P}{4\\pi r^2}\\\\ L&=10\\log_{10}\\!\\left(\\frac I{I_0}\\right),\\quad I_0=10^{-12}\\,\\mathrm{W/m^2}\\end{aligned}"
+      },
+      {
+        "type": "example",
+        "content": "Si tu passes de 2 m à 4 m de la source dans ce modèle, l’intensité est divisée par quatre. Le niveau diminue de \\(10\\log_{10}(4)\\simeq6\\,\\mathrm{dB}\\) : un son à 72 dB devient environ 66 dB. Cette baisse ne donne pas sa fréquence."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "50f445843dcdcfb1a8183cdd28e0e4937808fd58014e05933d6391edffa7eb3d",
+      "8dcff4ad090b8a055b45329928cbf5dda64b632299489ea2446a6e961411b156"
+    ]
+  },
+  {
+    "chapter": "Acides, bases et analyses",
+    "lesson": "Couples acide-base et pH",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un acide de Brønsted donne un proton H⁺, et une base le capte. Pour trouver la base conjuguée d’un acide, retire un seul H⁺ et diminue la charge algébrique d’une unité. Dans l’eau, un proton transféré à H₂O donne H₃O⁺ ; l’eau peut aussi céder un proton et former HO⁻."
+      },
+      {
+        "type": "formula",
+        "content": "\\mathrm{HA+H_2O\\rightleftharpoons A^-+H_3O^+}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Le pH renseigne sur les ions oxonium présents, non sur la concentration initiale de tout acide. En solution diluée, on approxime leur activité par la concentration divisée par la concentration de référence c° = 1 mol/L."
+      },
+      {
+        "type": "formula",
+        "content": "\\mathrm{pH}=-\\log_{10}\\!\\left(\\frac{[\\mathrm{H_3O^+}]}{c^\\circ}\\right)\\qquad [\\mathrm{H_3O^+}]=c^\\circ 10^{-\\mathrm{pH}}"
+      },
+      {
+        "type": "example",
+        "content": "Dans une solution d’acide éthanoïque, CH₃COOH donne H⁺ à l’eau ; sa base conjuguée est CH₃COO⁻. Si le pH mesuré vaut 3,30 : \\[[\\mathrm{H_3O^+}]=1\\times10^{-3{,}30}\\simeq5{,}0\\times10^{-4}\\,\\mathrm{mol/L}\\]À pH 4,30, la concentration en oxonium serait dix fois plus faible. On ne peut pas en déduire que la concentration initiale d’acide a été divisée par dix."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "09e47d9eef090b9de34b56c32a1ff84ef01494156c8a5a22e63f1079efc35eab",
+      "0c001ccd3e6cbcee36b202bb34ee03ce194aff34bc99b4807f00945f6cfc84b0"
+    ]
+  },
+  {
+    "chapter": "Acides, bases et analyses",
+    "lesson": "Analyser par spectre, conductivité ou titrage",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Commence par le but de la mesure. Pour identifier une espèce, compare aux références les bandes caractéristiques d’un spectre infrarouge. Pour mesurer une concentration avec une espèce colorée, compare son absorbance à celle d’étalons mesurés à la même longueur d’onde. La loi de Beer-Lambert suppose notamment une solution suffisamment diluée et une même épaisseur traversée."
+      },
+      {
+        "type": "formula",
+        "content": "A=kc\\qquad \\sigma=\\sum_i\\lambda_i[X_i]"
+      },
+      {
+        "type": "paragraph",
+        "content": "La seconde formule est la loi de Kohlrausch : en solution diluée, la conductivité σ additionne les contributions des ions. Avec les conductivités molaires ioniques λᵢ en S·m²/mol, utilise les concentrations ioniques en mol/m³ pour obtenir σ en S/m."
+      },
+      {
+        "type": "paragraph",
+        "content": "Un titrage s’appuie sur une réaction rapide, totale et sélective. À l’équivalence, les quantités initiale du titré et versée du titrant sont dans les proportions de l’équation. Pour la repérer, lis le milieu de la zone la plus raide sur une courbe de pH, ou l’intersection des deux portions linéaires sur une courbe conductimétrique appropriée."
+      },
+      {
+        "type": "example",
+        "content": "Une base à 0,100 mol/L titre 20,0 mL d’un monoacide. L’équivalence se lit à 13,6 mL. La réaction HA + HO⁻ → A⁻ + H₂O est de proportion 1:1.\\[n_{\\mathrm{HA}}=0{,}100\\times13{,}6\\times10^{-3}=1{,}36\\times10^{-3}\\,\\mathrm{mol}\\]\\[c_{\\mathrm{HA}}=\\frac{1{,}36\\times10^{-3}}{20{,}0\\times10^{-3}}=0{,}0680\\,\\mathrm{mol/L}\\]Le rapport 1:1 vient de l’équation : ne le suppose pas pour un autre titrage."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "047e9a5ab0d3bf600a37a8ddbdf496144422b9ebb61abd56b623c33720ebe4f0",
+      "53654a842c0fa39423545f0c49a072c12d7792a332dae1118a5a6d489354808b"
+    ]
+  },
+  {
+    "chapter": "Cinétique chimique et radioactivité",
+    "lesson": "Mesurer une transformation chimique dans le temps",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "On suit une grandeur reliée à la composition (par exemple l’absorbance d’une espèce colorée), puis on convertit les mesures à l’aide d’un étalonnage. Sur une courbe de concentration décroissante, la vitesse volumique de disparition est l’opposé de la pente de la tangente, à volume constant."
+      },
+      {
+        "type": "formula",
+        "content": "v_{\\mathrm{disp}}(A)=-\\frac{d[A]}{dt}\\qquad x(t_{1/2})=\\frac{x_f}{2}"
+      },
+      {
+        "type": "paragraph",
+        "content": "La demi-réaction correspond à la moitié de l’avancement final, pas forcément à la moitié de la concentration initiale si la réaction s’arrête avant consommation complète. Si le modèle d’ordre 1 s’applique à la disparition de A, la concentration suit une exponentielle."
+      },
+      {
+        "type": "formula",
+        "content": "[A](t)=[A]_0\\,e^{-kt}\\qquad t_{1/2}=\\frac{\\ln 2}{k}"
+      },
+      {
+        "type": "example",
+        "content": "Pour k = 0,023 min⁻¹, le temps de demi-réaction dans ce modèle vaut \\(0{,}693/0{,}023\\simeq30\\,\\mathrm{min}\\). De 0,080 mol/L au départ, on passe à environ 0,040 mol/L après 30 min puis à 0,020 mol/L après 60 min."
+      },
+      {
+        "type": "paragraph",
+        "content": "À conditions comparables, une température plus élevée ou un catalyseur peuvent accélérer l’évolution. Le catalyseur participe à un chemin réactionnel et est régénéré : il ne déplace pas l’équilibre à température fixée."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "787b10b61999602965908d9c379da7418a112d6e4f25a95025617beb4fcc97f4",
+      "ed631760a9501e3d0536852af0e3b6be235d22be34ff091a783c4b0ba01d3060"
+    ]
+  },
+  {
+    "chapter": "Cinétique chimique et radioactivité",
+    "lesson": "Décroissance radioactive",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un noyau radioactif peut se désintégrer spontanément. Il est impossible de prévoir la date pour un noyau donné ; la décroissance d’un grand ensemble se modélise, elle, par une loi exponentielle. Pour équilibrer une équation nucléaire, conserve le nombre de nucléons A et la charge Z de chaque côté."
+      },
+      {
+        "type": "formula",
+        "content": "N(t)=N_0e^{-\\lambda t}\\qquad t_{1/2}=\\frac{\\ln 2}{\\lambda}\\qquad A(t)=\\lambda N(t)"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans la dernière formule, A(t) désigne l’activité, non le nombre de nucléons. Si λ est en s⁻¹, l’activité est en becquerels : 1 Bq correspond en moyenne à une désintégration par seconde."
+      },
+      {
+        "type": "example",
+        "content": "Un échantillon de demi-vie 6 h a initialement 8 000 Bq. Après 18 h, trois demi-vies sont écoulées. Son activité vaut \\(8\\,000/2^3=1\\,000\\,\\mathrm{Bq}\\). La décroissance n’enlève pas une quantité fixe toutes les 6 h : elle divise par deux ce qui reste."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "45408209e0fb1e92d9be4d468cd921c00a5d3fd7296e0ce675ba7c515a42fbe1",
+      "c347916d35e61b992cf0b7efdab3f2c6670b8c4ca1ec96bc7c0727df6b480f80"
+    ]
+  },
+  {
+    "chapter": "Équilibres, piles et électrolyse",
+    "lesson": "Comparer Qᵣ à K",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Écris d’abord l’équation dans le sens choisi. Le quotient de réaction compare les activités des produits à celles des réactifs, chacune avec son coefficient comme exposant. Dans les modèles usuels, l’eau solvant et les solides purs ont une activité égale à 1. En solution diluée, on approxime les activités dissoutes par les concentrations rapportées à c°."
+      },
+      {
+        "type": "formula",
+        "content": "Q_r<K\\Rightarrow\\text{sens direct}\\qquad Q_r>K\\Rightarrow\\text{sens inverse}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Compare les valeurs à la même température. Si Qᵣ = K, le système est à l’équilibre. Dans le cas du couple HA/A⁻, la proportion des deux formes dépend du pH et du pKₐ."
+      },
+      {
+        "type": "formula",
+        "content": "\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}\\simeq10^{\\mathrm{pH}-\\mathrm{p}K_a}"
+      },
+      {
+        "type": "example",
+        "content": "Pour un couple de pKₐ = 4,8 dans une solution à pH 5,8, le rapport vaut \\(10^{5{,}8-4{,}8}=10\\). La base A⁻ est dix fois plus concentrée que HA : elle représente environ 91 % des deux formes. À pH = pKₐ, elles sont en proportions égales."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "9e1cb5807fbbda1c7a27210a24c3d92634b46baff7cdbda5b4b4b7f5a493fa38",
+      "cb6509374c9a04105b09af0064062b8b070e1d26cf7d037a2a2b2c7a7ad23e6e"
+    ]
+  },
+  {
+    "chapter": "Équilibres, piles et électrolyse",
+    "lesson": "Piles et transformations forcées",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une pile délivre un courant grâce à une transformation spontanée. Un électrolyseur reçoit l’énergie électrique d’un générateur pour imposer une transformation. Dans les deux cas, l’anode est le siège de l’oxydation et la cathode, de la réduction : ce sont les demi-équations qui donnent ces noms, pas le signe + ou −."
+      },
+      {
+        "type": "formula",
+        "content": "Q=I\\,\\Delta t=n(e^-)F\\qquad F\\simeq9{,}65\\times10^4\\,\\mathrm{C\\,mol^{-1}}"
+      },
+      {
+        "type": "example",
+        "content": "Une électrolyse réduit des ions Cu²⁺ selon Cu²⁺ + 2 e⁻ → Cu à la cathode. Pour un courant constant de 0,40 A pendant 12 min : \\[Q=0{,}40\\times720=288\\,\\mathrm C\\]\\[n(\\mathrm{Cu})=\\frac{288}{2\\times96\\,500}\\simeq1{,}49\\times10^{-3}\\,\\mathrm{mol}\\]Avec une masse molaire de 63,5 g/mol, on dépose environ 0,095 g de cuivre, si tout le courant sert à cette réaction."
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans une pile, les électrons circulent dans le circuit extérieur ; les ions circulent dans l’électrolyte ou le pont salin. Le bilan s’obtient en additionnant les demi-équations après avoir équilibré les électrons échangés."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "8a28ea1bffe58c37cb7d3c3bd665fa1f90f5f47c700edf11d263f5a38ee9129b",
+      "d56761edfe28dc4836107cd5a89780f7224f97ed20c854cd3a9facd8a2e8c82e"
+    ]
+  },
+  {
+    "chapter": "Stratégies de synthèse organique",
+    "lesson": "Identifier les étapes et cibler la bonne fonction",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Sur une formule, entoure les groupes caractéristiques avant de lire les réactifs : par exemple, un alcool porte un groupe –OH sur un carbone saturé et un ester contient l’enchaînement –C(=O)–O–. Compare ensuite la molécule de départ et celle d’arrivée : groupe modifié, squelette conservé ou nouvelle liaison formée."
+      },
+      {
+        "type": "paragraph",
+        "content": "Une réaction chimiosélective transforme surtout le groupe souhaité malgré la présence d’autres fonctions. Si deux fonctions réagissent dans les mêmes conditions, on peut masquer l’une, transformer l’autre, puis enlever la protection."
+      },
+      {
+        "type": "example",
+        "content": "Sur la molécule HO–CH₂–CH₂–C(=O)OH, la fonction alcool est à gauche et la fonction acide carboxylique à droite. Si on veut transformer l’acide en ester tout en gardant l’alcool, vérifie que les conditions ne transforment pas aussi l’alcool. Sinon, le schéma de stratégie devient : protéger l’alcool → transformer l’acide → déprotéger."
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans un mécanisme, le départ d’une flèche courbe indique le doublet électronique qui se déplace. Sa pointe indique où il va ; elle ne représente pas le déplacement d’un atome."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "0f9e5b7e528ed75214f24e3e93d1d0d5082b33b941ae402d6a991686408b1d3b",
+      "4660e9501aa970f85ab480adeb13a4d815205b8b3db8092a5cae47a6fd077adc"
+    ]
+  },
+  {
+    "chapter": "Stratégies de synthèse organique",
+    "lesson": "Optimiser entre rendement, temps et impact",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un rendement compare la quantité isolée à la quantité maximale prévue par la stœchiométrie. Pour des étapes successives qui s’enchaînent sur le produit attendu, multiplie les rendements écrits sous forme décimale, puis convertis le résultat en pourcentage."
+      },
+      {
+        "type": "formula",
+        "content": "\\eta=\\frac{n_{\\mathrm{isol\\acute e}}}{n_{\\mathrm{max}}}\\qquad \\eta_{\\mathrm{global}}=\\eta_1\\eta_2\\cdots\\eta_n"
+      },
+      {
+        "type": "example",
+        "content": "Dans cette chaîne, chaque étape produit une mole du produit attendu par mole de réactif engagé. À partir de 20 mmol, une étape à 85 % donne 17 mmol. La seconde, à 60 %, donne \\(17\\times0{,}60=10{,}2\\,\\mathrm{mmol}\\). Le rendement global est \\(0{,}85\\times0{,}60=51\\,\\%\\), pas la moyenne des deux pourcentages."
+      },
+      {
+        "type": "paragraph",
+        "content": "Chauffer ou ajouter un catalyseur peut accélérer une étape. À température fixée, un catalyseur ne change pas la constante d’équilibre ; utiliser un réactif en excès ou retirer un produit peut en revanche favoriser la formation du produit souhaité. Pour choisir une voie, compare aussi solvants, déchets, dangers, énergie et durée."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "8b8c32d9145744ee024b022e8beab02b11dd9214b3463982096cb2d0e1b6ab17",
+      "ecb5f245043bcfa7ef2663cfc240a84fb195cb6fa63a12b00f9784e634e64b03"
+    ]
+  },
+  {
+    "chapter": "Mouvement dans un champ uniforme",
+    "lesson": "Décomposer position, vitesse et accélération",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Commence par le système, le référentiel et les axes. Dans un référentiel galiléen, pour une masse constante, projette la somme des forces sur chaque axe. Une force vers le bas donne une composante négative si l’axe vertical est orienté vers le haut."
+      },
+      {
+        "type": "formula",
+        "content": "\\sum\\vec F=m\\vec a\\qquad v_x=\\frac{dx}{dt}\\qquad a_x=\\frac{dv_x}{dt}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Sur un axe d’accélération constante, utilise les valeurs initiales au temps zéro. Une coordonnée et une composante peuvent être négatives : elles ne sont pas des distances ni des normes."
+      },
+      {
+        "type": "formula",
+        "content": "v_x(t)=v_{0x}+a_xt\\qquad x(t)=x_0+v_{0x}t+\\tfrac12a_xt^2"
+      },
+      {
+        "type": "example",
+        "content": "Sur l’axe x, un mobile part de x₀ = 4,0 m avec v₀ₓ = 3,0 m/s et aₓ = −2,0 m/s². Il s’arrête un instant à \\(3{,}0/2{,}0=1{,}5\\,\\mathrm{s}\\). Sa position est alors \\[x=4{,}0+3{,}0\\times1{,}5-\\tfrac12\\times2{,}0\\times1{,}5^2=6{,}25\\,\\mathrm m\\]Le signe de vₓ devient ensuite négatif : le mobile repart vers les x décroissants."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "905fde04f71b7cf5f51fdb65e02fbe8749ced37648762f2e1bd8e1b7b653ae66",
+      "ea3455fd1d363be70580ce8f0fcf56941991cf6d8a4bf574a3b50c19cf425bee"
+    ]
+  },
+  {
+    "chapter": "Mouvement dans un champ uniforme",
+    "lesson": "Pesanteur et champ électrique uniformes",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans la chute libre près du sol, néglige l’air et prends z vers le haut : aₓ = 0 et a_z = −g. L’horizontale et la verticale se calculent séparément avec le même temps t. Si v₀ₓ n’est pas nul, éliminer t donne une trajectoire parabolique."
+      },
+      {
+        "type": "formula",
+        "content": "x=x_0+v_{0x}t\\qquad z=z_0+v_{0z}t-\\tfrac12 gt^2"
+      },
+      {
+        "type": "example",
+        "content": "Une balle quitte horizontalement une table de 1,25 m à 3,0 m/s. Avec g = 9,81 m/s² et z₀ = 1,25 m, elle touche le sol lorsque z = 0.\\[t=\\sqrt{\\frac{2\\times1{,}25}{9{,}81}}\\simeq0{,}505\\,\\mathrm{s}\\]\\[x-x_0=3{,}0\\times0{,}505\\simeq1{,}5\\,\\mathrm m\\]Elle garde la même vitesse horizontale même si sa vitesse verticale change."
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans un champ électrique uniforme, si la force électrique domine, remplace le poids par la force qE. Une charge positive accélère dans le sens du champ, une charge négative dans le sens inverse."
+      },
+      {
+        "type": "formula",
+        "content": "\\vec F_e=q\\vec E\\qquad\\vec a=\\frac{q}{m}\\vec E"
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "7d51ab6f348286bbcfec8f54bd63f54e82b271f6cd2797f351a252e692638d94",
+      "fed11de63bfb981e0177b2f2f55ddc91d79d9e89413458b1db7ba6e1da00866c"
+    ]
+  },
+  {
+    "chapter": "Orbites et gravitation",
+    "lesson": "Une force dirigée vers le centre",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour un satellite de masse négligeable devant celle de l’astre, à distance r de son centre, la gravitation est dirigée vers ce centre. Sur une orbite circulaire, la vitesse est tangente tandis que l’accélération est radiale. La norme de la vitesse peut rester constante même si le vecteur vitesse tourne."
+      },
+      {
+        "type": "formula",
+        "content": "a=\\frac{GM}{r^2}=\\frac{v^2}{r}\\qquad v=\\sqrt{\\frac{GM}{r}}"
+      },
+      {
+        "type": "example",
+        "content": "Pour un satellite à 700 km d’altitude au-dessus d’une Terre de rayon 6 400 km, le rayon orbital est 7,10 × 10⁶ m. Avec GM = 3,99 × 10¹⁴ m³/s² : \\[v=\\sqrt{\\frac{3{,}99\\times10^{14}}{7{,}10\\times10^6}}\\simeq7{,}50\\times10^3\\,\\mathrm{m/s}\\]Il faut utiliser le rayon depuis le centre de la Terre, pas seulement l’altitude."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "db1f320609953e8bfaf1d8ae443694ebd4f9201ff4991503a059d255e8ebf76f",
+      "dc1df1a81c31bd46d19b1cdd89792ba7982bd268983efd0e069ba42307e481b7"
+    ]
+  },
+  {
+    "chapter": "Orbites et gravitation",
+    "lesson": "Période orbitale et lois de Kepler",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans le modèle képlérien, une orbite liée est une ellipse dont un foyer est occupé par l’astre central. Le segment qui relie l’astre au satellite balaie des aires égales pendant des durées égales. Le satellite est donc généralement plus rapide près de l’astre que loin de lui."
+      },
+      {
+        "type": "formula",
+        "content": "\\frac{T^2}{a^3}=\\frac{4\\pi^2}{GM}\\qquad T_{\\mathrm{cercle}}=\\frac{2\\pi r}{v}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans la troisième loi, a est le demi-grand axe. Il vaut r pour un cercle ; pour une ellipse, c’est la moitié de la somme des distances minimale et maximale à l’astre."
+      },
+      {
+        "type": "example",
+        "content": "Deux satellites orbitent autour du même astre ; le second a un demi-grand axe neuf fois plus grand. La constante GM s’élimine dans le rapport.\\[\\frac{T_2}{T_1}=\\left(\\frac{a_2}{a_1}\\right)^{3/2}=9^{3/2}=27\\]Si le premier fait un tour en 2 h, le second met 54 h. Cette comparaison suppose le même astre central."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "4bf2b69be5fb19c8378d46a29690d21c4d83faf446c3f9b67308d19c849c08d7",
+      "e4172229b2260130bc4336dd8304769997bb99e44e7b4cb9f9a7b14388de090e"
+    ]
+  },
+  {
+    "chapter": "Fluides en mouvement",
+    "lesson": "Débit volumique et conservation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Le débit volumique mesure le volume qui traverse une section par unité de temps. Dans un tuyau, S est l’aire de la section et v la vitesse moyenne normale à cette section. Pour un écoulement permanent et incompressible, sans fuite ni branchement, le même volume traverse chaque section par seconde."
+      },
+      {
+        "type": "formula",
+        "content": "Q_v=\\frac{V}{\\Delta t}=Sv\\qquad S_1v_1=S_2v_2"
+      },
+      {
+        "type": "example",
+        "content": "Un débit d’eau de 3,6 L/min traverse un tuyau de section 2,0 cm², puis un embout de section 0,50 cm².\\[Q_v=\\frac{3{,}6\\times10^{-3}}{60}=6{,}0\\times10^{-5}\\,\\mathrm{m^3/s}\\]\\[v_1=\\frac{Q_v}{2{,}0\\times10^{-4}}=0{,}30\\,\\mathrm{m/s}\\qquad v_2=1{,}2\\,\\mathrm{m/s}\\]La section est divisée par quatre : à débit identique, la vitesse moyenne est multipliée par quatre."
+      },
+      {
+        "type": "paragraph",
+        "content": "N’oublie pas le carré lors de la conversion d’une aire : 1 cm² = 10⁻⁴ m². Si le diamètre est divisé par deux, la section est divisée par quatre."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "21998d7a890e4bcdd041ecfbdf862f44851b1c9a5f6652f4d05b057cb36734a1",
+      "473d48ceb2fb54688706f8f8100761b4a266ff0b98b3878fc24c49a84aee849e"
+    ]
+  },
+  {
+    "chapter": "Fluides en mouvement",
+    "lesson": "Relation de Bernoulli",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Compare deux points d’une même ligne de courant dans un écoulement permanent, incompressible, avec des dissipations négligeables et sans pompe entre les points. Les trois termes expriment une énergie par unité de volume ; leur unité est le pascal."
+      },
+      {
+        "type": "formula",
+        "content": "p+\\tfrac12\\rho v^2+\\rho gz=\\mathrm{constante}"
+      },
+      {
+        "type": "example",
+        "content": "Dans une conduite horizontale idéale, de l’eau à 1 000 kg/m³ passe de 1,0 m/s à 2,5 m/s dans le rétrécissement. La différence d’altitude est nulle.\\[p_2-p_1=\\tfrac12\\times1\\,000\\times(1{,}0^2-2{,}5^2)=-2{,}63\\times10^3\\,\\mathrm{Pa}\\]La pression statique baisse d’environ 2,6 kPa. Si les points sont à des hauteurs différentes, le terme d’altitude ne peut plus être éliminé."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour un fluide immobile, on retrouve la variation hydrostatique de pression avec l’altitude. La poussée d’Archimède, due aux pressions autour d’un objet immergé, est verticale vers le haut et vaut en norme le poids du fluide déplacé."
+      },
+      {
+        "type": "formula",
+        "content": "F_A=\\rho_{\\mathrm{fluide}}gV_{\\mathrm{immerg\\acute e}}"
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "069dca3aba05462c090ca452d1e8aaadb8c982d711de05098cd59f33b9cbcca8",
+      "c24899d9f84775900eb73f326b471cf448996c42fee942376bc54f01fcee0c69"
+    ]
+  },
+  {
+    "chapter": "Thermodynamique et transferts thermiques",
+    "lesson": "Premier principe et gaz parfait",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Trace la frontière du système pour savoir de quel côté passe l’énergie. Un travail W ou un transfert thermique Q est positif s’il est reçu, négatif s’il est cédé. Pour un système fermé dont les énergies cinétique et potentielle macroscopiques ne changent pas, la somme donne la variation d’énergie interne."
+      },
+      {
+        "type": "formula",
+        "content": "\\Delta U=W+Q\\qquad pV=nRT"
+      },
+      {
+        "type": "paragraph",
+        "content": "Utilise pV = nRT seulement pour un gaz modélisé comme parfait ; la température absolue s’écrit en kelvins. Pour un liquide ou un solide sans changement d’état, on peut souvent prendre une capacité thermique massique c constante."
+      },
+      {
+        "type": "formula",
+        "content": "\\Delta U\\simeq mc\\,(T_f-T_i)"
+      },
+      {
+        "type": "example",
+        "content": "Un gaz parfait enfermé dans un récipient rigide passe de 300 K à 330 K ; n et V restent fixes. La pression est multipliée par \\(330/300=1{,}10\\) : de 100 kPa, elle passe à 110 kPa. Si le seul travail possible est celui des forces de pression, le volume fixe donne W = 0 ; l’énergie interne augmente par le transfert thermique reçu."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "657f12f1b3d2fd701042d0ffe995b2266e823bf25cc93e9eb031f135ef0f9da4",
+      "cf36a913040594e5693e594ff35bbacb9a49a1a417815e41b93c996a0298f4e6"
+    ]
+  },
+  {
+    "chapter": "Thermodynamique et transferts thermiques",
+    "lesson": "Transferts et température d’équilibre",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Conduction : l’énergie traverse la matière sans déplacement d’ensemble. Convection : un fluide en mouvement transporte de l’énergie. Rayonnement : l’énergie est transportée par des ondes électromagnétiques et peut traverser le vide."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour un solide ou un liquide supposé à température uniforme, avec un milieu extérieur à température fixe, la loi de Newton modélise le flux de chaleur comme proportionnel à l’écart de température. C est la capacité thermique en J/K, h le coefficient d’échange et S la surface."
+      },
+      {
+        "type": "formula",
+        "content": "C\\frac{dT}{dt}=-hS(T-T_{\\mathrm{ext}})\\qquad\\tau=\\frac{C}{hS}"
+      },
+      {
+        "type": "formula",
+        "content": "T(t)=T_{\\mathrm{ext}}+(T_0-T_{\\mathrm{ext}})e^{-t/\\tau}"
+      },
+      {
+        "type": "example",
+        "content": "Une pièce de métal à 70 °C refroidit dans une pièce à 20 °C avec τ = 8 min. Après 8 min, c’est l’écart initial de 50 °C qui est divisé par e : \\[T(8\\,\\mathrm{min})=20+50e^{-1}\\simeq38{,}4\\,{}^\\circ\\mathrm C\\]La température tend vers 20 °C, pas vers zéro."
+      },
+      {
+        "type": "paragraph",
+        "content": "Une surface à fort albédo réfléchit une plus grande part du rayonnement solaire. Cela ne doit pas être confondu avec l’effet de serre, qui concerne notamment l’absorption et l’émission infrarouges par l’atmosphère."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "0da563947bc1c37334473394d83ec6f805cceebd0e84d7e684204b61723465ef",
+      "bc3fdf016bd696b60e2d9125d8508737ba660b4da0240f461edeedc5e005cc3d"
+    ]
+  },
+  {
+    "chapter": "Lunette astronomique et photons",
+    "lesson": "Former et observer une image à l’infini",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une lunette astronomique afocale associe deux lentilles convergentes. L’objectif forme l’image intermédiaire d’un objet lointain dans son plan focal image. Pour que l’oculaire renvoie des rayons parallèles, ce plan doit coïncider avec son plan focal objet."
+      },
+      {
+        "type": "formula",
+        "content": "O_1O_2=f'_{\\mathrm{obj}}+f'_{\\mathrm{oc}}\\qquad |G|=\\frac{f'_{\\mathrm{obj}}}{f'_{\\mathrm{oc}}}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Le grossissement est un rapport d’angles, sans unité. Pour le mesurer sur le schéma, compare l’angle du faisceau émergent à celui du faisceau incident. La lunette à deux lentilles convergentes donne une image renversée."
+      },
+      {
+        "type": "example",
+        "content": "Avec un objectif de 720 mm et un oculaire de 24 mm, la séparation est de \\(720+24=744\\,\\mathrm{mm}\\) et le grossissement en valeur absolue vaut \\(720/24=30\\). Un angle apparent initial de 0,20° devient donc environ 6,0° dans l’approximation des petits angles."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "061ddedc702b6c222c7073ade084b2fcbe055bc200990c048044ce61699f30d3",
+      "9d4cf8493e635d28df2dab38d6c141ece03c5143525ac28608e50c7d848e64f3"
+    ]
+  },
+  {
+    "chapter": "Lunette astronomique et photons",
+    "lesson": "Photon et effet photoélectrique",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "À fréquence ν, chaque photon apporte l’énergie hν. Dans le modèle photoélectrique à un photon, l’électron ne peut quitter le métal que si cette énergie atteint le travail d’extraction W. Toute énergie excédentaire peut devenir énergie cinétique."
+      },
+      {
+        "type": "formula",
+        "content": "E=h\\nu=\\frac{hc}{\\lambda}\\qquad E_{c,\\max}=h\\nu-W\\quad(h\\nu\\geqslant W)"
+      },
+      {
+        "type": "example",
+        "content": "On éclaire un métal de travail d’extraction 2,30 eV avec une lumière de 400 nm. Avec hc ≈ 1 240 eV·nm, \\(E=1\\,240/400=3{,}10\\,\\mathrm{eV}\\). L’énergie cinétique maximale vaut \\(3{,}10-2{,}30=0{,}80\\,\\mathrm{eV}\\). À 650 nm, le photon n’a que 1,91 eV : pas d’émission dans ce modèle."
+      },
+      {
+        "type": "paragraph",
+        "content": "À fréquence identique, augmenter l’intensité augmente le nombre de photons incidents par seconde, pas l’énergie de chacun. Une cellule photovoltaïque convertit une part de la puissance lumineuse reçue en puissance électrique ; ce n’est pas le même montage qu’un tube photoélectrique."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "7872545177a2ac65669ab26a73a95b2b52925000cb3718500de7b211fd0c2829",
+      "7e78c9ef8dfb631a9b34138e608dce771405dd6472dcf2d8bc46d2d3043d492f"
+    ]
+  },
+  {
+    "chapter": "Condensateurs et circuits RC",
+    "lesson": "Charge, tension et courant",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un condensateur idéal stocke des charges opposées sur deux armatures. Convention récepteur : le sens positif du courant entre par la borne repérée + ; une augmentation de u_C donne alors i > 0. Une capacité s’exprime en farads."
+      },
+      {
+        "type": "formula",
+        "content": "q=Cu_C\\qquad i=C\\frac{du_C}{dt}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans un circuit série alimenté par une source constante E, la loi des mailles donne E = Ri + u_C. En remplaçant i par sa relation avec la tension du condensateur, on obtient l’équation différentielle."
+      },
+      {
+        "type": "formula",
+        "content": "RC\\frac{du_C}{dt}+u_C=E"
+      },
+      {
+        "type": "example",
+        "content": "Un condensateur initialement déchargé est branché sur une source de 6,0 V à travers 3,0 kΩ. Juste après la fermeture, sa tension est encore nulle : \\(i=(6{,}0-0)/3\\,000=2{,}0\\,\\mathrm{mA}\\). Longtemps après, u_C = 6,0 V et i = 0. Ne confonds pas les deux régimes."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "3b908aaa2e6993fffb15547f4b875cc06ec1dfcff2385df8d314a71b3618374b",
+      "f39b6c291eaf1ab826c8dcb131655800b92d1ab5f8e46e6e09dd93086f3d8472"
+    ]
+  },
+  {
+    "chapter": "Condensateurs et circuits RC",
+    "lesson": "Solutions temporelles et temps caractéristique",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Le produit RC a la dimension d’un temps : c’est la constante τ. Elle donne l’ordre de grandeur de la durée du régime transitoire, pas la date exacte de la fin de charge."
+      },
+      {
+        "type": "formula",
+        "content": "\\tau=RC\\qquad u_C(t)=E(1-e^{-t/\\tau})\\quad\\text{(charge depuis zéro)}"
+      },
+      {
+        "type": "formula",
+        "content": "u_C(t)=u_C(0)e^{-t/\\tau}\\quad\\text{(décharge)}"
+      },
+      {
+        "type": "example",
+        "content": "Prends R = 10 kΩ, C = 200 µF et E = 6,0 V. Alors \\(\\tau=10^4\\times200\\times10^{-6}=2{,}0\\,\\mathrm s\\). À t = τ, pendant la charge, \\(u_C=6{,}0(1-e^{-1})\\simeq3{,}8\\,\\mathrm V\\) : 63 % de la tension finale. Dans une décharge partant de 6,0 V, il resterait environ 2,2 V : 37 %."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour trouver τ sur la courbe, lis le temps correspondant à 63 % de la tension finale en charge depuis zéro ou 37 % de la tension initiale en décharge. Vers 5τ, la tension est à moins de 1 % de sa valeur finale."
+      }
+    ],
+    "level": "tle",
+    "source_sha": [
+      "2fc8015ae234fcd8be6de20c6333e2426c358f2f24fda39d33ba27f5535b02ab",
+      "a61bf8c9d853b8c8914b2da713c3ae33c7c287c0f44479d93f895755fe3f6916"
+    ]
+  }
+]

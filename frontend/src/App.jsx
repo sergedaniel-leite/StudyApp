@@ -77,8 +77,10 @@ export default function App() {
   useEffect(() => { refreshUser(); }, []);
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-    document.querySelector('meta[name=theme-color]')?.setAttribute('content', theme === 'dark' ? '#121316' : '#f6f7f9');
+    const root = document.documentElement;
+    root.setAttribute('data-theme', theme);
+    const surface = getComputedStyle(root).getPropertyValue('--surface').trim();
+    if (surface) document.querySelector('meta[name=theme-color]')?.setAttribute('content', surface);
     localStorage.setItem('studysprint-theme', theme);
   }, [theme]);
 

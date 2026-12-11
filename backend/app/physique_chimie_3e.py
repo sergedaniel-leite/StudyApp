@@ -60,7 +60,8 @@ def science_public_sample(chapter, slug, exercises):
                           row.statement == spec["new_exercises"][0]["statement"]), None)
         if first_new is not None and first_new not in exercises[:4]:
             return [*exercises[:4], first_new]
-    return exercises[:5]
+    from .physique_chimie_lycee_revision import enrich_lycee_public_sample
+    return enrich_lycee_public_sample(chapter, slug, exercises)
 
 
 def apply_pc3e_exercises(db: Session):

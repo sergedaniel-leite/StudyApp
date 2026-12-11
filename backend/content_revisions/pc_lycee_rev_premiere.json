@@ -1,0 +1,524 @@
+[
+  {
+    "chapter": "Quantité de matière et étalonnage",
+    "lesson": "Compter avec la mole",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une balance donne une masse, pas un nombre d’entités. La masse molaire permet de passer de la masse à la quantité de matière. Pour une espèce moléculaire, on additionne les masses molaires atomiques en tenant compte des indices de sa formule."
+      },
+      {
+        "type": "formula",
+        "content": "n=\\frac mM\\qquad N=nN_A\\qquad c=\\frac nV\\qquad c_m=\\frac mV=cM"
+      },
+      {
+        "type": "paragraph",
+        "content": "Avec m en grammes et M en g·mol⁻¹, n s’exprime en moles. Avec V en litres, c s’exprime en mol·L⁻¹ et cₘ en g·L⁻¹. Le volume à prendre est celui de la solution finale."
+      },
+      {
+        "type": "example",
+        "content": "On prépare 200,0 mL de solution à partir de 2,10 g d’hydrogénocarbonate de sodium (NaHCO₃). La masse molaire correspond à 23,0 + 1,0 + 12,0 + 3 × 16,0 = 84,0 g·mol⁻¹. Convertissons d’abord le volume : 200,0 mL = 0,2000 L.\n\\[n=\\frac{2{,}10}{84{,}0}=2{,}50\\times10^{-2}\\,\\mathrm{mol}\\]\n\\[c=\\frac{2{,}50\\times10^{-2}}{0{,}2000}=0{,}125\\,\\mathrm{mol\\,L^{-1}}\\qquad c_m=\\frac{2{,}10}{0{,}2000}=10{,}5\\,\\mathrm{g\\,L^{-1}}\\]"
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour un gaz, on peut aussi prendre le volume V et le diviser par le volume molaire Vₘ fourni à la température et à la pression étudiées. Par exemple, 1,20 L de gaz représentent 0,0500 mol si Vₘ vaut 24,0 L·mol⁻¹. Dans un mélange, applique le calcul à la masse ou au volume attribué à l’espèce recherchée, pas à tout l’échantillon."
+      },
+      {
+        "type": "paragraph",
+        "content": "En pratique, dissous le solide, transfère le tout dans une fiole jaugée en rinçant le récipient, ajuste au trait puis homogénéise. Remplir la fiole au trait avant de dissoudre le solide ne donne pas le volume final voulu."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "3daebe3c4767c0e121abe62cc8374659585c1045aefac5e0d2a4b5d9982fa774",
+      "47928cf75c07a76a1c2222f890f8d4dbdff32cc83244eb11abf40c5783a3ae25"
+    ]
+  },
+  {
+    "chapter": "Quantité de matière et étalonnage",
+    "lesson": "Beer-Lambert et dosage",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un spectrophotomètre mesure une absorbance A, sans unité. On règle le zéro avec un blanc et on choisit une longueur d’onde où l’espèce absorbe suffisamment. Avec la même cuve, la même longueur d’onde et des solutions assez diluées, l’absorbance est proportionnelle à la concentration."
+      },
+      {
+        "type": "formula",
+        "content": "A=kc\\qquad c=\\frac Ak\\qquad F=\\frac{V_{\\mathrm{fille}}}{V_{\\text{prélevé}}}=\\frac{c_{\\text{mère}}}{c_{\\mathrm{fille}}}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Un spectre UV-visible est un graphe A en fonction de la longueur d’onde. Il aide à choisir une zone de forte absorption et à comprendre la couleur observée en lumière blanche : une solution qui absorbe surtout dans le bleu peut paraître jaune, la couleur complémentaire. Ce spectre ne doit pas être confondu avec la droite A en fonction de c."
+      },
+      {
+        "type": "paragraph",
+        "content": "Les étalons sont des solutions de concentration connue. Place c en abscisse et A en ordonnée, puis reporte l’absorbance de l’inconnue sur la droite. Si sa valeur dépasse la gamme d’étalonnage, dilue avant de mesurer et remonte à la concentration d’origine."
+      },
+      {
+        "type": "example",
+        "content": "Une droite d’étalonnage a une pente de 0,040 L·mmol⁻¹. On a préparé 50,0 mL de solution diluée avec un prélèvement de 10,0 mL. L’appareil affiche 0,320.\n\\[c_{\\mathrm{fille}}=\\frac{0{,}320}{0{,}040}=8{,}0\\,\\mathrm{mmol\\,L^{-1}}\\]\n\\[F=\\frac{50{,}0}{10{,}0}=5{,}00\\qquad c_{\\text{mère}}=5{,}00\\times8{,}0=40\\,\\mathrm{mmol\\,L^{-1}}\\]"
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "3ce9d0b2cdb3855108e79fede0203acc73b156aaff5345a0ea17c6a5415a087c",
+      "80211da3847b312255113d20f89842361847475b92cba598c6477cf746b9a6fd"
+    ]
+  },
+  {
+    "chapter": "Oxydoréduction, avancement et titrages",
+    "lesson": "Couples et conservation des électrons",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une oxydation cède des électrons et une réduction en capte. On écrit un couple dans l’ordre Ox/Red. Les électrons figurent dans les demi-équations, pas dans le bilan : ils passent d’un couple à l’autre."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Écris les deux demi-équations dans le sens de la transformation.",
+          "Vérifie les atomes et la charge ; en milieu acide, utilise H₂O pour l’oxygène et H⁺ pour l’hydrogène si nécessaire.",
+          "Multiplie si besoin pour échanger le même nombre d’électrons, puis additionne."
+        ]
+      },
+      {
+        "type": "example",
+        "content": "Un fil de fer plongé dans une solution contenant des ions Cu²⁺ se couvre de cuivre. Le fer est oxydé ; l’ion cuivre est réduit.\n\\[\\mathrm{Fe}\\to\\mathrm{Fe}^{2+}+2e^-\\]\n\\[\\mathrm{Cu}^{2+}+2e^-\\to\\mathrm{Cu}\\]\n\\[\\mathrm{Fe}+\\mathrm{Cu}^{2+}\\to\\mathrm{Fe}^{2+}+\\mathrm{Cu}\\]\nChaque côté contient un atome de fer et un atome de cuivre ; la charge totale est +2 des deux côtés."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "c474066817d22a4adef0e6a1332eda8515a8da3b0c422d3f91faed3e774b4e2b",
+      "f8ec126d844327ba6041d8e5dde5f101b0d54aa7ea58e7abc374fecfeaa13916"
+    ]
+  },
+  {
+    "chapter": "Oxydoréduction, avancement et titrages",
+    "lesson": "Tableau d’avancement et équivalence",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour une réaction totale, l’avancement x indique combien de fois l’équation-bilan s’est déroulée, à l’échelle de la mole. Pour chaque ligne du tableau, soustrais les coefficients des réactifs ou ajoute ceux des produits multipliés par x. Le premier réactif dont la quantité s’annule est limitant."
+      },
+      {
+        "type": "formula",
+        "content": "a\\,\\mathrm A+b\\,\\mathrm B\\to\\mathrm{produits}\\qquad x_{\\max}=\\min\\!\\left(\\frac{n_0(\\mathrm A)}a,\\frac{n_0(\\mathrm B)}b\\right)"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans une transformation non totale, l’avancement final x_f est inférieur à x_max : la simple présence des réactifs au départ ne suffit pas à prévoir qu’ils auront tous réagi. Si x_f est mesuré, utilise-le pour calculer les quantités finales."
+      },
+      {
+        "type": "paragraph",
+        "content": "Lors d’un titrage, on verse progressivement la solution titrante. À l’équivalence, la quantité versée correspond exactement à la réaction avec la quantité initiale à doser. Il faut prendre le volume versé à l’équivalence, pas le volume total dans l’erlenmeyer."
+      },
+      {
+        "type": "formula",
+        "content": "\\frac{c_A V_A}a=\\frac{c_B V_E}b"
+      },
+      {
+        "type": "example",
+        "content": "On titre 20,0 mL de solution contenant des ions fer(II) avec du permanganate à 0,0200 mol·L⁻¹ en milieu acide. L’équation consomme 5 ions Fe²⁺ par ion MnO₄⁻. Une coloration rose persistante apparaît à Vₑ = 12,5 mL.\n\\[n_E(\\mathrm{MnO}_4^-)=0{,}0200\\times0{,}0125=2{,}50\\times10^{-4}\\,\\mathrm{mol}\\]\n\\[n_0(\\mathrm{Fe}^{2+})=5n_E(\\mathrm{MnO}_4^-)=1{,}25\\times10^{-3}\\,\\mathrm{mol}\\]\n\\[c(\\mathrm{Fe}^{2+})=\\frac{1{,}25\\times10^{-3}}{0{,}0200}=0{,}0625\\,\\mathrm{mol\\,L^{-1}}\\]"
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "7a167327b3c713759c0060bb42fe8b76deadddc9bdb06efb25c398c4307cb8a6",
+      "bc9fed95c0d79e8278587809319d70ac275600f9c8592996a1b7c1367548526f"
+    ]
+  },
+  {
+    "chapter": "Structure, polarité et solubilité",
+    "lesson": "Lewis, géométrie et polarité",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Le schéma de Lewis rend visibles les doublets liants et non liants. Commence par compter les électrons de valence. Relie les atomes puis complète les doublets manquants pour respecter le duet de H et, dans les exemples usuels, l’octet des autres atomes."
+      },
+      {
+        "type": "paragraph",
+        "content": "Autour de l’atome central, les zones d’électrons tendent à s’écarter ; une liaison multiple compte comme une seule direction. Les doublets non liants occupent aussi de la place : ils changent la forme sans figurer parmi les atomes de la molécule."
+      },
+      {
+        "type": "example",
+        "content": "CO₂ : le carbone compte 4 électrons de valence et chaque oxygène 6, soit 16 au total. On dessine O=C=O, avec deux doublets non liants sur chaque O. Les deux liaisons polarisées sont opposées : la molécule est apolaire. NH₃ : l’azote apporte 5 électrons et les trois hydrogènes 3, soit 8 au total. Trois liaisons et un doublet non liant donnent une disposition pyramidale des atomes ; les effets des liaisons ne s’annulent pas."
+      },
+      {
+        "type": "paragraph",
+        "content": "Ne déduis pas la polarité globale seulement de la présence de liaisons polarisées : regarde d’abord la géométrie."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "7b50bd6d986079e1a1b5f4c8909e86fabf486c581c8f54e58637f8b000c8ae46",
+      "e308d2858ba3f9af1d44dc17507277907366f45219ff7b6ddc8a9aa3fdafe049"
+    ]
+  },
+  {
+    "chapter": "Structure, polarité et solubilité",
+    "lesson": "Interactions et dissolution",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un solide ionique, des ions de charges opposées s’attirent. Lors d’une dissolution dans l’eau, une partie de ces interactions est remplacée par les interactions entre l’eau et les ions séparés : on parle d’hydratation. Entre molécules, il existe des interactions de Van der Waals ; une liaison hydrogène est possible notamment lorsqu’un hydrogène lié à O ou N interagit avec un doublet d’une autre molécule."
+      },
+      {
+        "type": "formula",
+        "content": "\\mathrm{CaCl_2(s)}\\to\\mathrm{Ca^{2+}(aq)}+2\\,\\mathrm{Cl^-(aq)}"
+      },
+      {
+        "type": "example",
+        "content": "Dans une solution de chlorure de calcium préparée à 0,040 mol·L⁻¹ et supposée totalement dissociée, un motif fournit un ion calcium et deux ions chlorure. On obtient [Ca²⁺] = 0,040 mol·L⁻¹ et [Cl⁻] = 2 × 0,040 = 0,080 mol·L⁻¹. La charge positive totale compense la charge négative totale."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour extraire une espèce dissoute, choisis un second solvant non miscible au premier, dans lequel l’espèce est plus soluble. Après agitation, dégazage si nécessaire et décantation, les phases se séparent dans l’ampoule. La masse volumique permet de repérer la couche : ne suppose pas que la phase organique est toujours au-dessus."
+      },
+      {
+        "type": "paragraph",
+        "content": "Une espèce amphiphile comporte une partie qui interagit bien avec l’eau et une partie plutôt lipophile. Dans un savon, les queues carbonées s’associent aux graisses tandis que les têtes ioniques restent au contact de l’eau. Cela aide à disperser les graisses pour les emporter au rinçage."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "24b5d8d997f0972bc683c4b6394609b39d2ec61495583ecfef9525c2e495e2e3",
+      "65b51d73a89d5e4245b869f585e2ab2a0c4cd3a49faa7091e5560de3d3ef4787"
+    ]
+  },
+  {
+    "chapter": "Chimie organique, synthèses et combustions",
+    "lesson": "Groupes caractéristiques et identification",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Cherche d’abord le groupe caractéristique dans la formule semi-développée : C–OH pour un alcool, –CHO pour un aldéhyde, >C=O au milieu d’une chaîne pour une cétone et –COOH pour un acide carboxylique. Le suffixe du nom en découle : -ol, -al, -one ou acide …oïque."
+      },
+      {
+        "type": "paragraph",
+        "content": "Un spectre IR donne des indices sur les liaisons. En abscisse, le nombre d’onde s’exprime en cm⁻¹ ; en ordonnée, si on représente la transmittance, les absorptions se traduisent par des creux. Une bande seule peut correspondre à plusieurs structures : croise-les et compare à une table."
+      },
+      {
+        "type": "example",
+        "content": "On hésite entre le propan-1-ol, CH₃–CH₂–CH₂–OH, et la propanone, CH₃–CO–CH₃. Le spectre montre un creux marqué autour de 1 715 cm⁻¹, dans la zone de C=O, mais pas de bande O–H large vers 3 200–3 600 cm⁻¹. Entre ces deux candidats, la propanone possède le carbonyle attendu."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "48df8562a1afe18c0c3cf4267b89a0a2ce8b1b0fe5cb3fb59b6d84518e971037",
+      "ef285bde57e3c0c4b34a5228ee7c993ee27cd3af5bcfb4faeb4dfe37e90071ac"
+    ]
+  },
+  {
+    "chapter": "Chimie organique, synthèses et combustions",
+    "lesson": "De la synthèse au bilan d’énergie",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une synthèse se déroule en plusieurs étapes : faire réagir, isoler le produit, le purifier si nécessaire puis l’identifier. Un chauffage à reflux accélère certaines transformations en évitant autant que possible la perte des espèces volatiles ; il ne constitue pas une purification."
+      },
+      {
+        "type": "paragraph",
+        "content": "Après la réaction, la filtration aide à isoler un solide, la décantation à séparer deux phases liquides. La chromatographie sur couche mince, avec témoins sur la même plaque, aide à comparer les produits ; une tache à la même hauteur ne suffit pas, seule, à prouver l’identité."
+      },
+      {
+        "type": "formula",
+        "content": "\\eta=\\frac{n_{\\text{isolé}}}{n_{\\max}}\\qquad E_{\\text{libérée}}=m\\,e_{\\mathrm{comb}}"
+      },
+      {
+        "type": "example",
+        "content": "Une synthèse devait fournir au plus 0,080 mol de produit ; on en isole 0,062 mol après purification.\n\\[\\eta=\\frac{0{,}062}{0{,}080}=0{,}775\\approx78\\,\\%\\]\nUne perte à la purification peut expliquer une partie de l’écart, même si la transformation a bien eu lieu."
+      },
+      {
+        "type": "paragraph",
+        "content": "En présence de suffisamment de dioxygène, la combustion complète d’un composé formé de carbone, hydrogène et éventuellement oxygène donne du dioxyde de carbone et de l’eau. Équilibre d’abord C et H, puis O. La valeur e exprimée en J·kg⁻¹ est ici la valeur positive d’énergie libérée par kilogramme."
+      },
+      {
+        "type": "example",
+        "content": "Pour le propane, la combustion complète s’écrit :\n\\[\\mathrm{C_3H_8}+5\\,\\mathrm{O_2}\\to3\\,\\mathrm{CO_2}+4\\,\\mathrm{H_2O}\\]\n\\[m=5{,}0\\,\\mathrm g=5{,}0\\times10^{-3}\\,\\mathrm{kg}\\]\n\\[E_{\\text{libérée}}=5{,}0\\times10^{-3}\\times4{,}6\\times10^7\\approx2{,}3\\times10^5\\,\\mathrm J\\]\nOn a utilisé une énergie massique de combustion de 46 MJ·kg⁻¹ ; toute cette énergie n’est pas nécessairement récupérée par l’appareil."
+      },
+      {
+        "type": "paragraph",
+        "content": "À l’échelle des molécules, rompre les liaisons demande de l’énergie et former des liaisons en libère. Avec des énergies de liaison données en valeurs positives, on estime l’énergie de réaction en soustrayant la somme associée aux liaisons formées à la somme associée aux liaisons rompues. Un résultat négatif indique un bilan exothermique."
+      },
+      {
+        "type": "formula",
+        "content": "\\Delta E_{\\text{réaction}}\\simeq\\sum D_{\\mathrm{rompues}}-\\sum D_{\\text{formées}}"
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "0ef321f0b95649cb6f09f89b5a246e156467fab85eca61fa4e414112053f0deb",
+      "8e58bc786ca9e14e51753cae6428eedc97647cfafc3e045793b0ca6d58966821"
+    ]
+  },
+  {
+    "chapter": "Interactions, champs et fluides au repos",
+    "lesson": "Gravitation et électrostatique",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour deux objets assimilés à des points, la gravitation attire toujours, tandis que l’interaction électrique attire les charges opposées et repousse les charges de même signe. Les forces réciproques ont même intensité et des sens opposés ; elles ne s’annulent pas dans un bilan sur un seul corps."
+      },
+      {
+        "type": "formula",
+        "content": "F_g=G\\frac{m_A m_B}{d^2}\\qquad F_e=k\\frac{|q_A q_B|}{d^2}\\qquad \\vec F_g=m\\vec g\\qquad \\vec F_e=q\\vec E"
+      },
+      {
+        "type": "paragraph",
+        "content": "Le champ est défini en chaque point. Le champ électrique pointe dans le sens de la force qu’éprouverait une charge test positive. Pour une charge négative, la force est opposée au champ. Entre deux plaques parallèles loin des bords, le champ est approximativement uniforme et pointe de la plaque + vers la plaque −."
+      },
+      {
+        "type": "example",
+        "content": "Une charge ponctuelle positive de +4,0 nC et une charge négative de −3,0 nC sont distantes de 0,10 m dans l’air. On prend k ≈ 9,0 × 10⁹ N·m²·C⁻² et on convertit les deux charges en coulombs.\n\\[F_e=9{,}0\\times10^9\\,\\frac{(4{,}0\\times10^{-9})(3{,}0\\times10^{-9})}{0{,}10^2}\\approx1{,}1\\times10^{-5}\\,\\mathrm N\\]\nLe signe des charges donne le sens, pas une intensité négative : chaque charge est attirée vers l’autre. En doublant d, l’intensité est divisée par quatre."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "3b900f805b41b0b82d11a5b743c14e5c18759f9cfed7ec77959b526daadc6b29",
+      "51d04b5c68dd07d77d03bb446bdef2d3878cf65bf6dc7174499fcf537934611a"
+    ]
+  },
+  {
+    "chapter": "Interactions, champs et fluides au repos",
+    "lesson": "Pression et équilibre d’un fluide",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Un fluide exerce sur une surface une force pressante perpendiculaire à cette surface. La pression s’exprime en pascals (1 Pa = 1 N·m⁻²). Dans un liquide homogène au repos, la pression dépend de la profondeur, pas de la forme du récipient."
+      },
+      {
+        "type": "formula",
+        "content": "F=pS\\qquad p_{\\mathrm{bas}}-p_{\\mathrm{haut}}=\\rho gh"
+      },
+      {
+        "type": "example",
+        "content": "Un capteur est placé à 2,50 m sous la surface de l’eau. La masse volumique est 1 000 kg·m⁻³, g = 9,81 m·s⁻² et la pression à la surface vaut 1,01 × 10⁵ Pa.\n\\[\\Delta p=1\\,000\\times9{,}81\\times2{,}50\\approx2{,}45\\times10^4\\,\\mathrm{Pa}\\]\n\\[p_{\\mathrm{capteur}}=p_{\\mathrm{surface}}+\\Delta p\\approx1{,}26\\times10^5\\,\\mathrm{Pa}\\]\nLe premier résultat est un écart de pression ; le second est la pression absolue."
+      },
+      {
+        "type": "paragraph",
+        "content": "Pour un gaz enfermé à température constante, la loi de Mariotte relie pression absolue et volume : pV est constant à quantité de matière fixée. Dans une seringue fermée au départ à 30 mL et 1,0 bar, comprimer lentement à 15 mL donne environ 2,0 bar si la température revient à sa valeur initiale."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "534a448deb8e1f7cbeb7c9688d14fbf3d337fd8b627a248364a7e4fd372ef14c",
+      "978310de5cec846cb8a9c973aa137b43b419e53ce60d04c84d5c18a7566459a4"
+    ]
+  },
+  {
+    "chapter": "Mouvement et énergie mécanique",
+    "lesson": "Forces et variation de vitesse",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Choisis le système et le référentiel, puis représente seulement les forces qui agissent sur ce système. La variation de vitesse est la différence de deux vecteurs : elle peut être non nulle même si la valeur de la vitesse ne change pas."
+      },
+      {
+        "type": "formula",
+        "content": "\\Delta\\vec v=\\vec v_{\\mathrm{fin}}-\\vec v_{\\text{début}}\\qquad \\sum\\vec F\\simeq m\\frac{\\Delta\\vec v}{\\Delta t}"
+      },
+      {
+        "type": "paragraph",
+        "content": "La relation sur un court intervalle est exacte avec la résultante moyenne sur cet intervalle dans un référentiel galiléen, pour une masse constante. Pour une force résultante constante, l’intervalle n’a pas besoin d’être court."
+      },
+      {
+        "type": "example",
+        "content": "Un chariot de 0,60 kg roule vers la droite. Sa vitesse passe de +1,5 m·s⁻¹ à +0,9 m·s⁻¹ en 0,30 s, sur un axe orienté vers la droite.\n\\[\\Delta v=0{,}9-1{,}5=-0{,}6\\,\\mathrm{m\\,s^{-1}}\\]\n\\[F_{\\mathrm{moy},x}=0{,}60\\times\\frac{-0{,}6}{0{,}30}=-1{,}2\\,\\mathrm N\\]\nLe chariot avance encore vers la droite, mais la résultante des forces pointe vers la gauche."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "54d00cbac5d70b004f77b67078debbf04733780627e78508d5a563c5114fe3e0",
+      "69da27e8f4ed0b879398142d916dca7ad2f3653928c45e61558ac7500daaaf9a"
+    ]
+  },
+  {
+    "chapter": "Mouvement et énergie mécanique",
+    "lesson": "Travail et bilans d’énergie",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Le travail d’une force constante mesure ce qu’elle transfère par le déplacement. Une force qui aide le déplacement effectue un travail positif ; une force qui s’y oppose, un travail négatif ; si elle reste perpendiculaire, le travail est nul."
+      },
+      {
+        "type": "formula",
+        "content": "W_{A\\to B}(\\vec F)=F\\,AB\\cos\\theta\\qquad \\Delta E_c=\\sum W(\\vec F)\\qquad E_m=\\tfrac12mv^2+mgz"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dans le modèle de pesanteur uniforme, le travail du poids vaut mg(z_A − z_B). Si seul le poids travaille, l’énergie mécanique est conservée. Si les frottements travaillent aussi, leur travail réduit cette énergie mécanique."
+      },
+      {
+        "type": "example",
+        "content": "Une luge de 30 kg part sans vitesse, descend de 4,0 m de dénivelé et subit un travail de frottement de −180 J. On néglige les autres travaux.\n\\[W_P=30\\times9{,}81\\times4{,}0\\approx1\\,177\\,\\mathrm J\\]\n\\[E_{c,B}=0+1\\,177-180\\approx997\\,\\mathrm J\\]\n\\[v_B=\\sqrt{\\frac{2\\times997}{30}}\\approx8{,}2\\,\\mathrm{m\\,s^{-1}}\\]\nChoisir z = 0 à l’arrivée ne change pas le résultat : seule la différence d’altitude compte."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "10b7b0653d668a7d8b681a1fbf446f2e0aac2cf243b83cd97246bbce2fc8aa8e",
+      "bfda2f46db2e0b34361b1c633c51ee2371dae78667197dd8864d477b568a0ad9"
+    ]
+  },
+  {
+    "chapter": "Énergie électrique et sources réelles",
+    "lesson": "Puissance, énergie et effet Joule",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Dans un circuit continu, la puissance indique le débit de transfert de l’énergie. Si la tension et l’intensité sont constantes, multiplie la puissance par la durée. Pour une résistance, toute la puissance électrique reçue se transforme en chaleur dans ce modèle."
+      },
+      {
+        "type": "formula",
+        "content": "P=UI\\qquad E=P\\Delta t\\qquad P_{\\mathrm{Joule}}=RI^2\\qquad \\eta=\\frac{E_{\\mathrm{utile}}}{E_{\\text{reçue}}}"
+      },
+      {
+        "type": "paragraph",
+        "content": "La loi des nœuds conserve l’intensité totale entrante et sortante. La loi des mailles exprime qu’un tour complet du circuit ramène au même potentiel. Ne confonds pas W et Wh : 1 Wh = 3 600 J, donc 1 kWh = 3,6 × 10⁶ J."
+      },
+      {
+        "type": "example",
+        "content": "Une résistance de 12 Ω est branchée sous 6,0 V pendant 8,0 min.\n\\[I=\\frac 6{12}=0{,}50\\,\\mathrm A\\qquad P=12\\times(0{,}50)^2=3{,}0\\,\\mathrm W\\]\n\\[E=3{,}0\\times(8{,}0\\times60)=1{,}44\\times10^3\\,\\mathrm J\\approx0{,}40\\,\\mathrm{Wh}\\]"
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "4b5dea65e9d7d09510358cca994853130d67e7fa1586e6657bbf7891cdc9c1fb",
+      "67881677772d490a32c78b4095c453bd2ea9f7805696b570cd1ecbcdf4c5ee4f"
+    ]
+  },
+  {
+    "chapter": "Énergie électrique et sources réelles",
+    "lesson": "Source réelle de tension",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une pile ne garde pas exactement la même tension quand elle débite. On la modélise, dans une plage de fonctionnement donnée, par une source idéale de tension E en série avec une résistance interne r. La tension à vide vaut E et chute de rI en charge."
+      },
+      {
+        "type": "formula",
+        "content": "U=E-rI\\qquad P_{\\mathrm{produite}}=EI\\qquad P_{\\text{délivrée}}=UI\\qquad P_{\\mathrm{interne}}=rI^2"
+      },
+      {
+        "type": "example",
+        "content": "Une source donne 9,0 V à vide et 8,4 V lorsqu’elle débite 0,30 A. À partir du point à vide et du point en charge :\n\\[r=\\frac{9{,}0-8{,}4}{0{,}30}=2{,}0\\,\\Omega\\]\n\\[P_{\\mathrm{produite}}=2{,}70\\,\\mathrm W\\qquad P_{\\text{délivrée}}=2{,}52\\,\\mathrm W\\qquad P_{\\mathrm{interne}}=0{,}18\\,\\mathrm W\\]\nLa somme de la puissance délivrée et de la puissance dissipée redonne la puissance produite. Le rendement du modèle à ce point vaut 2,52 / 2,70 ≈ 93 %."
+      },
+      {
+        "type": "paragraph",
+        "content": "Sur U en fonction de I, l’ordonnée à l’origine fournit E et l’opposé de la pente donne r, en V·A⁻¹ = Ω. Choisis deux points bien espacés sur la droite."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "4364e00463192cd6114cc4727dbfcee73553e4e529b910fdba8cb9dc8eca3934",
+      "d817bb883143519d4794446905bab7d4f0f741459f34bf6676334700569cf45f"
+    ]
+  },
+  {
+    "chapter": "Ondes mécaniques progressives",
+    "lesson": "Célérité et retard",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une onde mécanique est la propagation d’une perturbation dans un milieu matériel. Une bouée monte puis redescend quand la vague passe : l’agitation se transmet et peut transporter de l’énergie, sans entraîner globalement la matière avec elle."
+      },
+      {
+        "type": "formula",
+        "content": "\\tau=t_B-t_A=\\frac{AB}{v}\\qquad v=\\frac{AB}{\\tau}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Lorsque l’onde se propage de A vers B à célérité constante et sans déformation notable, le signal en B reproduit celui en A avec un retard. Sur deux courbes temporelles, repère le même événement, par exemple le début d’une impulsion, puis soustrais les temps."
+      },
+      {
+        "type": "example",
+        "content": "Deux capteurs sont espacés de 1,70 m dans l’air. Une impulsion acoustique atteint A à 1,2 ms et B à 6,2 ms.\n\\[\\tau=6{,}2-1{,}2=5{,}0\\,\\mathrm{ms}=5{,}0\\times10^{-3}\\,\\mathrm s\\]\n\\[v=\\frac{1{,}70}{5{,}0\\times10^{-3}}=340\\,\\mathrm{m\\,s^{-1}}\\]\nOn rapporte la distance entre les capteurs au retard entre deux mesures, et non à la date d’arrivée au second capteur depuis le début de l’enregistrement."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "1a1eb420141d00ac13c1a3cfe127411e22aa671c06830dc4ca50780dcc54a53e",
+      "66a5ac2941c81f09a148313b383d3e7344afa4807d2cb0c8738a629aee0abc6e"
+    ]
+  },
+  {
+    "chapter": "Ondes mécaniques progressives",
+    "lesson": "Période et longueur d’onde",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Une onde sinusoïdale présente deux répétitions. À un point fixe, la durée entre deux maximums successifs donne la période T. Sur une photographie prise à un instant fixe, la distance entre deux maximums successifs donne la longueur d’onde λ. Si les maximums ne sont pas successifs, divise l’écart par le nombre d’intervalles."
+      },
+      {
+        "type": "formula",
+        "content": "f=\\frac1T\\qquad \\lambda=vT=\\frac vf"
+      },
+      {
+        "type": "example",
+        "content": "Dans une cuve, à un point fixe, un sommet passe à 0,10 s, puis à 0,35 s, puis à 0,60 s. Une photographie donne 3,0 cm entre deux crêtes successives.\n\\[T=\\frac{0{,}60-0{,}10}{2}=0{,}25\\,\\mathrm s\\qquad f=\\frac1{0{,}25}=4{,}0\\,\\mathrm{Hz}\\]\n\\[v=\\frac{0{,}030}{0{,}25}=0{,}12\\,\\mathrm{m\\,s^{-1}}\\]\nOn divise par deux parce que trois crêtes successives délimitent deux intervalles."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "1580efbae865e4649c0d19810b9d728118d04758b30e384e2cf1bbf3e12b3886",
+      "ef0e82c3ee9ba6ee6cdcecc453d4ab7dd3bc50e92a65f783b0517616d82a76f3"
+    ]
+  },
+  {
+    "chapter": "Images, couleurs et photons",
+    "lesson": "Lentille mince convergente et grandissement",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Oriente l’axe dans le sens de propagation de la lumière. Une lentille convergente a une distance focale f′ = OF′ positive. Pour construire l’image du sommet B de l’objet, trace le rayon passant par O sans déviation et le rayon parallèle à l’axe qui, après la lentille, passe par F′. Leur intersection donne B′ pour une image réelle."
+      },
+      {
+        "type": "formula",
+        "content": "\\frac1{\\overline{OA^{\\prime}}}-\\frac1{\\overline{OA}}=\\frac1{f^{\\prime}}\\qquad \\gamma=\\frac{\\overline{OA^{\\prime}}}{\\overline{OA}}=\\frac{\\overline{A^{\\prime}B^{\\prime}}}{\\overline{AB}}"
+      },
+      {
+        "type": "paragraph",
+        "content": "Toutes les distances doivent être exprimées dans la même unité. Devant la lentille, OA est négatif pour un objet réel. Une image réelle se projette sur un écran et, pour cet objet et cette lentille, elle est renversée. Si les rayons divergent, on prolonge leur trajet en arrière pour construire l’image virtuelle ; elle ne se projette pas sur un écran."
+      },
+      {
+        "type": "example",
+        "content": "Une lentille de focale +8,0 cm reçoit un objet de 3,0 cm situé à 24,0 cm devant elle. On a donc OA = −24,0 cm.\n\\[\\frac1{\\overline{OA^{\\prime}}}=\\frac1{8{,}0}-\\frac1{24{,}0}=\\frac1{12{,}0}\\,\\mathrm{cm^{-1}}\\]\n\\[\\overline{OA^{\\prime}}=+12\\,\\mathrm{cm}\\qquad \\gamma=\\frac{+12}{-24{,}0}=-0{,}50\\]\nL’image est 12 cm après la lentille, renversée et mesure 1,5 cm de haut."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "b03ba737ca9e2af73eebe3759019a4dacaaf9a322a0285c4bbda537750c167c6",
+      "cc980f7545e83d85b40801bea82e9996962b1830244fd81d83321e43bc0a877f"
+    ]
+  },
+  {
+    "chapter": "Images, couleurs et photons",
+    "lesson": "Couleurs et modèle du photon",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": "Pour des lumières superposées, on additionne leurs composantes : rouge et vert donnent du jaune si les intensités sont adaptées. En revanche, un filtre réduit certaines composantes de la lumière qui le traverse ; l’action de deux filtres successifs est soustractive. La couleur perçue d’un objet dépend aussi de l’éclairage."
+      },
+      {
+        "type": "example",
+        "content": "Un tissu cyan idéal diffuse les composantes verte et bleue de la lumière blanche. Éclairé seulement en rouge, il ne reçoit aucune composante qu’il diffuse efficacement : il paraît très sombre."
+      },
+      {
+        "type": "paragraph",
+        "content": "La fréquence ν et la longueur d’onde dans le vide λ sont liées par c = λν. Lorsqu’un atome passe d’un niveau d’énergie haut à un niveau bas, il émet un photon dont l’énergie correspond à la différence. L’absorption correspond au passage inverse."
+      },
+      {
+        "type": "formula",
+        "content": "E_{\\mathrm{photon}}=h\\nu=\\frac{hc}{\\lambda}=|\\Delta E|"
+      },
+      {
+        "type": "example",
+        "content": "Un photon de longueur d’onde 480 nm dans le vide a pour énergie, avec h = 6,63 × 10⁻³⁴ J·s et c = 3,00 × 10⁸ m·s⁻¹ :\n\\[E=\\frac{6{,}63\\times10^{-34}\\times3{,}00\\times10^8}{480\\times10^{-9}}\\approx4{,}14\\times10^{-19}\\,\\mathrm J\\]\n\\[E\\approx\\frac{4{,}14\\times10^{-19}}{1{,}60\\times10^{-19}}=2{,}59\\,\\mathrm{eV}\\]\nSi un atome perd cette énergie en passant d’un niveau à l’autre, la flèche de transition descend : il s’agit d’une émission."
+      }
+    ],
+    "level": "1re",
+    "source_sha": [
+      "14ed1080252dc3668d912a3b62c044e691cbb1ff8052223f95b1dca7f8f4cfbe",
+      "c22d65245508cb9e78ddda227f021c7857eb6a5cc4eea9bbf9d0b51d0d81e3fd"
+    ]
+  }
+]
