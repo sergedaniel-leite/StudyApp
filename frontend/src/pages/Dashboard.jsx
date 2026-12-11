@@ -8,6 +8,8 @@ import {
   Dumbbell,
   Flame,
   Medal,
+  Pencil,
+  Route as RouteIcon,
   Rocket,
   Sparkles,
   Star,
@@ -83,6 +85,9 @@ export default function Dashboard() {
   };
 
   const mission = getDashboardMission(session, data.recommended);
+  const MissionIcon = mission.status === 'exercise' ? Pencil : BookOpenText;
+  const missionTone = /physique|chimie/i.test(mission.subject || '') ? 'science' : 'course';
+  const masteredCount = data.chapters.filter((chapter) => chapter.total > 0 && chapter.correct === chapter.total).length;
 
   const featuredBadges = [...data.badges]
     .sort((a, b) => Number(b.unlocked) - Number(a.unlocked) || (b.progress / b.target) - (a.progress / a.target))
@@ -103,9 +108,15 @@ export default function Dashboard() {
       </header>
       <section className={`studio-resume mission-${mission.status}`} aria-labelledby="dashboard-mission-title">
         <div>
-          <span className="studio-resume-label">{mission.status === 'exercise' ? 'À REPRENDRE' : 'MA SÉANCE'}</span>
+          <div className="learner-card-heading">
+            <span className="learner-card-icon" data-tone={missionTone} aria-hidden="true"><MissionIcon size={21} /></span>
+            <div>
+              <span className="studio-resume-label">{mission.status === 'exercise' ? 'À REPRENDRE' : 'MA SÉANCE'}</span>
+              {mission.subject && <span className="learner-resume-subject">{mission.subject}</span>}
+            </div>
+          </div>
           <h2 id="dashboard-mission-title">{mission.title}</h2>
-          <p>{mission.detail}</p>
+          <p>{mission.chapter || mission.detail}</p>
           {mission.status === 'exercise' && <>
             <small>{mission.meta}</small>
             <div className="studio-resume-progress" role="progressbar" aria-label="Progression de la séance" aria-valuenow={mission.percent}>
@@ -118,9 +129,14 @@ export default function Dashboard() {
 
       <section className="parcours-dashboard" aria-labelledby="parcours-dashboard-title">
         <header className="parcours-hero">
-          <p className="eyebrow">MES RÉVISIONS · {data.level}</p>
-          <h2 id="parcours-dashboard-title">Mon parcours</h2>
-          <p>{data.chapters.filter((chapter) => chapter.total > 0 && chapter.correct === chapter.total).length} chapitre(s) maîtrisé(s)</p>
+          <div className="learner-card-heading">
+            <span className="learner-card-icon" data-tone="journey" aria-hidden="true"><RouteIcon size={21} /></span>
+            <div>
+              <p className="eyebrow">MES RÉVISIONS · {data.level}</p>
+              <h2 id="parcours-dashboard-title">Mon parcours</h2>
+            </div>
+          </div>
+          <p>{masteredCount} chapitre{masteredCount > 1 ? 's' : ''} maîtrisé{masteredCount > 1 ? 's' : ''}</p>
         </header>
         <ol className="parcours-track">
           {[...data.chapters].filter((chapter) => chapter.total > 0).sort((a, b) => {

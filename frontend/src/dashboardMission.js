@@ -35,6 +35,8 @@ export function getDashboardMission(session, recommended) {
     return {
       status: 'exercise',
       title: next.title,
+      subject: next.subject?.name || 'Exercice',
+      chapter: next.chapter?.title || 'Ta séance',
       detail: `${next.subject?.name || 'Exercice'} • ${next.chapter?.title || 'Ta séance'}`,
       meta: `EXERCICE ${next.order} SUR ${total} · ${completed} TERMINÉ${completed > 1 ? 'S' : ''}`,
       action: 'Faire cet exercice',

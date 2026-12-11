@@ -1,7 +1,7 @@
 /* Papier & Cobalt: shared public, learner and admin theme. */
 :root {
   color-scheme: light;
-  --ui-font: 'DM Sans', system-ui, sans-serif;
+  --ui-font: 'Inter Variable', system-ui, sans-serif;
   --ui-title-size: clamp(2rem, 3.3vw, 2.5rem);
   --studio-accent: #2449c5;
   --subject-pc-ink: #7a286d;
@@ -718,4 +718,58 @@ h1 { font-size: var(--ui-title-size); line-height: 1.16; letter-spacing: -.028em
 }
 .cahier-exercise-intro > .cahier-eyebrow + .share-chapter-heading {
   margin-block-start: .75rem;
+}
+
+/* Mon Espace : des repères colorés sans changer les fonds ni le logo. */
+:root {
+  --learner-sun-ink: #85400d;
+  --learner-sun-wash: #fff0d9;
+  --learner-sun-line: #e8c994;
+  --learner-journey-ink: #86432e;
+  --learner-journey-wash: #f9e9df;
+  --learner-course-ink: #284ab2;
+  --learner-course-wash: #e6edff;
+  --learner-exercise-ink: #166453;
+  --learner-exercise-wash: #dbf2ea;
+  --learner-profile-ink: #424a70;
+  --learner-profile-wash: #e9ebf5;
+}
+:root[data-theme='dark'] {
+  --learner-sun-ink: #ffce87;
+  --learner-sun-wash: #40334b;
+  --learner-sun-line: #69536b;
+  --learner-journey-ink: #ffd2bc;
+  --learner-journey-wash: #55415a;
+  --learner-course-ink: #d4e2ff;
+  --learner-course-wash: #3b5084;
+  --learner-exercise-ink: #a6efe0;
+  --learner-exercise-wash: #2d4d52;
+  --learner-profile-ink: #d5d9f2;
+  --learner-profile-wash: #353a5a;
+}
+.app-shell .learner-theme-toggle:not(:hover) {
+  color: var(--learner-sun-ink);
+  background: var(--learner-sun-wash);
+  border-color: var(--learner-sun-line);
+}
+:is(.mobile-bottom-link,.learner-card-icon)[data-tone='journey'] { --learner-icon-ink: var(--learner-journey-ink); --learner-icon-bg: var(--learner-journey-wash); }
+:is(.mobile-bottom-link,.learner-card-icon)[data-tone='course'] { --learner-icon-ink: var(--learner-course-ink); --learner-icon-bg: var(--learner-course-wash); }
+.mobile-bottom-link[data-tone='exercise'] { --learner-icon-ink: var(--learner-exercise-ink); --learner-icon-bg: var(--learner-exercise-wash); }
+.mobile-bottom-link[data-tone='profile'] { --learner-icon-ink: var(--learner-profile-ink); --learner-icon-bg: var(--learner-profile-wash); }
+.learner-card-icon[data-tone='science'] { --learner-icon-ink: var(--subject-pc-ink); --learner-icon-bg: var(--subject-pc-wash); }
+.learner-card-heading { display: flex; align-items: center; gap: 11px; }
+.learner-card-icon, .mobile-bottom-icon {
+  display: grid; place-items: center; flex: none;
+  color: var(--learner-icon-ink); background: var(--learner-icon-bg);
+}
+.learner-card-icon { width: 38px; height: 38px; border-radius: 11px; }
+.learner-card-heading .studio-resume-label { display: block; padding: 0; background: none; }
+.learner-resume-subject { display: block; color: var(--text); font-size: .82rem; font-weight: 700; }
+.parcours-hero .learner-card-heading { margin-bottom: 12px; }
+.parcours-hero .learner-card-heading :is(.eyebrow,h2) { margin: 0; }
+@media (max-width: 760px) {
+  .mobile-bottom-link { min-height: 55px; border-radius: 9px; gap: 2px; }
+  .mobile-bottom-icon { width: 36px; height: 30px; border-radius: 9px; }
+  .studio-resume h2 { font-size: clamp(1.25rem,5.6vw,1.4rem); }
+  .studio-resume .learner-card-heading + h2 + p { font-size: .875rem; }
 }

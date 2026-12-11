@@ -3,7 +3,7 @@ import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
   BookOpenText, ChartNoAxesColumnIncreasing, Clock3, LogOut, MoonStar,
   SunMedium, UserRound, Dumbbell, Sparkles, ShieldCheck, Award,
-  Route as RouteIcon, Ellipsis, X, MessageCircleHeart,
+  Route as RouteIcon, Ellipsis, X, MessageCircleHeart, Pencil,
 } from 'lucide-react';
 import StudioBrand from './StudioBrand';
 import { api } from '../api';
@@ -21,11 +21,21 @@ const navItems = [
   ['/profil', UserRound, 'Profil'],
 ];
 
+function CourseBookIcon({ size = 21 }) {
+  return (
+    <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <path d="M12 5.5C9.4 3.6 6.2 3 2 4v15c4.2-1 7.4-.4 10 1.5Z" fill="currentColor" opacity=".72" />
+      <path d="M12 5.5C14.6 3.6 17.8 3 22 4v15c-4.2-1-7.4-.4-10 1.5Z" fill="currentColor" />
+      <path d="m5 8 4 .5M5 11l4 .5m6-3 4-.5m-4 3.5 4-.5" stroke="var(--learner-icon-bg)" strokeWidth="1.4" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 const mobileItems = [
-  ['/dashboard', RouteIcon, 'Parcours'],
-  ['/cours', BookOpenText, 'Cours'],
-  ['/exercices', Dumbbell, 'Exercices'],
-  ['/profil', UserRound, 'Profil'],
+  ['/dashboard', RouteIcon, 'Parcours', 'journey'],
+  ['/cours', CourseBookIcon, 'Cours', 'course'],
+  ['/exercices', Pencil, 'Exercices', 'exercise'],
+  ['/profil', UserRound, 'Profil', 'profile'],
 ];
 
 export default function Layout() {
@@ -53,7 +63,7 @@ export default function Layout() {
       <aside className="sidebar">
         <div className="brand-row">
           <StudioBrand to="/dashboard" />
-          <button className="theme-toggle" onClick={toggleTheme} title="Changer de thème" aria-label="Changer de thème">
+          <button className="theme-toggle learner-theme-toggle" onClick={toggleTheme} title="Changer de thème" aria-label="Changer de thème">
             {theme === 'dark' ? <SunMedium size={18} /> : <MoonStar size={18} />}
           </button>
         </div>
@@ -76,7 +86,7 @@ export default function Layout() {
       <header className="mobile-app-header">
         <StudioBrand to="/dashboard" />
         <div className="studio-header-actions">
-          <button className="theme-toggle" onClick={toggleTheme} aria-label="Changer de thème" title="Changer de thème">
+          <button className="theme-toggle learner-theme-toggle" onClick={toggleTheme} aria-label="Changer de thème" title="Changer de thème">
             {theme === 'dark' ? <SunMedium size={19} /> : <MoonStar size={19} />}
           </button>
           <button type="button" className="theme-toggle" onClick={() => setMoreOpen((open) => !open)} aria-label="Plus de pages" aria-expanded={moreOpen}><Ellipsis size={21} /></button>
@@ -86,15 +96,16 @@ export default function Layout() {
       <main className="main"><Outlet /></main>
 
       <nav className="mobile-bottom-nav" aria-label="Navigation mobile">
-        {mobileItems.map(([to, Icon, label]) => (
+        {mobileItems.map(([to, Icon, label, tone]) => (
           <NavLink
             key={to}
+            data-tone={tone}
             to={to}
             end={false}
             className={({ isActive }) => `mobile-bottom-link ${isActive || (to === '/exercices' && location.pathname.startsWith('/exercice/')) || (to === '/cours' && location.pathname.startsWith('/chapitre/')) ? 'active' : ''}`}
             onClick={() => setMoreOpen(false)}
           >
-            <Icon size={21} /><span>{label}</span>
+            <span className="mobile-bottom-icon" aria-hidden="true"><Icon size={21} /></span><span>{label}</span>
           </NavLink>
         ))}
 
