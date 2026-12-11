@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
-  BookOpenText, ChartNoAxesColumnIncreasing, Clock3, LogOut, MoonStar,
-  SunMedium, UserRound, Dumbbell, Sparkles, ShieldCheck, Award,
+  Clock3, LogOut, MoonStar,
+  SunMedium, UserRound, Sparkles, ShieldCheck, Award,
   Route as RouteIcon, Ellipsis, X, MessageCircleHeart, Pencil,
 } from 'lucide-react';
 import StudioBrand from './StudioBrand';
@@ -12,14 +12,18 @@ import { openCookiePreferences } from '../analytics';
 import { OPEN_FEEDBACK_EVENT } from './FeedbackWidget';
 
 const navItems = [
-  ['/dashboard', ChartNoAxesColumnIncreasing, 'Parcours'],
-  ['/seance', Sparkles, 'Séance du jour'],
-  ['/cours', BookOpenText, 'Cours'],
-  ['/exercices', Dumbbell, 'Exercices'],
-  ['/historique', Clock3, 'Historique'],
-  ['/recompenses', Award, 'Récompenses'],
-  ['/profil', UserRound, 'Profil'],
+  ['/dashboard', RouteIcon, 'Parcours', 'journey'],
+  ['/seance', Sparkles, 'Séance du jour', 'session'],
+  ['/cours', CourseBookIcon, 'Cours', 'course'],
+  ['/exercices', Pencil, 'Exercices', 'exercise'],
+  ['/historique', Clock3, 'Historique', 'history'],
+  ['/recompenses', Award, 'Récompenses', 'reward'],
+  ['/profil', UserRound, 'Profil', 'profile'],
 ];
+
+function MenuIcon({ icon: Icon, tone }) {
+  return <span className="learner-menu-icon" data-tone={tone} aria-hidden="true"><Icon size={18} /></span>;
+}
 
 function CourseBookIcon({ size = 21 }) {
   return (
@@ -31,12 +35,7 @@ function CourseBookIcon({ size = 21 }) {
   );
 }
 
-const mobileItems = [
-  ['/dashboard', RouteIcon, 'Parcours', 'journey'],
-  ['/cours', CourseBookIcon, 'Cours', 'course'],
-  ['/exercices', Pencil, 'Exercices', 'exercise'],
-  ['/profil', UserRound, 'Profil', 'profile'],
-];
+const mobileItems = navItems.filter(([to]) => ['/dashboard', '/cours', '/exercices', '/profil'].includes(to));
 
 export default function Layout() {
   const { user, setUser } = useAuth();
@@ -54,8 +53,10 @@ export default function Layout() {
 
   const items = [
     ...navItems,
-    ...(user?.role === 'admin' ? [['/admin', ShieldCheck, 'Admin'], ['/admin/avis', MessageCircleHeart, 'Avis utilisateurs']] : []),
+    ...(user?.role === 'admin' ? [['/admin', ShieldCheck, 'Admin', 'history'], ['/admin/avis', MessageCircleHeart, 'Avis utilisateurs', 'feedback']] : []),
   ];
+  const navSectionActive = (to) => (to === '/cours' && location.pathname.startsWith('/chapitre/'))
+    || (to === '/exercices' && location.pathname.startsWith('/exercice/'));
   const focusMode = /^\/exercice\/\d+\/?$/.test(location.pathname);
 
   return (
@@ -69,9 +70,9 @@ export default function Layout() {
         </div>
         <div className="sidebar-tag">Maths & physique pour progresser pas à pas</div>
         <nav aria-label="Navigation principale">
-          {items.map(([to, Icon, label]) => (
-            <NavLink key={to} to={to} end className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}>
-              <Icon size={19} /><span>{label}</span>
+          {items.map(([to, Icon, label, tone]) => (
+            <NavLink key={to} to={to} end className={({ isActive }) => `nav-item ${isActive || navSectionActive(to) ? 'active' : ''}`}>
+              <MenuIcon icon={Icon} tone={tone} /><span>{label}</span>
             </NavLink>
           ))}
         </nav>
@@ -102,7 +103,7 @@ export default function Layout() {
             data-tone={tone}
             to={to}
             end={false}
-            className={({ isActive }) => `mobile-bottom-link ${isActive || (to === '/exercices' && location.pathname.startsWith('/exercice/')) || (to === '/cours' && location.pathname.startsWith('/chapitre/')) ? 'active' : ''}`}
+            className={({ isActive }) => `mobile-bottom-link ${isActive || navSectionActive(to) ? 'active' : ''}`}
             onClick={() => setMoreOpen(false)}
           >
             <span className="mobile-bottom-icon" aria-hidden="true"><Icon size={21} /></span><span>{label}</span>
@@ -116,13 +117,15 @@ export default function Layout() {
         <div className="mobile-more-sheet" role="dialog" aria-label="Autres pages">
           <div className="mobile-more-head"><strong>Mon espace</strong><button type="button" onClick={() => setMoreOpen(false)} aria-label="Fermer"><X size={20} /></button></div>
           <div className="mobile-more-grid">
-            {items.filter(([to]) => !mobileItems.some(([mobileTo]) => mobileTo === to)).map(([to, Icon, label]) => (
-              <NavLink key={to} to={to} onClick={() => setMoreOpen(false)}><Icon size={19} />{label}</NavLink>
+            {items.filter(([to]) => !mobileItems.some(([mobileTo]) => mobileTo === to)).map(([to, Icon, label, tone]) => (
+              <NavLink key={to} to={to} onClick={() => setMoreOpen(false)}><MenuIcon icon={Icon} tone={tone} />{label}</NavLink>
             ))}
-            <button type="button" onClick={() => { setMoreOpen(false); window.dispatchEvent(new Event(OPEN_FEEDBACK_EVENT)); }}><MessageCircleHeart size={19} />Donner mon avis</button>
-            <NavLink to="/confidentialite" onClick={() => setMoreOpen(false)}><ShieldCheck size={19} />Confidentialité</NavLink>
-            <button onClick={() => { setMoreOpen(false); openCookiePreferences(); }}>Préférences cookies</button>
-            <button onClick={logout}><LogOut size={19} />Déconnexion</button>
+            <button type="button" onClick={() => { setMoreOpen(false); window.dispatchEvent(new Event(OPEN_FEEDBACK_EVENT)); }}><MenuIcon icon={MessageCircleHeart} tone="feedback" />Donner mon avis</button>
+          </div>
+          <div className="mobile-more-secondary">
+            <NavLink to="/confidentialite" onClick={() => setMoreOpen(false)}>Confidentialité</NavLink>
+            <button type="button" onClick={() => { setMoreOpen(false); openCookiePreferences(); }}>Préférences cookies</button>
+            <button type="button" onClick={logout}>Déconnexion</button>
           </div>
         </div>
       </>}

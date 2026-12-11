@@ -2,3 +2,4 @@
 @import './styles.css' layer(legacy);
 @import './cahier.css' layer(legacy);
 @import './studio.css';
+@import './learner-navigation.css';
