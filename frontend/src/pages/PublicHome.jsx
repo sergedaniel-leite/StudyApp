@@ -89,31 +89,37 @@ export default function PublicHome() {
       </section>
 
       <div className="home-entry-layout">
-        <section className="home-subjects-first-grades" data-subject={subject.slug} aria-labelledby="home-subjects-grade-title">
-          <h2 id="home-subjects-grade-title">Trouve ton cours</h2>
-          <div className="home-subjects-first-choices" role="group" aria-label="Choisir une matière">
-            {subjects.map((item) => <button key={item.slug} type="button" className="home-subjects-first-choice"
-              data-subject={item.slug} aria-pressed={subject.slug === item.slug} onClick={() => setSubject(item)}>
-              <span className="home-subjects-first-icon"><SubjectGlyph subject={item.slug} /></span>
-              <span>{item.label}</span>
-            </button>)}
-          </div>
-          {gradeGroups.map(({ name, grades }) => <nav key={name} className="home-subjects-first-grade-group"
-            aria-label={`Classes du ${name.toLowerCase()}`}>
-            <h3>{name}</h3>
-            <div className={`home-subjects-first-grade-links${name === 'Lycée' ? ' is-high-school' : ''}`}>
-              {grades.map((grade) => <Link key={grade} to={`${levelPath(grade)}${subjectSearch}`}
-                aria-label={`${subject.label} : ${levelLabel(grade)}`}>
-                {shortLevels[grade] ?? levelLabel(grade)}
-              </Link>)}
+        <div className="home-subjects-first-picker">
+          <section aria-labelledby="home-subjects-choice-title">
+            <h2 id="home-subjects-choice-title">Choisis ta matière</h2>
+            <div className="home-subjects-first-choices" role="group" aria-label="Choisir une matière">
+              {subjects.map((item) => <button key={item.slug} type="button" className="home-subjects-first-choice"
+                data-subject={item.slug} aria-pressed={subject.slug === item.slug} onClick={() => setSubject(item)}>
+                <span className="home-subjects-first-icon"><SubjectGlyph subject={item.slug} /></span>
+                <span>{item.label}</span>
+              </button>)}
             </div>
-          </nav>)}
-        </section>
+          </section>
+
+          <section className="home-subjects-first-grades" data-subject={subject.slug} aria-labelledby="home-subjects-grade-title">
+            <h2 id="home-subjects-grade-title">Puis ta classe</h2>
+            {gradeGroups.map(({ name, grades }) => <nav key={name} className="home-subjects-first-grade-group"
+              aria-label={`Classes du ${name.toLowerCase()}`}>
+              <h3>{name}</h3>
+              <div className={`home-subjects-first-grade-links${name === 'Lycée' ? ' is-high-school' : ''}`}>
+                {grades.map((grade) => <Link key={grade} to={`${levelPath(grade)}${subjectSearch}`}
+                  aria-label={`${subject.label} : ${levelLabel(grade)}`}>
+                  {shortLevels[grade] ?? levelLabel(grade)}
+                </Link>)}
+              </div>
+            </nav>)}
+            <p className="home-subjects-first-guest">Tu peux commencer sans compte.</p>
+          </section>
+        </div>
 
         <aside aria-label="Démonstration du site"><HomeDemo /></aside>
       </div>
 
-      <p className="home-subjects-first-guest">Tu peux commencer sans compte.</p>
       <p className="home-subjects-first-account">
         <Link className="cahier-text-link" to="/inscription"
           onClick={() => trackEvent('cta_click', { cta_name: 'final_signup', destination: '/inscription' })}>
