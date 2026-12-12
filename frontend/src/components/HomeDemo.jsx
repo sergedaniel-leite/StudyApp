@@ -1,6 +1,6 @@
 import React, { useId, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
-import { Play, X } from 'lucide-react';
+import { ArrowRight, Play, X } from 'lucide-react';
 import './HomeDemo.css';
 
 const videoPath = '/media/exodeclic-demo-v8.mp4';
@@ -33,10 +33,15 @@ export default function HomeDemo() {
 
   return <div className="home-demo">
     <button ref={trigger} className="home-demo-open" type="button" aria-haspopup="dialog" aria-label="Voir la démo, 36 secondes" onClick={open}>
-      <img src={posterPath} width="960" height="480" alt="" className="home-demo-thumb" />
-      <span className="home-demo-play" aria-hidden="true"><Play size={25} fill="currentColor" /></span>
-      <span className="home-demo-label">Voir la démo</span>
-      <span className="home-demo-duration" aria-hidden="true">0:36</span>
+      <span className="home-demo-preview">
+        <img src={posterPath} width="960" height="480" alt="" className="home-demo-thumb" />
+        <span className="home-demo-play" aria-hidden="true"><Play size={18} fill="currentColor" /></span>
+      </span>
+      <span className="home-demo-copy">
+        <span className="home-demo-label">Voir la démo</span>
+        <span className="home-demo-duration">Le site en 36 s</span>
+      </span>
+      <ArrowRight className="home-demo-arrow" size={16} aria-hidden="true" />
     </button>
     <dialog ref={dialog} className="home-demo-dialog" aria-labelledby={titleId} aria-describedby={summaryId} onClose={afterClose}>
       <header className="home-demo-header">
