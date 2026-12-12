@@ -39,6 +39,7 @@ from .course_revisions import course_lessons
 from .physique_chimie_college_revision import college_exercise_is_new
 from .physique_chimie_3e import pc3e_chapter_spec, science_public_sample
 from .proportionnalite_3e_patch import is_proportionnalite_3e
+from .maths_4e_revision import is_maths_4e, maths_4e_public_sample
 from .public_seo import COLLEGE_LEVELS, document_context, public_exercise_hint, render_index
 
 ALLOWED_SUBJECT_SLUGS = ("mathematiques", "physique-chimie")
@@ -319,8 +320,10 @@ def public_exercises(chapter_id: int, db: Session = Depends(get_db)):
     if not subject or subject.slug not in ALLOWED_SUBJECT_SLUGS:
         raise HTTPException(404, "Chapitre introuvable")
     exercises = db.query(Exercise).filter(Exercise.chapter_id == chapter_id).order_by(Exercise.order_index, Exercise.id).all()
-    visible_exercises = science_public_sample(chapter, subject.slug, exercises)
-    revised_content = is_proportionnalite_3e(chapter, subject.slug) or bool(pc3e_chapter_spec(chapter, subject.slug))
+    visible_exercises = maths_4e_public_sample(chapter, subject.slug, exercises)
+    if visible_exercises is None:
+        visible_exercises = science_public_sample(chapter, subject.slug, exercises)
+    revised_content = is_maths_4e(chapter, subject.slug) or is_proportionnalite_3e(chapter, subject.slug) or bool(pc3e_chapter_spec(chapter, subject.slug))
     guides = {
         guide.exercise_id: guide
         for guide in db.query(ExerciseGuide).filter(
@@ -1024,7 +1027,7 @@ def exercise_detail(exercise_id: int, db: Session = Depends(get_db), user: User 
     if subject.slug not in ALLOWED_SUBJECT_SLUGS:
         raise HTTPException(404, "Exercice introuvable")
     revised_proportion = is_proportionnalite_3e(chapter, subject.slug)
-    revised_content = revised_proportion or bool(pc3e_chapter_spec(chapter, subject.slug)) or college_exercise_is_new(chapter, subject.slug, exercise)
+    revised_content = is_maths_4e(chapter, subject.slug) or revised_proportion or bool(pc3e_chapter_spec(chapter, subject.slug)) or college_exercise_is_new(chapter, subject.slug, exercise)
     order = (Exercise.order_index, Exercise.id) if revised_proportion else (Exercise.difficulty, Exercise.order_index, Exercise.id)
     chapter_exercises = (
         db.query(Exercise.id)

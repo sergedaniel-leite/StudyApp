@@ -182,6 +182,7 @@ def install_default_content_packs(db: Session) -> list[dict]:
     from .proportionnalite_3e_patch import apply_proportionnalite_3e_patch
     from .quality_patch import apply_quality_patch
     from .math_patch import apply_math_patch
+    from .maths_4e_revision import install_maths_4e_revision
     from .lycee import LYCEE_PACKS
     results = [install_content_pack(db, filename) for filename in ("3e_2026_v1.json", "4e_2026_v1.json", "3e_2026_v9_exercices.json", "6e_2026_v10.json", "5e_2026_v10.json", "3e_2026_v10_3_refresh.json", "4e_2026_v10_3_refresh.json", "5e_2026_v10_3_refresh.json", "6e_2026_v10_3_refresh.json", "3e_2026_v10_3_exercises_refresh.json", "3e_2026_v10_4_refresh.json", "4e_2026_v10_4_refresh.json", "5e_2026_v10_4_refresh.json", "6e_2026_v10_4_refresh.json", "3e_2026_v10_4_exercises_refresh.json", "3e_2026_v10_5_refresh.json", "4e_2026_v10_5_refresh.json", "5e_2026_v10_5_refresh.json", "6e_2026_v10_5_refresh.json", "3e_2026_v10_5_exercises_refresh.json")]
     results.append(apply_quality_patch(db))
@@ -192,6 +193,7 @@ def install_default_content_packs(db: Session) -> list[dict]:
     results.extend(install_content_pack(db, filename) for filename in LYCEE_PACKS)
     results.append(apply_fractions_5e_patch(db))
     results.append(apply_worked_examples(db))
+    results.append(install_maths_4e_revision(db))
     results.append(apply_proportionnalite_3e_patch(db))
     results.extend(apply_pc3e_exercises(db))
     results.append({"pack_id": "pc-lycee-application", "created": {"exercises": install_lycee_exercises(db)}})

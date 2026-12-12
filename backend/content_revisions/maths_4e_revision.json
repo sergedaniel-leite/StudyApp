@@ -1,0 +1,2775 @@
+{
+  "Nombres relatifs et calculs": {
+    "lessons": {
+      "Signes et opposés": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Sur une droite graduée, les nombres négatifs sont à gauche de zéro, les positifs à droite. Deux nombres sont opposés s’ils sont à la même distance de zéro, de part et d’autre. Leur somme vaut zéro."
+          },
+          {
+            "type": "formula",
+            "content": "(-6)+6=0"
+          },
+          {
+            "type": "example",
+            "content": "Tu es à −6 sur la droite graduée. Pour revenir à 0, avance de 6 unités vers la droite. L’opposé de −6 est donc +6."
+          }
+        ],
+        "source_sha": [
+          "f4b7f63e243d4ca6aa4d65a9bcc8a7465a895cc8de91b05f75c07c71d946a165"
+        ]
+      },
+      "Addition et soustraction": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Pour additionner deux nombres de même signe, additionne leurs distances à zéro et garde leur signe. Avec deux signes différents, soustrais les distances et garde le signe du nombre le plus éloigné de zéro. Si les distances sont égales, la somme vaut zéro."
+          },
+          {
+            "type": "paragraph",
+            "content": "Soustraire un nombre revient à ajouter son opposé."
+          },
+          {
+            "type": "formula",
+            "content": "a-b=a+(-b)"
+          },
+          {
+            "type": "example",
+            "content": "Dans \\((-8)-(-3)\\), on soustrait −3, donc on ajoute son opposé, +3.\n\n\\[(-8)-(-3)=(-8)+3=-(8-3)=-5.\\]"
+          }
+        ],
+        "source_sha": [
+          "610eb6546e866cecc5bb0263a93be7cc59bbb1dc205ae173094d579299b6b2fb"
+        ]
+      },
+      "Produit et quotient": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Pour un produit ou un quotient de deux nombres non nuls : même signe, résultat positif ; signes différents, résultat négatif. Calcule d’abord avec les distances à zéro, puis ajoute le bon signe."
+          },
+          {
+            "type": "formula",
+            "content": "(-4)\\times(-6)=24\\qquad 24\\div(-6)=-4"
+          },
+          {
+            "type": "example",
+            "content": "Dans \\(5-3\\times(-4)\\), fais d’abord la multiplication. Les deux facteurs sont de signes différents, donc \\(3\\times(-4)=-12\\).\n\n\\[5-(-12)=5+12=17.\\]"
+          }
+        ],
+        "source_sha": [
+          "dcf721568d3a3a5b1cea9f5ab5491ab40313806d51e9358a43518800d4b2f000"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — Calcule (-5)+8",
+        "statement": "Calcule (-5)+8.",
+        "exercise_type": "text",
+        "answer": "3",
+        "options": [],
+        "source_corrections": [
+          "Les signes sont contraires : 8−5=3, le nombre de plus grande distance est positif."
+        ],
+        "source_steps": [],
+        "hint": "Les termes ont des signes différents : compare 5 et 8 avant de choisir le signe.",
+        "steps": [
+          "8 − 5 = 3.",
+          "8 est la plus grande distance à zéro et son signe est positif. Résultat : 3."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Calcule 12−17",
+        "statement": "Calcule 12−17.",
+        "exercise_type": "text",
+        "answer": "-5",
+        "options": [],
+        "source_corrections": [
+          "12−17=−5."
+        ],
+        "source_steps": [],
+        "hint": "12 − 17 = 12 + (−17). Quel terme est le plus éloigné de zéro ?",
+        "steps": [
+          "17 − 12 = 5.",
+          "Le terme −17 l’emporte pour le signe : résultat −5."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Quel est le signe de (-3)×(-4)",
+        "statement": "Quel est le signe de (-3)×(-4) ?",
+        "exercise_type": "mcq",
+        "answer": "Positif",
+        "options": [
+          "Positif",
+          "Négatif",
+          "Nul"
+        ],
+        "source_corrections": [
+          "Un produit de deux nombres négatifs est positif."
+        ],
+        "source_steps": [],
+        "hint": "Dans un produit, deux signes identiques donnent un résultat positif.",
+        "steps": [
+          "Les facteurs −3 et −4 sont tous deux négatifs.",
+          "Le produit est positif (il vaut 12)."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Calcule (-6)×7",
+        "statement": "Calcule (-6)×7.",
+        "exercise_type": "text",
+        "answer": "-42",
+        "options": [],
+        "source_corrections": [
+          "Signes contraires : le produit est négatif et 6×7=42."
+        ],
+        "source_steps": [],
+        "hint": "Détermine le signe, puis calcule 6 × 7.",
+        "steps": [
+          "Les deux facteurs sont de signes différents : le résultat est négatif.",
+          "6 × 7 = 42, donc (−6) × 7 = −42."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Calcule (-48)÷(-6)",
+        "statement": "Calcule (-48)÷(-6).",
+        "exercise_type": "text",
+        "answer": "8",
+        "options": [],
+        "source_corrections": [
+          "Deux signes négatifs donnent un quotient positif : 48÷6=8."
+        ],
+        "source_steps": [],
+        "hint": "Pour diviser deux nombres de même signe, le quotient est positif.",
+        "steps": [
+          "Les deux nombres sont négatifs, donc le résultat est positif.",
+          "48 ÷ 6 = 8, donc (−48) ÷ (−6) = 8."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Calcule (-9)+(-8)−(-4)",
+        "statement": "Calcule (-9)+(-8)−(-4).",
+        "exercise_type": "text",
+        "answer": "-13",
+        "options": [],
+        "source_corrections": [
+          "−9−8+4=−13."
+        ],
+        "source_steps": [],
+        "hint": "Remplace « − (−4) » par l’addition de l’opposé de −4.",
+        "steps": [
+          "(−9) + (−8) = −17.",
+          "Soustraire −4 revient à ajouter 4 : −17 + 4 = −13."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Calcule 3−2×(-5)",
+        "statement": "Calcule 3−2×(-5).",
+        "exercise_type": "text",
+        "answer": "13",
+        "options": [],
+        "source_corrections": [
+          "La multiplication est prioritaire : 3−(−10)=13."
+        ],
+        "source_steps": [],
+        "hint": "La multiplication 2 × (−5) se calcule avant la soustraction.",
+        "steps": [
+          "2 × (−5) = −10.",
+          "3 − (−10) = 3 + 10 = 13."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Quel calcul vaut −12",
+        "statement": "Quel calcul vaut −12 ?",
+        "exercise_type": "mcq",
+        "answer": "(-3)×4",
+        "options": [
+          "(-3)×4",
+          "(-3)×(-4)",
+          "3×4"
+        ],
+        "source_corrections": [
+          "Un facteur négatif et un positif donnent −12."
+        ],
+        "source_steps": [],
+        "hint": "Il te faut un produit négatif et une distance à zéro de 12.",
+        "steps": [
+          "3 × 4 vaut 12. Il faut exactement un facteur négatif pour obtenir −12.",
+          "(−3) × 4 = −12."
+        ]
+      }
+    ],
+    "add": []
+  },
+  "Fractions et nombres rationnels": {
+    "lessons": {
+      "Addition et soustraction": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "On additionne ou on soustrait des fractions lorsqu’elles comptent des parts de même taille. Pour cela, écris-les d’abord avec le même dénominateur, sans changer leur valeur."
+          },
+          {
+            "type": "formula",
+            "content": "\\frac{a}{d}\\pm\\frac{b}{d}=\\frac{a\\pm b}{d}\\quad(d\\ne0)"
+          },
+          {
+            "type": "example",
+            "content": "Pour calculer 5/6 − 2/9, cherche un multiple commun de 6 et de 9 : 18 convient car 18 = 3 × 6 = 2 × 9.\n\n\\[\\frac{5}{6}=\\frac{15}{18}\\qquad\\frac{2}{9}=\\frac{4}{18}\\]\n\n\\[\\frac{15}{18}-\\frac{4}{18}=\\frac{15-4}{18}=\\frac{11}{18}.\\]"
+          }
+        ],
+        "source_sha": [
+          "dcb481243c87830fac06bf0dc012491d3ad50bb7363c1e9ccb95f4259f46e780"
+        ]
+      },
+      "Produit et quotient": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Pour multiplier des fractions, multiplie les numérateurs entre eux et les dénominateurs entre eux. Pour diviser par une fraction non nulle, retourne seulement la deuxième fraction, puis multiplie : c’est prendre son inverse."
+          },
+          {
+            "type": "formula",
+            "content": "\\frac{a}{b}\\times\\frac{c}{d}=\\frac{ac}{bd}\\quad(b,d\\ne0)"
+          },
+          {
+            "type": "formula",
+            "content": "\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\times\\frac{d}{c}\\quad(b,d,c\\ne0)"
+          },
+          {
+            "type": "example",
+            "content": "\\[\\frac{3}{5}\\div\\frac{9}{10}=\\frac{3}{5}\\times\\frac{10}{9}=\\frac{30}{45}=\\frac{2}{3}.\\]\n\nSi la première fraction est négative et la seconde positive, seul le signe du résultat change : −2/3."
+          }
+        ],
+        "source_sha": [
+          "983e7944033dabcfd46e38fcdc6c367c353956f083c142efb708728393dd824f"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — Quelle fraction est égale à 2/3",
+        "statement": "Quelle fraction est égale à 2/3 ?",
+        "exercise_type": "mcq",
+        "answer": "4/6",
+        "options": [
+          "4/6",
+          "3/5",
+          "2/6"
+        ],
+        "source_corrections": [
+          "En multipliant les deux termes de 2/3 par 2, on trouve 4/6."
+        ],
+        "source_steps": [],
+        "hint": "Cherche par quel nombre multiplier 3 pour arriver à 6. Fais la même chose avec le numérateur.",
+        "steps": [
+          "3 × 2 = 6.",
+          "2 × 2 = 4, donc 2/3 = 4/6."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Combien vaut 1/4 + 2/4",
+        "statement": "Combien vaut 1/4 + 2/4 ?",
+        "exercise_type": "mcq",
+        "answer": "3/4",
+        "options": [
+          "3/4",
+          "3/8",
+          "2/4"
+        ],
+        "source_corrections": [
+          "Même dénominateur : 1+2=3 au numérateur."
+        ],
+        "source_steps": [],
+        "hint": "Les parts sont déjà des quarts : garde 4 comme dénominateur.",
+        "steps": [
+          "Additionne les numérateurs : 1 + 2 = 3.",
+          "La somme est 3/4."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Calcule 1/2 + 1/4 et donne le numérateur de la fraction irréductible",
+        "statement": "Calcule 1/2 + 1/4 et donne le numérateur de la fraction irréductible.",
+        "exercise_type": "text",
+        "answer": "3",
+        "options": [],
+        "source_corrections": [
+          "1/2=2/4, donc 2/4+1/4=3/4."
+        ],
+        "source_steps": [],
+        "hint": "Exprime le demi en quarts : le dénominateur doit être 4.",
+        "steps": [
+          "1/2 = 2/4, donc 1/2 + 1/4 = 3/4.",
+          "3/4 est irréductible ; son numérateur est 3."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Calcule 3/5 − 1/5 et donne le numérateur du résultat irréductible",
+        "statement": "Calcule 3/5 − 1/5 et donne le numérateur du résultat irréductible.",
+        "exercise_type": "text",
+        "answer": "2",
+        "options": [],
+        "source_corrections": [
+          "3/5−1/5=2/5."
+        ],
+        "source_steps": [],
+        "hint": "Il s’agit de retirer un cinquième à trois cinquièmes.",
+        "steps": [
+          "3/5 − 1/5 = (3 − 1)/5 = 2/5.",
+          "Le numérateur de 2/5 est 2."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Combien vaut 2/3 × 3/4",
+        "statement": "Combien vaut 2/3 × 3/4 ?",
+        "exercise_type": "mcq",
+        "answer": "1/2",
+        "options": [
+          "1/2",
+          "6/7",
+          "2/7"
+        ],
+        "source_corrections": [
+          "On obtient 6/12 puis on simplifie par 6 : 1/2."
+        ],
+        "source_steps": [],
+        "hint": "Multiplie séparément les nombres du haut et ceux du bas, puis simplifie.",
+        "steps": [
+          "(2 × 3)/(3 × 4) = 6/12.",
+          "Divise les deux termes par 6 : 6/12 = 1/2."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Calcule 3/4 + 1/8 et donne le numérateur de la fraction irréductible",
+        "statement": "Calcule 3/4 + 1/8 et donne le numérateur de la fraction irréductible.",
+        "exercise_type": "text",
+        "answer": "7",
+        "options": [],
+        "source_corrections": [
+          "3/4=6/8, donc 7/8."
+        ],
+        "source_steps": [],
+        "hint": "Réécris 3/4 en huitièmes en doublant le haut et le bas.",
+        "steps": [
+          "3/4 = 6/8.",
+          "6/8 + 1/8 = 7/8 ; le numérateur vaut 7."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Combien vaut 2/5 ÷ 4/5",
+        "statement": "Combien vaut 2/5 ÷ 4/5 ?",
+        "exercise_type": "mcq",
+        "answer": "1/2",
+        "options": [
+          "1/2",
+          "8/25",
+          "2"
+        ],
+        "source_corrections": [
+          "(2/5)×(5/4)=10/20=1/2."
+        ],
+        "source_steps": [],
+        "hint": "Diviser par 4/5 revient à multiplier par son inverse.",
+        "steps": [
+          "L’inverse de 4/5 est 5/4.",
+          "2/5 × 5/4 = 10/20 = 1/2."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Calcule 3/4 − 5/6 et donne le numérateur signé de la fraction irréductible",
+        "statement": "Calcule 3/4 − 5/6 et donne le numérateur signé de la fraction irréductible.",
+        "exercise_type": "text",
+        "answer": "-1",
+        "options": [],
+        "source_corrections": [
+          "3/4=9/12 et 5/6=10/12, donc −1/12."
+        ],
+        "source_steps": [],
+        "hint": "Le plus petit multiple commun de 4 et 6 est 12.",
+        "steps": [
+          "3/4 = 9/12 et 5/6 = 10/12.",
+          "9/12 − 10/12 = −1/12 : le numérateur signé est −1."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Division de fractions et signe",
+        "statement": "Calcule (−3/4) ÷ (9/8). Dans la fraction irréductible obtenue, donne le numérateur avec son signe.",
+        "answer": "-2",
+        "difficulty": 2,
+        "hint": "Inverse 9/8, puis détermine le signe du produit.",
+        "steps": [
+          "(−3/4) ÷ (9/8) = (−3/4) × (8/9).",
+          "On obtient −24/36 = −2/3. Le numérateur signé est −2."
+        ]
+      }
+    ]
+  },
+  "Puissances de dix": {
+    "lessons": {
+      "Définition": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une puissance est un raccourci pour écrire un produit répété. Dans 4³, 4 est la base et 3 est l’exposant : il indique qu’il y a trois facteurs égaux à 4. Ce n’est pas 4 × 3."
+          },
+          {
+            "type": "formula",
+            "content": "4^3=4\\times4\\times4=64\\qquad a^n=\\underbrace{a\\times a\\times\\cdots\\times a}_{n\\text{ facteurs}} \\quad(n\\ge1\\text{ entier})"
+          },
+          {
+            "type": "paragraph",
+            "content": "Avec la base 10 : 10³ = 10 × 10 × 10 = 1 000. En descendant d’un exposant, on divise par 10. C’est pourquoi 10¹ = 10, puis 10⁰ = 1, puis 10⁻¹ = 0,1. Un exposant négatif ne veut pas dire que le résultat est négatif."
+          },
+          {
+            "type": "formula",
+            "content": "10^0=1\\qquad 10^{-n}=\\frac{1}{10^n}\\quad(n\\ge1\\text{ entier})"
+          },
+          {
+            "type": "example",
+            "content": "\\[10^{-2}=\\frac{1}{10^2}=\\frac{1}{100}=0{,}01.\\]"
+          }
+        ],
+        "source_sha": [
+          "8ef244656c4adf57e45784803ceb3270c7f850610c1ec4c9643b65d76689b84b"
+        ]
+      },
+      "Opérations": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Dans 10² × 10³, le premier facteur contient deux 10 et le second en contient trois. En tout, on multiplie cinq facteurs égaux à 10. Pour un quotient, on simplifie les facteurs 10 communs au numérateur et au dénominateur."
+          },
+          {
+            "type": "formula",
+            "content": "10^2\\times10^3=(10\\times10)\\times(10\\times10\\times10)=10^5"
+          },
+          {
+            "type": "formula",
+            "content": "10^p\\times10^q=10^{p+q}\\qquad\\frac{10^p}{10^q}=10^{p-q}\\quad(p,q\\text{ entiers})"
+          },
+          {
+            "type": "example",
+            "content": "\\[\\frac{10^4}{10^2}=\\frac{10\\times10\\times10\\times10}{10\\times10}=10\\times10=100.\\]"
+          },
+          {
+            "type": "paragraph",
+            "content": "Multiplier un nombre par 10² revient à le multiplier par 100 : on décale sa virgule de deux rangs vers la droite. Multiplier par 10⁻² revient à le diviser par 100 : le décalage se fait vers la gauche."
+          },
+          {
+            "type": "example",
+            "content": "\\[6{,}4\\times10^2=640\\qquad6{,}4\\times10^{-2}=0{,}064.\\]"
+          }
+        ],
+        "source_sha": [
+          "6699e6f1777f88ea3fb82e16f3762241bae7ae9e5a67fc2ae95930c7fcda472b"
+        ]
+      },
+      "Écriture scientifique": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "L’écriture scientifique d’un nombre positif non nul permet de lire facilement son ordre de grandeur. Elle s’écrit comme un nombre d’au moins 1 mais strictement inférieur à 10, multiplié par une puissance de 10."
+          },
+          {
+            "type": "formula",
+            "content": "a\\times10^n\\qquad 1\\le a<10,\\quad n\\text{ entier}"
+          },
+          {
+            "type": "example",
+            "content": "Pour 68 000, le premier facteur est 6,8. Pour retrouver 68 000, il faut multiplier 6,8 par 10 000.\n\n\\[68\\,000=6{,}8\\times10^4.\\]"
+          },
+          {
+            "type": "example",
+            "content": "Pour 0,00056, le premier facteur est 5,6. On doit diviser 5,6 par 10 000 pour retrouver le nombre de départ.\n\n\\[0{,}00056=5{,}6\\times10^{-4}.\\]"
+          },
+          {
+            "type": "paragraph",
+            "content": "En mesures, kilo signifie 10³, méga 10⁶, giga 10⁹ ; milli signifie 10⁻³, micro 10⁻⁶ et nano 10⁻⁹. Par exemple, 7 mm = 7 × 10⁻³ m."
+          }
+        ],
+        "source_sha": [
+          "9bad6bc3b8659e8ae7488f5b1673f56085e73c6a260b3ab47e7fc41020c6f894"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — Combien vaut 10³",
+        "statement": "Combien vaut 10³ ?",
+        "exercise_type": "text",
+        "answer": "1000",
+        "options": [],
+        "source_corrections": [
+          "10³=10×10×10=1000."
+        ],
+        "source_steps": [],
+        "hint": "Dans 10³, la base est 10 et il y a trois facteurs égaux à 10.",
+        "steps": [
+          "10³ = 10 × 10 × 10.",
+          "10 × 10 = 100, puis 100 × 10 = 1 000."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Calcule 10⁰",
+        "statement": "Calcule 10⁰.",
+        "exercise_type": "text",
+        "answer": "1",
+        "options": [],
+        "source_corrections": [
+          "Tout nombre non nul élevé à la puissance zéro vaut 1."
+        ],
+        "source_steps": [],
+        "hint": "Pour passer de 10¹ à 10⁰, divise par 10.",
+        "steps": [
+          "10¹ = 10.",
+          "10⁰ = 10 ÷ 10 = 1."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Quelle écriture représente 0,01",
+        "statement": "Quelle écriture représente 0,01 ?",
+        "exercise_type": "mcq",
+        "answer": "10⁻²",
+        "options": [
+          "10⁻²",
+          "10²",
+          "10⁻¹"
+        ],
+        "source_corrections": [
+          "10⁻²=1/100=0,01."
+        ],
+        "source_steps": [],
+        "hint": "Écris 0,01 comme une fraction de 1. Son dénominateur est une puissance de 10.",
+        "steps": [
+          "0,01 = 1/100 et 100 = 10².",
+          "Donc 1/100 = 1/10² = 10⁻²."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Calcule 2 × 10³",
+        "statement": "Calcule 2 × 10³.",
+        "exercise_type": "text",
+        "answer": "2000",
+        "options": [],
+        "source_corrections": [
+          "2×1000=2000."
+        ],
+        "source_steps": [],
+        "hint": "Calcule d’abord 10³, puis multiplie le résultat par 2.",
+        "steps": [
+          "10³ = 1 000.",
+          "2 × 1 000 = 2 000."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Calcule 10² × 10³ et donne le résultat décimal",
+        "statement": "Calcule 10² × 10³ et donne le résultat décimal.",
+        "exercise_type": "text",
+        "answer": "100000",
+        "options": [],
+        "source_corrections": [
+          "10²×10³=10⁵=100000."
+        ],
+        "source_steps": [],
+        "hint": "Compter les facteurs 10 donne le nouvel exposant : 2 + 3.",
+        "steps": [
+          "10² × 10³ = 10⁵.",
+          "10⁵ = 100 000."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Quelle est l’écriture scientifique de 5400",
+        "statement": "Quelle est l’écriture scientifique de 5400 ?",
+        "exercise_type": "mcq",
+        "answer": "5,4 × 10³",
+        "options": [
+          "5,4 × 10³",
+          "54 × 10²",
+          "0,54 × 10⁴"
+        ],
+        "source_corrections": [
+          "Le facteur initial doit être entre 1 et 10."
+        ],
+        "source_steps": [],
+        "hint": "Seul le nombre avant × doit être compris entre 1 et 10 ; 10 est exclu.",
+        "steps": [
+          "Le facteur qui convient est 5,4.",
+          "5,4 × 1 000 = 5 400, donc 5,4 × 10³."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Combien vaut 10⁵ ÷ 10²",
+        "statement": "Combien vaut 10⁵ ÷ 10² ?",
+        "exercise_type": "text",
+        "answer": "1000",
+        "options": [],
+        "source_corrections": [
+          "10⁵÷10²=10³=1000."
+        ],
+        "source_steps": [],
+        "hint": "Simplifie deux facteurs 10 au numérateur et au dénominateur.",
+        "steps": [
+          "10⁵ ÷ 10² = 10⁽⁵⁻²⁾.",
+          "Il reste 10³ = 1 000."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Calcule 3 × 10⁻² et donne sa valeur décimale",
+        "statement": "Calcule 3 × 10⁻² et donne sa valeur décimale.",
+        "exercise_type": "text",
+        "answer": "0.03",
+        "options": [],
+        "source_corrections": [
+          "3×0,01=0,03."
+        ],
+        "source_steps": [],
+        "hint": "Multiplier par 10⁻² revient à diviser par 100.",
+        "steps": [
+          "10⁻² = 1/100.",
+          "3 × 10⁻² = 3/100 = 0,03."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Compter les facteurs",
+        "statement": "Écris 4 × 4 × 4 × 4 sous la forme d’une puissance de 4. Donne seulement son exposant.",
+        "answer": "4",
+        "difficulty": 1,
+        "hint": "L’exposant compte les facteurs, pas les signes ×.",
+        "steps": [
+          "Il y a quatre facteurs égaux à 4.",
+          "Le produit s’écrit 4⁴ : l’exposant est 4."
+        ]
+      },
+      {
+        "title": "Un petit nombre en écriture scientifique",
+        "statement": "Écris 0,00083 sous la forme 8,3 × 10ⁿ. Donne seulement l’entier n.",
+        "answer": "-4",
+        "difficulty": 2,
+        "hint": "Regarde par combien tu dois diviser 8,3 pour retrouver le nombre de départ.",
+        "steps": [
+          "0,00083 = 8,3 ÷ 10 000.",
+          "10 000 = 10⁴, donc 0,00083 = 8,3 × 10⁻⁴. L’exposant est −4."
+        ]
+      },
+      {
+        "title": "Utiliser le préfixe micro",
+        "statement": "Un échantillon contient 8 microlitres. On l’écrit 8 × 10ⁿ litres. Quel est l’entier n ?",
+        "answer": "-6",
+        "difficulty": 2,
+        "hint": "Un microlitre est un millionième de litre.",
+        "steps": [
+          "Un million vaut 10⁶. Un millionième vaut 10⁻⁶.",
+          "Donc 8 microlitres valent 8 × 10⁻⁶ litres ; n = −6."
+        ]
+      }
+    ]
+  },
+  "Calcul littéral et distributivité": {
+    "lessons": {
+      "Expressions littérales": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une expression est dite littérale quand elle comporte une lettre qui représente un nombre. 3x signifie 3 × x. Pour calculer la valeur de l’expression, remplace la lettre par le nombre donné, puis applique les priorités."
+          },
+          {
+            "type": "example",
+            "content": "Si \\(x\\) vaut −2, écris-le entre parenthèses avant de calculer :\n\n\\[3x+5=3\\times(-2)+5=-6+5=-1.\\]"
+          }
+        ],
+        "source_sha": [
+          "a58127127b154a7b4b2e7cea5ea002b568274ff2b5ad467b21514d45d62995c3"
+        ]
+      },
+      "Distributivité": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Développer, c’est transformer un produit en somme ou en différence. Multiplie chaque terme de la parenthèse par le nombre devant. S’il est négatif, vérifie le signe de chacun des produits."
+          },
+          {
+            "type": "formula",
+            "content": "k(a+b)=ka+kb\\qquad k(a-b)=ka-kb"
+          },
+          {
+            "type": "example",
+            "content": "\\[-3(x-4)=(-3)\\times x+(-3)\\times(-4)=-3x+12.\\]"
+          },
+          {
+            "type": "paragraph",
+            "content": "Factoriser, c’est faire l’inverse : repérer un facteur commun et le mettre devant une parenthèse."
+          },
+          {
+            "type": "example",
+            "content": "\\[12x+18=6\\times2x+6\\times3=6(2x+3).\\]"
+          }
+        ],
+        "source_sha": [
+          "85b466217e06ce099931ac51094439cac295779dff3c5fe610a516d30f0a2ee9"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — Calcule 3x+2 pour x=4",
+        "statement": "Calcule 3x+2 pour x=4.",
+        "exercise_type": "text",
+        "answer": "14",
+        "options": [],
+        "source_corrections": [
+          "3×4+2=14."
+        ],
+        "source_steps": [],
+        "hint": "3x veut dire 3 × x. Remplace x par 4 avant de calculer.",
+        "steps": [
+          "3 × 4 = 12.",
+          "12 + 2 = 14."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Calcule 2a−5 pour a=6",
+        "statement": "Calcule 2a−5 pour a=6.",
+        "exercise_type": "text",
+        "answer": "7",
+        "options": [],
+        "source_corrections": [
+          "2×6−5=7."
+        ],
+        "source_steps": [],
+        "hint": "Remplace a par 6. Fais la multiplication avant la soustraction.",
+        "steps": [
+          "2 × 6 = 12.",
+          "12 − 5 = 7."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Réduis 4x+3x",
+        "statement": "Réduis 4x+3x.",
+        "exercise_type": "mcq",
+        "answer": "7x",
+        "options": [
+          "7x",
+          "12x",
+          "7x²"
+        ],
+        "source_corrections": [
+          "4 termes en x plus 3 termes en x donnent 7x."
+        ],
+        "source_steps": [],
+        "hint": "Les deux termes sont en x : additionne seulement leurs coefficients.",
+        "steps": [
+          "4x + 3x = (4 + 3)x.",
+          "Cela donne 7x, et non 7x²."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Développe 2(x+5)",
+        "statement": "Développe 2(x+5).",
+        "exercise_type": "mcq",
+        "answer": "2x+10",
+        "options": [
+          "2x+10",
+          "2x+5",
+          "x+10"
+        ],
+        "source_corrections": [
+          "Distribue 2 sur les deux termes de la parenthèse."
+        ],
+        "source_steps": [],
+        "hint": "Le facteur 2 multiplie chacun des deux termes entre parenthèses.",
+        "steps": [
+          "2(x + 5) = 2 × x + 2 × 5.",
+          "Cela donne 2x + 10."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Calcule 5(x−2) pour x=3",
+        "statement": "Calcule 5(x−2) pour x=3.",
+        "exercise_type": "text",
+        "answer": "5",
+        "options": [],
+        "source_corrections": [
+          "5×(3−2)=5."
+        ],
+        "source_steps": [],
+        "hint": "Une fois x remplacé, calcule d’abord l’intérieur de la parenthèse.",
+        "steps": [
+          "Avec x = 3, 5(x − 2) devient 5(3 − 2).",
+          "5 × 1 = 5."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Réduis 7a−2a+4",
+        "statement": "Réduis 7a−2a+4.",
+        "exercise_type": "mcq",
+        "answer": "5a+4",
+        "options": [
+          "5a+4",
+          "9a+4",
+          "5a−4"
+        ],
+        "source_corrections": [
+          "7a−2a=5a ; la constante +4 reste."
+        ],
+        "source_steps": [],
+        "hint": "Regroupe les termes en a ; le nombre 4 reste à part.",
+        "steps": [
+          "7a − 2a = (7 − 2)a = 5a.",
+          "L’expression réduite est 5a + 4."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Développe −3(x−4)",
+        "statement": "Développe −3(x−4).",
+        "exercise_type": "mcq",
+        "answer": "-3x+12",
+        "options": [
+          "-3x+12",
+          "-3x−12",
+          "3x+12"
+        ],
+        "source_corrections": [
+          "−3×x=−3x et −3×(−4)=+12."
+        ],
+        "source_steps": [],
+        "hint": "Multiplie séparément x et −4 par −3 ; vérifie le signe du second produit.",
+        "steps": [
+          "(−3) × x = −3x et (−3) × (−4) = 12.",
+          "Donc −3(x − 4) = −3x + 12."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Calcule (2x+3)(x−1) pour x=2",
+        "statement": "Calcule (2x+3)(x−1) pour x=2.",
+        "exercise_type": "text",
+        "answer": "7",
+        "options": [],
+        "source_corrections": [
+          "Pour x=2, (4+3)×(2−1)=7."
+        ],
+        "source_steps": [],
+        "hint": "Remplace x par 2 dans chacune des deux parenthèses.",
+        "steps": [
+          "2 × 2 + 3 = 7 et 2 − 1 = 1.",
+          "Multiplie les deux résultats : 7 × 1 = 7."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Identifier un facteur commun",
+        "statement": "On écrit 14x + 21 = k(2x + 3). Donne la valeur de k.",
+        "answer": "7",
+        "difficulty": 2,
+        "hint": "Trouve le nombre par lequel multiplier 3 pour obtenir 21.",
+        "steps": [
+          "14x = 7 × 2x et 21 = 7 × 3.",
+          "On met 7 devant la parenthèse : 14x + 21 = 7(2x + 3)."
+        ]
+      }
+    ]
+  },
+  "Équations du premier degré": {
+    "lessons": {
+      "Équations avec multiplication": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Dans 4x = 20, l’inconnue est multipliée par 4. On isole x en divisant les deux membres par 4. Si un nombre est d’abord ajouté à 4x, enlève-le avant de diviser."
+          },
+          {
+            "type": "example",
+            "content": "Pour résoudre 4x + 6 = 26, retire 6 des deux côtés, puis divise chaque côté par 4.\n\n\\[4x=26-6=20\\]\n\n\\[x=20\\div4=5.\\]"
+          },
+          {
+            "type": "paragraph",
+            "content": "S’il y a des x des deux côtés, regroupe-les dans le même membre en soustrayant la même expression des deux côtés."
+          },
+          {
+            "type": "example",
+            "content": "\\[5x+3=2x+15\\]\n\nOn retranche 2x des deux côtés, puis 3.\n\n\\[3x+3=15\\qquad 3x=12\\qquad x=4.\\]"
+          }
+        ],
+        "source_sha": [
+          "3fb1c3d9e51140f08b3a6a5501a270326869243dd42ee89eb9589c0f57f3a070"
+        ]
+      },
+      "Vérification": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Résoudre une équation donne une valeur candidate. Pour la vérifier, remplace l’inconnue dans l’égalité de départ et calcule les deux membres séparément."
+          },
+          {
+            "type": "example",
+            "content": "Pour vérifier x = −2 dans 3x + 8 = 2, le membre de gauche vaut 3 × (−2) + 8 = −6 + 8 = 2. Le membre de droite vaut aussi 2 : la valeur est bien solution."
+          },
+          {
+            "type": "paragraph",
+            "content": "Dans un problème, commence par nommer l’inconnue, traduis l’énoncé en égalité, puis vérifie la réponse dans la situation."
+          },
+          {
+            "type": "example",
+            "content": "Une livraison coûte 4 € et trois articles identiques font monter la facture à 22 €. Si x est le prix d’un article, 3x + 4 = 22. Donc 3x = 18, puis x = 6. Vérification : 3 × 6 + 4 = 22 €."
+          }
+        ],
+        "source_sha": [
+          "e40fd8b6108f916419a24975c7ea64285bd21578fd418aba3e3bf5fd66dcbb18"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — Résous x+7=15. Quelle est la valeur de x",
+        "statement": "Résous x+7=15. Quelle est la valeur de x ?",
+        "exercise_type": "text",
+        "answer": "8",
+        "options": [],
+        "source_corrections": [
+          "Soustrais 7 de chaque côté : x=15−7=8."
+        ],
+        "source_steps": [],
+        "hint": "Pour annuler +7, soustrais 7 des deux côtés.",
+        "steps": [
+          "x + 7 − 7 = 15 − 7.",
+          "x = 8."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Résous x−4=9",
+        "statement": "Résous x−4=9.",
+        "exercise_type": "text",
+        "answer": "13",
+        "options": [],
+        "source_corrections": [
+          "Ajoute 4 de chaque côté : x=13."
+        ],
+        "source_steps": [],
+        "hint": "Ajoute 4 à chacun des deux membres pour annuler −4.",
+        "steps": [
+          "x − 4 + 4 = 9 + 4.",
+          "x = 13."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Résous 3x=21",
+        "statement": "Résous 3x=21.",
+        "exercise_type": "text",
+        "answer": "7",
+        "options": [],
+        "source_corrections": [
+          "Divise chaque membre par 3 : x=7."
+        ],
+        "source_steps": [],
+        "hint": "3x signifie 3 × x. Divise les deux membres par 3.",
+        "steps": [
+          "3x ÷ 3 = 21 ÷ 3.",
+          "x = 7."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Résous 2x+3=11",
+        "statement": "Résous 2x+3=11.",
+        "exercise_type": "text",
+        "answer": "4",
+        "options": [],
+        "source_corrections": [
+          "2x=8, puis x=4."
+        ],
+        "source_steps": [],
+        "hint": "Isoler 2x demande d’abord d’annuler le +3.",
+        "steps": [
+          "2x = 11 − 3 = 8.",
+          "Divise par 2 : x = 4."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Résous 5x−6=19",
+        "statement": "Résous 5x−6=19.",
+        "exercise_type": "text",
+        "answer": "5",
+        "options": [],
+        "source_corrections": [
+          "5x=25 donc x=5."
+        ],
+        "source_steps": [],
+        "hint": "Ajoute 6 de chaque côté avant de diviser.",
+        "steps": [
+          "5x = 19 + 6 = 25.",
+          "Divise par 5 : x = 5."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Résous 4x+7=3x+12",
+        "statement": "Résous 4x+7=3x+12.",
+        "exercise_type": "text",
+        "answer": "5",
+        "options": [],
+        "source_corrections": [
+          "Soustrais 3x puis 7 : x=5."
+        ],
+        "source_steps": [],
+        "hint": "Soustrais 3x de chaque côté pour n’avoir des x qu’à gauche.",
+        "steps": [
+          "4x + 7 = 3x + 12 donne x + 7 = 12.",
+          "Soustrais 7 : x = 5."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Résous 3(x+2)=24",
+        "statement": "Résous 3(x+2)=24.",
+        "exercise_type": "text",
+        "answer": "6",
+        "options": [],
+        "source_corrections": [
+          "x+2=8 donc x=6."
+        ],
+        "source_steps": [],
+        "hint": "Divise d’abord l’égalité par 3 avant de toucher à la parenthèse.",
+        "steps": [
+          "x + 2 = 24 ÷ 3 = 8.",
+          "Soustrais 2 : x = 6."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Résous 2(3x−1)=16",
+        "statement": "Résous 2(3x−1)=16.",
+        "exercise_type": "text",
+        "answer": "3",
+        "options": [],
+        "source_corrections": [
+          "6x−2=16, puis 6x=18 donc x=3."
+        ],
+        "source_steps": [],
+        "hint": "Divise les deux membres par 2 pour isoler 3x − 1.",
+        "steps": [
+          "3x − 1 = 8, donc 3x = 9.",
+          "Divise par 3 : x = 3."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Mettre un tarif en équation",
+        "statement": "Un atelier facture 5 € de réservation et le même tarif pour chacune des 4 places. Le total est 33 €. Quel est le prix d’une place, en euros ?",
+        "answer": "7",
+        "difficulty": 2,
+        "hint": "Si x est le prix d’une place, traduis les 4 places et la réservation par 4x + 5.",
+        "steps": [
+          "4x + 5 = 33, donc 4x = 28.",
+          "x = 28 ÷ 4 = 7. Quatre places à 7 € et la réservation à 5 € coûtent bien 33 €."
+        ]
+      }
+    ]
+  },
+  "Proportionnalité et pourcentages": {
+    "lessons": {
+      "Tableau de proportionnalité": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Deux grandeurs sont proportionnelles si on obtient toujours la seconde en multipliant la première par le même nombre. Ce nombre est le coefficient de proportionnalité."
+          },
+          {
+            "type": "formula",
+            "content": "\\begin{array}{c|ccc}\\text{Piles} & 0 & 4 & 10\\\\\\text{Prix en euros} & 0 & 6 & 15\\end{array}"
+          },
+          {
+            "type": "example",
+            "content": "Si 4 piles coûtent 6 €, une pile coûte 6 ÷ 4 = 1,50 €. Pour 10 piles on multiplie par le même coefficient : 10 × 1,50 = 15 €."
+          },
+          {
+            "type": "paragraph",
+            "content": "Sur un graphique, les points d’une situation de proportionnalité sont alignés avec l’origine. Ici, (0 ; 0), (4 ; 6) et (10 ; 15) sont sur une même droite."
+          }
+        ],
+        "source_sha": [
+          "5787ef81964342480c80b965ec4fdf5fedc2ebc2ee15d003d93757ce2fb04a74"
+        ]
+      },
+      "Pourcentages": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Prendre p % d’une quantité, c’est en prendre p parts sur 100. Le montant d’une remise et le prix après remise sont deux résultats différents."
+          },
+          {
+            "type": "formula",
+            "content": "\\text{remise}=\\text{prix initial}\\times\\frac p{100}"
+          },
+          {
+            "type": "example",
+            "content": "Un sac de 48 € est soldé à −25 %. Remise : 48 × 25/100 = 12 €. Prix final : 48 − 12 = 36 €."
+          },
+          {
+            "type": "paragraph",
+            "content": "Méthode directe : il reste 75 % du prix. On peut donc calculer 48 × 0,75."
+          }
+        ],
+        "source_sha": [
+          "66c5ec7ea80df3e122aa17e216dc669e7296ab46daa93c158212169ddd278e98"
+        ]
+      },
+      "Échelles et vitesse constante": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "À l’échelle 1:20 000, 1 cm sur la carte représente 20 000 cm en réalité."
+          },
+          {
+            "type": "example",
+            "content": "Sur la carte, le sentier fait 7 cm : 7 × 20 000 = 140 000 cm = 1,4 km."
+          },
+          {
+            "type": "paragraph",
+            "content": "À vitesse constante, la distance est proportionnelle au temps. Pour obtenir des kilomètres par heure, exprime la distance en kilomètres et le temps en heures."
+          },
+          {
+            "type": "formula",
+            "content": "v=\\frac dt\\qquad d=v\\times t"
+          },
+          {
+            "type": "example",
+            "content": "Un bus parcourt 18 km en 30 min à vitesse constante. 30 min = 0,5 h, donc 18 ÷ 0,5 = 36 km/h. En 1 h 30 (1,5 h), il parcourt 36 × 1,5 = 54 km."
+          }
+        ],
+        "source_sha": [
+          "23946bc802b3067ca38f4b21ad458db507b26e31bb42c31774db79e55d4b401a"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — Trois cahiers coûtent 6 €. Combien coûtent cinq cahiers ? (en €)",
+        "statement": "Trois cahiers coûtent 6 €. Combien coûtent cinq cahiers ? (en €)",
+        "exercise_type": "text",
+        "answer": "10",
+        "options": [],
+        "source_corrections": [
+          "Un cahier coûte 2 € ; cinq coûtent 10 €."
+        ],
+        "source_steps": [],
+        "hint": "Divise le prix par le nombre de cahiers pour passer à un seul.",
+        "steps": [
+          "6 ÷ 3 = 2 € par cahier.",
+          "5 × 2 = 10 €."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Calcule 25 % de 80",
+        "statement": "Calcule 25 % de 80.",
+        "exercise_type": "text",
+        "answer": "20",
+        "options": [],
+        "source_corrections": [
+          "80×25/100=20."
+        ],
+        "source_steps": [],
+        "hint": "25 % = 25/100 = 1/4.",
+        "steps": [
+          "Prendre un quart revient à diviser par 4.",
+          "80 ÷ 4 = 20."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Une carte indique 1 cm pour 2 km. À quelle distance réelle correspondent 4 cm",
+        "statement": "Une carte indique 1 cm pour 2 km. À quelle distance réelle correspondent 4 cm ? (en km)",
+        "exercise_type": "text",
+        "answer": "8",
+        "options": [],
+        "source_corrections": [
+          "4×2=8 km."
+        ],
+        "source_steps": [],
+        "hint": "Multiplie la distance réelle par le même facteur que la distance sur la carte.",
+        "steps": [
+          "Sur la carte, 4 cm représentent quatre fois 1 cm.",
+          "La distance réelle est 4 × 2 = 8 km."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Une veste de 60 € est soldée de 10 %. Quel est son prix final ? (en €)",
+        "statement": "Une veste de 60 € est soldée de 10 %. Quel est son prix final ? (en €)",
+        "exercise_type": "text",
+        "answer": "54",
+        "options": [],
+        "source_corrections": [
+          "10 % de 60=6 ; 60−6=54 €."
+        ],
+        "source_steps": [],
+        "hint": "Remise = prix × 10/100. Que faut-il soustraire ensuite ?",
+        "steps": [
+          "La remise est 60 × 0,10 = 6 €.",
+          "Le prix final est 60 − 6 = 54 €."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Une recette pour 4 personnes utilise 300 g de farine. Quelle masse pour 6 person",
+        "statement": "Une recette pour 4 personnes utilise 300 g de farine. Quelle masse pour 6 personnes ? (en g)",
+        "exercise_type": "text",
+        "answer": "450",
+        "options": [],
+        "source_corrections": [
+          "300×6/4=450 g."
+        ],
+        "source_steps": [],
+        "hint": "Cherche la quantité pour une personne avant de passer à six.",
+        "steps": [
+          "Pour une personne : 300 ÷ 4 = 75 g.",
+          "Pour six personnes : 6 × 75 = 450 g."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Un article de 80 € augmente de 15 %. Quel est le nouveau prix ? (en €)",
+        "statement": "Un article de 80 € augmente de 15 %. Quel est le nouveau prix ? (en €)",
+        "exercise_type": "text",
+        "answer": "92",
+        "options": [],
+        "source_corrections": [
+          "80×1,15=92 €."
+        ],
+        "source_steps": [],
+        "hint": "Calcule la hausse et ajoute-la au prix de départ.",
+        "steps": [
+          "15 % de 80 € vaut 80 × 0,15 = 12 €.",
+          "Le nouveau prix vaut 80 + 12 = 92 €."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Une réduction de 20 % fait passer un prix à 64 €. Quel était le prix initial ? (",
+        "statement": "Une réduction de 20 % fait passer un prix à 64 €. Quel était le prix initial ? (en €)",
+        "exercise_type": "text",
+        "answer": "80",
+        "options": [],
+        "source_corrections": [
+          "Le prix final représente 80 % du prix initial : 64÷0,8=80 €."
+        ],
+        "source_steps": [],
+        "hint": "Après une baisse de 20 %, quel pourcentage du prix reste-t-il ?",
+        "steps": [
+          "Le prix remisé représente 80 % du prix de départ.",
+          "Le prix de départ vaut 64 ÷ 0,80 = 80 €."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Deux quantités proportionnelles : si x double, que fait y",
+        "statement": "Deux quantités proportionnelles : si x double, que fait y ?",
+        "exercise_type": "mcq",
+        "answer": "y double",
+        "options": [
+          "y double",
+          "y augmente de 2",
+          "y ne change pas"
+        ],
+        "source_corrections": [
+          "Avec y=k×x, doubler x double y."
+        ],
+        "source_steps": [],
+        "hint": "Si y = k × x, remplace x par 2 × x.",
+        "steps": [
+          "Le coefficient k ne change pas.",
+          "Le nouveau résultat est k × (2 × x) = 2 × y : y double."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Vitesse constante : convertir avant de calculer",
+        "statement": "Un vélo parcourt 21 km en 45 minutes à vitesse constante. Donne sa vitesse en km/h.",
+        "answer": "28",
+        "hint": "Convertis les 45 minutes en heures : divise par 60.",
+        "steps": [
+          "45 ÷ 60 = 0,75 h.",
+          "v = 21 ÷ 0,75 = 28 km/h."
+        ],
+        "difficulty": 2
+      }
+    ]
+  },
+  "Statistiques : moyenne et médiane": {
+    "lessons": {
+      "Moyenne": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "La moyenne répartit le total également entre toutes les observations. Si une valeur apparaît plusieurs fois, on la compte autant de fois qu’elle apparaît : c’est son effectif."
+          },
+          {
+            "type": "example",
+            "content": "Un club note combien de livres chaque élève a empruntés."
+          },
+          {
+            "type": "formula",
+            "content": "\\begin{array}{c|ccc}\\text{Livres empruntés} & 1 & 2 & 5\\\\\\text{Effectif} & 2 & 3 & 1\\end{array}"
+          },
+          {
+            "type": "formula",
+            "content": "\\text{Total}=1\\times2+2\\times3+5\\times1=13"
+          },
+          {
+            "type": "formula",
+            "content": "\\text{Moyenne}=\\frac{13}{2+3+1}=\\frac{13}{6}\\approx2{,}17"
+          },
+          {
+            "type": "paragraph",
+            "content": "On divise par 6 élèves, pas par les 3 valeurs du tableau : c’est une moyenne pondérée par les effectifs."
+          }
+        ],
+        "source_sha": [
+          "7ead4de65d80f01b092137ca8c3d29fb97e275e0ae758df8efda439e0b18e42b"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — Calcule la moyenne de 4, 6 et 8",
+        "statement": "Calcule la moyenne de 4, 6 et 8.",
+        "exercise_type": "text",
+        "answer": "6",
+        "options": [],
+        "source_corrections": [
+          "(4+6+8)/3=18/3=6."
+        ],
+        "source_steps": [],
+        "hint": "Moyenne = somme des valeurs ÷ nombre de valeurs.",
+        "steps": [
+          "4 + 6 + 8 = 18.",
+          "18 ÷ 3 = 6."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Quelle est la médiane de 2, 5, 7",
+        "statement": "Quelle est la médiane de 2, 5, 7 ?",
+        "exercise_type": "text",
+        "answer": "5",
+        "options": [],
+        "source_corrections": [
+          "La valeur centrale de la série rangée est 5."
+        ],
+        "source_steps": [],
+        "hint": "Pour trois nombres rangés, la médiane est en deuxième position.",
+        "steps": [
+          "Les données sont déjà rangées : 2, 5, 7.",
+          "La valeur centrale est 5."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Quelle est l’étendue de 3, 8, 12 et 5",
+        "statement": "Quelle est l’étendue de 3, 8, 12 et 5 ?",
+        "exercise_type": "text",
+        "answer": "9",
+        "options": [],
+        "source_corrections": [
+          "12−3=9."
+        ],
+        "source_steps": [],
+        "hint": "Étendue = plus grande valeur − plus petite valeur.",
+        "steps": [
+          "La plus grande est 12 et la plus petite est 3.",
+          "12 − 3 = 9."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Calcule la moyenne de 10, 12, 8, 6",
+        "statement": "Calcule la moyenne de 10, 12, 8, 6.",
+        "exercise_type": "text",
+        "answer": "9",
+        "options": [],
+        "source_corrections": [
+          "36÷4=9."
+        ],
+        "source_steps": [],
+        "hint": "Compte les valeurs avant de diviser la somme.",
+        "steps": [
+          "10 + 12 + 8 + 6 = 36.",
+          "Il y a quatre valeurs, donc 36 ÷ 4 = 9."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Trouve la médiane de 3, 7, 11, 5",
+        "statement": "Trouve la médiane de 3, 7, 11, 5.",
+        "exercise_type": "text",
+        "answer": "6",
+        "options": [],
+        "source_corrections": [
+          "Série rangée : 3,5,7,11 ; (5+7)/2=6."
+        ],
+        "source_steps": [],
+        "hint": "Range les quatre valeurs et repère les deux du milieu.",
+        "steps": [
+          "La liste rangée est 3, 5, 7, 11. Le centre est entre 5 et 7.",
+          "On prend (5 + 7) ÷ 2 = 6."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Notes 8, 12, 12, 16, 17 : quelle est la médiane",
+        "statement": "Notes 8, 12, 12, 16, 17 : quelle est la médiane ?",
+        "exercise_type": "text",
+        "answer": "12",
+        "options": [],
+        "source_corrections": [
+          "La troisième note, au milieu, est 12."
+        ],
+        "source_steps": [],
+        "hint": "Pour cinq valeurs, cherche celle de rang 3 même si deux sont identiques.",
+        "steps": [
+          "Les cinq notes sont déjà rangées.",
+          "La troisième note est 12."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Cinq notes ont une moyenne de 12. Quelle est leur somme",
+        "statement": "Cinq notes ont une moyenne de 12. Quelle est leur somme ?",
+        "exercise_type": "text",
+        "answer": "60",
+        "options": [],
+        "source_corrections": [
+          "La somme vaut 5×12=60."
+        ],
+        "source_steps": [],
+        "hint": "Inverse la formule : somme = moyenne × effectif.",
+        "steps": [
+          "La moyenne de 12 correspond à 12 points par note si on les égalisait.",
+          "12 × 5 = 60."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Une série a min=−4 et max=9. Quelle est son étendue",
+        "statement": "Une série a min=−4 et max=9. Quelle est son étendue ?",
+        "exercise_type": "text",
+        "answer": "13",
+        "options": [],
+        "source_corrections": [
+          "9−(−4)=13."
+        ],
+        "source_steps": [],
+        "hint": "Étendue = max − min. Soustraire un négatif revient à ajouter son opposé.",
+        "steps": [
+          "Les extrêmes sont 9 et −4.",
+          "9 − (−4) = 9 + 4 = 13."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Calculer une moyenne à partir des effectifs",
+        "statement": "Deux élèves ont obtenu 6, trois ont obtenu 10 et un a obtenu 12. Quelle est la moyenne des six notes ?",
+        "answer": "9",
+        "hint": "Multiplie chaque note par le nombre d’élèves qui l’ont obtenue.",
+        "steps": [
+          "Total : 2 × 6 + 3 × 10 + 1 × 12 = 54.",
+          "Moyenne : 54 ÷ 6 = 9."
+        ],
+        "difficulty": 2
+      }
+    ]
+  },
+  "Probabilités simples": {
+    "lessons": {
+      "Événement contraire": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "L’événement contraire de A se réalise exactement quand A ne se réalise pas. Une issue appartient à A ou à son contraire, jamais aux deux."
+          },
+          {
+            "type": "formula",
+            "content": "P(\\overline{A})=1-P(A)"
+          },
+          {
+            "type": "example",
+            "content": "Une boîte contient 10 cartes dont 4 portent une étoile. On tire une carte au hasard. Le contraire de « tirer une étoile » est « tirer une carte sans étoile »."
+          },
+          {
+            "type": "formula",
+            "content": "P(A)=\\frac4{10}=0{,}4\\qquad P(\\overline{A})=1-0{,}4=0{,}6"
+          },
+          {
+            "type": "paragraph",
+            "content": "Vérification : six cartes sur dix n’ont pas d’étoile."
+          }
+        ],
+        "source_sha": [
+          "52dab7cdc8bc843cd476ccc00a218fb59c7bd1ac4455191ff3ae7e990347347c"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — Sur un dé équilibré, quelle est la probabilité d’obtenir 6",
+        "statement": "Sur un dé équilibré, quelle est la probabilité d’obtenir 6 ?",
+        "exercise_type": "mcq",
+        "answer": "1/6",
+        "options": [
+          "1/6",
+          "1/2",
+          "1/3"
+        ],
+        "source_corrections": [
+          "Il y a 1 issue favorable parmi 6."
+        ],
+        "source_steps": [],
+        "hint": "Un dé équilibré a six faces qui ont la même chance de sortir.",
+        "steps": [
+          "Seule la face 6 est favorable.",
+          "P(6) = 1/6."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Sur une pièce équilibrée, probabilité de pile",
+        "statement": "Sur une pièce équilibrée, probabilité de pile ?",
+        "exercise_type": "mcq",
+        "answer": "1/2",
+        "options": [
+          "1/2",
+          "1/4",
+          "1"
+        ],
+        "source_corrections": [
+          "Une issue favorable parmi deux."
+        ],
+        "source_steps": [],
+        "hint": "Une pièce équilibrée a deux issues équiprobables.",
+        "steps": [
+          "Une seule des deux issues est pile.",
+          "P(pile) = 1/2."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Une urne contient 3 boules rouges et 2 bleues. Combien y a-t-il d’issues favorab",
+        "statement": "Une urne contient 3 boules rouges et 2 bleues. Combien y a-t-il d’issues favorables à rouge ?",
+        "exercise_type": "text",
+        "answer": "3",
+        "options": [],
+        "source_corrections": [
+          "Les trois boules rouges correspondent aux issues favorables."
+        ],
+        "source_steps": [],
+        "hint": "La question demande un nombre de boules, pas une probabilité.",
+        "steps": [
+          "Chaque boule rouge correspond à une issue favorable.",
+          "On compte 3 boules rouges."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Probabilité d’obtenir un nombre pair sur un dé équilibré",
+        "statement": "Probabilité d’obtenir un nombre pair sur un dé équilibré ?",
+        "exercise_type": "mcq",
+        "answer": "1/2",
+        "options": [
+          "1/2",
+          "1/3",
+          "2/3"
+        ],
+        "source_corrections": [
+          "2,4,6 : 3 issues sur 6, donc 1/2."
+        ],
+        "source_steps": [],
+        "hint": "Liste les faces divisibles par 2, puis divise leur nombre par 6.",
+        "steps": [
+          "Les faces 2, 4 et 6 sont favorables.",
+          "P(pair) = 3/6 = 1/2."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Probabilité d’obtenir un nombre strictement supérieur à 4 sur un dé",
+        "statement": "Probabilité d’obtenir un nombre strictement supérieur à 4 sur un dé ?",
+        "exercise_type": "mcq",
+        "answer": "1/3",
+        "options": [
+          "1/3",
+          "1/6",
+          "2/3"
+        ],
+        "source_corrections": [
+          "5 et 6 : 2 issues sur 6 = 1/3."
+        ],
+        "source_steps": [],
+        "hint": "Strictement supérieur à 4 signifie que 4 n’est pas inclus.",
+        "steps": [
+          "Seules les faces 5 et 6 conviennent.",
+          "P = 2/6 = 1/3."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Une boîte a 2 jetons verts et 6 rouges. Probabilité du vert : donne le dénominat",
+        "statement": "Une boîte a 2 jetons verts et 6 rouges. Probabilité du vert : donne le dénominateur de la fraction simplifiée.",
+        "exercise_type": "text",
+        "answer": "4",
+        "options": [],
+        "source_corrections": [
+          "2/8=1/4 ; dénominateur 4."
+        ],
+        "source_steps": [],
+        "hint": "Compte toutes les couleurs au dénominateur, puis simplifie.",
+        "steps": [
+          "P(vert) = 2/(2 + 6) = 2/8.",
+          "2/8 = 1/4 : le dénominateur demandé est 4."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Si P(A)=0,7, combien vaut P(non A)",
+        "statement": "Si P(A)=0,7, combien vaut P(non A) ?",
+        "exercise_type": "mcq",
+        "answer": "0,3",
+        "options": [
+          "0,3",
+          "0,7",
+          "1,7"
+        ],
+        "source_corrections": [
+          "1−0,7=0,3."
+        ],
+        "source_steps": [],
+        "hint": "Un événement et son contraire ont des probabilités qui s’additionnent à 1.",
+        "steps": [
+          "P(non A) = 1 − P(A).",
+          "1 − 0,7 = 0,3."
+        ]
+      },
+      {
+        "title": "Exercice 8 — On tire une carte numérotée de 1 à 10. Combien d’issues favorables pour un multi",
+        "statement": "On tire une carte numérotée de 1 à 10. Combien d’issues favorables pour un multiple de 3 ?",
+        "exercise_type": "text",
+        "answer": "3",
+        "options": [],
+        "source_corrections": [
+          "Les multiples sont 3, 6 et 9."
+        ],
+        "source_steps": [],
+        "hint": "Liste les multiples de 3 entre 1 et 10 ; on ne demande pas une fraction.",
+        "steps": [
+          "Les cartes favorables portent 3, 6 et 9.",
+          "Il y a 3 issues favorables."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Probabilité d’un événement contraire",
+        "statement": "Une roue équilibrée compte 10 secteurs identiques dont 3 rouges. Donne, en écriture décimale, la probabilité de ne pas tomber sur le rouge.",
+        "answer": "0,7",
+        "hint": "Calcule d’abord P(rouge), puis utilise 1 − P(rouge).",
+        "steps": [
+          "P(rouge) = 3/10 = 0,3.",
+          "P(non rouge) = 1 − 0,3 = 0,7."
+        ],
+        "difficulty": 2
+      }
+    ]
+  },
+  "Théorème de Pythagore": {
+    "lessons": {
+      "Hypoténuse et angle droit": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Le petit carré sur une figure marque l’angle droit. Les deux côtés qui se rencontrent à cet endroit forment cet angle. Le troisième, en face, s’appelle l’hypoténuse : c’est le côté le plus long."
+          },
+          {
+            "type": "example",
+            "content": "Dans la figure, le triangle ABC est rectangle en A. Les côtés AB et AC se rencontrent en A. Le côté BC, qui ne touche pas A, est l’hypoténuse."
+          }
+        ],
+        "source_sha": [
+          "76f6b95cf0dbc3e0aa06b2f56fa9955cdb0b0e837f0e9f525bd5f8318af3a8d4"
+        ]
+      },
+      "Théorème": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Pour calculer une longueur, vérifie d’abord que le triangle est rectangle. Dans ABC rectangle en A, on additionne les carrés des côtés AB et AC pour trouver le carré de BC. Puis on prend la racine carrée : c’est le nombre positif ou nul dont le carré donne le résultat."
+          },
+          {
+            "type": "formula",
+            "content": "BC^2=AB^2+AC^2"
+          },
+          {
+            "type": "paragraph",
+            "content": "Chercher l’hypoténuse. Si AB = 6 cm et AC = 8 cm :"
+          },
+          {
+            "type": "formula",
+            "content": "BC^2=6^2+8^2=36+64=100"
+          },
+          {
+            "type": "formula",
+            "content": "BC=\\sqrt{100}=10\\ \\mathrm{cm}"
+          },
+          {
+            "type": "paragraph",
+            "content": "Chercher un côté de l’angle droit. Si on connaît BC = 10 cm et AB = 6 cm, on soustrait le carré connu."
+          },
+          {
+            "type": "formula",
+            "content": "AC^2=10^2-6^2=100-36=64"
+          },
+          {
+            "type": "formula",
+            "content": "AC=\\sqrt{64}=8\\ \\mathrm{cm}"
+          }
+        ],
+        "source_sha": [
+          "797ba3b17513d10ae2cd71bc98db8208416c904587a0eeefa14f149ba8e472da"
+        ]
+      },
+      "Réciproque": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Si on connaît les trois longueurs mais pas les angles, calcule séparément le carré du plus grand côté et la somme des deux autres carrés. S’ils sont égaux, le triangle est rectangle (réciproque). S’ils sont différents, il ne l’est pas : l’égalité serait obligatoire dans un triangle rectangle."
+          },
+          {
+            "type": "paragraph",
+            "content": "Dans ABC, on mesure AB = 8 cm, AC = 15 cm et BC = 17 cm. BC est le plus long côté."
+          },
+          {
+            "type": "formula",
+            "content": "BC^2=17^2=289"
+          },
+          {
+            "type": "formula",
+            "content": "AB^2+AC^2=8^2+15^2=64+225=289"
+          },
+          {
+            "type": "example",
+            "content": "Les deux résultats sont égaux. ABC est donc rectangle en A, le sommet opposé au plus long côté BC."
+          }
+        ],
+        "source_sha": [
+          "d7c84647eec464815277c45ec99f91fd3000e31e511dc8c156872e0b3719a47f"
+        ]
+      }
+    },
+    "append": [
+      {
+        "title": "Le cosinus dans le triangle rectangle",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Pythagore relie trois longueurs. Pour relier un angle aigu à deux longueurs, on peut utiliser le cosinus. Dans ABC rectangle en A, vu depuis l’angle ABC, AB est le côté adjacent et BC est l’hypoténuse."
+          },
+          {
+            "type": "formula",
+            "content": "\\cos(\\widehat{ABC})=\\frac{AB}{BC}"
+          },
+          {
+            "type": "example",
+            "content": "Si AB = 5 cm et BC = 10 cm, alors le cosinus de l’angle en B vaut 5 ÷ 10 = 0,5."
+          },
+          {
+            "type": "paragraph",
+            "content": "Pour retrouver l’angle, utilise la touche cos⁻¹ (ou arccos) en mode degrés : cos⁻¹(0,5) = 60°. Pour retrouver AB quand on connaît l’angle et BC, on multiplie le cosinus par BC."
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "title": "Exercice 1 — ABC rectangle en A : quelle est l’hypoténuse",
+        "statement": "ABC rectangle en A : quelle est l’hypoténuse ?",
+        "exercise_type": "mcq",
+        "answer": "BC",
+        "options": [
+          "BC",
+          "AB",
+          "AC"
+        ],
+        "source_corrections": [
+          "BC est opposé à l’angle droit situé en A."
+        ],
+        "source_steps": [
+          "L’hypoténuse est le côté opposé à l’angle droit.",
+          "Le triangle ABC est rectangle en A : le côté opposé est [BC]."
+        ],
+        "hint": "L’hypoténuse ne touche pas le sommet de l’angle droit.",
+        "steps": [
+          "L’angle droit est en A : les côtés AB et AC forment cet angle.",
+          "BC est le côté opposé à A : c’est l’hypoténuse."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Triangle rectangle : côtés de l’angle droit 3 cm et 4 cm. Hypoténuse ? (en cm)",
+        "statement": "Triangle rectangle : côtés de l’angle droit 3 cm et 4 cm. Hypoténuse ? (en cm)",
+        "exercise_type": "text",
+        "answer": "5",
+        "options": [],
+        "source_corrections": [
+          "3²+4²=25, donc √25=5."
+        ],
+        "source_steps": [
+          "Le triangle est rectangle. L’hypoténuse est le côté opposé à l’angle droit.",
+          "On applique le théorème de Pythagore : \\[c^2=a^2+b^2\\]",
+          "\\[c^2=3^2+4^2=9+16=25\\]",
+          "\\[c=\\sqrt{25}=5\\ \\text{cm}\\] L’hypoténuse mesure 5 cm."
+        ],
+        "hint": "Additionne les carrés des deux côtés de l’angle droit, puis prends la racine carrée.",
+        "steps": [
+          "Carré de l’hypoténuse : 3² + 4² = 9 + 16 = 25.",
+          "La longueur est √25 = 5 cm."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Un triangle a des côtés 3,4,5 cm. Est-il rectangle",
+        "statement": "Un triangle a des côtés 3,4,5 cm. Est-il rectangle ?",
+        "exercise_type": "mcq",
+        "answer": "Oui",
+        "options": [
+          "Oui",
+          "Non",
+          "Impossible"
+        ],
+        "source_corrections": [
+          "5²=25 et 3²+4²=25."
+        ],
+        "source_steps": [
+          "On repère le plus long côté : 5 cm.",
+          "\\[5^2=25\\]",
+          "\\[3^2+4^2=9+16=25\\]",
+          "Les deux nombres sont égaux : le triangle est rectangle (réciproque de Pythagore)."
+        ],
+        "hint": "Compare le carré du plus grand côté et la somme des deux autres carrés.",
+        "steps": [
+          "Le plus grand côté mesure 5 cm : son carré vaut 25. On calcule aussi 3² + 4² = 25.",
+          "Les deux résultats coïncident : le triangle est rectangle par la réciproque."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Triangle rectangle : hypoténuse 10 cm, autre côté 6 cm. Troisième côté ? (en cm)",
+        "statement": "Triangle rectangle : hypoténuse 10 cm, autre côté 6 cm. Troisième côté ? (en cm)",
+        "exercise_type": "text",
+        "answer": "8",
+        "options": [],
+        "source_corrections": [
+          "10²−6²=64, donc √64=8."
+        ],
+        "source_steps": [
+          "On connaît l’hypoténuse et un côté de l’angle droit.",
+          "\\[b^2=c^2-a^2\\]",
+          "\\[b^2=10^2-6^2=64\\]",
+          "\\[b=\\sqrt{64}=8\\ \\text{cm}\\]"
+        ],
+        "hint": "Pour chercher un côté de l’angle droit, soustrais les carrés : hypoténuse² − côté connu².",
+        "steps": [
+          "Le carré du côté cherché vaut 10² − 6² = 100 − 36 = 64.",
+          "Le côté mesure √64 = 8 cm."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Triangle rectangle : côtés de l’angle droit 5 cm et 12 cm. Hypoténuse",
+        "statement": "Triangle rectangle : côtés de l’angle droit 5 cm et 12 cm. Hypoténuse ?",
+        "exercise_type": "text",
+        "answer": "13",
+        "options": [],
+        "source_corrections": [
+          "5²+12²=169, donc 13."
+        ],
+        "source_steps": [
+          "Le triangle est rectangle. L’hypoténuse est le côté opposé à l’angle droit.",
+          "On applique le théorème de Pythagore : \\[c^2=a^2+b^2\\]",
+          "\\[c^2=5^2+12^2=25+144=169\\]",
+          "\\[c=\\sqrt{169}=13\\ \\text{cm}\\] L’hypoténuse mesure 13 cm."
+        ],
+        "hint": "Le résultat de 5² + 12² est un carré de longueur, pas la longueur elle-même.",
+        "steps": [
+          "Le carré de l’hypoténuse vaut 5² + 12² = 25 + 144 = 169.",
+          "Sa longueur vaut √169 = 13 cm."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Un triangle de côtés 5, 7 et 9 cm est-il rectangle",
+        "statement": "Un triangle de côtés 5, 7 et 9 cm est-il rectangle ?",
+        "exercise_type": "mcq",
+        "answer": "Non",
+        "options": [
+          "Non",
+          "Oui",
+          "Impossible"
+        ],
+        "source_corrections": [
+          "9²=81 alors que 5²+7²=74."
+        ],
+        "source_steps": [
+          "Le plus long côté mesure 9 cm.",
+          "\\[9^2=81\\]",
+          "\\[5^2+7^2=25+49=74\\]",
+          "81 et 74 sont différents : le triangle n’est pas rectangle."
+        ],
+        "hint": "Pythagore imposerait une même valeur pour 9² et 5² + 7².",
+        "steps": [
+          "Le carré du côté le plus long vaut 9² = 81.",
+          "Les deux autres carrés donnent 25 + 49 = 74. Comme 81 ≠ 74, le triangle ne peut pas être rectangle."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Un rectangle mesure 6 cm sur 8 cm. Diagonale ? (en cm)",
+        "statement": "Un rectangle mesure 6 cm sur 8 cm. Diagonale ? (en cm)",
+        "exercise_type": "text",
+        "answer": "10",
+        "options": [],
+        "source_corrections": [
+          "La diagonale est l’hypoténuse du triangle rectangle : √(36+64)=10."
+        ],
+        "source_steps": [
+          "La diagonale d’un rectangle est l’hypoténuse du triangle rectangle formé par ses côtés.",
+          "\\[d^2=6^2+8^2=36+64=100\\]",
+          "\\[d=\\sqrt{100}=10\\ \\text{cm}\\]"
+        ],
+        "hint": "La diagonale du rectangle est l’hypoténuse du triangle formé avec sa longueur et sa largeur.",
+        "steps": [
+          "Le carré de la diagonale vaut 6² + 8² = 36 + 64 = 100.",
+          "La diagonale mesure √100 = 10 cm."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Triangle rectangle : hypoténuse 15 cm, autre côté 9 cm. Dernier côté ? (en cm)",
+        "statement": "Triangle rectangle : hypoténuse 15 cm, autre côté 9 cm. Dernier côté ? (en cm)",
+        "exercise_type": "text",
+        "answer": "12",
+        "options": [],
+        "source_corrections": [
+          "15²−9²=144, donc 12."
+        ],
+        "source_steps": [
+          "On connaît l’hypoténuse et un côté de l’angle droit.",
+          "\\[b^2=c^2-a^2\\]",
+          "\\[b^2=15^2-9^2=144\\]",
+          "\\[b=\\sqrt{144}=12\\ \\text{cm}\\]"
+        ],
+        "hint": "Repère quelle longueur est l’hypoténuse avant de soustraire les carrés.",
+        "steps": [
+          "Le carré du côté inconnu vaut 15² − 9² = 225 − 81 = 144.",
+          "La longueur cherchée vaut √144 = 12 cm."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Pythagore — Retrouver la hauteur atteinte",
+        "statement": "Une échelle de 25 dm s’appuie contre un mur vertical. Son pied est à 7 dm du mur, sur un sol horizontal. À quelle hauteur (en dm) le haut de l’échelle touche-t-il le mur ?",
+        "answer": "24",
+        "hint": "L’échelle est l’hypoténuse ; la hauteur au carré vaut le carré de l’échelle moins celui de l’écart au mur.",
+        "steps": [
+          "Hauteur² = 25² − 7² = 625 − 49 = 576.",
+          "La hauteur vaut √576 = 24 dm."
+        ],
+        "difficulty": 2
+      },
+      {
+        "title": "Cosinus : retrouver un angle",
+        "statement": "Dans ABC rectangle en A, AB mesure 4 cm et BC mesure 8 cm. Quelle est la mesure de l’angle ABC, en degrés ?",
+        "answer": "60",
+        "difficulty": 2,
+        "hint": "Au sommet B, divise la longueur du côté adjacent AB par celle de l’hypoténuse BC. Puis utilise cos⁻¹ en mode degrés.",
+        "steps": [
+          "Le cosinus de l’angle ABC vaut AB ÷ BC = 4 ÷ 8 = 0,5.",
+          "cos⁻¹(0,5) = 60° : l’angle ABC mesure 60°."
+        ]
+      }
+    ]
+  },
+  "Triangles, angles et parallèles": {
+    "lessons": {
+      "Angles et droites parallèles": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une sécante coupe deux droites. Pour lire la figure, repère à chaque croisement de quel côté de la sécante se trouve l’angle."
+          },
+          {
+            "type": "paragraph",
+            "content": "Les angles alternes-internes sont entre les deux droites et de part et d’autre de la sécante. Les angles correspondants occupent la même position à chaque croisement. Si les droites sont parallèles, chaque paire ainsi repérée a la même mesure."
+          },
+          {
+            "type": "example",
+            "content": "Une sécante coupe deux parallèles. Un angle vaut 58° ; son alterne-interne vaut aussi 58°. Si un angle le jouxte et que leurs autres côtés forment une droite, ils totalisent 180° : cet angle vaut 180° − 58° = 122°."
+          }
+        ],
+        "source_sha": [
+          "92ee66042a0cf6686b3be0bc35afdcbc0f2ff177d4b5fcc99f6249d146f7fed5"
+        ]
+      }
+    },
+    "append": [
+      {
+        "title": "Thalès : deux triangles emboîtés",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Dans le triangle ABC, D est sur [AB], E est sur [AC] et (DE) est parallèle à (BC). Le petit triangle ADE est une réduction du grand. Chaque longueur du petit triangle est multipliée par le même nombre pour obtenir la longueur correspondante du grand."
+          },
+          {
+            "type": "formula",
+            "content": "\\frac{AD}{AB}=\\frac{AE}{AC}=\\frac{DE}{BC}"
+          },
+          {
+            "type": "example",
+            "content": "Si AD = 4 cm, AB = 10 cm et AC = 15 cm, le rapport petit/grand est 4 ÷ 10 = 0,4. Donc AE = 0,4 × 15 = 6 cm."
+          },
+          {
+            "type": "paragraph",
+            "content": "Dans la même configuration avec D et E sur les segments, si AD/AB = AE/AC, la réciproque du théorème permet de conclure que (DE) et (BC) sont parallèles."
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "title": "Exercice 1 — Deux angles d’un triangle valent 50° et 60°. Troisième angle ? (en degrés)",
+        "statement": "Deux angles d’un triangle valent 50° et 60°. Troisième angle ? (en degrés)",
+        "exercise_type": "text",
+        "answer": "70",
+        "options": [],
+        "source_corrections": [
+          "180−50−60=70."
+        ],
+        "source_steps": [],
+        "hint": "Les trois angles du triangle totalisent 180°.",
+        "steps": [
+          "Les deux angles connus totalisent 50° + 60° = 110°.",
+          "Le troisième vaut 180° − 110° = 70°."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Angle d’un triangle équilatéral ? (en degrés)",
+        "statement": "Angle d’un triangle équilatéral ? (en degrés)",
+        "exercise_type": "text",
+        "answer": "60",
+        "options": [],
+        "source_corrections": [
+          "180÷3=60°."
+        ],
+        "source_steps": [],
+        "hint": "Dans un triangle équilatéral, les trois angles sont égaux.",
+        "steps": [
+          "Ils totalisent 180°.",
+          "Chacun mesure 180° ÷ 3 = 60°."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Triangle isocèle : angle au sommet 40°. Quel angle à la base",
+        "statement": "Triangle isocèle : angle au sommet 40°. Quel angle à la base ?",
+        "exercise_type": "text",
+        "answer": "70",
+        "options": [],
+        "source_corrections": [
+          "(180−40)/2=70°."
+        ],
+        "source_steps": [],
+        "hint": "Dans un triangle isocèle, les angles à la base sont égaux.",
+        "steps": [
+          "La somme des angles à la base vaut 180° − 40° = 140°.",
+          "Chaque angle à la base vaut 140° ÷ 2 = 70°."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Deux angles adjacents sur une droite : l’un vaut 135°. Autre angle",
+        "statement": "Deux angles adjacents sur une droite : l’un vaut 135°. Autre angle ?",
+        "exercise_type": "text",
+        "answer": "45",
+        "options": [],
+        "source_corrections": [
+          "180−135=45°."
+        ],
+        "source_steps": [],
+        "hint": "Les deux angles forment ensemble un angle plat.",
+        "steps": [
+          "Un angle plat vaut 180°.",
+          "L’autre angle mesure 180° − 135° = 45°."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Les angles alternes-internes de deux droites parallèles sont…",
+        "statement": "Les angles alternes-internes de deux droites parallèles sont…",
+        "exercise_type": "mcq",
+        "answer": "égaux",
+        "options": [
+          "égaux",
+          "supplémentaires",
+          "toujours droits"
+        ],
+        "source_corrections": [
+          "La propriété des alternes-internes donne deux mesures égales."
+        ],
+        "source_steps": [],
+        "hint": "Repère la paire à l’intérieur des parallèles, de part et d’autre de la sécante.",
+        "steps": [
+          "Les deux droites sont parallèles et les angles sont alternes-internes.",
+          "Ils ont la même mesure."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Triangle : deux angles valent 90° et 35°. Troisième angle",
+        "statement": "Triangle : deux angles valent 90° et 35°. Troisième angle ?",
+        "exercise_type": "text",
+        "answer": "55",
+        "options": [],
+        "source_corrections": [
+          "180−90−35=55°."
+        ],
+        "source_steps": [],
+        "hint": "Soustrais la somme des angles connus à 180°.",
+        "steps": [
+          "Les deux angles connus totalisent 90° + 35° = 125°.",
+          "Le dernier angle vaut 180° − 125° = 55°."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Triangle isocèle : angles à la base 65°. Angle au sommet",
+        "statement": "Triangle isocèle : angles à la base 65°. Angle au sommet ?",
+        "exercise_type": "text",
+        "answer": "50",
+        "options": [],
+        "source_corrections": [
+          "180−2×65=50°."
+        ],
+        "source_steps": [],
+        "hint": "Les deux angles à la base valent chacun 65°.",
+        "steps": [
+          "Ils totalisent 2 × 65° = 130°.",
+          "L’angle au sommet vaut 180° − 130° = 50°."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Un triangle peut-il avoir deux angles obtus",
+        "statement": "Un triangle peut-il avoir deux angles obtus ?",
+        "exercise_type": "mcq",
+        "answer": "Non",
+        "options": [
+          "Non",
+          "Oui",
+          "Toujours"
+        ],
+        "source_corrections": [
+          "Deux angles supérieurs à 90° dépasseraient déjà 180°."
+        ],
+        "source_steps": [],
+        "hint": "Un angle obtus mesure strictement plus de 90°.",
+        "steps": [
+          "Deux angles obtus dépasseraient à eux seuls 180°.",
+          "C’est impossible : les trois angles d’un triangle totalisent 180°."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Angles — Enchaîner deux propriétés",
+        "statement": "Une sécante coupe deux droites parallèles. Un angle intérieur vaut 43°. Au second croisement, on repère son alterne-interne puis l’angle adjacent qui forme avec lui un angle plat. Quelle est la mesure de ce dernier angle (en degrés) ?",
+        "answer": "137",
+        "hint": "Commence par trouver l’angle alterne-interne ; pour l’angle plat, le total est 180°.",
+        "steps": [
+          "L’angle alterne-interne mesure 43°, car les deux droites sont parallèles.",
+          "L’angle adjacent cherché vaut 180° − 43° = 137°."
+        ],
+        "difficulty": 2
+      },
+      {
+        "title": "Thalès : retrouver une longueur",
+        "statement": "Dans ABC, D est sur [AB], E sur [AC] et (DE) est parallèle à (BC). AD = 3 cm, AB = 9 cm et BC = 24 cm. Calcule DE, en cm.",
+        "answer": "8",
+        "difficulty": 2,
+        "hint": "Le rapport DE/BC est égal au rapport AD/AB. Commence par identifier le coefficient petit/grand.",
+        "steps": [
+          "Le rapport petit/grand vaut 3 ÷ 9 = 1/3.",
+          "DE = 24 × 1/3 = 8 cm."
+        ]
+      }
+    ]
+  },
+  "Translations et rotations": {
+    "lessons": {
+      "Rotation": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une rotation fait tourner une figure autour d’un point fixe : le centre. On indique l’angle et le sens (horaire ou antihoraire). Le point et son image sont à la même distance du centre."
+          },
+          {
+            "type": "formula",
+            "content": "OA'=OA"
+          },
+          {
+            "type": "example",
+            "content": "Sur un quadrillage, A(3 ; 0) est à trois cases à droite de O. Un quart de tour (90°) dans le sens inverse des aiguilles d’une montre l’amène trois cases au-dessus de O : A′(0 ; 3)."
+          }
+        ],
+        "source_sha": [
+          "f266b489b00f00f265c4627d5be3216f2a04ed4f9d0c742e8895fb025c59aab7"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — Une translation modifie-t-elle la longueur d’un segment",
+        "statement": "Une translation modifie-t-elle la longueur d’un segment ?",
+        "exercise_type": "mcq",
+        "answer": "Non",
+        "options": [
+          "Non",
+          "Oui",
+          "Seulement si le segment est horizontal"
+        ],
+        "source_corrections": [
+          "La translation conserve les longueurs."
+        ],
+        "source_steps": [],
+        "hint": "Une translation est un glissement sans déformation.",
+        "steps": [
+          "Les deux extrémités du segment subissent exactement le même déplacement.",
+          "La distance entre elles ne change pas."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Une rotation de 180° est aussi appelée…",
+        "statement": "Une rotation de 180° est aussi appelée…",
+        "exercise_type": "mcq",
+        "answer": "un demi-tour",
+        "options": [
+          "un demi-tour",
+          "un quart de tour",
+          "un tour complet"
+        ],
+        "source_corrections": [
+          "180° correspond à la moitié de 360°."
+        ],
+        "source_steps": [],
+        "hint": "Une rotation complète fait 360°.",
+        "steps": [
+          "180° correspond à la moitié de 360°.",
+          "C’est un demi-tour."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Combien de degrés pour un quart de tour",
+        "statement": "Combien de degrés pour un quart de tour ?",
+        "exercise_type": "text",
+        "answer": "90",
+        "options": [],
+        "source_corrections": [
+          "360÷4=90°."
+        ],
+        "source_steps": [],
+        "hint": "Un quart de tour est le quart de 360°.",
+        "steps": [
+          "Un tour complet fait 360°.",
+          "On calcule 360° ÷ 4 = 90°."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Une translation peut-elle inverser le sens de la figure",
+        "statement": "Une translation peut-elle inverser le sens de la figure ?",
+        "exercise_type": "mcq",
+        "answer": "Non",
+        "options": [
+          "Non",
+          "Oui",
+          "Toujours"
+        ],
+        "source_corrections": [
+          "Elle déplace sans tourner ni retourner."
+        ],
+        "source_steps": [],
+        "hint": "Pense à une figure que tu fais glisser sur une feuille.",
+        "steps": [
+          "Un glissement déplace tous les points de la même façon.",
+          "Il ne retourne pas la figure : son orientation est conservée."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Combien de degrés pour trois quarts de tour",
+        "statement": "Combien de degrés pour trois quarts de tour ?",
+        "exercise_type": "text",
+        "answer": "270",
+        "options": [],
+        "source_corrections": [
+          "3×90=270°."
+        ],
+        "source_steps": [],
+        "hint": "Calcule d’abord la mesure d’un quart de tour.",
+        "steps": [
+          "Un quart de tour vaut 360° ÷ 4 = 90°.",
+          "Trois quarts de tour valent 3 × 90° = 270°."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Une rotation conserve-t-elle l’aire d’une figure",
+        "statement": "Une rotation conserve-t-elle l’aire d’une figure ?",
+        "exercise_type": "mcq",
+        "answer": "Oui",
+        "options": [
+          "Oui",
+          "Non",
+          "Uniquement à 90°"
+        ],
+        "source_corrections": [
+          "La rotation est une isométrie : même forme et mêmes aires."
+        ],
+        "source_steps": [],
+        "hint": "Imagine une figure découpée qui tourne sans se déformer.",
+        "steps": [
+          "La figure et son image sont superposables.",
+          "L’aire est donc conservée."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Un point à 3 cm du centre subit une rotation. Nouvelle distance au centre ? (en",
+        "statement": "Un point à 3 cm du centre subit une rotation. Nouvelle distance au centre ? (en cm)",
+        "exercise_type": "text",
+        "answer": "3",
+        "options": [],
+        "source_corrections": [
+          "Une rotation conserve la distance au centre."
+        ],
+        "source_steps": [],
+        "hint": "Dans une rotation, OA′ = OA si O est le centre.",
+        "steps": [
+          "Le point de départ est à 3 cm du centre.",
+          "Son image reste à 3 cm du centre."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Pour définir complètement une rotation, on doit préciser…",
+        "statement": "Pour définir complètement une rotation, on doit préciser…",
+        "exercise_type": "mcq",
+        "answer": "centre, angle et sens",
+        "options": [
+          "centre, angle et sens",
+          "distance seulement",
+          "couleur et taille"
+        ],
+        "source_corrections": [
+          "Une rotation requiert un centre, un angle et un sens."
+        ],
+        "source_steps": [],
+        "hint": "Quelles informations donnerais-tu à quelqu’un pour qu’il reproduise ton mouvement ?",
+        "steps": [
+          "Le centre dit autour de quel point on tourne ; l’angle indique de combien on tourne.",
+          "Le sens indique si on tourne comme les aiguilles d’une montre ou dans l’autre sens."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Translation — Placer l’image d’un point",
+        "statement": "Sur un quadrillage, P a pour coordonnées (−2 ; 3). La translation déplace P de 5 cases à droite et de 2 cases vers le bas. Quelle est l’abscisse de son image ?",
+        "answer": "3",
+        "hint": "Le déplacement horizontal agit sur l’abscisse ; celui vers le bas agit sur l’ordonnée.",
+        "steps": [
+          "L’abscisse augmente de 5 : −2 + 5 = 3.",
+          "L’ordonnée devient 3 − 2 = 1. L’image est donc P′(3 ; 1)."
+        ],
+        "difficulty": 2
+      }
+    ]
+  },
+  "Volumes de solides": {
+    "lessons": {},
+    "append": [
+      {
+        "title": "Pyramide et cône",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une pyramide a pour base un polygone. Un cône de révolution a pour base un disque. Dans les deux cas, la hauteur est la distance du sommet au plan de la base, mesurée perpendiculairement à ce plan : ce n’est pas un côté oblique."
+          },
+          {
+            "type": "paragraph",
+            "content": "À aire de base et hauteur égales, la pyramide a un tiers du volume du prisme ; le cône a un tiers du volume du cylindre."
+          },
+          {
+            "type": "formula",
+            "content": "V=\\frac{\\text{aire de la base}\\times h}{3}"
+          },
+          {
+            "type": "example",
+            "content": "Pyramide : une base carrée de côté 6 cm et une hauteur de 8 cm."
+          },
+          {
+            "type": "formula",
+            "content": "A_{\\text{base}}=6\\times6=36\\ \\mathrm{cm}^2"
+          },
+          {
+            "type": "formula",
+            "content": "V=\\frac{36\\times8}{3}=96\\ \\mathrm{cm}^3"
+          },
+          {
+            "type": "example",
+            "content": "Cône : un rayon de 4 cm et une hauteur de 9 cm. Calcule d’abord l’aire du disque."
+          },
+          {
+            "type": "formula",
+            "content": "A_{\\text{base}}=\\pi\\times4^2=16\\pi\\ \\mathrm{cm}^2"
+          },
+          {
+            "type": "formula",
+            "content": "V=\\frac{16\\pi\\times9}{3}=48\\pi\\ \\mathrm{cm}^3\\approx150{,}8\\ \\mathrm{cm}^3"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "title": "Exercice 1 — Pavé 2 cm × 3 cm × 4 cm : volume ? (en cm³)",
+        "statement": "Pavé 2 cm × 3 cm × 4 cm : volume ? (en cm³)",
+        "exercise_type": "text",
+        "answer": "24",
+        "options": [],
+        "source_corrections": [
+          "2×3×4=24 cm³."
+        ],
+        "source_steps": [],
+        "hint": "Pour un pavé droit, V = longueur × largeur × hauteur.",
+        "steps": [
+          "L’aire de base vaut 2 × 3 = 6 cm².",
+          "Le volume est 6 × 4 = 24 cm³."
+        ]
+      },
+      {
+        "title": "Exercice 2 — Cube de 3 cm de côté : volume ? (en cm³)",
+        "statement": "Cube de 3 cm de côté : volume ? (en cm³)",
+        "exercise_type": "text",
+        "answer": "27",
+        "options": [],
+        "source_corrections": [
+          "3³=27 cm³."
+        ],
+        "source_steps": [],
+        "hint": "Le cube est un pavé dont les trois dimensions sont égales.",
+        "steps": [
+          "La base du cube mesure 3 × 3 = 9 cm².",
+          "Multiplie par la hauteur : 9 × 3 = 27 cm³."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Combien de litres vaut 2 dm³",
+        "statement": "Combien de litres vaut 2 dm³ ?",
+        "exercise_type": "text",
+        "answer": "2",
+        "options": [],
+        "source_corrections": [
+          "1 dm³=1 L donc 2 dm³=2 L."
+        ],
+        "source_steps": [],
+        "hint": "Utilise l’égalité 1 dm³ = 1 L.",
+        "steps": [
+          "Chaque décimètre cube représente un litre.",
+          "2 dm³ correspondent à 2 L."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Pavé : aire de base 12 cm², hauteur 5 cm : volume ? (en cm³)",
+        "statement": "Pavé : aire de base 12 cm², hauteur 5 cm : volume ? (en cm³)",
+        "exercise_type": "text",
+        "answer": "60",
+        "options": [],
+        "source_corrections": [
+          "12×5=60 cm³."
+        ],
+        "source_steps": [],
+        "hint": "L’aire de la base est déjà donnée. Utilise V = aire de base × hauteur.",
+        "steps": [
+          "Multiplie 12 cm² par 5 cm.",
+          "Le volume vaut 12 × 5 = 60 cm³."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Cylindre : rayon 2 cm, hauteur 3 cm. Volume sous la forme kπ : donne k",
+        "statement": "Cylindre : rayon 2 cm, hauteur 3 cm. Volume sous la forme kπ : donne k.",
+        "exercise_type": "text",
+        "answer": "12",
+        "options": [],
+        "source_corrections": [
+          "V=π×2²×3=12π cm³."
+        ],
+        "source_steps": [],
+        "hint": "Pour le cylindre, V = π × rayon² × hauteur. On cherche seulement le nombre devant π.",
+        "steps": [
+          "L’aire du disque vaut π × 2² = 4π cm².",
+          "Le volume vaut 4π × 3 = 12π cm³ ; k vaut donc 12."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Combien de litres vaut 0,5 m³",
+        "statement": "Combien de litres vaut 0,5 m³ ?",
+        "exercise_type": "text",
+        "answer": "500",
+        "options": [],
+        "source_corrections": [
+          "0,5×1000=500 L."
+        ],
+        "source_steps": [],
+        "hint": "Un mètre cube vaut 1 000 litres.",
+        "steps": [
+          "0,5 m³ est un demi-mètre cube.",
+          "La moitié de 1 000 L est 500 L."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Cube de volume 125 cm³ : longueur de l’arête ? (en cm)",
+        "statement": "Cube de volume 125 cm³ : longueur de l’arête ? (en cm)",
+        "exercise_type": "text",
+        "answer": "5",
+        "options": [],
+        "source_corrections": [
+          "5³=125."
+        ],
+        "source_steps": [],
+        "hint": "Cherche le nombre qui, multiplié trois fois comme facteur, donne 125.",
+        "steps": [
+          "V = côté × côté × côté.",
+          "Comme 5 × 5 × 5 = 125, l’arête mesure 5 cm."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Pavé de 120 cm³, base 20 cm² : hauteur ? (en cm)",
+        "statement": "Pavé de 120 cm³, base 20 cm² : hauteur ? (en cm)",
+        "exercise_type": "text",
+        "answer": "6",
+        "options": [],
+        "source_corrections": [
+          "h=120/20=6 cm."
+        ],
+        "source_steps": [],
+        "hint": "Dans V = aire de base × hauteur, isole la hauteur par une division.",
+        "steps": [
+          "La hauteur vaut volume ÷ aire de base.",
+          "120 cm³ ÷ 20 cm² = 6 cm."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Volume — Pyramide à base rectangulaire",
+        "statement": "Une pyramide a une base rectangulaire de 5 cm sur 12 cm et une hauteur perpendiculaire de 7 cm. Quel est son volume (en cm³) ?",
+        "answer": "140",
+        "hint": "Calcule l’aire du rectangle, puis utilise V = aire de base × hauteur ÷ 3.",
+        "steps": [
+          "L’aire de base vaut 5 × 12 = 60 cm².",
+          "Le volume vaut (60 × 7) ÷ 3 = 140 cm³."
+        ],
+        "difficulty": 2
+      },
+      {
+        "title": "Volume — Un cône à partir du diamètre",
+        "statement": "Un cône a un diamètre de base de 10 cm et une hauteur de 12 cm. Son volume exact est kπ cm³. Quelle est la valeur de k ?",
+        "answer": "100",
+        "hint": "Le diamètre est le double du rayon. Pour un cône, V = π × rayon² × hauteur ÷ 3.",
+        "steps": [
+          "Le rayon vaut 10 ÷ 2 = 5 cm. La base a une aire de 25π cm².",
+          "Le volume vaut (25π × 12) ÷ 3 = 100π cm³ : k vaut 100."
+        ],
+        "difficulty": 2
+      }
+    ]
+  },
+  "Algorithmique : conditions et boucles": {
+    "lessons": {
+      "Conditions": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une condition est un test qui donne vrai ou faux. Dans « si … alors … sinon … », le programme exécute une seule des deux branches."
+          },
+          {
+            "type": "example",
+            "content": "Si température ≥ 18, afficher « ouvert », sinon afficher « fermé ». Pour 17 le test est faux ; pour 18, il est vrai : l’égalité compte."
+          }
+        ],
+        "source_sha": [
+          "7a11638ddfca60832a82eff3d1f817c6eef4f96199c80f042ce9e85f789b07e0"
+        ]
+      },
+      "Boucles": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": "Une boucle répète un bloc d’instructions. « Répéter 4 fois » fixe le nombre de tours ; « répéter jusqu’à » s’arrête quand le test devient vrai."
+          },
+          {
+            "type": "example",
+            "content": "Départ : n = 1. Répéter 3 fois « n ← 2 × n ». Suis la valeur dans l’ordre."
+          },
+          {
+            "type": "formula",
+            "content": "\\begin{array}{c|cccc}\\text{Tour} & 0 & 1 & 2 & 3\\\\n & 1 & 2 & 4 & 8\\end{array}"
+          },
+          {
+            "type": "paragraph",
+            "content": "Le tour 0 désigne le départ. On met n à jour à chaque tour : on double la valeur obtenue au tour précédent."
+          }
+        ],
+        "source_sha": [
+          "5d8cff1c9b936f18667bed261af3df250314fc665ffc88710e77520eba8ab4cf"
+        ]
+      }
+    },
+    "append": [],
+    "guides": [
+      {
+        "title": "Exercice 1 — On affecte x←3 puis x←x+2. Valeur finale de x",
+        "statement": "On affecte x←3 puis x←x+2. Valeur finale de x ?",
+        "exercise_type": "text",
+        "answer": "5",
+        "options": [],
+        "source_corrections": [
+          "3+2=5."
+        ],
+        "source_steps": [],
+        "hint": "Dans une affectation, calcule d’abord ce qui est à droite de la flèche.",
+        "steps": [
+          "La première instruction fixe x à 3.",
+          "La seconde remplace x par 3 + 2 = 5."
+        ]
+      },
+      {
+        "title": "Exercice 2 — On affecte x←4 puis x←2×x. Valeur de x",
+        "statement": "On affecte x←4 puis x←2×x. Valeur de x ?",
+        "exercise_type": "text",
+        "answer": "8",
+        "options": [],
+        "source_corrections": [
+          "2×4=8."
+        ],
+        "source_steps": [],
+        "hint": "Utilise la valeur entière de x obtenue à la ligne précédente.",
+        "steps": [
+          "Après la première ligne, x vaut 4.",
+          "On remplace x par 2 × 4 = 8."
+        ]
+      },
+      {
+        "title": "Exercice 3 — Si x=−2, la condition x>0 est…",
+        "statement": "Si x=−2, la condition x>0 est…",
+        "exercise_type": "mcq",
+        "answer": "fausse",
+        "options": [
+          "fausse",
+          "vraie",
+          "indécidable"
+        ],
+        "source_corrections": [
+          "−2 n’est pas positif."
+        ],
+        "source_steps": [],
+        "hint": "Remplace x par −2 dans le test puis lis-le à voix haute.",
+        "steps": [
+          "Le test devient « −2 est strictement supérieur à 0 ».",
+          "Un nombre négatif n’est pas supérieur à zéro : le test est faux."
+        ]
+      },
+      {
+        "title": "Exercice 4 — Départ x=1. On ajoute 1 trois fois. Valeur finale",
+        "statement": "Départ x=1. On ajoute 1 trois fois. Valeur finale ?",
+        "exercise_type": "text",
+        "answer": "4",
+        "options": [],
+        "source_corrections": [
+          "1+1+1+1=4."
+        ],
+        "source_steps": [],
+        "hint": "Écris la valeur après chaque tour ; le départ ne compte pas comme un tour.",
+        "steps": [
+          "La suite est 1 au départ puis 2, 3 et 4.",
+          "Après trois tours, la valeur est 4."
+        ]
+      },
+      {
+        "title": "Exercice 5 — Départ x=10. On retire 2 quatre fois. Valeur finale",
+        "statement": "Départ x=10. On retire 2 quatre fois. Valeur finale ?",
+        "exercise_type": "text",
+        "answer": "2",
+        "options": [],
+        "source_corrections": [
+          "10−4×2=2."
+        ],
+        "source_steps": [],
+        "hint": "Soustrais 2 quatre fois, sans compter la valeur de départ.",
+        "steps": [
+          "Les quatre valeurs successives sont 8, 6, 4 et 2.",
+          "La valeur finale est 2."
+        ]
+      },
+      {
+        "title": "Exercice 6 — Si x=8 et si x>5 alors y←1 sinon y←0. Valeur de y",
+        "statement": "Si x=8 et si x>5 alors y←1 sinon y←0. Valeur de y ?",
+        "exercise_type": "mcq",
+        "answer": "1",
+        "options": [
+          "1",
+          "0",
+          "8"
+        ],
+        "source_corrections": [
+          "8>5 donc on exécute la branche alors."
+        ],
+        "source_steps": [],
+        "hint": "Vérifie le test avant de choisir la branche.",
+        "steps": [
+          "8 > 5 est vrai, donc on entre dans « alors ».",
+          "On affecte uniquement y ← 1."
+        ]
+      },
+      {
+        "title": "Exercice 7 — Départ x=2. On multiplie par 2 trois fois. Valeur finale",
+        "statement": "Départ x=2. On multiplie par 2 trois fois. Valeur finale ?",
+        "exercise_type": "text",
+        "answer": "16",
+        "options": [],
+        "source_corrections": [
+          "2→4→8→16."
+        ],
+        "source_steps": [],
+        "hint": "À chaque tour, utilise le résultat du tour précédent.",
+        "steps": [
+          "2 devient 4, puis 8.",
+          "Au troisième tour : 8 × 2 = 16."
+        ]
+      },
+      {
+        "title": "Exercice 8 — Départ n=0. Pour i de 1 à 5 on fait n←n+i. Valeur finale de n",
+        "statement": "Départ n=0. Pour i de 1 à 5 on fait n←n+i. Valeur finale de n ?",
+        "exercise_type": "text",
+        "answer": "15",
+        "options": [],
+        "source_corrections": [
+          "1+2+3+4+5=15."
+        ],
+        "source_steps": [],
+        "hint": "L’indice i change à chaque tour : ajoute successivement 1, 2, 3, 4 puis 5.",
+        "steps": [
+          "Le cumul passe par 1, 3, 6 et 10.",
+          "Au dernier tour, 10 + 5 = 15."
+        ]
+      }
+    ],
+    "add": [
+      {
+        "title": "Suivre une boucle et un test",
+        "statement": "Départ : n vaut 2. On répète trois fois « si n < 5, ajouter 2 à n ; sinon, ajouter 1 à n ». Quelle est la valeur finale de n ?",
+        "answer": "7",
+        "hint": "Refais le test n < 5 à chaque tour avec la nouvelle valeur de n.",
+        "steps": [
+          "Tour 1 : 2 < 5, donc n = 4. Tour 2 : 4 < 5, donc n = 6.",
+          "Tour 3 : 6 < 5 est faux, donc n = 6 + 1 = 7."
+        ],
+        "difficulty": 2
+      }
+    ]
+  }
+}
